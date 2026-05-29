@@ -25,6 +25,7 @@
   --color-ipl-neg:     #d23a3a;
   --color-ipl-orange:  #f59e0b;
   --color-ipl-purple:  #7c3aed;
+  --color-ipl-impact:  #84cc16;
 
   /* Fonts — names map to the variables emitted by next/font/google in layout.tsx */
   --font-sans:  var(--font-geist), system-ui, sans-serif;
