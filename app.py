@@ -857,6 +857,8 @@ def server(input, output, session):
         if matches_df.empty:
             return out
         m = matches_df.sort_values("match_number")
+        # Only consider league-stage matches for form displayed on points table
+        m = m[m["match_stage"].astype(str).str.lower() == "league"] if "match_stage" in m.columns else m
         teams = set(m["team_1"].dropna()) | set(m["team_2"].dropna())
         for team in teams:
             played = m[(m["team_1"] == team) | (m["team_2"] == team)].tail(n)
@@ -1950,6 +1952,9 @@ def server(input, output, session):
         snapshots = []
 
         for _, row in matches.sort_values("match_number").iterrows():
+            # Skip playoff matches — standings progression only tracks league stage
+            if str(row.get("match_stage", "league")).lower() != "league":
+                continue
             mn = int(row["match_number"])
             result = str(row.get("result", ""))
             winner = row.get("winner", "")
@@ -2256,6 +2261,8 @@ def server(input, output, session):
         home_wins = 0
         away_wins = 0
         for _, row in matches.iterrows():
+            if str(row.get("match_stage", "league")).lower() != "league":
+                continue
             if str(row.get("result", "")) == "no result" or not row.get("winner"):
                 continue
             winner = row["winner"]
@@ -2292,6 +2299,8 @@ def server(input, output, session):
 
         rows = []
         for _, row in matches.iterrows():
+            if str(row.get("match_stage", "league")).lower() != "league":
+                continue
             venue = row["venue"]
             winner = row.get("winner", "")
             result = str(row.get("result", ""))

@@ -96,6 +96,9 @@ def build_points_table(all_match_data, season_dir):
 
     for parsed in all_match_data:
         match_info = parsed["match"]
+        # Skip playoff matches — points table only tracks league stage
+        if match_info.get("match_stage", "league") != "league":
+            continue
         team_1 = parsed["team_1"]
         team_2 = parsed["team_2"]
         winner = match_info.get("winner", "")
