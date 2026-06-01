@@ -83,7 +83,7 @@ export function OverviewContent({ year }: { year: number }) {
     <div>
       <PageHead title={`IPL ${year}`} />
 
-      <div className="grid grid-cols-[1.5fr_1fr] gap-3.5">
+      <div className="grid gap-3.5 grid-cols-1 lg:[grid-template-columns:minmax(0,1.5fr)_minmax(0,1fr)]">
         {/* min-w-0 on each column so the highlights grid can't push the
             points-table column wide. */}
         <div className="min-w-0">
@@ -100,7 +100,7 @@ export function OverviewContent({ year }: { year: number }) {
         <HeadToHeadMatrixCard year={year} />
       </div>
 
-      <div className="mt-3.5 grid grid-cols-2 gap-3.5">
+      <div className="mt-3.5 grid gap-3.5 grid-cols-1 md:grid-cols-2">
         <WinsBatChaseCard year={year} />
         <InningsScoreDistributionCard year={year} />
       </div>
@@ -179,73 +179,86 @@ function PointsTable({
   rows: StandingsRow[];
   formMap: Map<string, string>;
 }) {
+  // Column visibility scales with breakpoint:
+  //   phone (<sm) : #, Team (short), P, W, NRR, Pts
+  //   tablet (sm) : add Form
+  //   md          : add L
+  //   lg          : add NR (full table)
+  // Each <th>/<td> uses the same class so headers and body stay aligned.
+  const cls = {
+    nr: "hidden lg:table-cell",
+    nrr: "",
+    l: "hidden md:table-cell",
+    form: "hidden sm:table-cell",
+  };
   return (
-    <table className="w-full text-[12px] border-collapse">
-      <thead>
-        <tr className="text-ipl-sub">
-          {["#", "Team", "P", "W", "L", "NR", "NRR", "Pts", "Form"].map((h, i) => (
-            <th
-              key={h}
-              className={
-                "px-3 py-2.5 text-[10px] uppercase tracking-[0.06em] font-medium border-b border-ipl-line " +
-                (i <= 1 ? "text-left" : "text-right")
-              }
-            >
-              {h}
-            </th>
-          ))}
-        </tr>
-      </thead>
-      <tbody>
-        {rows.map((r) => {
-          const qualified = r.position <= 4;
-          const canon = canonicalTeam(r.team);
-          const form = formMap.get(canon);
-          return (
-            <tr
-              key={r.team}
-              className={
-                "border-b border-ipl-line2 last:border-b-0 " +
-                (qualified ? "bg-ipl-pos/[0.04]" : "")
-              }
-            >
-              <td
+    <div className="w-full overflow-x-auto sleek-scroll">
+      <table className="w-full text-[12px] border-collapse min-w-[340px]">
+        <thead>
+          <tr className="text-ipl-sub">
+            <th className="px-2 sm:px-3 py-2.5 text-[10px] uppercase tracking-[0.06em] font-medium border-b border-ipl-line text-left">#</th>
+            <th className="px-2 sm:px-3 py-2.5 text-[10px] uppercase tracking-[0.06em] font-medium border-b border-ipl-line text-left">Team</th>
+            <th className="px-2 sm:px-3 py-2.5 text-[10px] uppercase tracking-[0.06em] font-medium border-b border-ipl-line text-right">P</th>
+            <th className="px-2 sm:px-3 py-2.5 text-[10px] uppercase tracking-[0.06em] font-medium border-b border-ipl-line text-right">W</th>
+            <th className={`px-2 sm:px-3 py-2.5 text-[10px] uppercase tracking-[0.06em] font-medium border-b border-ipl-line text-right ${cls.l}`}>L</th>
+            <th className={`px-2 sm:px-3 py-2.5 text-[10px] uppercase tracking-[0.06em] font-medium border-b border-ipl-line text-right ${cls.nr}`}>NR</th>
+            <th className={`px-2 sm:px-3 py-2.5 text-[10px] uppercase tracking-[0.06em] font-medium border-b border-ipl-line text-right ${cls.nrr}`}>NRR</th>
+            <th className="px-2 sm:px-3 py-2.5 text-[10px] uppercase tracking-[0.06em] font-medium border-b border-ipl-line text-right">Pts</th>
+            <th className={`px-2 sm:px-3 py-2.5 text-[10px] uppercase tracking-[0.06em] font-medium border-b border-ipl-line text-right ${cls.form}`}>Form</th>
+          </tr>
+        </thead>
+        <tbody>
+          {rows.map((r) => {
+            const qualified = r.position <= 4;
+            const canon = canonicalTeam(r.team);
+            const form = formMap.get(canon);
+            return (
+              <tr
+                key={r.team}
                 className={
-                  "px-3 py-2.5 font-mono font-semibold " +
-                  (qualified ? "text-ipl-pos" : "text-ipl-sub")
+                  "border-b border-ipl-line2 last:border-b-0 " +
+                  (qualified ? "bg-ipl-pos/[0.04]" : "")
                 }
               >
-                {r.position}
-              </td>
-              <td className="px-3 py-2.5">
-                <span className="inline-flex items-center gap-2">
-                  <TeamBadge team={r.team} size={22} />
-                  <span className="font-semibold text-ipl-ink">{teamShort(r.team)}</span>
-                  <span className="text-ipl-sub text-[11px]">{r.team}</span>
-                </span>
-              </td>
-              <td className="px-3 py-2.5 text-right font-mono">{r.played}</td>
-              <td className="px-3 py-2.5 text-right font-mono">{r.won}</td>
-              <td className="px-3 py-2.5 text-right font-mono text-ipl-sub">{r.lost}</td>
-              <td className="px-3 py-2.5 text-right font-mono text-ipl-sub">{r.no_result}</td>
-              <td
-                className={
-                  "px-3 py-2.5 text-right font-mono " +
-                  (r.net_run_rate >= 0 ? "text-ipl-pos" : "text-ipl-neg")
-                }
-              >
-                {r.net_run_rate >= 0 ? "+" : ""}
-                {r.net_run_rate.toFixed(3)}
-              </td>
-              <td className="px-3 py-2.5 text-right font-mono font-bold text-[14px]">{r.points}</td>
-              <td className="px-3 py-2.5 text-right">
-                {form ? <FormDots form={form} /> : <span className="text-ipl-soft text-[11px]">—</span>}
-              </td>
-            </tr>
-          );
-        })}
-      </tbody>
-    </table>
+                <td
+                  className={
+                    "px-2 sm:px-3 py-2.5 font-mono font-semibold " +
+                    (qualified ? "text-ipl-pos" : "text-ipl-sub")
+                  }
+                >
+                  {r.position}
+                </td>
+                <td className="px-2 sm:px-3 py-2.5">
+                  <span className="inline-flex items-center gap-2 min-w-0">
+                    <TeamBadge team={r.team} size={22} />
+                    <span className="font-semibold text-ipl-ink">{teamShort(r.team)}</span>
+                    <span className="hidden md:inline text-ipl-sub text-[11px] truncate">{r.team}</span>
+                  </span>
+                </td>
+                <td className="px-2 sm:px-3 py-2.5 text-right font-mono">{r.played}</td>
+                <td className="px-2 sm:px-3 py-2.5 text-right font-mono">{r.won}</td>
+                <td className={`px-2 sm:px-3 py-2.5 text-right font-mono text-ipl-sub ${cls.l}`}>{r.lost}</td>
+                <td className={`px-2 sm:px-3 py-2.5 text-right font-mono text-ipl-sub ${cls.nr}`}>{r.no_result}</td>
+                <td
+                  className={
+                    "px-2 sm:px-3 py-2.5 text-right font-mono " +
+                    (r.net_run_rate >= 0 ? "text-ipl-pos" : "text-ipl-neg") +
+                    " " + cls.nrr
+                  }
+                >
+                  {r.net_run_rate >= 0 ? "+" : ""}
+                  {r.net_run_rate.toFixed(3)}
+                </td>
+                <td className="px-2 sm:px-3 py-2.5 text-right font-mono font-bold text-[14px]">{r.points}</td>
+                <td className={`px-2 sm:px-3 py-2.5 text-right ${cls.form}`}>
+                  {form ? <FormDots form={form} /> : <span className="text-ipl-soft text-[11px]">—</span>}
+                </td>
+              </tr>
+            );
+          })}
+        </tbody>
+      </table>
+    </div>
   );
 }
 
@@ -451,10 +464,10 @@ function ScoreTile({
       <div className="text-[10px] uppercase tracking-[0.08em] text-ipl-sub font-semibold">
         {label}
       </div>
-      <div className="font-mono font-semibold text-[26px] text-ipl-ink leading-none mt-1.5 tracking-[-0.02em]">
+      <div className="font-mono font-semibold text-[20px] sm:text-[24px] lg:text-[26px] text-ipl-ink leading-none mt-1.5 tracking-[-0.02em]">
         {runs}
         {wkts && (
-          <span className="text-[14px] text-ipl-sub font-medium">/{wkts}</span>
+          <span className="text-[12px] sm:text-[14px] text-ipl-sub font-medium">/{wkts}</span>
         )}
       </div>
       {team && (
@@ -485,7 +498,7 @@ function ClosestTile({ data }: { data: HighlightsRow | null }) {
       <div className="text-[10px] uppercase tracking-[0.08em] text-ipl-sub font-semibold">
         Closest match
       </div>
-      <div className="font-mono font-semibold text-[26px] text-ipl-ink leading-none mt-1.5 tracking-[-0.02em]">
+      <div className="font-mono font-semibold text-[20px] sm:text-[24px] lg:text-[26px] text-ipl-ink leading-none mt-1.5 tracking-[-0.02em]">
         {margin}
       </div>
       {data.cl_winner && data.cl_loser && (
@@ -552,9 +565,9 @@ function CapTile({
   return (
     <div>
       <CapKicker kind={kind}>{labelTxt}</CapKicker>
-      <div className="font-mono font-semibold text-[26px] text-ipl-ink leading-none mt-1.5 tracking-[-0.02em]">
+      <div className="font-mono font-semibold text-[20px] sm:text-[24px] lg:text-[26px] text-ipl-ink leading-none mt-1.5 tracking-[-0.02em]">
         {primaryValue != null ? primaryValue.toLocaleString() : "—"}
-        <span className="text-[14px] text-ipl-sub font-medium ml-1">
+        <span className="text-[12px] sm:text-[14px] text-ipl-sub font-medium ml-1">
           {primaryUnit}
         </span>
       </div>
@@ -572,8 +585,8 @@ function CapTile({
         <div className="mt-1.5 text-[11px] text-ipl-soft">—</div>
       )}
       {subStats.length > 0 && (
-        <div className="text-[10px] text-ipl-sub font-mono mt-1 truncate">
-          {subStats.join(" · ")}
+        <div className="text-[10px] text-ipl-sub font-mono mt-1">
+          {subStats.map((s) => s.replace(/ /g, " ")).join(" · ")}
         </div>
       )}
     </div>
@@ -717,7 +730,9 @@ function HeadToHeadMatrixCard({ year }: { year: number }) {
             CAST(COALESCE(win_by_wickets, 0) AS BIGINT) AS win_by_wickets,
             result, match_stage,
             CAST(cricsheet_match_id AS BIGINT)          AS cricsheet_match_id,
-            CAST(date AS VARCHAR)                       AS date
+            CAST(date AS VARCHAR)                       AS date,
+            team_1_score,
+            team_2_score
      FROM matches
      WHERE season = ${year}`,
   );
@@ -1065,7 +1080,7 @@ function MeanStat({
         {label}
       </div>
       <div className="flex items-baseline gap-1.5 mt-1.5">
-        <span className="font-mono font-semibold text-[28px] leading-none text-ipl-ink tracking-[-0.02em]">
+        <span className="font-mono font-semibold text-[22px] sm:text-[26px] lg:text-[28px] leading-none text-ipl-ink tracking-[-0.02em]">
           {mean != null ? mean.toFixed(0) : "—"}
         </span>
         <span className="text-[11px] text-ipl-sub">
@@ -1470,7 +1485,7 @@ function BoundaryLeaderboardsCard({ year }: { year: number }) {
       padded
       action={<BoundaryModeToggle value={mode} onChange={setMode} />}
     >
-      <div className="grid grid-cols-2 gap-6">
+      <div className="grid grid-cols-1 md:grid-cols-2 gap-5 md:gap-6">
         <BoundaryColumn
           heading="Most sixes"
           tone="var(--color-ipl-neg)"
@@ -1610,17 +1625,17 @@ function LeaderboardBody({
       {rows.map((r, i) => (
         <div
           key={r.name}
-          className="flex items-center gap-2.5 text-[12px] animate-fade-in"
+          className="flex items-center gap-2.5 text-[12px] animate-fade-in min-w-0"
         >
-          <span className="font-mono w-4 text-ipl-sub">{i + 1}</span>
+          <span className="font-mono w-4 text-ipl-sub shrink-0">{i + 1}</span>
           <TeamBadge team={r.team} size={20} />
           <Link
             href={`/player/${encodeURIComponent(r.name)}`}
-            className="flex-1 font-semibold text-ipl-ink hover:text-ipl-accent truncate"
+            className="flex-1 min-w-0 font-semibold text-ipl-ink hover:text-ipl-accent truncate"
           >
             {resolve(r.name)}
           </Link>
-          <div className="w-[180px] h-[12px] bg-ipl-line2 rounded-sm overflow-hidden">
+          <div className="hidden sm:block w-[120px] md:w-[140px] lg:w-[180px] h-[12px] bg-ipl-line2 rounded-sm overflow-hidden shrink-0">
             <div
               key={r.value}
               className="h-full rounded-sm animate-bar-x"
@@ -1630,7 +1645,7 @@ function LeaderboardBody({
               }}
             />
           </div>
-          <span className="font-mono w-[36px] text-right font-semibold">
+          <span className="font-mono w-[36px] text-right font-semibold shrink-0">
             {r.value.toLocaleString()}
           </span>
         </div>
