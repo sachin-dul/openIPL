@@ -1,11 +1,11 @@
 "use client";
 
-import { useMemo, useState } from "react";
+import { useRouter } from "next/navigation";
+import { useMemo, useState, type ReactNode } from "react";
 import { useDuckQuery } from "@/lib/use-duck-query";
 import { usePlayerNames } from "@/lib/player-names";
 import { canonicalTeam, teamAliases, teamColor, teamInk, teamShort } from "@/lib/teams";
 import { TeamBadge } from "@/components/team-badge";
-import { PlayerLink } from "@/components/player-link";
 import { Card } from "@/components/card";
 import { Stat } from "@/components/stat";
 import { CareerChart } from "@/components/charts/career-chart";
@@ -408,7 +408,7 @@ export function PlayerContent({ name }: { name: string }) {
              (COALESCE(b.wides, 0) = 0 AND COALESCE(b.noballs, 0) = 0)::INT AS legal
            FROM ball_by_ball b
            LEFT JOIN players_meta pm ON pm.unique_name = b.batter
-           WHERE b.bowler = '${escaped}' ${wfBall}
+           WHERE b.bowler = '${escaped}' ${wfNoTeam}
          )
          SELECT axis AS metric,
                 CASE WHEN balls > 0 THEN 6.0 * runs / balls ELSE 0 END AS value,
@@ -452,7 +452,7 @@ export function PlayerContent({ name }: { name: string }) {
                 6.0 * SUM(batter_runs + COALESCE(wides,0) + COALESCE(noballs,0)) /
                   NULLIF(SUM(CASE WHEN COALESCE(wides,0)=0 AND COALESCE(noballs,0)=0 THEN 1 ELSE 0 END), 0) AS econ
            FROM ball_by_ball
-           WHERE bowler = '${escaped}' AND batter IS NOT NULL ${wfBall}
+           WHERE bowler = '${escaped}' AND batter IS NOT NULL ${wfNoTeam}
            GROUP BY batter
            HAVING SUM(CASE WHEN COALESCE(wides,0)=0 AND COALESCE(noballs,0)=0 THEN 1 ELSE 0 END) >= 6
            ORDER BY balls DESC`
@@ -475,7 +475,7 @@ export function PlayerContent({ name }: { name: string }) {
                   NULLIF(SUM(CASE WHEN COALESCE(b.wides,0)=0 AND COALESCE(b.noballs,0)=0 THEN 1 ELSE 0 END), 0) AS econ
            FROM ball_by_ball b
            JOIN matches m ON b.season = m.season AND b.match_number = m.match_number
-           WHERE b.bowler = '${escaped}' AND m.venue IS NOT NULL ${whereFilter(filter, escaped, { teamCol: "b.team", seasonCol: "b.season" })}
+           WHERE b.bowler = '${escaped}' AND m.venue IS NOT NULL ${whereFilter(filter, escaped, { teamCol: null, seasonCol: "b.season" })}
            GROUP BY m.venue
            ORDER BY wickets DESC, balls DESC
            LIMIT 6`
@@ -495,7 +495,7 @@ export function PlayerContent({ name }: { name: string }) {
            WHERE bowler = '${escaped}' AND is_wicket AND wicket_kind IS NOT NULL
              AND LOWER(COALESCE(wicket_kind,'')) NOT IN
                ('run out','retired hurt','retired out','obstructing the field','timed out')
-             ${wfBall}
+             ${wfNoTeam}
            GROUP BY LOWER(wicket_kind)
            ORDER BY n DESC`
       : `SELECT wicket_kind, n
@@ -518,6 +518,11 @@ export function PlayerContent({ name }: { name: string }) {
              b.batter_runs,
              b.phase,
              COALESCE(pm.bowling_kind, 'unknown') AS bowling_kind,
+             CASE
+               WHEN LOWER(pm.bowling_style) LIKE '%left%'  THEN 'LH'
+               WHEN LOWER(pm.bowling_style) LIKE '%right%' THEN 'RH'
+               ELSE 'unknown'
+             END AS bowling_hand,
              (COALESCE(b.wides, 0) = 0 AND COALESCE(b.noballs, 0) = 0)::INT AS legal
            FROM ball_by_ball b
            LEFT JOIN players_meta pm ON pm.unique_name = b.bowler
@@ -543,6 +548,18 @@ export function PlayerContent({ name }: { name: string }) {
            UNION ALL
            SELECT 'death', CAST(SUM(batter_runs) AS BIGINT), CAST(SUM(legal) AS BIGINT)
            FROM bbb WHERE phase = 'death'
+           UNION ALL
+           SELECT 'lh_pace', CAST(SUM(batter_runs) AS BIGINT), CAST(SUM(legal) AS BIGINT)
+           FROM bbb WHERE bowling_kind = 'pace' AND bowling_hand = 'LH'
+           UNION ALL
+           SELECT 'rh_pace', CAST(SUM(batter_runs) AS BIGINT), CAST(SUM(legal) AS BIGINT)
+           FROM bbb WHERE bowling_kind = 'pace' AND bowling_hand = 'RH'
+           UNION ALL
+           SELECT 'lh_spin', CAST(SUM(batter_runs) AS BIGINT), CAST(SUM(legal) AS BIGINT)
+           FROM bbb WHERE bowling_kind = 'spin' AND bowling_hand = 'LH'
+           UNION ALL
+           SELECT 'rh_spin', CAST(SUM(batter_runs) AS BIGINT), CAST(SUM(legal) AS BIGINT)
+           FROM bbb WHERE bowling_kind = 'spin' AND bowling_hand = 'RH'
          )`
       : `SELECT axis AS metric, COALESCE(sr, 0) AS value, balls
            FROM player_skill_profile
@@ -625,6 +642,15 @@ export function PlayerContent({ name }: { name: string }) {
   const bowlVenues = bowlVenuesQ.status === "success" ? bowlVenuesQ.data : [];
   const dismissals = dismissalQ.status === "success" ? dismissalQ.data : [];
   const wicketTypes = wicketTypesQ.status === "success" ? wicketTypesQ.data : [];
+  // Career views demand ≥18 balls to qualify for the rate-based best/worst
+  // ranking. Single-season filters rarely have any pairing crossing 18 balls,
+  // so drop to the SQL gate (≥6) when a year is pinned — anything higher
+  // collapses the pool below what the best/worst split needs.
+  const matchupMinBalls = filter.year !== null ? 6 : 18;
+  // Skill-radar per-axis gate. 30 balls (5 overs) per axis is fine across a
+  // career, but in a single IPL season phases like death rarely cross 5
+  // overs — drop to 12 (2 overs) so the polygon doesn't collapse to zero.
+  const radarMinBalls = filter.year !== null ? 12 : 30;
 
   // Hooks must run on every render before any conditional return — pin them
   // to the top of the component rather than after the early bail-outs below.
@@ -801,22 +827,22 @@ export function PlayerContent({ name }: { name: string }) {
           <PairedRow show={[showsBatting, showsBowling]}>
             {showsBatting && (
               <Card kicker="FINGERPRINT · BATTING" title="Skill profile" padded>
-                <SkillRadar rows={skills} color={color} name={displayName} />
+                <SkillRadar rows={skills} color={color} name={displayName} minBalls={radarMinBalls} />
               </Card>
             )}
             <Card kicker="FINGERPRINT · BOWLING" title="Skill profile" padded>
-              <BowlSkillRadar rows={bowlSkills} color={color} name={displayName} />
+              <BowlSkillRadar rows={bowlSkills} color={color} name={displayName} minBalls={radarMinBalls} />
             </Card>
           </PairedRow>
 
           <PairedRow show={[showsBatting, showsBowling]}>
             {showsBatting && (
               <Card kicker="MATCHUPS · CAREER" title="Best & worst vs bowlers" padded>
-                <MatchupsTable rows={matchups} />
+                <MatchupsTable rows={matchups} minBalls={matchupMinBalls} batter={name} />
               </Card>
             )}
             <Card kicker="MATCHUPS · CAREER" title="Best & worst vs batters" padded>
-              <BowlMatchupsTable rows={batterMatchups} />
+              <BowlMatchupsTable rows={batterMatchups} minBalls={matchupMinBalls} bowler={name} />
             </Card>
           </PairedRow>
 
@@ -882,14 +908,14 @@ export function PlayerContent({ name }: { name: string }) {
           >
             <div className="flex flex-col gap-3.5">
               <Card kicker="FINGERPRINT" title="Skill profile" padded>
-                <SkillRadar rows={skills} color={color} name={displayName} />
+                <SkillRadar rows={skills} color={color} name={displayName} minBalls={radarMinBalls} />
               </Card>
               <Card kicker="VENUES" title="Where they score" padded>
                 <VenuesList rows={venues} color={color} />
               </Card>
             </div>
             <Card kicker="MATCHUPS · CAREER" title="Best & worst vs bowlers" padded>
-              <MatchupsTable rows={matchups} />
+              <MatchupsTable rows={matchups} minBalls={matchupMinBalls} batter={name} />
             </Card>
           </div>
 
@@ -1314,33 +1340,30 @@ function BowlingStats({
   filtered: boolean;
   windowLabel: string;
 }) {
-  // When the user has narrowed to a window and the player has nothing in
-  // bowling_scorecard for it, surface that explicitly rather than the older
-  // "Hasn't taken a wicket" copy — they didn't bowl at all here.
-  if (filtered && (!bowl || seasons.length === 0)) {
+  // Only suppress the card when the player truly didn't bowl in the window
+  // (no legal balls, no season rows). A wicketless spell still has overs,
+  // runs conceded, and economy worth showing — fall through and dash out
+  // only the wicket-derived rates (avg, SR) inside the card.
+  const didBowl = !!bowl && (bowl.legal_balls > 0 || seasons.length > 0);
+  if (!didBowl) {
     return (
       <div className="text-ipl-sub text-sm">
-        Did not bowl in {windowLabel}.
+        {filtered ? `Did not bowl in ${windowLabel}.` : "Hasn’t bowled."}
       </div>
     );
   }
-  if (!bowl || !(bowl.wickets > 0))
-    return (
-      <div className="text-ipl-sub text-sm">
-        Hasn&apos;t taken a wicket{seasons.length === 0 ? "" : " in this window"}.
-      </div>
-    );
-  const oversWhole = Math.floor(bowl.overs);
-  const oversBall = Math.round((bowl.overs - oversWhole) * 6);
+  const oversWhole = Math.floor(bowl!.overs);
+  const oversBall = Math.round((bowl!.overs - oversWhole) * 6);
   const peak = seasons.length
     ? seasons.reduce((p, c) => (c.wickets > p.wickets ? c : p), seasons[0])
     : null;
+  const peakHasWicket = peak !== null && peak.wickets > 0;
   return (
     <div className="flex flex-col gap-3">
       <HeroMetric
         label="Wickets"
-        value={bowl.wickets.toLocaleString()}
-        sub={`${oversWhole}.${oversBall} overs · ${bowl.runs.toLocaleString()} runs conceded`}
+        value={bowl!.wickets.toLocaleString()}
+        sub={`${oversWhole}.${oversBall} overs · ${bowl!.runs.toLocaleString()} runs conceded`}
         color={color}
       />
 
@@ -1348,17 +1371,17 @@ function BowlingStats({
         items={[
           {
             label: "Average",
-            value: bowl.avg != null ? bowl.avg.toFixed(1) : "—",
+            value: bowl!.avg != null ? bowl!.avg.toFixed(1) : "—",
             sub: "runs / wkt",
           },
           {
             label: "Economy",
-            value: bowl.econ != null ? bowl.econ.toFixed(2) : "—",
+            value: bowl!.econ != null ? bowl!.econ.toFixed(2) : "—",
             sub: "runs / over",
           },
           {
             label: "Strike rate",
-            value: bowl.sr != null ? bowl.sr.toFixed(1) : "—",
+            value: bowl!.sr != null ? bowl!.sr.toFixed(1) : "—",
             sub: "balls / wkt",
           },
         ]}
@@ -1372,12 +1395,12 @@ function BowlingStats({
         />
         <MilestoneTile
           label="Runs conceded"
-          value={bowl.runs.toLocaleString()}
+          value={bowl!.runs.toLocaleString()}
         />
         <MilestoneTile
           label="Best season"
-          value={peak ? `${peak.wickets} wkts` : "—"}
-          sub={peak ? String(peak.season) : null}
+          value={peakHasWicket ? `${peak!.wickets} wkts` : "—"}
+          sub={peakHasWicket ? String(peak!.season) : null}
         />
       </MilestonesStrip>
     </div>
@@ -1606,29 +1629,48 @@ function SkillRadar({
   rows,
   color,
   name,
+  minBalls = 30,
 }: {
   rows: SkillRow[];
   color: string;
   name: string;
+  minBalls?: number;
 }) {
   // Normalize each SR to [0, 1] using 200 as the cap (a 200 SR axis maxes out
-  // at the outer edge). Axes with too few balls (< 30) are hard-zeroed so noise
-  // doesn't dominate the polygon shape.
+  // at the outer edge). Axes with too few legal balls are hard-zeroed so noise
+  // doesn't dominate the polygon shape. `minBalls` is the ceiling (30 for
+  // career, ~12 when a single season is pinned); the effective gate auto-
+  // scales down to 15% of the player's total legal balls (floored at 6 = 1
+  // over) so sparse players still draw a polygon instead of collapsing to a
+  // dot. Hand-split axes (lh_pace etc.) below that share still hard-zero.
   const SR_CAP = 200;
-  const axesKeys = ["pace", "spin", "pp", "mid", "death"] as const;
+  // 9 spokes ordered so semantically-related axes sit next to each other:
+  // pace cluster (LH/agg/RH), spin cluster (RH/agg/LH), then the three phases.
+  // Aggregate pace/spin are kept alongside the hand-split axes so the polygon
+  // shape reads even when one hand is short-sampled (e.g. LH spin <30 balls).
+  const axesKeys = [
+    "lh_pace", "pace", "rh_pace",
+    "rh_spin", "spin", "lh_spin",
+    "pp", "mid", "death",
+  ] as const;
   const lookup = (k: string) => rows.find((x) => x.metric === k);
+  // pace + spin partitions every legal ball — sum is the player's total
+  // legal balls in scope (career or season filter).
+  const totalBalls =
+    (lookup("pace")?.balls ?? 0) + (lookup("spin")?.balls ?? 0);
+  const gate = Math.min(minBalls, Math.max(6, Math.round(totalBalls * 0.15)));
   const series: RadarSeries[] = [
     {
       name,
       color,
       values: axesKeys.map((k) => {
         const r = lookup(k);
-        if (!r || r.balls < 30) return 0;
+        if (!r || r.balls < gate) return 0;
         return Math.max(0, Math.min(1, r.value / SR_CAP));
       }),
       displayValues: axesKeys.map((k) => {
         const r = lookup(k);
-        if (!r || r.balls < 30) return null;
+        if (!r || r.balls < gate) return null;
         return r.value.toFixed(1);
       }),
       samples: axesKeys.map((k) => lookup(k)?.balls ?? 0),
@@ -1639,8 +1681,12 @@ function SkillRadar({
     <div className="flex justify-center">
       <RadarChart
         axes={[
+          { label: "LH pace" },
           { label: "Pace" },
+          { label: "RH pace" },
+          { label: "RH spin" },
           { label: "Spin" },
+          { label: "LH spin" },
           { label: "PP" },
           { label: "Mid" },
           { label: "Death" },
@@ -1653,8 +1699,8 @@ function SkillRadar({
           { value: 1, label: "200" },
         ]}
         scaleLabel="strike rate"
-        width={240}
-        height={240}
+        width={280}
+        height={280}
       />
     </div>
   );
@@ -1662,23 +1708,39 @@ function SkillRadar({
 
 /* ── Matchups vs notable bowlers ─────────────────────────────────────── */
 
-function MatchupsTable({ rows }: { rows: MatchupRow[] }) {
+function MatchupsTable({
+  rows,
+  minBalls = 18,
+  batter,
+}: {
+  rows: MatchupRow[];
+  minBalls?: number;
+  /** Page player — used as the batter on the matchup deep-link for each row. */
+  batter: string;
+}) {
   const { resolve } = usePlayerNames();
-  // Rate-based sections gate on ≥18 legal balls so 1-over flukes don't top
-  // the SR ranking. The dismissals section uses the full ≥6-ball pool because
-  // wicket count is meaningful even on smaller samples. All three sections
-  // always render — short rows are padded so the card preserves its layout
-  // even when the eligible pool is small.
-  const rateEligible = rows.filter((r) => r.balls >= 18);
+  // Rate-based sections gate on a min legal-ball count so 1-over flukes
+  // don't top the SR ranking. Default is 18 for career views; when the
+  // page is filtered to a single season the caller lowers this (single
+  // seasons rarely have any batter cross 18 balls vs a given bowler).
+  // The dismissals section uses the full ≥6-ball pool because wicket
+  // count is meaningful even on smaller samples. All three sections
+  // always render — short rows are padded so the card preserves its
+  // layout even when the eligible pool is small.
+  const rateEligible = rows.filter((r) => r.balls >= minBalls);
   const bySr = [...rateEligible].sort(
     (a, b) => (b.sr ?? -Infinity) - (a.sr ?? -Infinity),
   );
   const best = bySr.slice(0, 3);
+  // worst = bottom-3 by SR. When the pool has ≥6 eligible matchups we exclude
+  // best so the lists don't overlap; on smaller pools (common with a year
+  // filter) we allow overlap so the section still renders.
   const bestKeys = new Set(best.map((r) => r.bowler));
+  const excludeBest = bySr.length >= 6;
   const worst = bySr
     .slice()
     .reverse()
-    .filter((r) => !bestKeys.has(r.bowler))
+    .filter((r) => !excludeBest || !bestKeys.has(r.bowler))
     .slice(0, 3);
   const mostOuts = [...rows]
     .filter((r) => r.outs > 0)
@@ -1686,13 +1748,14 @@ function MatchupsTable({ rows }: { rows: MatchupRow[] }) {
     .slice(0, 3);
   return (
     <div className="flex flex-col gap-3">
-      <MatchupSection label="Best" tone="pos" rows={best} resolve={resolve} />
-      <MatchupSection label="Worst" tone="neg" rows={worst} resolve={resolve} />
+      <MatchupSection label="Best" tone="pos" rows={best} resolve={resolve} batter={batter} />
+      <MatchupSection label="Worst" tone="neg" rows={worst} resolve={resolve} batter={batter} />
       <MatchupSection
         label="Most dismissals"
         tone="neg"
         rows={mostOuts}
         resolve={resolve}
+        batter={batter}
       />
     </div>
   );
@@ -1703,11 +1766,13 @@ function MatchupSection({
   tone,
   rows,
   resolve,
+  batter,
 }: {
   label: string;
   tone: "pos" | "neg";
   rows: MatchupRow[];
   resolve: (raw: string) => string;
+  batter: string;
 }) {
   // Pad to 3 rows so every section keeps the same height regardless of how
   // many matchups qualified. Padded rows render an em-dash placeholder.
@@ -1760,11 +1825,13 @@ function MatchupSection({
                 <td className="px-1 py-1.5 font-mono text-right text-ipl-soft">—</td>
               </tr>
             ) : (
-              <tr key={r.bowler} className="border-b border-ipl-line2 last:border-b-0">
-                <td className="px-1 py-1.5 font-semibold text-ipl-ink truncate">
-                  <PlayerLink name={r.bowler} className="hover:text-ipl-accent">
-                    {resolve(r.bowler)}
-                  </PlayerLink>
+              <MatchupRowLink
+                key={r.bowler}
+                href={`/matchup?batter=${encodeURIComponent(batter)}&bowler=${encodeURIComponent(r.bowler)}`}
+                title={`Matchup · ${resolve(batter)} vs ${resolve(r.bowler)}`}
+              >
+                <td className="px-1 py-1.5 font-semibold text-ipl-ink truncate group-hover:text-ipl-accent">
+                  {resolve(r.bowler)}
                 </td>
                 <td className="px-1 py-1.5 font-mono text-right text-ipl-sub">
                   {r.balls}
@@ -1783,7 +1850,7 @@ function MatchupSection({
                 <td className="px-1 py-1.5 font-mono text-right text-ipl-neg">
                   {r.outs}
                 </td>
-              </tr>
+              </MatchupRowLink>
             ),
           )}
         </tbody>
@@ -2045,29 +2112,38 @@ function BowlSkillRadar({
   rows,
   color,
   name,
+  minBalls = 30,
 }: {
   rows: SkillRow[];
   color: string;
   name: string;
+  minBalls?: number;
 }) {
   // Economy lives on a "lower is better" scale. Map econ ∈ [4, 13] onto
-  // [1.0, 0.0] so the polygon grows for bowlers who keep runs down. Below
-  // 30 legal balls on an axis we hard-zero to avoid noisy single-over
-  // distortions.
+  // [1.0, 0.0] so the polygon grows for bowlers who keep runs down. Axes
+  // with too few legal balls are hard-zeroed to avoid noisy single-over
+  // distortions. `minBalls` is the ceiling (30 career, ~12 season); the
+  // effective gate auto-scales down to 15% of total legal balls bowled
+  // (floored at 6 = 1 over) so sparse bowlers still draw a polygon.
   const axesKeys = ["lhb", "rhb", "pp", "mid", "death"] as const;
   const lookup = (k: string) => rows.find((x) => x.metric === k);
+  // lhb + rhb partitions every legal delivery — sum is the bowler's total
+  // legal balls in scope.
+  const totalBalls =
+    (lookup("lhb")?.balls ?? 0) + (lookup("rhb")?.balls ?? 0);
+  const gate = Math.min(minBalls, Math.max(6, Math.round(totalBalls * 0.15)));
   const series: RadarSeries[] = [
     {
       name,
       color,
       values: axesKeys.map((k) => {
         const r = lookup(k);
-        if (!r || r.balls < 30) return 0;
+        if (!r || r.balls < gate) return 0;
         return Math.max(0, Math.min(1, (13 - r.value) / 9));
       }),
       displayValues: axesKeys.map((k) => {
         const r = lookup(k);
-        if (!r || r.balls < 30) return null;
+        if (!r || r.balls < gate) return null;
         return r.value.toFixed(2);
       }),
       samples: axesKeys.map((k) => lookup(k)?.balls ?? 0),
@@ -2102,22 +2178,37 @@ function BowlSkillRadar({
   );
 }
 
-function BowlMatchupsTable({ rows }: { rows: BatterMatchupRow[] }) {
+function BowlMatchupsTable({
+  rows,
+  minBalls = 18,
+  bowler,
+}: {
+  rows: BatterMatchupRow[];
+  minBalls?: number;
+  /** Page player — used as the bowler on the matchup deep-link for each row. */
+  bowler: string;
+}) {
   const { resolve } = usePlayerNames();
-  // Rate-based sections gate on ≥18 legal balls so a 6-ball cameo can't top
-  // the econ ranking. Wickets section uses the full ≥6-ball pool because
-  // dismissal counts hold meaning even on smaller samples. All three sections
-  // always render and short rows are padded so the card height is consistent.
-  const rateEligible = rows.filter((r) => r.balls >= 18);
+  // Rate-based sections gate on a min legal-ball count so a 6-ball cameo
+  // can't top the econ ranking. Default is 18 for career views; the page
+  // lowers this when a single-season filter is on (most batters never
+  // cross 18 balls vs a given bowler in one season). Wickets section
+  // uses the full ≥6-ball pool because dismissal counts hold meaning
+  // even on smaller samples.
+  const rateEligible = rows.filter((r) => r.balls >= minBalls);
   const byEcon = [...rateEligible].sort(
     (a, b) => (a.econ ?? Infinity) - (b.econ ?? Infinity),
   );
   const best = byEcon.slice(0, 3);
+  // worst = bottom-3 by econ. When the pool has ≥6 eligible matchups we exclude
+  // best so the lists don't overlap; on smaller pools (common with a year
+  // filter) we allow overlap so the section still renders.
   const bestKeys = new Set(best.map((r) => r.batter));
+  const excludeBest = byEcon.length >= 6;
   const worst = byEcon
     .slice()
     .reverse()
-    .filter((r) => !bestKeys.has(r.batter))
+    .filter((r) => !excludeBest || !bestKeys.has(r.batter))
     .slice(0, 3);
   const mostWickets = [...rows]
     .filter((r) => r.wickets > 0)
@@ -2125,13 +2216,14 @@ function BowlMatchupsTable({ rows }: { rows: BatterMatchupRow[] }) {
     .slice(0, 3);
   return (
     <div className="flex flex-col gap-3">
-      <BowlMatchupSection label="Best" tone="pos" rows={best} resolve={resolve} />
-      <BowlMatchupSection label="Worst" tone="neg" rows={worst} resolve={resolve} />
+      <BowlMatchupSection label="Best" tone="pos" rows={best} resolve={resolve} bowler={bowler} />
+      <BowlMatchupSection label="Worst" tone="neg" rows={worst} resolve={resolve} bowler={bowler} />
       <BowlMatchupSection
         label="Most wickets"
         tone="pos"
         rows={mostWickets}
         resolve={resolve}
+        bowler={bowler}
       />
     </div>
   );
@@ -2142,11 +2234,13 @@ function BowlMatchupSection({
   tone,
   rows,
   resolve,
+  bowler,
 }: {
   label: string;
   tone: "pos" | "neg";
   rows: BatterMatchupRow[];
   resolve: (raw: string) => string;
+  bowler: string;
 }) {
   const padded: (BatterMatchupRow | null)[] = [...rows];
   while (padded.length < 3) padded.push(null);
@@ -2197,11 +2291,13 @@ function BowlMatchupSection({
                 <td className="px-1 py-1.5 font-mono text-right text-ipl-soft">—</td>
               </tr>
             ) : (
-              <tr key={r.batter} className="border-b border-ipl-line2 last:border-b-0">
-                <td className="px-1 py-1.5 font-semibold text-ipl-ink truncate">
-                  <PlayerLink name={r.batter} className="hover:text-ipl-accent">
-                    {resolve(r.batter)}
-                  </PlayerLink>
+              <MatchupRowLink
+                key={r.batter}
+                href={`/matchup?batter=${encodeURIComponent(r.batter)}&bowler=${encodeURIComponent(bowler)}`}
+                title={`Matchup · ${resolve(r.batter)} vs ${resolve(bowler)}`}
+              >
+                <td className="px-1 py-1.5 font-semibold text-ipl-ink truncate group-hover:text-ipl-accent">
+                  {resolve(r.batter)}
                 </td>
                 <td className="px-1 py-1.5 font-mono text-right text-ipl-sub">
                   {r.balls}
@@ -2220,7 +2316,7 @@ function BowlMatchupSection({
                 <td className="px-1 py-1.5 font-mono text-right text-ipl-pos">
                   {r.wickets}
                 </td>
-              </tr>
+              </MatchupRowLink>
             ),
           )}
         </tbody>
@@ -2574,5 +2670,43 @@ function shortenVenue(v: string): string {
   // title attribute set by the caller.
   if (v.includes(",")) return v.split(",")[0].trim();
   return v;
+}
+
+/**
+ * Clickable `<tr>` that navigates to `href`. Used by the matchup tables so
+ * the whole row deep-links into /matchup. We can't put an `<a>` around table
+ * cells, so this uses an onClick + keyboard handler with `role="link"` for
+ * a11y. Prefetch fires on hover.
+ */
+function MatchupRowLink({
+  href,
+  title,
+  children,
+}: {
+  href: string;
+  title: string;
+  children: ReactNode;
+}) {
+  const router = useRouter();
+  const go = () => router.push(href);
+  return (
+    <tr
+      onClick={go}
+      onMouseEnter={() => router.prefetch(href)}
+      onKeyDown={(e) => {
+        if (e.key === "Enter" || e.key === " ") {
+          e.preventDefault();
+          go();
+        }
+      }}
+      tabIndex={0}
+      role="link"
+      aria-label={title}
+      title={title}
+      className="group border-b border-ipl-line2 last:border-b-0 cursor-pointer hover:bg-ipl-line2/30 focus:outline-none focus:bg-ipl-line2/40"
+    >
+      {children}
+    </tr>
+  );
 }
 

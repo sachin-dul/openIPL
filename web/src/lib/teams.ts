@@ -36,7 +36,7 @@ const TEAMS: Record<string, TeamInfo> = {
   "Kings XI Punjab":             { short: "KXIP", color: "#ED1B24", ink: "#ffffff", logo: "logos/KXIP.png" }, // pre-2021 name
 
   // Defunct franchises
-  "Deccan Chargers":             { short: "DC*",  color: "#221F1F", ink: "#ffffff", logo: "logos/DC_old.png" }, // 2008–2012
+  "Deccan Chargers":             { short: "DC",   color: "#221F1F", ink: "#ffffff", logo: "logos/DC_old.png" }, // 2008–2012
   "Kochi Tuskers Kerala":        { short: "KTK",  color: "#cf6e1c", ink: "#ffffff", logo: "logos/KTK.png" }, // 2011 only
   "Pune Warriors":               { short: "PW",   color: "#1f3b73", ink: "#ffffff", logo: "logos/PW.png" }, // 2011–2013
   "Gujarat Lions":               { short: "GL",   color: "#f8bf2c", ink: "#1a1a1a", logo: "logos/GL.png" }, // 2016–2017

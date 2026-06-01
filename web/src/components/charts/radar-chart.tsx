@@ -125,7 +125,13 @@ export function RadarChart({
       style={{ width, height }}
       onMouseLeave={() => setHover(null)}
     >
-      <svg viewBox={`0 0 ${width} ${height}`} width={width} height={height} className="block">
+      <svg
+        viewBox={`0 0 ${width} ${height}`}
+        width={width}
+        height={height}
+        className="block"
+        style={{ overflow: "visible" }}
+      >
         {/* Concentric grid */}
         {gridLevels.map((g) => (
           <polygon
@@ -247,15 +253,29 @@ export function RadarChart({
 
         {/* Axis labels — modest size and case so they sit alongside the chart
             instead of overwhelming it. Pushed slightly further out than the
-            outer grid ring to leave room for the radially-offset data labels. */}
+            outer grid ring to leave room for the radially-offset data labels.
+            Anchor + vertical offset are chosen per quadrant so labels never
+            extend past the SVG viewBox: right-side labels hug their spoke
+            from the left (textAnchor="start"), left-side labels from the
+            right ("end"), top/bottom stay centered. */}
         {axes.map((a, i) => {
           const [x, y] = pt(i, 1.24);
+          const dx = x - cx;
+          const dy = y - cy;
+          // 6px deadzone around the vertical axis stays "middle"; anything
+          // beyond hugs its side.
+          const anchor: "start" | "middle" | "end" =
+            Math.abs(dx) < 6 ? "middle" : dx > 0 ? "start" : "end";
+          // Pull top labels up a touch and bottom labels down so the text
+          // baseline lines up with the spoke endpoint rather than the spoke
+          // running through the middle of the glyphs.
+          const yOffset = Math.abs(dy) < 6 ? 3 : dy > 0 ? 9 : -2;
           return (
             <text
               key={i}
               x={x}
-              y={y + 3}
-              textAnchor="middle"
+              y={y + yOffset}
+              textAnchor={anchor}
               fontSize="10"
               fill="var(--color-ipl-ink)"
               className="font-semibold"

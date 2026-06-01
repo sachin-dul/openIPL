@@ -54,19 +54,21 @@ export function StandingsProgression({ year }: { year: number }) {
     `SELECT
        CAST(match_number AS BIGINT) AS match_number,
        team_1, team_2, team_1_score, team_2_score, winner, result
-     FROM matches WHERE season = ${year}
+     FROM matches WHERE season = ${year} AND match_stage = 'league'
      ORDER BY match_number`
   );
 
   const ballsState = useDuckQuery<BallsRow>(
     `SELECT
-       CAST(match_number AS BIGINT) AS match_number,
-       team,
+       CAST(bb.match_number AS BIGINT) AS match_number,
+       bb.team,
        CAST(COUNT(*) AS BIGINT) AS balls
-     FROM ball_by_ball
-     WHERE season = ${year}
-       AND COALESCE(extra_type, '') NOT IN ('wides', 'noballs')
-     GROUP BY match_number, team`
+     FROM ball_by_ball bb
+     JOIN matches m ON m.season = bb.season AND m.match_number = bb.match_number
+     WHERE bb.season = ${year}
+       AND m.match_stage = 'league'
+       AND COALESCE(bb.extra_type, '') NOT IN ('wides', 'noballs')
+     GROUP BY bb.match_number, bb.team`
   );
 
   const matchesReady = matchesState.status === "success";

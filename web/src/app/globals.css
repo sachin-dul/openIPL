@@ -33,6 +33,14 @@
   --font-serif: var(--font-instrument), serif;
 }
 
+html, body {
+  /* Hard guard against rogue children pushing the page wider than the viewport.
+     Any responsive bug that would otherwise produce horizontal scroll is
+     clipped here; the page itself never overflows horizontally. */
+  overflow-x: hidden;
+  max-width: 100vw;
+}
+
 body {
   background: var(--color-ipl-bg);
   color: var(--color-ipl-ink);
@@ -119,5 +127,38 @@ summary::-webkit-details-marker {
   .animate-pop-in,
   .animate-slide-in-right {
     animation: none;
+  }
+}
+
+/* Mobile-only auto-hide chrome. On scroll-down past ~60px the brand header
+   slides up and the season sub-nav rises to fill the top; both come back on
+   scroll-up. Driven by a single data-nav-hidden flag on <html> so the header
+   and the sub-nav stay in lockstep. Desktop layout unchanged. */
+@media (max-width: 767px) {
+  .openipl-mobile-header {
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    transition: transform 220ms ease;
+    will-change: transform;
+  }
+  .openipl-mobile-subnav {
+    position: sticky;
+    top: 52px;
+    z-index: 40;
+    background: var(--color-ipl-bg);
+    transition: top 220ms ease;
+  }
+  html[data-nav-hidden="true"] .openipl-mobile-header {
+    transform: translateY(-100%);
+  }
+  html[data-nav-hidden="true"] .openipl-mobile-subnav {
+    top: 0;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .openipl-mobile-header,
+  .openipl-mobile-subnav {
+    transition: none;
   }
 }

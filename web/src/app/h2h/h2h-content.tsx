@@ -12,10 +12,11 @@ import {
   teamInfo,
   teamShort,
 } from "@/lib/teams";
+import { canonicalVenue, venueStadium } from "@/lib/venues";
 import { TeamBadge } from "@/components/team-badge";
 import { Card } from "@/components/card";
 
-const PICKABLE_TEAMS = [
+const CURRENT_TEAMS = [
   "Chennai Super Kings",
   "Mumbai Indians",
   "Royal Challengers Bengaluru",
@@ -26,6 +27,14 @@ const PICKABLE_TEAMS = [
   "Punjab Kings",
   "Gujarat Titans",
   "Lucknow Super Giants",
+];
+
+const PAST_TEAMS = [
+  "Deccan Chargers",
+  "Pune Warriors",
+  "Rising Pune Supergiant",
+  "Gujarat Lions",
+  "Kochi Tuskers Kerala",
 ];
 
 const DEFAULT_A = "Chennai Super Kings";
@@ -53,8 +62,23 @@ type SideAgg = {
   total_balls: number;
 };
 
+type VenueSeasonRow = {
+  season: number;
+  venue: string;
+  meetings: number;
+  a_wins: number;
+  b_wins: number;
+};
+
 type SeasonRow = {
   season: number;
+  meetings: number;
+  a_wins: number;
+  b_wins: number;
+};
+
+type VenueRow = {
+  venue: string;
   meetings: number;
   a_wins: number;
   b_wins: number;
@@ -70,6 +94,26 @@ type TopBatRow = {
 type TopBowlRow = {
   bowler: string;
   side: "A" | "B";
+  wickets: number;
+  innings: number;
+};
+
+type MarginRow = {
+  season: number;
+  venue: string | null;
+  winner: string;
+  loser: string;
+  win_by_runs: number;
+  win_by_wickets: number;
+  cricsheet_match_id: number;
+  balls_remaining: number | null;
+};
+
+type PhaseRow = {
+  side: "A" | "B";
+  phase: "powerplay" | "middle" | "death";
+  runs: number;
+  legal_balls: number;
   wickets: number;
   innings: number;
 };
@@ -97,6 +141,14 @@ export function H2HContent() {
 
   const aAliases = sqlList(teamAliases(a));
   const bAliases = sqlList(teamAliases(b));
+
+  // Every distinct (team_1, team_2) pair ever recorded — used to gate the
+  // pickers so users can't choose a fixture that's never been played
+  // (e.g. Kochi Tuskers vs Gujarat Titans never overlapped).
+  const opponentsQ = useDuckQuery<{ team_1: string; team_2: string }>(
+    `SELECT DISTINCT team_1, team_2 FROM matches
+     WHERE team_1 IS NOT NULL AND team_2 IS NOT NULL`,
+  );
 
   // Single summary row: total meetings, wins per side, ties/NRs, plus toss
   // counts and bat-first wins. The (team_1 IN A AND team_2 IN B) OR (mirror)
@@ -163,18 +215,19 @@ export function H2HContent() {
       GROUP BY side`,
   );
 
-  // Meetings stacked by season — used for the "Win share '08 → '25" panel.
-  const seasonsQ = useDuckQuery<SeasonRow>(
+  // Meetings keyed by (season, venue) — single source for both per-season and
+  // per-venue rollups and for the venue×season matrix that crosses them.
+  const venueSeasonQ = useDuckQuery<VenueSeasonRow>(
     `SELECT
         CAST(season AS BIGINT) AS season,
+        COALESCE(venue, '') AS venue,
         CAST(COUNT(*) AS BIGINT) AS meetings,
         CAST(SUM(CASE WHEN winner IN (${aAliases}) THEN 1 ELSE 0 END) AS BIGINT) AS a_wins,
         CAST(SUM(CASE WHEN winner IN (${bAliases}) THEN 1 ELSE 0 END) AS BIGINT) AS b_wins
      FROM matches
      WHERE (team_1 IN (${aAliases}) AND team_2 IN (${bAliases}))
         OR (team_1 IN (${bAliases}) AND team_2 IN (${aAliases}))
-     GROUP BY season
-     ORDER BY season`,
+     GROUP BY season, venue`,
   );
 
   // Top scorers and wicket-takers across the fixture — 4 of each, the design
@@ -213,9 +266,71 @@ export function H2HContent() {
      LIMIT 4`,
   );
 
+  // Every decided meeting with its margin. The page partitions this into
+  // "closest finishes" and "biggest wins" in JS so a single small query
+  // serves both lists without re-fetching.
+  // Chase margin → balls remaining = (target_overs · 6) − balls used in the
+  // chase. team_2_overs is stored in cricket notation ("18.4" = 18 overs +
+  // 4 balls), so we split the floor/decimal parts before converting to
+  // balls. target_overs is NULL for full-length matches; default it to 20.
+  const marginsQ = useDuckQuery<MarginRow>(
+    `SELECT
+        CAST(season AS BIGINT) AS season,
+        venue,
+        winner,
+        CASE WHEN winner = team_1 THEN team_2 ELSE team_1 END AS loser,
+        CAST(COALESCE(win_by_runs, 0) AS BIGINT) AS win_by_runs,
+        CAST(COALESCE(win_by_wickets, 0) AS BIGINT) AS win_by_wickets,
+        CAST(cricsheet_match_id AS BIGINT) AS cricsheet_match_id,
+        CASE WHEN COALESCE(win_by_wickets, 0) > 0 AND team_2_overs IS NOT NULL THEN
+          CAST(COALESCE(target_overs, 20) * 6 AS BIGINT)
+          - (CAST(FLOOR(team_2_overs) AS BIGINT) * 6
+             + CAST(ROUND((team_2_overs - FLOOR(team_2_overs)) * 10) AS BIGINT))
+        ELSE NULL END AS balls_remaining
+     FROM matches
+     WHERE winner IS NOT NULL
+       AND COALESCE(result, '') NOT IN ('no result', 'tie')
+       AND ((team_1 IN (${aAliases}) AND team_2 IN (${bAliases}))
+         OR (team_1 IN (${bAliases}) AND team_2 IN (${aAliases})))`,
+  );
+
+  // Phase-of-innings totals per side. Inner CTE rolls deliveries up to one
+  // row per (innings, phase, side); the outer query sums across meetings so
+  // we can render rate-per-over and wickets-per-innings for each phase.
+  const phaseQ = useDuckQuery<PhaseRow>(
+    `WITH h AS (
+        SELECT season, match_number FROM matches
+        WHERE (team_1 IN (${aAliases}) AND team_2 IN (${bAliases}))
+           OR (team_1 IN (${bAliases}) AND team_2 IN (${aAliases}))
+      ),
+      inn AS (
+        SELECT
+          CASE WHEN bbb.team IN (${aAliases}) THEN 'A' ELSE 'B' END AS side,
+          bbb.phase,
+          bbb.season, bbb.match_number, bbb.innings,
+          SUM(bbb.total_runs) AS runs,
+          SUM(CASE WHEN COALESCE(bbb.wides,0)=0 AND COALESCE(bbb.noballs,0)=0 THEN 1 ELSE 0 END) AS legal_balls,
+          SUM(CASE WHEN bbb.is_wicket THEN 1 ELSE 0 END) AS wickets
+        FROM ball_by_ball bbb
+        JOIN h ON bbb.season = h.season AND bbb.match_number = h.match_number
+        WHERE bbb.team IN (${aAliases}) OR bbb.team IN (${bAliases})
+        GROUP BY side, bbb.phase, bbb.season, bbb.match_number, bbb.innings
+      )
+      SELECT
+        side, phase,
+        CAST(SUM(runs) AS BIGINT) AS runs,
+        CAST(SUM(legal_balls) AS BIGINT) AS legal_balls,
+        CAST(SUM(wickets) AS BIGINT) AS wickets,
+        CAST(COUNT(*) AS BIGINT) AS innings
+      FROM inn
+      GROUP BY side, phase`,
+  );
+
   const summary = summaryQ.status === "success" ? summaryQ.data[0] : null;
   const sides = sideQ.status === "success" ? sideQ.data : [];
-  const seasons = seasonsQ.status === "success" ? seasonsQ.data : [];
+  const venueSeasonRaw = venueSeasonQ.status === "success" ? venueSeasonQ.data : [];
+  const margins = marginsQ.status === "success" ? marginsQ.data : [];
+  const phases = phaseQ.status === "success" ? phaseQ.data : [];
 
   const sideAgg = useMemo(() => {
     const map: Record<"A" | "B", SideAgg | null> = { A: null, B: null };
@@ -223,9 +338,136 @@ export function H2HContent() {
     return map;
   }, [sides]);
 
+  // Canonical-team adjacency: every team → set of canonical opponents it has
+  // actually faced. Used by the pickers to disable impossible pairings.
+  const opponentsMap = useMemo(() => {
+    const map = new Map<string, Set<string>>();
+    if (opponentsQ.status !== "success") return map;
+    for (const r of opponentsQ.data) {
+      const t1 = canonicalTeam(r.team_1);
+      const t2 = canonicalTeam(r.team_2);
+      if (!map.has(t1)) map.set(t1, new Set());
+      if (!map.has(t2)) map.set(t2, new Set());
+      map.get(t1)!.add(t2);
+      map.get(t2)!.add(t1);
+    }
+    return map;
+  }, [opponentsQ.status, opponentsQ.data]);
+
+  // Each picker is filtered by the OTHER pick's opponent set, so changing
+  // Team A constrains Team B to teams that have actually played A, and vice
+  // versa. `null` while the query is loading → no filtering yet.
+  const opponentsForA =
+    opponentsQ.status === "success"
+      ? opponentsMap.get(canonicalTeam(b)) ?? new Set<string>()
+      : null;
+  const opponentsForB =
+    opponentsQ.status === "success"
+      ? opponentsMap.get(canonicalTeam(a)) ?? new Set<string>()
+      : null;
+
+  // Per-season totals derived from the (season, venue) query so we share one
+  // round-trip with the venue rollup.
+  const seasons = useMemo(() => {
+    const map = new Map<number, SeasonRow>();
+    for (const r of venueSeasonRaw) {
+      const cur = map.get(r.season);
+      if (cur) {
+        cur.meetings += r.meetings;
+        cur.a_wins += r.a_wins;
+        cur.b_wins += r.b_wins;
+      } else {
+        map.set(r.season, {
+          season: r.season,
+          meetings: r.meetings,
+          a_wins: r.a_wins,
+          b_wins: r.b_wins,
+        });
+      }
+    }
+    return Array.from(map.values()).sort((p, q) => p.season - q.season);
+  }, [venueSeasonRaw]);
+
+  // Per-venue totals with alias collapse ("Wankhede" vs "Wankhede Stadium,
+  // Mumbai" map to a single canonical row).
+  const venues = useMemo(() => {
+    const map = new Map<string, VenueRow>();
+    for (const r of venueSeasonRaw) {
+      const venue = canonicalVenue(r.venue ?? "");
+      if (!venue) continue;
+      const cur = map.get(venue);
+      if (cur) {
+        cur.meetings += r.meetings;
+        cur.a_wins += r.a_wins;
+        cur.b_wins += r.b_wins;
+      } else {
+        map.set(venue, {
+          venue,
+          meetings: r.meetings,
+          a_wins: r.a_wins,
+          b_wins: r.b_wins,
+        });
+      }
+    }
+    return Array.from(map.values()).sort((p, q) => q.meetings - p.meetings);
+  }, [venueSeasonRaw]);
+
+  // Closest & biggest finishes — unified "blowout" score where 0 = nail-biter
+  // and large = one-sided. Run wins score = runs margin. Chase wins score by
+  // balls remaining + a small wickets-in-hand factor, so a 10-wkt chase with
+  // 60 balls left blows out a 1-wkt last-ball thriller. Falls back to a
+  // wickets-only estimate if `balls_remaining` is missing.
+  const { closest, biggest } = useMemo(() => {
+    const scored = margins
+      .map((m) => {
+        let blowout: number;
+        if (m.win_by_runs > 0) {
+          blowout = m.win_by_runs;
+        } else if (m.win_by_wickets > 0) {
+          const balls = m.balls_remaining ?? m.win_by_wickets * 12;
+          blowout = balls + m.win_by_wickets * 3;
+        } else {
+          blowout = NaN;
+        }
+        return { ...m, blowout };
+      })
+      .filter((m) => Number.isFinite(m.blowout));
+    const byTight = [...scored].sort((p, q) => p.blowout - q.blowout);
+    const byBig = [...scored].sort((p, q) => q.blowout - p.blowout);
+    return {
+      closest: byTight.slice(0, 3),
+      biggest: byBig.slice(0, 3),
+    };
+  }, [margins]);
+
+  // Reshape phase rows from [side, phase] → side-keyed lookup so the strip
+  // can render A / B rows side-by-side without nested filters.
+  const phaseBySide = useMemo(() => {
+    const empty: Record<"powerplay" | "middle" | "death", PhaseRow | null> = {
+      powerplay: null,
+      middle: null,
+      death: null,
+    };
+    const map: Record<"A" | "B", typeof empty> = {
+      A: { ...empty },
+      B: { ...empty },
+    };
+    for (const p of phases) {
+      if (p.phase in map[p.side]) map[p.side][p.phase] = p;
+    }
+    return map;
+  }, [phases]);
+
   return (
     <div>
-      <TeamPickers a={a} b={b} setTeam={setTeam} swap={swap} />
+      <TeamPickers
+        a={a}
+        b={b}
+        setTeam={setTeam}
+        swap={swap}
+        opponentsForA={opponentsForA}
+        opponentsForB={opponentsForB}
+      />
       <SplitHero a={a} b={b} summary={summary} />
       <CompareCard
         a={a}
@@ -233,19 +475,47 @@ export function H2HContent() {
         summary={summary}
         aAgg={sideAgg.A}
         bAgg={sideAgg.B}
+        phaseBySide={phaseBySide}
       />
-      <div
-        className="grid gap-3.5 mt-3.5"
-        style={{ gridTemplateColumns: "1.2fr 1fr" }}
-      >
-        <Card kicker="MEETINGS BY SEASON" title="Win share, season by season" padded>
-          {seasonsQ.status === "loading" && <LoadingCell />}
-          {seasonsQ.status === "error" && <ErrorBlock message={seasonsQ.error.message} />}
-          {seasonsQ.status === "success" && seasons.length === 0 && <EmptyCell />}
-          {seasonsQ.status === "success" && seasons.length > 0 && (
-            <SeasonMeetings rows={seasons} a={a} b={b} />
+      <div className="mt-3.5">
+        <Card
+          kicker="MEETINGS · THIS FIXTURE"
+          title="Season by season · venue by venue"
+          padded
+        >
+          {venueSeasonQ.status === "loading" && <LoadingCell />}
+          {venueSeasonQ.status === "error" && <ErrorBlock message={venueSeasonQ.error.message} />}
+          {venueSeasonQ.status === "success" && seasons.length === 0 && venues.length === 0 && (
+            <EmptyCell />
+          )}
+          {venueSeasonQ.status === "success" && (seasons.length > 0 || venues.length > 0) && (
+            <>
+              <div
+                className="grid gap-6"
+                style={{ gridTemplateColumns: "1.2fr 1fr" }}
+              >
+                <div>
+                  <SectionLabel>Season by season</SectionLabel>
+                  <SeasonMeetings rows={seasons} a={a} b={b} />
+                </div>
+                <div className="border-l border-ipl-line pl-6">
+                  <SectionLabel>By venue</SectionLabel>
+                  <VenueBreakdown rows={venues} a={a} b={b} />
+                </div>
+              </div>
+              <div className="flex flex-wrap gap-3 text-[10px] text-ipl-sub mt-4 pt-3 border-t border-ipl-line">
+                <Swatch color={teamColor(a)} label={teamShort(a)} />
+                <Swatch color={teamColor(b)} label={teamShort(b)} />
+                <Swatch color="var(--color-ipl-soft)" label="No result / tie" />
+              </div>
+            </>
           )}
         </Card>
+      </div>
+      <div
+        className="grid gap-3.5 mt-3.5 items-start"
+        style={{ gridTemplateColumns: "1.2fr 1fr" }}
+      >
         <Card kicker="ICONS · THIS FIXTURE" title="Top scorers + wicket-takers" padded>
           <Icons
             batting={topBatQ.status === "success" ? topBatQ.data : []}
@@ -254,6 +524,16 @@ export function H2HContent() {
             b={b}
             loading={topBatQ.status === "loading" || topBowlQ.status === "loading"}
           />
+        </Card>
+        <Card kicker="NOTABLE MARGINS" title="Closest finishes & biggest wins" padded>
+          {marginsQ.status === "loading" && <LoadingCell />}
+          {marginsQ.status === "error" && <ErrorBlock message={marginsQ.error.message} />}
+          {marginsQ.status === "success" && closest.length === 0 && biggest.length === 0 && (
+            <EmptyCell />
+          )}
+          {marginsQ.status === "success" && (closest.length > 0 || biggest.length > 0) && (
+            <MarginsCard closest={closest} biggest={biggest} />
+          )}
         </Card>
       </div>
     </div>
@@ -267,11 +547,15 @@ function TeamPickers({
   b,
   setTeam,
   swap,
+  opponentsForA,
+  opponentsForB,
 }: {
   a: string;
   b: string;
   setTeam: (slot: "team1" | "team2", value: string) => void;
   swap: () => void;
+  opponentsForA: Set<string> | null;
+  opponentsForB: Set<string> | null;
 }) {
   return (
     <div className="flex items-center gap-2.5 mb-3.5 text-[12px]">
@@ -280,6 +564,7 @@ function TeamPickers({
         value={a}
         onChange={(v) => setTeam("team1", v)}
         exclude={b}
+        playable={opponentsForA}
       />
       <button
         type="button"
@@ -294,6 +579,7 @@ function TeamPickers({
         value={b}
         onChange={(v) => setTeam("team2", v)}
         exclude={a}
+        playable={opponentsForB}
       />
     </div>
   );
@@ -304,12 +590,31 @@ function PickerSelect({
   value,
   onChange,
   exclude,
+  playable,
 }: {
   label: string;
   value: string;
   onChange: (v: string) => void;
   exclude: string;
+  /** Canonical-team set this picker is allowed to land on — null while the
+   *  has-played query is still loading (no filtering applied). */
+  playable: Set<string> | null;
 }) {
+  const excludeCanon = canonicalTeam(exclude);
+  const isDisabled = (team: string) => {
+    const canon = canonicalTeam(team);
+    if (canon === excludeCanon) return true;
+    if (playable && !playable.has(canon)) return true;
+    return false;
+  };
+
+  const renderOption = (t: string) => (
+    <option key={t} value={t} disabled={isDisabled(t)}>
+      {teamShort(t)} · {t}
+      {playable && !playable.has(canonicalTeam(t)) ? " — no meetings" : ""}
+    </option>
+  );
+
   return (
     <label className="flex items-center gap-1.5">
       <span className="text-[10px] uppercase tracking-[0.08em] text-ipl-sub font-semibold">
@@ -320,11 +625,12 @@ function PickerSelect({
         onChange={(e) => onChange(e.target.value)}
         className="font-mono border border-ipl-line rounded-md px-2 py-[5px] bg-ipl-surface text-ipl-ink text-[12px] focus:outline-none focus:border-ipl-accent"
       >
-        {PICKABLE_TEAMS.map((t) => (
-          <option key={t} value={t} disabled={canonicalTeam(t) === canonicalTeam(exclude)}>
-            {teamShort(t)} · {t}
-          </option>
-        ))}
+        <optgroup label="Current franchises">
+          {CURRENT_TEAMS.map(renderOption)}
+        </optgroup>
+        <optgroup label="Past franchises">
+          {PAST_TEAMS.map(renderOption)}
+        </optgroup>
       </select>
     </label>
   );
@@ -431,17 +737,24 @@ function CompareCard({
   summary,
   aAgg,
   bAgg,
+  phaseBySide,
 }: {
   a: string;
   b: string;
   summary: SummaryRow | null;
   aAgg: SideAgg | null;
   bAgg: SideAgg | null;
+  phaseBySide: Record<"A" | "B", Record<(typeof PHASE_KEYS)[number], PhaseRow | null>>;
 }) {
   const aColor = teamColor(a);
   const bColor = teamColor(b);
   const dotPct = (agg: SideAgg | null) =>
     agg && agg.total_balls > 0 ? (agg.total_dots / agg.total_balls) * 100 : null;
+  const rpoFor = (side: "A" | "B", phase: (typeof PHASE_KEYS)[number]) => {
+    const p = phaseBySide[side][phase];
+    if (!p || p.legal_balls === 0) return null;
+    return round2((p.runs / p.legal_balls) * 6);
+  };
 
   const rows: CompareRowData[] = [
     {
@@ -485,6 +798,21 @@ function CompareCard({
       av: summary?.a_batfirst_wins ?? null,
       bv: summary?.b_batfirst_wins ?? null,
     },
+    {
+      label: "Powerplay RPO",
+      av: rpoFor("A", "powerplay"),
+      bv: rpoFor("B", "powerplay"),
+    },
+    {
+      label: "Middle RPO",
+      av: rpoFor("A", "middle"),
+      bv: rpoFor("B", "middle"),
+    },
+    {
+      label: "Death RPO",
+      av: rpoFor("A", "death"),
+      bv: rpoFor("B", "death"),
+    },
   ];
 
   return (
@@ -523,9 +851,27 @@ function CompareRow({
   aColor: string;
   bColor: string;
 }) {
-  const max = Math.max(row.av ?? 0, row.bv ?? 0, 1);
-  const aWidth = ((row.av ?? 0) / max) * 100;
-  const bWidth = ((row.bv ?? 0) / max) * 100;
+  const av = row.av ?? 0;
+  const bv = row.bv ?? 0;
+  // Leader always renders at the cap (BAR_MAX); trailer shrinks relative to
+  // the leader. The ^1.6 curve amplifies small gaps so 20 vs 21 reads as a
+  // visible shortfall instead of "identical bars". Pixel widths keep the cards
+  // compact regardless of viewport width.
+  const BAR_MAX = 200;
+  const max = Math.max(av, bv);
+  const curve = (r: number) => Math.pow(r, 1.6);
+  const aPx = max > 0 ? curve(av / max) * BAR_MAX : BAR_MAX;
+  const bPx = max > 0 ? curve(bv / max) * BAR_MAX : BAR_MAX;
+
+  const hasBoth = row.av != null && row.bv != null;
+  const aLeads = hasBoth && row.av! > row.bv!;
+  const bLeads = hasBoth && row.bv! > row.av!;
+
+  const aBarOpacity = bLeads ? 0.32 : 1;
+  const bBarOpacity = aLeads ? 0.32 : 1;
+  const aTextClass = bLeads ? "text-ipl-sub" : "text-ipl-ink";
+  const bTextClass = aLeads ? "text-ipl-sub" : "text-ipl-ink";
+
   return (
     <div
       className="grid items-center gap-3 text-[12px]"
@@ -533,15 +879,16 @@ function CompareRow({
     >
       {/* Left = team A: number then bar, anchored to right edge */}
       <div className="flex items-center justify-end gap-2">
-        <span className="font-mono font-bold text-[14px] text-ipl-ink">
+        <span className={`font-mono font-bold text-[14px] ${aTextClass}`}>
           {row.av != null ? `${row.av}${row.unit ?? ""}` : "—"}
         </span>
         <div
-          className="h-2.5 rounded-sm"
+          className="h-2.5 rounded-sm transition-opacity"
           style={{
-            width: `${aWidth}%`,
+            width: `${aPx}px`,
             background: aColor,
-            maxWidth: 200,
+            opacity: aBarOpacity,
+            boxShadow: aLeads ? `0 0 0 1px ${aColor}` : undefined,
           }}
         />
       </div>
@@ -551,20 +898,25 @@ function CompareRow({
       {/* Right = team B: bar then number */}
       <div className="flex items-center gap-2">
         <div
-          className="h-2.5 rounded-sm"
+          className="h-2.5 rounded-sm transition-opacity"
           style={{
-            width: `${bWidth}%`,
+            width: `${bPx}px`,
             background: bColor,
-            maxWidth: 200,
+            opacity: bBarOpacity,
+            boxShadow: bLeads ? `0 0 0 1px ${bColor}` : undefined,
           }}
         />
-        <span className="font-mono font-bold text-[14px] text-ipl-ink">
+        <span className={`font-mono font-bold text-[14px] ${bTextClass}`}>
           {row.bv != null ? `${row.bv}${row.unit ?? ""}` : "—"}
         </span>
       </div>
     </div>
   );
 }
+
+/* ── Phase keys (consumed by CompareCard) ────────────────────────────── */
+
+const PHASE_KEYS = ["powerplay", "middle", "death"] as const;
 
 /* ── Season meetings ─────────────────────────────────────────────────── */
 
@@ -590,9 +942,9 @@ function SeasonMeetings({
           <div
             key={r.season}
             className="grid items-center gap-2 text-[11px]"
-            style={{ gridTemplateColumns: "32px 1fr 56px" }}
+            style={{ gridTemplateColumns: "44px 1fr 56px" }}
           >
-            <span className="font-mono text-ipl-sub">{`'${String(r.season).slice(2)}`}</span>
+            <span className="font-mono text-ipl-sub">{r.season}</span>
             <div
               className="h-3 rounded-sm overflow-hidden bg-ipl-line2 flex"
               style={{ width: `${(r.meetings / maxMeetings) * 100}%`, minWidth: 40 }}
@@ -612,11 +964,57 @@ function SeasonMeetings({
           </div>
         );
       })}
-      <div className="flex gap-3 text-[10px] text-ipl-sub mt-2">
-        <Swatch color={aColor} label={teamShort(a)} />
-        <Swatch color={bColor} label={teamShort(b)} />
-        <Swatch color="var(--color-ipl-soft)" label="No result / tie" />
-      </div>
+    </div>
+  );
+}
+
+/* ── Venue breakdown ─────────────────────────────────────────────────── */
+
+function VenueBreakdown({
+  rows,
+  a,
+  b,
+}: {
+  rows: VenueRow[];
+  a: string;
+  b: string;
+}) {
+  const aColor = teamColor(a);
+  const bColor = teamColor(b);
+  const top = rows.slice(0, 8);
+  const maxMeetings = Math.max(...top.map((r) => r.meetings), 1);
+  return (
+    <div className="flex flex-col gap-1.5">
+      {top.map((r) => {
+        const aShare = r.meetings > 0 ? (r.a_wins / r.meetings) * 100 : 0;
+        const bShare = r.meetings > 0 ? (r.b_wins / r.meetings) * 100 : 0;
+        const draws = 100 - aShare - bShare;
+        return (
+          <div
+            key={r.venue}
+            className="grid items-center gap-2 text-[11px]"
+            style={{ gridTemplateColumns: "1fr 70px 60px" }}
+          >
+            <span className="truncate text-ipl-ink" title={r.venue}>
+              {venueStadium(r.venue)}
+            </span>
+            <div
+              className="h-3 rounded-sm overflow-hidden bg-ipl-line2 flex"
+              style={{ width: `${(r.meetings / maxMeetings) * 100}%`, minWidth: 30 }}
+              title={`${r.a_wins}–${r.b_wins} (${r.meetings} mts)`}
+            >
+              <div style={{ width: `${aShare}%`, background: aColor }} />
+              <div
+                style={{ width: `${draws}%`, background: "var(--color-ipl-soft)" }}
+              />
+              <div style={{ width: `${bShare}%`, background: bColor }} />
+            </div>
+            <span className="font-mono text-right text-ipl-sub">
+              {r.a_wins}–{r.b_wins}
+            </span>
+          </div>
+        );
+      })}
     </div>
   );
 }
@@ -627,6 +1025,70 @@ function Swatch({ color, label }: { color: string; label: string }) {
       <span className="inline-block w-2.5 h-2.5 rounded-sm" style={{ background: color }} />
       {label}
     </span>
+  );
+}
+
+/* ── Notable margins: closest finishes + biggest wins ────────────────── */
+
+function MarginsCard({
+  closest,
+  biggest,
+}: {
+  closest: MarginRow[];
+  biggest: MarginRow[];
+}) {
+  return (
+    <div className="flex flex-col gap-3.5">
+      <MarginsSection label="Closest finishes" rows={closest} />
+      <MarginsSection label="Biggest wins" rows={biggest} />
+    </div>
+  );
+}
+
+function MarginsSection({ label, rows }: { label: string; rows: MarginRow[] }) {
+  return (
+    <div>
+      <SectionLabel>{label}</SectionLabel>
+      <div className="flex flex-col gap-[2px]">
+        {rows.map((r, i) => (
+          <Link
+            key={`${label}-${i}-${r.season}-${r.winner}`}
+            href={`/match/${r.cricsheet_match_id}`}
+            className="grid items-center gap-2 text-[11px] rounded-md px-1.5 py-1 -mx-1.5 hover:bg-ipl-line2 transition-colors"
+            style={{ gridTemplateColumns: "44px 16px minmax(0, 1fr) minmax(0, auto)" }}
+          >
+            <span className="font-mono text-ipl-sub">{r.season}</span>
+            <TeamBadge team={canonicalTeam(r.winner)} size={16} season={r.season} />
+            <span className="truncate text-ipl-ink">
+              <span className="font-semibold">{teamShort(canonicalTeam(r.winner))}</span>
+              <span className="text-ipl-sub"> beat </span>
+              <span>{teamShort(canonicalTeam(r.loser))}</span>
+              <span className="text-ipl-sub"> by </span>
+              <span className="font-mono font-semibold text-ipl-ink">
+                {r.win_by_runs > 0
+                  ? `${r.win_by_runs} runs`
+                  : `${r.win_by_wickets} wickets${
+                      r.balls_remaining != null
+                        ? ` (${r.balls_remaining} ${r.balls_remaining === 1 ? "ball" : "balls"} left)`
+                        : ""
+                    }`}
+              </span>
+            </span>
+            {r.venue ? (
+              <span
+                className="text-ipl-sub text-right truncate"
+                title={r.venue}
+                style={{ maxWidth: 220 }}
+              >
+                {venueStadium(r.venue)}
+              </span>
+            ) : (
+              <span />
+            )}
+          </Link>
+        ))}
+      </div>
+    </div>
   );
 }
 
@@ -737,6 +1199,11 @@ function EmptyCell() {
 function round1(v: number | null | undefined): number | null {
   if (v == null) return null;
   return Math.round(v * 10) / 10;
+}
+
+function round2(v: number | null | undefined): number | null {
+  if (v == null) return null;
+  return Math.round(v * 100) / 100;
 }
 
 function sqlList(xs: string[]): string {

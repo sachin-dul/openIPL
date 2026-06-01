@@ -20,13 +20,13 @@ export function HomeAdvantageByTeam({ year }: { year: number }) {
               CASE WHEN winner = team_1 THEN 1 ELSE 0 END AS won,
               1 AS is_home
        FROM matches
-       WHERE season = ${year} AND COALESCE(result,'') != 'no result' AND winner IS NOT NULL
+       WHERE season = ${year} AND match_stage = 'league' AND COALESCE(result,'') != 'no result' AND winner IS NOT NULL
        UNION ALL
        SELECT team_2 AS team,
               CASE WHEN winner = team_2 THEN 1 ELSE 0 END AS won,
               0 AS is_home
        FROM matches
-       WHERE season = ${year} AND COALESCE(result,'') != 'no result' AND winner IS NOT NULL
+       WHERE season = ${year} AND match_stage = 'league' AND COALESCE(result,'') != 'no result' AND winner IS NOT NULL
      )
      SELECT team,
             CAST(SUM(CASE WHEN is_home = 1 THEN 1 ELSE 0 END) AS BIGINT) AS home_played,

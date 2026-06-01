@@ -139,14 +139,14 @@ export function LandingContent() {
   const totalSeasons = seasonCards.length || 19;
 
   return (
-    <div className="px-6 lg:px-12 py-7">
+    <div className="px-4 sm:px-6 lg:px-12 py-5 sm:py-7">
       {/* Hero header */}
-      <div className="flex items-end justify-between flex-wrap gap-6 mb-6">
-        <div>
+      <div className="flex items-end justify-between flex-wrap gap-4 sm:gap-6 mb-5 sm:mb-6">
+        <div className="w-full sm:w-auto">
           <div className="text-[11px] tracking-[0.15em] text-ipl-sub font-semibold uppercase mb-2">
             openIPL · Champions Wall
           </div>
-          <h1 className="font-semibold tracking-[-2.4px] leading-[1.0] text-ipl-ink text-[64px]">
+          <h1 className="font-semibold tracking-[-1.2px] sm:tracking-[-1.8px] lg:tracking-[-2.4px] leading-[1.0] text-ipl-ink text-[40px] sm:text-[52px] lg:text-[64px]">
             <span className="font-mono text-ipl-accent">{totalSeasons}</span>{" "}
             seasons.
             <br />
@@ -156,22 +156,23 @@ export function LandingContent() {
         <KpiQuadrant kpis={kpis} />
       </div>
 
-      {/* Two-column body — both columns share a fixed height so the champion
-          roll and the right-side cards bottom out on the same line. */}
-      <div className="grid gap-6" style={{ gridTemplateColumns: "1.6fr 1fr" }}>
+      {/* Two-column body — at lg+, both columns share a fixed height so the
+          champion roll and the right-side cards bottom out on the same line.
+          Below lg, the columns stack and each section flows naturally. */}
+      <div className="grid gap-6 grid-cols-1 lg:[grid-template-columns:minmax(0,1.6fr)_minmax(0,1fr)]">
         {/* Champion typographic roll — scrolls so every season stays reachable. */}
-        <div className="flex flex-col h-[720px]">
+        <div className="flex flex-col lg:h-[720px]">
           <ChampHeader />
-          <div className="flex-1 min-h-0 overflow-y-auto sleek-scroll border-b border-ipl-line">
+          <div className="flex-1 min-h-0 lg:overflow-y-auto sleek-scroll border-b border-ipl-line">
             {seasonCards.map((s) => (
               <ChampRow key={s.season} season={s} />
             ))}
           </div>
         </div>
 
-        {/* Right column — caps at the same 660px and scrolls internally if
-            the leaders + dynasties cards overflow. */}
-        <div className="flex flex-col gap-3.5 h-[720px] overflow-y-auto sleek-scroll">
+        {/* Right column — caps at the same height on lg+ and scrolls
+            internally if the leaders + dynasties cards overflow. */}
+        <div className="flex flex-col gap-3.5 lg:h-[720px] lg:overflow-y-auto sleek-scroll">
           <Card kicker="DYNASTIES" title="Most championships" padded>
             <div className="flex flex-col gap-2">
               {dynasties.length === 0 && <Empty />}
@@ -237,17 +238,20 @@ export function LandingContent() {
 
 /* ── Champion roll row ───────────────────────────────────────────────── */
 
-const ROW_COLS = "90px 1fr 1fr 110px";
+const ROW_GRID =
+  "grid items-center gap-3 sm:gap-4 grid-cols-[60px_minmax(0,1fr)_72px] md:grid-cols-[90px_minmax(0,1fr)_minmax(0,1fr)_110px]";
 
 function ChampHeader() {
   return (
     <div
-      className="grid items-center gap-4 px-0 py-2 border-t border-b border-ipl-line text-[10px] uppercase tracking-[0.1em] text-ipl-sub font-semibold"
-      style={{ gridTemplateColumns: ROW_COLS }}
+      className={
+        ROW_GRID +
+        " px-0 py-2 border-t border-b border-ipl-line text-[10px] uppercase tracking-[0.1em] text-ipl-sub font-semibold"
+      }
     >
       <span>Season</span>
       <span>Champion</span>
-      <span>Table topper</span>
+      <span className="hidden md:inline">Table topper</span>
       <span className="text-right">Matches</span>
     </div>
   );
@@ -257,10 +261,12 @@ function ChampRow({ season }: { season: SeasonCard }) {
   return (
     <Link
       href={`/season/${season.season}/overview`}
-      className="grid items-center gap-4 py-2 border-b border-ipl-line2 last:border-b-0 text-ipl-ink hover:bg-ipl-line2/40 transition-colors"
-      style={{ gridTemplateColumns: ROW_COLS }}
+      className={
+        ROW_GRID +
+        " py-2 border-b border-ipl-line2 last:border-b-0 text-ipl-ink hover:bg-ipl-line2/40 transition-colors"
+      }
     >
-      <div className="font-mono font-semibold tracking-[-0.6px] text-[22px]">
+      <div className="font-mono font-semibold tracking-[-0.6px] text-[18px] sm:text-[22px]">
         {season.season}
       </div>
       <div className="flex items-center gap-2.5 min-w-0">
@@ -268,19 +274,19 @@ function ChampRow({ season }: { season: SeasonCard }) {
           <>
             <TeamBadge team={season.champion} size={24} />
             <div className="min-w-0 leading-tight">
-              <div className="text-[13px] font-semibold whitespace-nowrap">
+              <div className="text-[13px] font-semibold truncate">
                 {season.champion}
               </div>
               {season.runner_up && (
-                <div className="text-[10px] text-ipl-sub whitespace-nowrap">
+                <div className="text-[10px] text-ipl-sub truncate">
                   beat {season.runner_up}
                 </div>
               )}
             </div>
           </>
         ) : (
-          <div className="leading-tight">
-            <div className="text-[13px] font-semibold text-ipl-accent">
+          <div className="leading-tight min-w-0">
+            <div className="text-[13px] font-semibold text-ipl-accent truncate">
               Season in progress
             </div>
             <div className="text-[10px] text-ipl-sub">
@@ -289,11 +295,11 @@ function ChampRow({ season }: { season: SeasonCard }) {
           </div>
         )}
       </div>
-      <div className="flex items-center gap-2.5 min-w-0">
+      <div className="hidden md:flex items-center gap-2.5 min-w-0">
         {season.topper ? (
           <>
             <TeamBadge team={season.topper} size={22} />
-            <span className="text-[13px] font-semibold whitespace-nowrap">
+            <span className="text-[13px] font-semibold truncate">
               {season.topper}
             </span>
           </>
@@ -302,7 +308,8 @@ function ChampRow({ season }: { season: SeasonCard }) {
         )}
       </div>
       <div className="font-mono text-[12px] text-ipl-sub text-right">
-        {season.matches} matches
+        <span className="md:hidden">{season.matches}</span>
+        <span className="hidden md:inline">{season.matches} matches</span>
       </div>
     </Link>
   );
@@ -314,7 +321,7 @@ function KpiQuadrant({ kpis }: { kpis: Kpis | null }) {
   // 2×2 grid; transparent ground, hairline dividers in the middle. Each cell
   // is a label (top-left, small) + value (bottom-aligned, mono).
   return (
-    <div className="border border-ipl-line rounded-[10px] overflow-hidden shrink-0 w-[260px]">
+    <div className="border border-ipl-line rounded-[10px] overflow-hidden shrink-0 w-full sm:w-[260px]">
       <div className="grid grid-cols-2 grid-rows-2 divide-x divide-y divide-ipl-line2">
         <KpiCell label="Matches" value={kpis?.matches} />
         <KpiCell label="Runs"    value={kpis?.runs} format="short" />

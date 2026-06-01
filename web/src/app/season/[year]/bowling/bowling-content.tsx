@@ -6,6 +6,7 @@ import { useDuckQuery } from "@/lib/use-duck-query";
 import { usePlayerNames } from "@/lib/player-names";
 import { teamColor, teamShort } from "@/lib/teams";
 import { WICKET_EXCLUDE } from "@/lib/cricket-sql";
+import { overLabel } from "@/lib/over-label";
 import { TeamBadge } from "@/components/team-badge";
 import { Card } from "@/components/card";
 import { PageHead } from "@/components/page-head";
@@ -1424,13 +1425,14 @@ function ballTooltip(b: BowlBallRow): string {
   // ball_seq is integer for legal balls (1-6) and X.5 for extras inserted
   // between legal balls. Floor it for display.
   const seq = Math.floor(b.ball_seq);
-  const over = `${b.over}.${seq}`;
+  const over = overLabel(b.over, seq);
+  const overFull = overLabel(b.over, 6);
   if (b.bowler_wicket) return `Over ${over} · WICKET`;
   if (b.extra_type === "wides") {
-    return `Over ${b.over} · wide${b.total_runs > 1 ? ` +${b.total_runs - 1}` : ""}`;
+    return `Over ${overFull} · wide${b.total_runs > 1 ? ` +${b.total_runs - 1}` : ""}`;
   }
   if (b.extra_type === "noballs") {
-    return `Over ${b.over} · no-ball${b.total_runs > 1 ? ` +${b.total_runs - 1}` : ""}`;
+    return `Over ${overFull} · no-ball${b.total_runs > 1 ? ` +${b.total_runs - 1}` : ""}`;
   }
   if (b.batter_runs === 0) return `Over ${over} · dot`;
   return `Over ${over} · ${b.batter_runs}`;

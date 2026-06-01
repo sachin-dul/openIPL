@@ -2,34 +2,17 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { LATEST_SEASON } from "@/lib/seasons";
+import { navItemsFor } from "./nav-items";
 
 /**
- * Top-level navigation, four items. The season tabs (Overview / Batting / …)
- * moved to <SeasonSubNav> which only renders inside season pages.
- *
- * The "Seasons" item is path-aware: when the user is already on a season page,
- * it preserves the year; everywhere else it sends them to the latest season's
- * overview.
+ * Inline desktop nav row. Hidden below `md`; the hamburger panel in
+ * <MobileMenu> takes over at smaller widths.
  */
 export function SiteNav() {
   const pathname = usePathname();
-  const seasonMatch = pathname.match(/^\/season\/(\d+)/);
-  const year = seasonMatch ? Number(seasonMatch[1]) : LATEST_SEASON;
-
-  const items = [
-    {
-      label: "Seasons",
-      href: `/season/${year}/overview`,
-      active: pathname.startsWith("/season/") || pathname.startsWith("/match/"),
-    },
-    { label: "Players", href: "/players", active: pathname.startsWith("/players") || pathname.startsWith("/player/") },
-    { label: "Matchup", href: "/matchup", active: pathname.startsWith("/matchup") },
-    { label: "H2H", href: "/h2h", active: pathname.startsWith("/h2h") },
-  ];
-
+  const items = navItemsFor(pathname);
   return (
-    <nav className="flex items-center gap-1">
+    <nav className="hidden md:flex items-center gap-1">
       {items.map((it) => (
         <Link
           key={it.label}

@@ -11,6 +11,7 @@ export function isValidSeason(year: number): boolean {
 /** Page tabs under /season/[year]/ */
 export const SEASON_TABS = [
   { slug: "overview", label: "Overview" },
+  { slug: "matches", label: "Matches" },
   { slug: "batting", label: "Batting" },
   { slug: "bowling", label: "Bowling" },
   { slug: "analysis", label: "Analysis" },

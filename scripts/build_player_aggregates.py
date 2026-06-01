@@ -268,8 +268,12 @@ def build_matchups(con):
 
 
 def build_skill_profile(con):
-    # Per (batter, axis) where axis ∈ {'pace','spin','pp','mid','death'}.
-    # 'pace'/'spin' filter by bowling_kind, the phase axes filter by phase.
+    # Per (batter, axis) where axis ∈
+    #   {'pace','spin','pp','mid','death','lh_pace','lh_spin','rh_pace','rh_spin'}.
+    # The hand-split axes derive bowling_hand from players_meta.bowling_style
+    # (LIKE '%left%' / '%right%') since players_meta doesn't carry an explicit
+    # bowling_hand column. Balls bowled by hand-unknown bowlers are excluded
+    # from the 4 split axes but still count in the aggregate pace/spin axes.
     # Output schema: player, axis, runs, balls, sr.
     return write_table(
         con,
@@ -281,6 +285,11 @@ def build_skill_profile(con):
             bbb.batter_runs,
             bbb.phase,
             COALESCE(pm.bowling_kind, 'unknown') AS bowling_kind,
+            CASE
+              WHEN LOWER(pm.bowling_style) LIKE '%left%'  THEN 'LH'
+              WHEN LOWER(pm.bowling_style) LIKE '%right%' THEN 'RH'
+              ELSE 'unknown'
+            END AS bowling_hand,
             (COALESCE(bbb.wides, 0) = 0 AND COALESCE(bbb.noballs, 0) = 0)::INT AS legal
           FROM '{_src("ball_by_ball")}' bbb
           LEFT JOIN '{_src("players_meta")}' pm
@@ -314,6 +323,26 @@ def build_skill_profile(con):
                  CAST(SUM(batter_runs) AS BIGINT),
                  CAST(SUM(legal) AS BIGINT)
           FROM bbb WHERE phase = 'death' GROUP BY batter
+          UNION ALL
+          SELECT batter, 'lh_pace',
+                 CAST(SUM(batter_runs) AS BIGINT),
+                 CAST(SUM(legal) AS BIGINT)
+          FROM bbb WHERE bowling_kind = 'pace' AND bowling_hand = 'LH' GROUP BY batter
+          UNION ALL
+          SELECT batter, 'rh_pace',
+                 CAST(SUM(batter_runs) AS BIGINT),
+                 CAST(SUM(legal) AS BIGINT)
+          FROM bbb WHERE bowling_kind = 'pace' AND bowling_hand = 'RH' GROUP BY batter
+          UNION ALL
+          SELECT batter, 'lh_spin',
+                 CAST(SUM(batter_runs) AS BIGINT),
+                 CAST(SUM(legal) AS BIGINT)
+          FROM bbb WHERE bowling_kind = 'spin' AND bowling_hand = 'LH' GROUP BY batter
+          UNION ALL
+          SELECT batter, 'rh_spin',
+                 CAST(SUM(batter_runs) AS BIGINT),
+                 CAST(SUM(legal) AS BIGINT)
+          FROM bbb WHERE bowling_kind = 'spin' AND bowling_hand = 'RH' GROUP BY batter
         )
         WHERE balls > 0
         """,

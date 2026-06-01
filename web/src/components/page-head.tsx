@@ -14,12 +14,12 @@ type Props = {
  */
 export function PageHead({ title, sub, right }: Props) {
   return (
-    <div className="flex items-end justify-between mb-[18px]">
-      <div>
-        <div className="text-[28px] font-semibold tracking-[-0.6px] leading-[1.05] text-ipl-ink">
+    <div className="flex items-end justify-between flex-wrap gap-3 mb-4 sm:mb-[18px]">
+      <div className="min-w-0">
+        <div className="text-[22px] sm:text-[26px] lg:text-[28px] font-semibold tracking-[-0.4px] sm:tracking-[-0.6px] leading-[1.05] text-ipl-ink">
           {title}
         </div>
-        {sub && <div className="text-[13px] text-ipl-sub mt-1">{sub}</div>}
+        {sub && <div className="text-[12px] sm:text-[13px] text-ipl-sub mt-1">{sub}</div>}
       </div>
       {right}
     </div>

@@ -5,6 +5,7 @@ import { Fragment, useMemo, useState } from "react";
 import { useDuckQuery } from "@/lib/use-duck-query";
 import { usePlayerNames } from "@/lib/player-names";
 import { teamColor, teamShort } from "@/lib/teams";
+import { overLabel } from "@/lib/over-label";
 import { TeamBadge } from "@/components/team-badge";
 import { Card } from "@/components/card";
 import { PageHead } from "@/components/page-head";
@@ -1447,7 +1448,7 @@ function ballColor(b: BallRow): string {
 }
 
 function ballTooltip(b: BallRow): string {
-  const over = `${b.over}.${b.ball_seq}`;
+  const over = overLabel(b.over, Math.floor(b.ball_seq));
   if (b.striker_out) return `Over ${over} · OUT`;
   if (b.batter_runs === 0) return `Over ${over} · dot`;
   return `Over ${over} · ${b.batter_runs}`;

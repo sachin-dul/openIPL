@@ -27,9 +27,10 @@ export function SeasonChip() {
 
   return (
     <details className="relative">
-      <summary className="cursor-pointer select-none flex items-center gap-1.5 font-mono text-[12px] font-semibold text-ipl-ink border border-ipl-line bg-ipl-surface rounded-[7px] px-2.5 py-[5px]">
+      <summary className="cursor-pointer select-none flex items-center gap-1.5 font-mono text-[12px] font-semibold text-ipl-ink border border-ipl-line bg-ipl-surface rounded-[7px] px-2 sm:px-2.5 py-[5px]">
         <span className="w-1.5 h-1.5 rounded-full bg-ipl-accent" />
-        IPL {currentYear}
+        <span className="hidden sm:inline">IPL </span>
+        {currentYear}
         <Chevron />
       </summary>
       <div className="absolute right-0 top-[calc(100%+4px)] z-20 min-w-[110px] max-h-[300px] overflow-y-auto border border-ipl-line rounded-[7px] bg-ipl-surface py-1 shadow-[0_8px_24px_-12px_rgba(15,17,26,0.18)]">

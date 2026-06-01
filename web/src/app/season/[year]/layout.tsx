@@ -20,7 +20,7 @@ export default async function SeasonLayout({
   return (
     <SeasonProvider season={year}>
       <SiteHeader />
-      <main className="max-w-[1320px] mx-auto px-6 py-5 w-full">
+      <main className="max-w-[1320px] mx-auto px-4 sm:px-6 lg:px-12 py-5 sm:py-7 w-full">
         <SeasonSubNav year={year} />
         {children}
       </main>
