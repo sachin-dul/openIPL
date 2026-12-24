@@ -91,7 +91,7 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 1,Kings XI Punjab,15,4,SE Marsh,NM Coulter-Nile,Azhar Mahmood,1,0,1,,0,0,0,0,0,False,,,,middle
 1,Kings XI Punjab,15,5,Azhar Mahmood,NM Coulter-Nile,SE Marsh,4,0,4,,0,0,0,0,0,False,,,,middle
 1,Kings XI Punjab,15,6,Azhar Mahmood,NM Coulter-Nile,SE Marsh,4,0,4,,0,0,0,0,0,False,,,,middle
-1,Kings XI Punjab,16,1.wides,SE Marsh,R Dhawan,Azhar Mahmood,0,1,1,wides,1,0,0,0,0,False,,,,middle
+1,Kings XI Punjab,16,1.wides,SE Marsh,R Dhawan,Azhar Mahmood,0,1,1,wides,1,0,0,0,0,False,,,,death
 1,Kings XI Punjab,16,1,SE Marsh,R Dhawan,Azhar Mahmood,4,0,4,,0,0,0,0,0,False,,,,death
 1,Kings XI Punjab,16,2,SE Marsh,R Dhawan,Azhar Mahmood,1,0,1,,0,0,0,0,0,False,,,,death
 1,Kings XI Punjab,16,3,Azhar Mahmood,R Dhawan,SE Marsh,0,0,0,,0,0,0,0,0,False,,,,death
@@ -158,8 +158,8 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Mumbai Indians,6,2,AT Rayudu,Sandeep Sharma,RG Sharma,4,0,4,,0,0,0,0,0,False,,,,powerplay
 2,Mumbai Indians,6,3,AT Rayudu,Sandeep Sharma,RG Sharma,1,0,1,,0,0,0,0,0,False,,,,powerplay
 2,Mumbai Indians,6,4,RG Sharma,Sandeep Sharma,AT Rayudu,0,0,0,,0,0,0,0,0,False,,,,powerplay
-2,Mumbai Indians,6,5,RG Sharma,Sandeep Sharma,AT Rayudu,4,0,4,,0,0,0,0,0,False,,,,middle
-2,Mumbai Indians,6,6,RG Sharma,Sandeep Sharma,AT Rayudu,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,6,5,RG Sharma,Sandeep Sharma,AT Rayudu,4,0,4,,0,0,0,0,0,False,,,,powerplay
+2,Mumbai Indians,6,6,RG Sharma,Sandeep Sharma,AT Rayudu,1,0,1,,0,0,0,0,0,False,,,,powerplay
 2,Mumbai Indians,7,1,RG Sharma,P Awana,AT Rayudu,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Mumbai Indians,7,2,RG Sharma,P Awana,AT Rayudu,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Mumbai Indians,7,3,AT Rayudu,P Awana,RG Sharma,1,0,1,,0,0,0,0,0,False,,,,middle
@@ -198,23 +198,23 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Mumbai Indians,12,6,RG Sharma,PP Chawla,KA Pollard,0,0,0,,0,0,0,0,0,True,bowled,RG Sharma,,middle
 2,Mumbai Indians,13,1,KA Pollard,P Awana,R Dhawan,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Mumbai Indians,13,2,KA Pollard,P Awana,R Dhawan,1,0,1,,0,0,0,0,0,False,,,,middle
-2,Mumbai Indians,13,3,R Dhawan,P Awana,KA Pollard,0,0,0,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,13,4,R Dhawan,P Awana,KA Pollard,0,0,0,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,13,5,R Dhawan,P Awana,KA Pollard,4,0,4,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,13,6,R Dhawan,P Awana,KA Pollard,0,0,0,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,14,1,KA Pollard,PP Chawla,R Dhawan,0,0,0,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,14,2.wides,KA Pollard,PP Chawla,R Dhawan,0,1,1,wides,1,0,0,0,0,False,,,,death
-2,Mumbai Indians,14,2,KA Pollard,PP Chawla,R Dhawan,0,0,0,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,14,3,KA Pollard,PP Chawla,R Dhawan,4,0,4,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,14,4,KA Pollard,PP Chawla,R Dhawan,2,0,2,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,14,5,KA Pollard,PP Chawla,R Dhawan,1,0,1,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,14,6,R Dhawan,PP Chawla,KA Pollard,0,0,0,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,15,1,KA Pollard,P Awana,R Dhawan,6,0,6,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,15,2,KA Pollard,P Awana,R Dhawan,2,0,2,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,15,3,KA Pollard,P Awana,R Dhawan,1,0,1,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,15,4,R Dhawan,P Awana,KA Pollard,4,0,4,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,15,5,R Dhawan,P Awana,KA Pollard,2,0,2,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,15,6,R Dhawan,P Awana,KA Pollard,1,0,1,,0,0,0,0,0,False,,,,death
+2,Mumbai Indians,13,3,R Dhawan,P Awana,KA Pollard,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,13,4,R Dhawan,P Awana,KA Pollard,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,13,5,R Dhawan,P Awana,KA Pollard,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,13,6,R Dhawan,P Awana,KA Pollard,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,14,1,KA Pollard,PP Chawla,R Dhawan,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,14,2.wides,KA Pollard,PP Chawla,R Dhawan,0,1,1,wides,1,0,0,0,0,False,,,,middle
+2,Mumbai Indians,14,2,KA Pollard,PP Chawla,R Dhawan,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,14,3,KA Pollard,PP Chawla,R Dhawan,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,14,4,KA Pollard,PP Chawla,R Dhawan,2,0,2,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,14,5,KA Pollard,PP Chawla,R Dhawan,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,14,6,R Dhawan,PP Chawla,KA Pollard,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,15,1,KA Pollard,P Awana,R Dhawan,6,0,6,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,15,2,KA Pollard,P Awana,R Dhawan,2,0,2,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,15,3,KA Pollard,P Awana,R Dhawan,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,15,4,R Dhawan,P Awana,KA Pollard,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,15,5,R Dhawan,P Awana,KA Pollard,2,0,2,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,15,6,R Dhawan,P Awana,KA Pollard,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Mumbai Indians,16,1,R Dhawan,Sandeep Sharma,KA Pollard,1,0,1,,0,0,0,0,0,False,,,,death
 2,Mumbai Indians,16,2,KA Pollard,Sandeep Sharma,R Dhawan,1,0,1,,0,0,0,0,0,False,,,,death
 2,Mumbai Indians,16,3,R Dhawan,Sandeep Sharma,KA Pollard,0,4,4,legbyes,0,0,0,4,0,False,,,,death

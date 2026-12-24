@@ -159,9 +159,9 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Rajasthan Royals,6,1,MK Lomror,JL Pattinson,JC Buttler,2,0,2,,0,0,0,0,0,False,,,,powerplay
 2,Rajasthan Royals,6,2,MK Lomror,JL Pattinson,JC Buttler,4,0,4,,0,0,0,0,0,False,,,,powerplay
 2,Rajasthan Royals,6,3,MK Lomror,JL Pattinson,JC Buttler,0,0,0,,0,0,0,0,0,False,,,,powerplay
-2,Rajasthan Royals,6,4,MK Lomror,JL Pattinson,JC Buttler,1,0,1,,0,0,0,0,0,False,,,,middle
-2,Rajasthan Royals,6,5,JC Buttler,JL Pattinson,MK Lomror,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Rajasthan Royals,6,6,JC Buttler,JL Pattinson,MK Lomror,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Rajasthan Royals,6,4,MK Lomror,JL Pattinson,JC Buttler,1,0,1,,0,0,0,0,0,False,,,,powerplay
+2,Rajasthan Royals,6,5,JC Buttler,JL Pattinson,MK Lomror,0,0,0,,0,0,0,0,0,False,,,,powerplay
+2,Rajasthan Royals,6,6,JC Buttler,JL Pattinson,MK Lomror,1,0,1,,0,0,0,0,0,False,,,,powerplay
 2,Rajasthan Royals,7,1,JC Buttler,RD Chahar,MK Lomror,2,0,2,,0,0,0,0,0,False,,,,middle
 2,Rajasthan Royals,7,2,JC Buttler,RD Chahar,MK Lomror,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Rajasthan Royals,7,3,JC Buttler,RD Chahar,MK Lomror,0,0,0,,0,0,0,0,0,False,,,,middle
@@ -198,25 +198,25 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Rajasthan Royals,12,3,TK Curran,KH Pandya,JC Buttler,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Rajasthan Royals,12,4,JC Buttler,KH Pandya,TK Curran,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Rajasthan Royals,12,5,JC Buttler,KH Pandya,TK Curran,1,0,1,,0,0,0,0,0,False,,,,middle
-2,Rajasthan Royals,12,6,TK Curran,KH Pandya,JC Buttler,1,0,1,,0,0,0,0,0,False,,,,death
-2,Rajasthan Royals,13,1,TK Curran,KA Pollard,JC Buttler,1,0,1,,0,0,0,0,0,False,,,,death
-2,Rajasthan Royals,13,2,JC Buttler,KA Pollard,TK Curran,6,0,6,,0,0,0,0,0,False,,,,death
-2,Rajasthan Royals,13,3,JC Buttler,KA Pollard,TK Curran,4,0,4,,0,0,0,0,0,False,,,,death
-2,Rajasthan Royals,13,4,JC Buttler,KA Pollard,TK Curran,0,0,0,,0,0,0,0,0,False,,,,death
-2,Rajasthan Royals,13,5,JC Buttler,KA Pollard,TK Curran,1,0,1,,0,0,0,0,0,False,,,,death
-2,Rajasthan Royals,13,6,TK Curran,KA Pollard,JC Buttler,1,0,1,,0,0,0,0,0,False,,,,death
-2,Rajasthan Royals,14,1,TK Curran,JL Pattinson,JC Buttler,0,0,0,,0,0,0,0,0,False,,,,death
-2,Rajasthan Royals,14,2,TK Curran,JL Pattinson,JC Buttler,1,0,1,,0,0,0,0,0,False,,,,death
-2,Rajasthan Royals,14,3,JC Buttler,JL Pattinson,TK Curran,0,0,0,,0,0,0,0,0,True,caught,JC Buttler,KA Pollard,death
-2,Rajasthan Royals,14,4,R Tewatia,JL Pattinson,TK Curran,0,0,0,,0,0,0,0,0,False,,,,death
-2,Rajasthan Royals,14,5,R Tewatia,JL Pattinson,TK Curran,0,0,0,,0,0,0,0,0,False,,,,death
-2,Rajasthan Royals,14,6,R Tewatia,JL Pattinson,TK Curran,4,0,4,,0,0,0,0,0,False,,,,death
-2,Rajasthan Royals,15,1,TK Curran,KA Pollard,R Tewatia,4,0,4,,0,0,0,0,0,False,,,,death
-2,Rajasthan Royals,15,2,TK Curran,KA Pollard,R Tewatia,0,0,0,,0,0,0,0,0,False,,,,death
-2,Rajasthan Royals,15,3,TK Curran,KA Pollard,R Tewatia,2,0,2,,0,0,0,0,0,False,,,,death
-2,Rajasthan Royals,15,4,TK Curran,KA Pollard,R Tewatia,0,0,0,,0,0,0,0,0,True,caught,TK Curran,HH Pandya,death
-2,Rajasthan Royals,15,5,R Tewatia,KA Pollard,JC Archer,1,0,1,,0,0,0,0,0,False,,,,death
-2,Rajasthan Royals,15,6,JC Archer,KA Pollard,R Tewatia,4,0,4,,0,0,0,0,0,False,,,,death
+2,Rajasthan Royals,12,6,TK Curran,KH Pandya,JC Buttler,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Rajasthan Royals,13,1,TK Curran,KA Pollard,JC Buttler,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Rajasthan Royals,13,2,JC Buttler,KA Pollard,TK Curran,6,0,6,,0,0,0,0,0,False,,,,middle
+2,Rajasthan Royals,13,3,JC Buttler,KA Pollard,TK Curran,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Rajasthan Royals,13,4,JC Buttler,KA Pollard,TK Curran,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Rajasthan Royals,13,5,JC Buttler,KA Pollard,TK Curran,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Rajasthan Royals,13,6,TK Curran,KA Pollard,JC Buttler,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Rajasthan Royals,14,1,TK Curran,JL Pattinson,JC Buttler,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Rajasthan Royals,14,2,TK Curran,JL Pattinson,JC Buttler,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Rajasthan Royals,14,3,JC Buttler,JL Pattinson,TK Curran,0,0,0,,0,0,0,0,0,True,caught,JC Buttler,KA Pollard,middle
+2,Rajasthan Royals,14,4,R Tewatia,JL Pattinson,TK Curran,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Rajasthan Royals,14,5,R Tewatia,JL Pattinson,TK Curran,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Rajasthan Royals,14,6,R Tewatia,JL Pattinson,TK Curran,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Rajasthan Royals,15,1,TK Curran,KA Pollard,R Tewatia,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Rajasthan Royals,15,2,TK Curran,KA Pollard,R Tewatia,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Rajasthan Royals,15,3,TK Curran,KA Pollard,R Tewatia,2,0,2,,0,0,0,0,0,False,,,,middle
+2,Rajasthan Royals,15,4,TK Curran,KA Pollard,R Tewatia,0,0,0,,0,0,0,0,0,True,caught,TK Curran,HH Pandya,middle
+2,Rajasthan Royals,15,5,R Tewatia,KA Pollard,JC Archer,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Rajasthan Royals,15,6,JC Archer,KA Pollard,R Tewatia,4,0,4,,0,0,0,0,0,False,,,,middle
 2,Rajasthan Royals,16,1,R Tewatia,JJ Bumrah,JC Archer,0,0,0,,0,0,0,0,0,False,,,,death
 2,Rajasthan Royals,16,2,R Tewatia,JJ Bumrah,JC Archer,0,0,0,,0,0,0,0,0,True,bowled,R Tewatia,,death
 2,Rajasthan Royals,16,3,S Gopal,JJ Bumrah,JC Archer,1,0,1,,0,0,0,0,0,False,,,,death

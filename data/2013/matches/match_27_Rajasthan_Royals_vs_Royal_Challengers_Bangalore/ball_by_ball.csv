@@ -34,7 +34,7 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 1,Rajasthan Royals,6,3,STR Binny,JD Unadkat,R Dravid,0,0,0,,0,0,0,0,0,False,,,,powerplay
 1,Rajasthan Royals,6,4,STR Binny,JD Unadkat,R Dravid,0,0,0,,0,0,0,0,0,False,,,,powerplay
 1,Rajasthan Royals,6,5,STR Binny,JD Unadkat,R Dravid,4,0,4,,0,0,0,0,0,False,,,,powerplay
-1,Rajasthan Royals,6,6,STR Binny,JD Unadkat,R Dravid,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Rajasthan Royals,6,6,STR Binny,JD Unadkat,R Dravid,1,0,1,,0,0,0,0,0,False,,,,powerplay
 1,Rajasthan Royals,7,1,STR Binny,R Vinay Kumar,R Dravid,1,0,1,,0,0,0,0,0,False,,,,middle
 1,Rajasthan Royals,7,2,R Dravid,R Vinay Kumar,STR Binny,0,0,0,,0,0,0,0,0,False,,,,middle
 1,Rajasthan Royals,7,3,R Dravid,R Vinay Kumar,STR Binny,1,0,1,,0,0,0,0,0,False,,,,middle
@@ -75,20 +75,20 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 1,Rajasthan Royals,13,2,R Dravid,M Kartik,BJ Hodge,4,0,4,,0,0,0,0,0,False,,,,middle
 1,Rajasthan Royals,13,3,R Dravid,M Kartik,BJ Hodge,1,0,1,,0,0,0,0,0,False,,,,middle
 1,Rajasthan Royals,13,4,BJ Hodge,M Kartik,R Dravid,0,0,0,,0,0,0,0,0,False,,,,middle
-1,Rajasthan Royals,13,5,BJ Hodge,M Kartik,R Dravid,0,0,0,,0,0,0,0,0,False,,,,death
-1,Rajasthan Royals,13,6,BJ Hodge,M Kartik,R Dravid,1,0,1,,0,0,0,0,0,False,,,,death
-1,Rajasthan Royals,14,1,BJ Hodge,JD Unadkat,R Dravid,1,0,1,,0,0,0,0,0,False,,,,death
-1,Rajasthan Royals,14,2,R Dravid,JD Unadkat,BJ Hodge,1,0,1,,0,0,0,0,0,False,,,,death
-1,Rajasthan Royals,14,3,BJ Hodge,JD Unadkat,R Dravid,1,0,1,,0,0,0,0,0,False,,,,death
-1,Rajasthan Royals,14,4,R Dravid,JD Unadkat,BJ Hodge,0,0,0,,0,0,0,0,0,False,,,,death
-1,Rajasthan Royals,14,5,R Dravid,JD Unadkat,BJ Hodge,4,0,4,,0,0,0,0,0,False,,,,death
-1,Rajasthan Royals,14,6,R Dravid,JD Unadkat,BJ Hodge,2,0,2,,0,0,0,0,0,False,,,,death
-1,Rajasthan Royals,15,1,BJ Hodge,M Kartik,R Dravid,1,0,1,,0,0,0,0,0,False,,,,death
-1,Rajasthan Royals,15,2,R Dravid,M Kartik,BJ Hodge,2,0,2,,0,0,0,0,0,False,,,,death
-1,Rajasthan Royals,15,3,R Dravid,M Kartik,BJ Hodge,4,0,4,,0,0,0,0,0,False,,,,death
-1,Rajasthan Royals,15,4,R Dravid,M Kartik,BJ Hodge,0,0,0,,0,0,0,0,0,True,caught,R Dravid,R Rampaul,death
-1,Rajasthan Royals,15,5,DH Yagnik,M Kartik,BJ Hodge,0,0,0,,0,0,0,0,0,False,,,,death
-1,Rajasthan Royals,15,6,DH Yagnik,M Kartik,BJ Hodge,4,0,4,,0,0,0,0,0,False,,,,death
+1,Rajasthan Royals,13,5,BJ Hodge,M Kartik,R Dravid,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Rajasthan Royals,13,6,BJ Hodge,M Kartik,R Dravid,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Rajasthan Royals,14,1,BJ Hodge,JD Unadkat,R Dravid,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Rajasthan Royals,14,2,R Dravid,JD Unadkat,BJ Hodge,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Rajasthan Royals,14,3,BJ Hodge,JD Unadkat,R Dravid,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Rajasthan Royals,14,4,R Dravid,JD Unadkat,BJ Hodge,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Rajasthan Royals,14,5,R Dravid,JD Unadkat,BJ Hodge,4,0,4,,0,0,0,0,0,False,,,,middle
+1,Rajasthan Royals,14,6,R Dravid,JD Unadkat,BJ Hodge,2,0,2,,0,0,0,0,0,False,,,,middle
+1,Rajasthan Royals,15,1,BJ Hodge,M Kartik,R Dravid,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Rajasthan Royals,15,2,R Dravid,M Kartik,BJ Hodge,2,0,2,,0,0,0,0,0,False,,,,middle
+1,Rajasthan Royals,15,3,R Dravid,M Kartik,BJ Hodge,4,0,4,,0,0,0,0,0,False,,,,middle
+1,Rajasthan Royals,15,4,R Dravid,M Kartik,BJ Hodge,0,0,0,,0,0,0,0,0,True,caught,R Dravid,R Rampaul,middle
+1,Rajasthan Royals,15,5,DH Yagnik,M Kartik,BJ Hodge,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Rajasthan Royals,15,6,DH Yagnik,M Kartik,BJ Hodge,4,0,4,,0,0,0,0,0,False,,,,middle
 1,Rajasthan Royals,16,1,BJ Hodge,R Vinay Kumar,DH Yagnik,4,0,4,,0,0,0,0,0,False,,,,death
 1,Rajasthan Royals,16,2,BJ Hodge,R Vinay Kumar,DH Yagnik,0,0,0,,0,0,0,0,0,True,caught,BJ Hodge,KB Arun Karthik,death
 1,Rajasthan Royals,16,3,JP Faulkner,R Vinay Kumar,DH Yagnik,0,0,0,,0,0,0,0,0,False,,,,death
@@ -152,10 +152,10 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Royal Challengers Bangalore,5,6,CH Gayle,SW Tait,TM Dilshan,4,0,4,,0,0,0,0,0,False,,,,powerplay
 2,Royal Challengers Bangalore,6,1,TM Dilshan,JP Faulkner,CH Gayle,0,0,0,,0,0,0,0,0,False,,,,powerplay
 2,Royal Challengers Bangalore,6,2,TM Dilshan,JP Faulkner,CH Gayle,0,0,0,,0,0,0,0,0,False,,,,powerplay
-2,Royal Challengers Bangalore,6,3,TM Dilshan,JP Faulkner,CH Gayle,1,0,1,,0,0,0,0,0,False,,,,middle
-2,Royal Challengers Bangalore,6,4,CH Gayle,JP Faulkner,TM Dilshan,1,0,1,,0,0,0,0,0,False,,,,middle
-2,Royal Challengers Bangalore,6,5,TM Dilshan,JP Faulkner,CH Gayle,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Royal Challengers Bangalore,6,6,TM Dilshan,JP Faulkner,CH Gayle,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,6,3,TM Dilshan,JP Faulkner,CH Gayle,1,0,1,,0,0,0,0,0,False,,,,powerplay
+2,Royal Challengers Bangalore,6,4,CH Gayle,JP Faulkner,TM Dilshan,1,0,1,,0,0,0,0,0,False,,,,powerplay
+2,Royal Challengers Bangalore,6,5,TM Dilshan,JP Faulkner,CH Gayle,0,0,0,,0,0,0,0,0,False,,,,powerplay
+2,Royal Challengers Bangalore,6,6,TM Dilshan,JP Faulkner,CH Gayle,0,0,0,,0,0,0,0,0,False,,,,powerplay
 2,Royal Challengers Bangalore,7,1,CH Gayle,SR Watson,TM Dilshan,4,0,4,,0,0,0,0,0,False,,,,middle
 2,Royal Challengers Bangalore,7,2,CH Gayle,SR Watson,TM Dilshan,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Royal Challengers Bangalore,7,3,CH Gayle,SR Watson,TM Dilshan,1,0,1,,0,0,0,0,0,False,,,,middle
@@ -193,27 +193,27 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Royal Challengers Bangalore,12,1,SS Tiwary,SK Trivedi,CH Gayle,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Royal Challengers Bangalore,12,2,CH Gayle,SK Trivedi,SS Tiwary,0,1,1,legbyes,0,0,0,1,0,False,,,,middle
 2,Royal Challengers Bangalore,12,3,SS Tiwary,SK Trivedi,CH Gayle,1,0,1,,0,0,0,0,0,False,,,,middle
-2,Royal Challengers Bangalore,12,4,CH Gayle,SK Trivedi,SS Tiwary,1,0,1,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,12,5,SS Tiwary,SK Trivedi,CH Gayle,0,0,0,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,12,6,SS Tiwary,SK Trivedi,CH Gayle,0,0,0,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,13,1,CH Gayle,A Chandila,SS Tiwary,0,0,0,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,13,2,CH Gayle,A Chandila,SS Tiwary,1,0,1,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,13,3,SS Tiwary,A Chandila,CH Gayle,1,0,1,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,13,4,CH Gayle,A Chandila,SS Tiwary,0,0,0,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,13,5,CH Gayle,A Chandila,SS Tiwary,0,0,0,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,13,6,CH Gayle,A Chandila,SS Tiwary,1,0,1,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,14,1,CH Gayle,SK Trivedi,SS Tiwary,2,0,2,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,14,2,CH Gayle,SK Trivedi,SS Tiwary,1,0,1,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,14,3,SS Tiwary,SK Trivedi,CH Gayle,1,0,1,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,14,4,CH Gayle,SK Trivedi,SS Tiwary,0,0,0,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,14,5,CH Gayle,SK Trivedi,SS Tiwary,0,0,0,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,14,6,CH Gayle,SK Trivedi,SS Tiwary,1,0,1,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,15,1,CH Gayle,A Chandila,SS Tiwary,1,0,1,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,15,2,SS Tiwary,A Chandila,CH Gayle,0,0,0,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,15,3,SS Tiwary,A Chandila,CH Gayle,0,0,0,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,15,4,SS Tiwary,A Chandila,CH Gayle,0,0,0,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,15,5,SS Tiwary,A Chandila,CH Gayle,6,0,6,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,15,6,SS Tiwary,A Chandila,CH Gayle,1,0,1,,0,0,0,0,0,False,,,,death
+2,Royal Challengers Bangalore,12,4,CH Gayle,SK Trivedi,SS Tiwary,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,12,5,SS Tiwary,SK Trivedi,CH Gayle,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,12,6,SS Tiwary,SK Trivedi,CH Gayle,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,13,1,CH Gayle,A Chandila,SS Tiwary,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,13,2,CH Gayle,A Chandila,SS Tiwary,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,13,3,SS Tiwary,A Chandila,CH Gayle,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,13,4,CH Gayle,A Chandila,SS Tiwary,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,13,5,CH Gayle,A Chandila,SS Tiwary,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,13,6,CH Gayle,A Chandila,SS Tiwary,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,14,1,CH Gayle,SK Trivedi,SS Tiwary,2,0,2,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,14,2,CH Gayle,SK Trivedi,SS Tiwary,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,14,3,SS Tiwary,SK Trivedi,CH Gayle,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,14,4,CH Gayle,SK Trivedi,SS Tiwary,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,14,5,CH Gayle,SK Trivedi,SS Tiwary,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,14,6,CH Gayle,SK Trivedi,SS Tiwary,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,15,1,CH Gayle,A Chandila,SS Tiwary,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,15,2,SS Tiwary,A Chandila,CH Gayle,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,15,3,SS Tiwary,A Chandila,CH Gayle,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,15,4,SS Tiwary,A Chandila,CH Gayle,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,15,5,SS Tiwary,A Chandila,CH Gayle,6,0,6,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,15,6,SS Tiwary,A Chandila,CH Gayle,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Royal Challengers Bangalore,16,1,SS Tiwary,JP Faulkner,CH Gayle,1,0,1,,0,0,0,0,0,False,,,,death
 2,Royal Challengers Bangalore,16,2,CH Gayle,JP Faulkner,SS Tiwary,1,0,1,,0,0,0,0,0,False,,,,death
 2,Royal Challengers Bangalore,16,3,SS Tiwary,JP Faulkner,CH Gayle,1,0,1,,0,0,0,0,0,False,,,,death

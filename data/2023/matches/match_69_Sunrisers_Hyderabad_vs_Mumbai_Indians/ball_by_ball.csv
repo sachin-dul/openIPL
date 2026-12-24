@@ -37,7 +37,7 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 1,Sunrisers Hyderabad,6,4,MA Agarwal,PP Chawla,Vivrant Sharma,1,0,1,,0,0,0,0,0,False,,,,powerplay
 1,Sunrisers Hyderabad,6,5,Vivrant Sharma,PP Chawla,MA Agarwal,0,0,0,,0,0,0,0,0,False,,,,powerplay
 1,Sunrisers Hyderabad,6,6,Vivrant Sharma,PP Chawla,MA Agarwal,4,0,4,,0,0,0,0,0,False,,,,powerplay
-1,Sunrisers Hyderabad,7,1.wides,MA Agarwal,K Kartikeya,Vivrant Sharma,0,2,2,wides,2,0,0,0,0,False,,,,powerplay
+1,Sunrisers Hyderabad,7,1.wides,MA Agarwal,K Kartikeya,Vivrant Sharma,0,2,2,wides,2,0,0,0,0,False,,,,middle
 1,Sunrisers Hyderabad,7,1,Vivrant Sharma,K Kartikeya,MA Agarwal,1,0,1,,0,0,0,0,0,False,,,,middle
 1,Sunrisers Hyderabad,7,2,MA Agarwal,K Kartikeya,Vivrant Sharma,0,0,0,,0,0,0,0,0,False,,,,middle
 1,Sunrisers Hyderabad,7,3,MA Agarwal,K Kartikeya,Vivrant Sharma,4,0,4,,0,0,0,0,0,False,,,,middle
@@ -158,10 +158,10 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Mumbai Indians,6,1,RG Sharma,Kartik Tyagi,C Green,0,0,0,,0,0,0,0,0,False,,,,powerplay
 2,Mumbai Indians,6,2,RG Sharma,Kartik Tyagi,C Green,1,0,1,,0,0,0,0,0,False,,,,powerplay
 2,Mumbai Indians,6,3.noballs,C Green,Kartik Tyagi,RG Sharma,6,1,7,noballs,0,1,0,0,0,False,,,,powerplay
-2,Mumbai Indians,6,3,C Green,Kartik Tyagi,RG Sharma,1,0,1,,0,0,0,0,0,False,,,,middle
-2,Mumbai Indians,6,4,RG Sharma,Kartik Tyagi,C Green,1,0,1,,0,0,0,0,0,False,,,,middle
-2,Mumbai Indians,6,5,C Green,Kartik Tyagi,RG Sharma,4,0,4,,0,0,0,0,0,False,,,,middle
-2,Mumbai Indians,6,6,C Green,Kartik Tyagi,RG Sharma,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,6,3,C Green,Kartik Tyagi,RG Sharma,1,0,1,,0,0,0,0,0,False,,,,powerplay
+2,Mumbai Indians,6,4,RG Sharma,Kartik Tyagi,C Green,1,0,1,,0,0,0,0,0,False,,,,powerplay
+2,Mumbai Indians,6,5,C Green,Kartik Tyagi,RG Sharma,4,0,4,,0,0,0,0,0,False,,,,powerplay
+2,Mumbai Indians,6,6,C Green,Kartik Tyagi,RG Sharma,4,0,4,,0,0,0,0,0,False,,,,powerplay
 2,Mumbai Indians,7,1,RG Sharma,Mayank Dagar,C Green,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Mumbai Indians,7,2,C Green,Mayank Dagar,RG Sharma,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Mumbai Indians,7,3,C Green,Mayank Dagar,RG Sharma,6,0,6,,0,0,0,0,0,False,,,,middle
@@ -198,27 +198,27 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Mumbai Indians,12,2,RG Sharma,Kartik Tyagi,C Green,4,0,4,,0,0,0,0,0,False,,,,middle
 2,Mumbai Indians,12,3,RG Sharma,Kartik Tyagi,C Green,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Mumbai Indians,12,4,C Green,Kartik Tyagi,RG Sharma,1,0,1,,0,0,0,0,0,False,,,,middle
-2,Mumbai Indians,12,5,RG Sharma,Kartik Tyagi,C Green,0,0,0,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,12,6.noballs,RG Sharma,Kartik Tyagi,C Green,0,1,1,noballs,0,1,0,0,0,False,,,,death
-2,Mumbai Indians,12,6,RG Sharma,Kartik Tyagi,C Green,4,0,4,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,13,1,C Green,Nithish Kumar Reddy,RG Sharma,0,0,0,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,13,2,C Green,Nithish Kumar Reddy,RG Sharma,6,0,6,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,13,3,C Green,Nithish Kumar Reddy,RG Sharma,1,0,1,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,13,4,RG Sharma,Nithish Kumar Reddy,C Green,1,0,1,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,13,5,C Green,Nithish Kumar Reddy,RG Sharma,2,0,2,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,13,6,C Green,Nithish Kumar Reddy,RG Sharma,6,0,6,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,14,1,RG Sharma,Mayank Dagar,C Green,0,0,0,,0,0,0,0,0,True,caught,RG Sharma,Nithish Kumar Reddy,death
-2,Mumbai Indians,14,2,SA Yadav,Mayank Dagar,C Green,4,0,4,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,14,3,SA Yadav,Mayank Dagar,C Green,1,0,1,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,14,4,C Green,Mayank Dagar,SA Yadav,1,0,1,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,14,5,SA Yadav,Mayank Dagar,C Green,1,0,1,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,14,6,C Green,Mayank Dagar,SA Yadav,1,0,1,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,15,1,C Green,B Kumar,SA Yadav,1,0,1,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,15,2,SA Yadav,B Kumar,C Green,0,0,0,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,15,3,SA Yadav,B Kumar,C Green,1,0,1,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,15,4,C Green,B Kumar,SA Yadav,1,0,1,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,15,5,SA Yadav,B Kumar,C Green,0,0,0,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,15,6,SA Yadav,B Kumar,C Green,1,0,1,,0,0,0,0,0,False,,,,death
+2,Mumbai Indians,12,5,RG Sharma,Kartik Tyagi,C Green,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,12,6.noballs,RG Sharma,Kartik Tyagi,C Green,0,1,1,noballs,0,1,0,0,0,False,,,,middle
+2,Mumbai Indians,12,6,RG Sharma,Kartik Tyagi,C Green,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,13,1,C Green,Nithish Kumar Reddy,RG Sharma,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,13,2,C Green,Nithish Kumar Reddy,RG Sharma,6,0,6,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,13,3,C Green,Nithish Kumar Reddy,RG Sharma,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,13,4,RG Sharma,Nithish Kumar Reddy,C Green,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,13,5,C Green,Nithish Kumar Reddy,RG Sharma,2,0,2,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,13,6,C Green,Nithish Kumar Reddy,RG Sharma,6,0,6,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,14,1,RG Sharma,Mayank Dagar,C Green,0,0,0,,0,0,0,0,0,True,caught,RG Sharma,Nithish Kumar Reddy,middle
+2,Mumbai Indians,14,2,SA Yadav,Mayank Dagar,C Green,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,14,3,SA Yadav,Mayank Dagar,C Green,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,14,4,C Green,Mayank Dagar,SA Yadav,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,14,5,SA Yadav,Mayank Dagar,C Green,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,14,6,C Green,Mayank Dagar,SA Yadav,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,15,1,C Green,B Kumar,SA Yadav,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,15,2,SA Yadav,B Kumar,C Green,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,15,3,SA Yadav,B Kumar,C Green,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,15,4,C Green,B Kumar,SA Yadav,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,15,5,SA Yadav,B Kumar,C Green,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,15,6,SA Yadav,B Kumar,C Green,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Mumbai Indians,16,1,SA Yadav,Umran Malik,C Green,1,0,1,,0,0,0,0,0,False,,,,death
 2,Mumbai Indians,16,2,C Green,Umran Malik,SA Yadav,4,0,4,,0,0,0,0,0,False,,,,death
 2,Mumbai Indians,16,3,C Green,Umran Malik,SA Yadav,6,0,6,,0,0,0,0,0,False,,,,death

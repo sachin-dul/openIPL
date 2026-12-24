@@ -94,7 +94,7 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 1,Lucknow Super Giants,15,5,Arshad Khan,Mukesh Kumar,A Badoni,1,0,1,,0,0,0,0,0,False,,,,middle
 1,Lucknow Super Giants,15,6.wides,A Badoni,Mukesh Kumar,Arshad Khan,0,1,1,wides,1,0,0,0,0,False,,,,middle
 1,Lucknow Super Giants,15,6,A Badoni,Mukesh Kumar,Arshad Khan,2,0,2,,0,0,0,0,0,False,,,,middle
-1,Lucknow Super Giants,16,1.wides,Arshad Khan,Kuldeep Yadav,A Badoni,0,1,1,wides,1,0,0,0,0,False,,,,middle
+1,Lucknow Super Giants,16,1.wides,Arshad Khan,Kuldeep Yadav,A Badoni,0,1,1,wides,1,0,0,0,0,False,,,,death
 1,Lucknow Super Giants,16,1,Arshad Khan,Kuldeep Yadav,A Badoni,1,0,1,,0,0,0,0,0,False,,,,death
 1,Lucknow Super Giants,16,2,A Badoni,Kuldeep Yadav,Arshad Khan,2,0,2,,0,0,0,0,0,False,,,,death
 1,Lucknow Super Giants,16,3,A Badoni,Kuldeep Yadav,Arshad Khan,0,0,0,,0,0,0,0,0,False,,,,death
@@ -160,9 +160,9 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Delhi Capitals,6,2.wides,J Fraser-McGurk,KH Pandya,PP Shaw,0,5,5,wides,5,0,0,0,0,False,,,,powerplay
 2,Delhi Capitals,6,2,J Fraser-McGurk,KH Pandya,PP Shaw,0,1,1,legbyes,0,0,0,1,0,False,,,,powerplay
 2,Delhi Capitals,6,3,PP Shaw,KH Pandya,J Fraser-McGurk,4,0,4,,0,0,0,0,0,False,,,,powerplay
-2,Delhi Capitals,6,4,PP Shaw,KH Pandya,J Fraser-McGurk,4,0,4,,0,0,0,0,0,False,,,,middle
-2,Delhi Capitals,6,5,PP Shaw,KH Pandya,J Fraser-McGurk,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Delhi Capitals,6,6,PP Shaw,KH Pandya,J Fraser-McGurk,2,0,2,,0,0,0,0,0,False,,,,middle
+2,Delhi Capitals,6,4,PP Shaw,KH Pandya,J Fraser-McGurk,4,0,4,,0,0,0,0,0,False,,,,powerplay
+2,Delhi Capitals,6,5,PP Shaw,KH Pandya,J Fraser-McGurk,0,0,0,,0,0,0,0,0,False,,,,powerplay
+2,Delhi Capitals,6,6,PP Shaw,KH Pandya,J Fraser-McGurk,2,0,2,,0,0,0,0,0,False,,,,powerplay
 2,Delhi Capitals,7,1,J Fraser-McGurk,Ravi Bishnoi,PP Shaw,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Delhi Capitals,7,2,J Fraser-McGurk,Ravi Bishnoi,PP Shaw,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Delhi Capitals,7,3,J Fraser-McGurk,Ravi Bishnoi,PP Shaw,1,0,1,,0,0,0,0,0,False,,,,middle
@@ -198,27 +198,27 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Delhi Capitals,12,3,J Fraser-McGurk,MP Stoinis,RR Pant,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Delhi Capitals,12,4,RR Pant,MP Stoinis,J Fraser-McGurk,4,0,4,,0,0,0,0,0,False,,,,middle
 2,Delhi Capitals,12,5,RR Pant,MP Stoinis,J Fraser-McGurk,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Delhi Capitals,12,6,RR Pant,MP Stoinis,J Fraser-McGurk,4,0,4,,0,0,0,0,0,False,,,,death
-2,Delhi Capitals,13,1.wides,J Fraser-McGurk,KH Pandya,RR Pant,0,1,1,wides,1,0,0,0,0,False,,,,death
-2,Delhi Capitals,13,1,J Fraser-McGurk,KH Pandya,RR Pant,6,0,6,,0,0,0,0,0,False,,,,death
-2,Delhi Capitals,13,2,J Fraser-McGurk,KH Pandya,RR Pant,6,0,6,,0,0,0,0,0,False,,,,death
-2,Delhi Capitals,13,3,J Fraser-McGurk,KH Pandya,RR Pant,6,0,6,,0,0,0,0,0,False,,,,death
-2,Delhi Capitals,13,4.wides,J Fraser-McGurk,KH Pandya,RR Pant,0,1,1,wides,1,0,0,0,0,False,,,,death
-2,Delhi Capitals,13,4,J Fraser-McGurk,KH Pandya,RR Pant,0,0,0,,0,0,0,0,0,False,,,,death
-2,Delhi Capitals,13,5,J Fraser-McGurk,KH Pandya,RR Pant,0,0,0,,0,0,0,0,0,False,,,,death
-2,Delhi Capitals,13,6,J Fraser-McGurk,KH Pandya,RR Pant,1,0,1,,0,0,0,0,0,False,,,,death
-2,Delhi Capitals,14,1,J Fraser-McGurk,Yash Thakur,RR Pant,4,0,4,,0,0,0,0,0,False,,,,death
-2,Delhi Capitals,14,2,J Fraser-McGurk,Yash Thakur,RR Pant,3,0,3,,0,0,0,0,0,False,,,,death
-2,Delhi Capitals,14,3,RR Pant,Yash Thakur,J Fraser-McGurk,1,0,1,,0,0,0,0,0,False,,,,death
-2,Delhi Capitals,14,4,J Fraser-McGurk,Yash Thakur,RR Pant,1,0,1,,0,0,0,0,0,False,,,,death
-2,Delhi Capitals,14,5,RR Pant,Yash Thakur,J Fraser-McGurk,6,0,6,,0,0,0,0,0,False,,,,death
-2,Delhi Capitals,14,6,RR Pant,Yash Thakur,J Fraser-McGurk,0,0,0,,0,0,0,0,0,False,,,,death
-2,Delhi Capitals,15,1,J Fraser-McGurk,Naveen-ul-Haq,RR Pant,1,0,1,,0,0,0,0,0,False,,,,death
-2,Delhi Capitals,15,2,RR Pant,Naveen-ul-Haq,J Fraser-McGurk,1,0,1,,0,0,0,0,0,False,,,,death
-2,Delhi Capitals,15,3,J Fraser-McGurk,Naveen-ul-Haq,RR Pant,2,0,2,,0,0,0,0,0,False,,,,death
-2,Delhi Capitals,15,4,J Fraser-McGurk,Naveen-ul-Haq,RR Pant,0,0,0,,0,0,0,0,0,True,caught,J Fraser-McGurk,Arshad Khan,death
-2,Delhi Capitals,15,5,T Stubbs,Naveen-ul-Haq,RR Pant,1,0,1,,0,0,0,0,0,False,,,,death
-2,Delhi Capitals,15,6,RR Pant,Naveen-ul-Haq,T Stubbs,4,0,4,,0,0,0,0,0,False,,,,death
+2,Delhi Capitals,12,6,RR Pant,MP Stoinis,J Fraser-McGurk,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Delhi Capitals,13,1.wides,J Fraser-McGurk,KH Pandya,RR Pant,0,1,1,wides,1,0,0,0,0,False,,,,middle
+2,Delhi Capitals,13,1,J Fraser-McGurk,KH Pandya,RR Pant,6,0,6,,0,0,0,0,0,False,,,,middle
+2,Delhi Capitals,13,2,J Fraser-McGurk,KH Pandya,RR Pant,6,0,6,,0,0,0,0,0,False,,,,middle
+2,Delhi Capitals,13,3,J Fraser-McGurk,KH Pandya,RR Pant,6,0,6,,0,0,0,0,0,False,,,,middle
+2,Delhi Capitals,13,4.wides,J Fraser-McGurk,KH Pandya,RR Pant,0,1,1,wides,1,0,0,0,0,False,,,,middle
+2,Delhi Capitals,13,4,J Fraser-McGurk,KH Pandya,RR Pant,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Delhi Capitals,13,5,J Fraser-McGurk,KH Pandya,RR Pant,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Delhi Capitals,13,6,J Fraser-McGurk,KH Pandya,RR Pant,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Delhi Capitals,14,1,J Fraser-McGurk,Yash Thakur,RR Pant,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Delhi Capitals,14,2,J Fraser-McGurk,Yash Thakur,RR Pant,3,0,3,,0,0,0,0,0,False,,,,middle
+2,Delhi Capitals,14,3,RR Pant,Yash Thakur,J Fraser-McGurk,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Delhi Capitals,14,4,J Fraser-McGurk,Yash Thakur,RR Pant,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Delhi Capitals,14,5,RR Pant,Yash Thakur,J Fraser-McGurk,6,0,6,,0,0,0,0,0,False,,,,middle
+2,Delhi Capitals,14,6,RR Pant,Yash Thakur,J Fraser-McGurk,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Delhi Capitals,15,1,J Fraser-McGurk,Naveen-ul-Haq,RR Pant,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Delhi Capitals,15,2,RR Pant,Naveen-ul-Haq,J Fraser-McGurk,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Delhi Capitals,15,3,J Fraser-McGurk,Naveen-ul-Haq,RR Pant,2,0,2,,0,0,0,0,0,False,,,,middle
+2,Delhi Capitals,15,4,J Fraser-McGurk,Naveen-ul-Haq,RR Pant,0,0,0,,0,0,0,0,0,True,caught,J Fraser-McGurk,Arshad Khan,middle
+2,Delhi Capitals,15,5,T Stubbs,Naveen-ul-Haq,RR Pant,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Delhi Capitals,15,6,RR Pant,Naveen-ul-Haq,T Stubbs,4,0,4,,0,0,0,0,0,False,,,,middle
 2,Delhi Capitals,16,1,T Stubbs,Ravi Bishnoi,RR Pant,0,0,0,,0,0,0,0,0,False,,,,death
 2,Delhi Capitals,16,2,T Stubbs,Ravi Bishnoi,RR Pant,1,0,1,,0,0,0,0,0,False,,,,death
 2,Delhi Capitals,16,3,RR Pant,Ravi Bishnoi,T Stubbs,0,0,0,,0,0,0,0,0,True,stumped,RR Pant,KL Rahul,death

@@ -158,7 +158,7 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Royal Challengers Bangalore,6,3,F du Plessis,R Ashwin,RM Patidar,0,0,0,,0,0,0,0,0,False,,,,powerplay
 2,Royal Challengers Bangalore,6,4,F du Plessis,R Ashwin,RM Patidar,6,0,6,,0,0,0,0,0,False,,,,powerplay
 2,Royal Challengers Bangalore,6,5,F du Plessis,R Ashwin,RM Patidar,1,0,1,,0,0,0,0,0,False,,,,powerplay
-2,Royal Challengers Bangalore,6,6,RM Patidar,R Ashwin,F du Plessis,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,6,6,RM Patidar,R Ashwin,F du Plessis,0,0,0,,0,0,0,0,0,False,,,,powerplay
 2,Royal Challengers Bangalore,7,1,F du Plessis,KR Sen,RM Patidar,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Royal Challengers Bangalore,7,2,F du Plessis,KR Sen,RM Patidar,0,0,0,,0,0,0,0,0,True,caught,F du Plessis,JC Buttler,middle
 2,Royal Challengers Bangalore,7,3,GJ Maxwell,KR Sen,RM Patidar,0,0,0,,0,0,0,0,0,True,caught,GJ Maxwell,D Padikkal,middle
@@ -200,22 +200,22 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Royal Challengers Bangalore,13,2,KD Karthik,YS Chahal,Shahbaz Ahmed,4,0,4,,0,0,0,0,0,False,,,,middle
 2,Royal Challengers Bangalore,13,3,KD Karthik,YS Chahal,Shahbaz Ahmed,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Royal Challengers Bangalore,13,4,Shahbaz Ahmed,YS Chahal,KD Karthik,0,0,0,,0,0,0,0,0,True,run out,KD Karthik,"M Prasidh Krishna, YS Chahal",middle
-2,Royal Challengers Bangalore,13,5,Shahbaz Ahmed,YS Chahal,PWH de Silva,0,0,0,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,13,6,Shahbaz Ahmed,YS Chahal,PWH de Silva,0,0,0,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,14,1.wides,PWH de Silva,M Prasidh Krishna,Shahbaz Ahmed,0,1,1,wides,1,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,14,1.wides,PWH de Silva,M Prasidh Krishna,Shahbaz Ahmed,0,1,1,wides,1,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,14,1,PWH de Silva,M Prasidh Krishna,Shahbaz Ahmed,1,0,1,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,14,2,Shahbaz Ahmed,M Prasidh Krishna,PWH de Silva,6,0,6,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,14,3,Shahbaz Ahmed,M Prasidh Krishna,PWH de Silva,0,0,0,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,14,4,Shahbaz Ahmed,M Prasidh Krishna,PWH de Silva,1,0,1,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,14,5,PWH de Silva,M Prasidh Krishna,Shahbaz Ahmed,1,0,1,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,14,6,Shahbaz Ahmed,M Prasidh Krishna,PWH de Silva,0,0,0,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,15,1,PWH de Silva,YS Chahal,Shahbaz Ahmed,4,0,4,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,15,2,PWH de Silva,YS Chahal,Shahbaz Ahmed,1,0,1,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,15,3,Shahbaz Ahmed,YS Chahal,PWH de Silva,0,0,0,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,15,4,Shahbaz Ahmed,YS Chahal,PWH de Silva,0,0,0,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,15,5,Shahbaz Ahmed,YS Chahal,PWH de Silva,0,1,1,legbyes,0,0,0,1,0,False,,,,death
-2,Royal Challengers Bangalore,15,6,PWH de Silva,YS Chahal,Shahbaz Ahmed,1,0,1,,0,0,0,0,0,False,,,,death
+2,Royal Challengers Bangalore,13,5,Shahbaz Ahmed,YS Chahal,PWH de Silva,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,13,6,Shahbaz Ahmed,YS Chahal,PWH de Silva,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,14,1.wides,PWH de Silva,M Prasidh Krishna,Shahbaz Ahmed,0,1,1,wides,1,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,14,1.wides,PWH de Silva,M Prasidh Krishna,Shahbaz Ahmed,0,1,1,wides,1,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,14,1,PWH de Silva,M Prasidh Krishna,Shahbaz Ahmed,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,14,2,Shahbaz Ahmed,M Prasidh Krishna,PWH de Silva,6,0,6,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,14,3,Shahbaz Ahmed,M Prasidh Krishna,PWH de Silva,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,14,4,Shahbaz Ahmed,M Prasidh Krishna,PWH de Silva,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,14,5,PWH de Silva,M Prasidh Krishna,Shahbaz Ahmed,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,14,6,Shahbaz Ahmed,M Prasidh Krishna,PWH de Silva,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,15,1,PWH de Silva,YS Chahal,Shahbaz Ahmed,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,15,2,PWH de Silva,YS Chahal,Shahbaz Ahmed,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,15,3,Shahbaz Ahmed,YS Chahal,PWH de Silva,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,15,4,Shahbaz Ahmed,YS Chahal,PWH de Silva,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,15,5,Shahbaz Ahmed,YS Chahal,PWH de Silva,0,1,1,legbyes,0,0,0,1,0,False,,,,middle
+2,Royal Challengers Bangalore,15,6,PWH de Silva,YS Chahal,Shahbaz Ahmed,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Royal Challengers Bangalore,16,1.wides,PWH de Silva,R Ashwin,Shahbaz Ahmed,0,1,1,wides,1,0,0,0,0,False,,,,death
 2,Royal Challengers Bangalore,16,1,PWH de Silva,R Ashwin,Shahbaz Ahmed,0,0,0,,0,0,0,0,0,False,,,,death
 2,Royal Challengers Bangalore,16,2,PWH de Silva,R Ashwin,Shahbaz Ahmed,0,0,0,,0,0,0,0,0,False,,,,death

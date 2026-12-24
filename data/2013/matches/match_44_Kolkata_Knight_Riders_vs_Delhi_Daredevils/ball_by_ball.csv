@@ -92,7 +92,7 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 1,Kolkata Knight Riders,15,4,R Bhatia,M Morkel,DB Das,0,0,0,,0,0,0,0,0,False,,,,middle
 1,Kolkata Knight Riders,15,5,R Bhatia,M Morkel,DB Das,2,0,2,,0,0,0,0,0,False,,,,middle
 1,Kolkata Knight Riders,15,6,R Bhatia,M Morkel,DB Das,4,0,4,,0,0,0,0,0,False,,,,middle
-1,Kolkata Knight Riders,16,1.wides,DB Das,A Nehra,R Bhatia,0,1,1,wides,1,0,0,0,0,False,,,,middle
+1,Kolkata Knight Riders,16,1.wides,DB Das,A Nehra,R Bhatia,0,1,1,wides,1,0,0,0,0,False,,,,death
 1,Kolkata Knight Riders,16,1,DB Das,A Nehra,R Bhatia,0,0,0,,0,0,0,0,0,False,,,,death
 1,Kolkata Knight Riders,16,2,DB Das,A Nehra,R Bhatia,0,0,0,,0,0,0,0,0,True,caught,DB Das,KM Jadhav,death
 1,Kolkata Knight Riders,16,3,S Narwal,A Nehra,R Bhatia,1,0,1,,0,0,0,0,0,False,,,,death
@@ -157,10 +157,10 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Delhi Daredevils,5,6,UBT Chand,L Balaji,DA Warner,0,0,0,,0,0,0,0,0,False,,,,powerplay
 2,Delhi Daredevils,6,1,DA Warner,SP Narine,UBT Chand,0,0,0,,0,0,0,0,0,False,,,,powerplay
 2,Delhi Daredevils,6,2,DA Warner,SP Narine,UBT Chand,0,0,0,,0,0,0,0,0,False,,,,powerplay
-2,Delhi Daredevils,6,3,DA Warner,SP Narine,UBT Chand,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Delhi Daredevils,6,4,DA Warner,SP Narine,UBT Chand,1,0,1,,0,0,0,0,0,False,,,,middle
-2,Delhi Daredevils,6,5,UBT Chand,SP Narine,DA Warner,1,0,1,,0,0,0,0,0,False,,,,middle
-2,Delhi Daredevils,6,6,DA Warner,SP Narine,UBT Chand,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Delhi Daredevils,6,3,DA Warner,SP Narine,UBT Chand,0,0,0,,0,0,0,0,0,False,,,,powerplay
+2,Delhi Daredevils,6,4,DA Warner,SP Narine,UBT Chand,1,0,1,,0,0,0,0,0,False,,,,powerplay
+2,Delhi Daredevils,6,5,UBT Chand,SP Narine,DA Warner,1,0,1,,0,0,0,0,0,False,,,,powerplay
+2,Delhi Daredevils,6,6,DA Warner,SP Narine,UBT Chand,0,0,0,,0,0,0,0,0,False,,,,powerplay
 2,Delhi Daredevils,7,1,UBT Chand,B Lee,DA Warner,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Delhi Daredevils,7,2,UBT Chand,B Lee,DA Warner,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Delhi Daredevils,7,3,UBT Chand,B Lee,DA Warner,2,0,2,,0,0,0,0,0,False,,,,middle
@@ -194,27 +194,27 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Delhi Daredevils,12,1,UBT Chand,R Bhatia,DA Warner,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Delhi Daredevils,12,2,UBT Chand,R Bhatia,DA Warner,4,0,4,,0,0,0,0,0,False,,,,middle
 2,Delhi Daredevils,12,3,UBT Chand,R Bhatia,DA Warner,2,0,2,,0,0,0,0,0,False,,,,middle
-2,Delhi Daredevils,12,4,UBT Chand,R Bhatia,DA Warner,1,0,1,,0,0,0,0,0,False,,,,death
-2,Delhi Daredevils,12,5,DA Warner,R Bhatia,UBT Chand,2,0,2,,0,0,0,0,0,False,,,,death
-2,Delhi Daredevils,12,6,DA Warner,R Bhatia,UBT Chand,6,0,6,,0,0,0,0,0,False,,,,death
-2,Delhi Daredevils,13,1,UBT Chand,SP Narine,DA Warner,0,0,0,,0,0,0,0,0,False,,,,death
-2,Delhi Daredevils,13,2,UBT Chand,SP Narine,DA Warner,1,0,1,,0,0,0,0,0,False,,,,death
-2,Delhi Daredevils,13,3,DA Warner,SP Narine,UBT Chand,4,0,4,,0,0,0,0,0,False,,,,death
-2,Delhi Daredevils,13,4,DA Warner,SP Narine,UBT Chand,0,0,0,,0,0,0,0,0,False,,,,death
-2,Delhi Daredevils,13,5,DA Warner,SP Narine,UBT Chand,0,0,0,,0,0,0,0,0,False,,,,death
-2,Delhi Daredevils,13,6,DA Warner,SP Narine,UBT Chand,2,0,2,,0,0,0,0,0,False,,,,death
-2,Delhi Daredevils,14,1,UBT Chand,JH Kallis,DA Warner,4,0,4,,0,0,0,0,0,False,,,,death
-2,Delhi Daredevils,14,2,UBT Chand,JH Kallis,DA Warner,0,0,0,,0,0,0,0,0,False,,,,death
-2,Delhi Daredevils,14,3,UBT Chand,JH Kallis,DA Warner,0,1,1,legbyes,0,0,0,1,0,False,,,,death
-2,Delhi Daredevils,14,4,DA Warner,JH Kallis,UBT Chand,1,0,1,,0,0,0,0,0,False,,,,death
-2,Delhi Daredevils,14,5,UBT Chand,JH Kallis,DA Warner,4,0,4,,0,0,0,0,0,False,,,,death
-2,Delhi Daredevils,14,6,UBT Chand,JH Kallis,DA Warner,1,0,1,,0,0,0,0,0,False,,,,death
-2,Delhi Daredevils,15,1,UBT Chand,SP Narine,DA Warner,1,0,1,,0,0,0,0,0,False,,,,death
-2,Delhi Daredevils,15,2,DA Warner,SP Narine,UBT Chand,0,0,0,,0,0,0,0,0,False,,,,death
-2,Delhi Daredevils,15,3,DA Warner,SP Narine,UBT Chand,0,0,0,,0,0,0,0,0,False,,,,death
-2,Delhi Daredevils,15,4,DA Warner,SP Narine,UBT Chand,1,0,1,,0,0,0,0,0,False,,,,death
-2,Delhi Daredevils,15,5,UBT Chand,SP Narine,DA Warner,1,0,1,,0,0,0,0,0,False,,,,death
-2,Delhi Daredevils,15,6,DA Warner,SP Narine,UBT Chand,1,0,1,,0,0,0,0,0,False,,,,death
+2,Delhi Daredevils,12,4,UBT Chand,R Bhatia,DA Warner,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Delhi Daredevils,12,5,DA Warner,R Bhatia,UBT Chand,2,0,2,,0,0,0,0,0,False,,,,middle
+2,Delhi Daredevils,12,6,DA Warner,R Bhatia,UBT Chand,6,0,6,,0,0,0,0,0,False,,,,middle
+2,Delhi Daredevils,13,1,UBT Chand,SP Narine,DA Warner,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Delhi Daredevils,13,2,UBT Chand,SP Narine,DA Warner,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Delhi Daredevils,13,3,DA Warner,SP Narine,UBT Chand,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Delhi Daredevils,13,4,DA Warner,SP Narine,UBT Chand,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Delhi Daredevils,13,5,DA Warner,SP Narine,UBT Chand,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Delhi Daredevils,13,6,DA Warner,SP Narine,UBT Chand,2,0,2,,0,0,0,0,0,False,,,,middle
+2,Delhi Daredevils,14,1,UBT Chand,JH Kallis,DA Warner,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Delhi Daredevils,14,2,UBT Chand,JH Kallis,DA Warner,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Delhi Daredevils,14,3,UBT Chand,JH Kallis,DA Warner,0,1,1,legbyes,0,0,0,1,0,False,,,,middle
+2,Delhi Daredevils,14,4,DA Warner,JH Kallis,UBT Chand,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Delhi Daredevils,14,5,UBT Chand,JH Kallis,DA Warner,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Delhi Daredevils,14,6,UBT Chand,JH Kallis,DA Warner,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Delhi Daredevils,15,1,UBT Chand,SP Narine,DA Warner,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Delhi Daredevils,15,2,DA Warner,SP Narine,UBT Chand,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Delhi Daredevils,15,3,DA Warner,SP Narine,UBT Chand,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Delhi Daredevils,15,4,DA Warner,SP Narine,UBT Chand,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Delhi Daredevils,15,5,UBT Chand,SP Narine,DA Warner,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Delhi Daredevils,15,6,DA Warner,SP Narine,UBT Chand,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Delhi Daredevils,16,1,DA Warner,L Balaji,UBT Chand,4,0,4,,0,0,0,0,0,False,,,,death
 2,Delhi Daredevils,16,2,DA Warner,L Balaji,UBT Chand,4,0,4,,0,0,0,0,0,False,,,,death
 2,Delhi Daredevils,16,3,DA Warner,L Balaji,UBT Chand,1,0,1,,0,0,0,0,0,False,,,,death

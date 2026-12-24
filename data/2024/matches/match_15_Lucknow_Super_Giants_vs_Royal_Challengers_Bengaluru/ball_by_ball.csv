@@ -160,7 +160,7 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Royal Challengers Bengaluru,6,3,GJ Maxwell,MP Yadav,RM Patidar,0,0,0,,0,0,0,0,0,False,,,,powerplay
 2,Royal Challengers Bengaluru,6,4,GJ Maxwell,MP Yadav,RM Patidar,0,0,0,,0,0,0,0,0,True,caught,GJ Maxwell,N Pooran,powerplay
 2,Royal Challengers Bengaluru,6,5,C Green,MP Yadav,RM Patidar,1,0,1,,0,0,0,0,0,False,,,,powerplay
-2,Royal Challengers Bengaluru,6,6,RM Patidar,MP Yadav,C Green,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bengaluru,6,6,RM Patidar,MP Yadav,C Green,4,0,4,,0,0,0,0,0,False,,,,powerplay
 2,Royal Challengers Bengaluru,7,1,C Green,Ravi Bishnoi,RM Patidar,2,0,2,,0,0,0,0,0,False,,,,middle
 2,Royal Challengers Bengaluru,7,2.wides,C Green,Ravi Bishnoi,RM Patidar,0,1,1,wides,1,0,0,0,0,False,,,,middle
 2,Royal Challengers Bengaluru,7,2,C Green,Ravi Bishnoi,RM Patidar,1,0,1,,0,0,0,0,0,False,,,,middle
@@ -203,20 +203,20 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Royal Challengers Bengaluru,13,3,Anuj Rawat,MP Stoinis,RM Patidar,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Royal Challengers Bengaluru,13,4,Anuj Rawat,MP Stoinis,RM Patidar,2,0,2,,0,0,0,0,0,False,,,,middle
 2,Royal Challengers Bengaluru,13,5.wides,Anuj Rawat,MP Stoinis,RM Patidar,0,5,5,wides,5,0,0,0,0,False,,,,middle
-2,Royal Challengers Bengaluru,13,5,Anuj Rawat,MP Stoinis,RM Patidar,0,0,0,,0,0,0,0,0,True,caught,Anuj Rawat,D Padikkal,death
-2,Royal Challengers Bengaluru,13,6,MK Lomror,MP Stoinis,RM Patidar,0,0,0,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bengaluru,14,1,RM Patidar,Yash Thakur,MK Lomror,1,0,1,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bengaluru,14,2,MK Lomror,Yash Thakur,RM Patidar,4,0,4,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bengaluru,14,3,MK Lomror,Yash Thakur,RM Patidar,1,0,1,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bengaluru,14,4,RM Patidar,Yash Thakur,MK Lomror,1,0,1,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bengaluru,14,5,MK Lomror,Yash Thakur,RM Patidar,0,1,1,legbyes,0,0,0,1,0,False,,,,death
-2,Royal Challengers Bengaluru,14,6,RM Patidar,Yash Thakur,MK Lomror,1,0,1,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bengaluru,15,1,RM Patidar,MP Yadav,MK Lomror,0,0,0,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bengaluru,15,2,RM Patidar,MP Yadav,MK Lomror,0,0,0,,0,0,0,0,0,True,caught,RM Patidar,D Padikkal,death
-2,Royal Challengers Bengaluru,15,3,KD Karthik,MP Yadav,MK Lomror,0,0,0,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bengaluru,15,4,KD Karthik,MP Yadav,MK Lomror,0,0,0,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bengaluru,15,5,KD Karthik,MP Yadav,MK Lomror,0,0,0,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bengaluru,15,6,KD Karthik,MP Yadav,MK Lomror,1,0,1,,0,0,0,0,0,False,,,,death
+2,Royal Challengers Bengaluru,13,5,Anuj Rawat,MP Stoinis,RM Patidar,0,0,0,,0,0,0,0,0,True,caught,Anuj Rawat,D Padikkal,middle
+2,Royal Challengers Bengaluru,13,6,MK Lomror,MP Stoinis,RM Patidar,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bengaluru,14,1,RM Patidar,Yash Thakur,MK Lomror,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bengaluru,14,2,MK Lomror,Yash Thakur,RM Patidar,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bengaluru,14,3,MK Lomror,Yash Thakur,RM Patidar,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bengaluru,14,4,RM Patidar,Yash Thakur,MK Lomror,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bengaluru,14,5,MK Lomror,Yash Thakur,RM Patidar,0,1,1,legbyes,0,0,0,1,0,False,,,,middle
+2,Royal Challengers Bengaluru,14,6,RM Patidar,Yash Thakur,MK Lomror,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bengaluru,15,1,RM Patidar,MP Yadav,MK Lomror,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bengaluru,15,2,RM Patidar,MP Yadav,MK Lomror,0,0,0,,0,0,0,0,0,True,caught,RM Patidar,D Padikkal,middle
+2,Royal Challengers Bengaluru,15,3,KD Karthik,MP Yadav,MK Lomror,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bengaluru,15,4,KD Karthik,MP Yadav,MK Lomror,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bengaluru,15,5,KD Karthik,MP Yadav,MK Lomror,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bengaluru,15,6,KD Karthik,MP Yadav,MK Lomror,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Royal Challengers Bengaluru,16,1,KD Karthik,Yash Thakur,MK Lomror,1,0,1,,0,0,0,0,0,False,,,,death
 2,Royal Challengers Bengaluru,16,2,MK Lomror,Yash Thakur,KD Karthik,6,0,6,,0,0,0,0,0,False,,,,death
 2,Royal Challengers Bengaluru,16,3,MK Lomror,Yash Thakur,KD Karthik,4,0,4,,0,0,0,0,0,False,,,,death

@@ -94,7 +94,7 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 1,Chennai Super Kings,15,4,S Dube,PWH de Silva,MS Dhoni,6,0,6,,0,0,0,0,0,False,,,,middle
 1,Chennai Super Kings,15,5,S Dube,PWH de Silva,MS Dhoni,0,0,0,,0,0,0,0,0,False,,,,middle
 1,Chennai Super Kings,15,6,S Dube,PWH de Silva,MS Dhoni,1,0,1,,0,0,0,0,0,False,,,,middle
-1,Chennai Super Kings,16,1.wides,S Dube,R Parag,MS Dhoni,0,1,1,wides,1,0,0,0,0,False,,,,middle
+1,Chennai Super Kings,16,1.wides,S Dube,R Parag,MS Dhoni,0,1,1,wides,1,0,0,0,0,False,,,,death
 1,Chennai Super Kings,16,1,S Dube,R Parag,MS Dhoni,1,0,1,,0,0,0,0,0,False,,,,death
 1,Chennai Super Kings,16,2,MS Dhoni,R Parag,S Dube,0,0,0,,0,0,0,0,0,False,,,,death
 1,Chennai Super Kings,16,3,MS Dhoni,R Parag,S Dube,1,0,1,,0,0,0,0,0,False,,,,death
@@ -159,11 +159,11 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Rajasthan Royals,5,5,SV Samson,KK Ahmed,V Suryavanshi,0,0,0,,0,0,0,0,0,False,,,,powerplay
 2,Rajasthan Royals,5,6,SV Samson,KK Ahmed,V Suryavanshi,1,0,1,,0,0,0,0,0,False,,,,powerplay
 2,Rajasthan Royals,6,1,SV Samson,A Kamboj,V Suryavanshi,0,0,0,,0,0,0,0,0,False,,,,powerplay
-2,Rajasthan Royals,6,2,SV Samson,A Kamboj,V Suryavanshi,1,0,1,,0,0,0,0,0,False,,,,middle
-2,Rajasthan Royals,6,3,V Suryavanshi,A Kamboj,SV Samson,1,0,1,,0,0,0,0,0,False,,,,middle
-2,Rajasthan Royals,6,4,SV Samson,A Kamboj,V Suryavanshi,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Rajasthan Royals,6,5,SV Samson,A Kamboj,V Suryavanshi,1,0,1,,0,0,0,0,0,False,,,,middle
-2,Rajasthan Royals,6,6,V Suryavanshi,A Kamboj,SV Samson,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Rajasthan Royals,6,2,SV Samson,A Kamboj,V Suryavanshi,1,0,1,,0,0,0,0,0,False,,,,powerplay
+2,Rajasthan Royals,6,3,V Suryavanshi,A Kamboj,SV Samson,1,0,1,,0,0,0,0,0,False,,,,powerplay
+2,Rajasthan Royals,6,4,SV Samson,A Kamboj,V Suryavanshi,0,0,0,,0,0,0,0,0,False,,,,powerplay
+2,Rajasthan Royals,6,5,SV Samson,A Kamboj,V Suryavanshi,1,0,1,,0,0,0,0,0,False,,,,powerplay
+2,Rajasthan Royals,6,6,V Suryavanshi,A Kamboj,SV Samson,4,0,4,,0,0,0,0,0,False,,,,powerplay
 2,Rajasthan Royals,7,1,SV Samson,R Ashwin,V Suryavanshi,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Rajasthan Royals,7,2,V Suryavanshi,R Ashwin,SV Samson,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Rajasthan Royals,7,3,SV Samson,R Ashwin,V Suryavanshi,6,0,6,,0,0,0,0,0,False,,,,middle
@@ -195,31 +195,31 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Rajasthan Royals,11,5,V Suryavanshi,RA Jadeja,SV Samson,6,0,6,,0,0,0,0,0,False,,,,middle
 2,Rajasthan Royals,11,6,V Suryavanshi,RA Jadeja,SV Samson,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Rajasthan Royals,12,1,V Suryavanshi,Noor Ahmad,SV Samson,2,0,2,,0,0,0,0,0,False,,,,middle
-2,Rajasthan Royals,12,2,V Suryavanshi,Noor Ahmad,SV Samson,1,0,1,,0,0,0,0,0,False,,,,death
-2,Rajasthan Royals,12,3,SV Samson,Noor Ahmad,V Suryavanshi,0,0,0,,0,0,0,0,0,False,,,,death
-2,Rajasthan Royals,12,4,SV Samson,Noor Ahmad,V Suryavanshi,1,0,1,,0,0,0,0,0,False,,,,death
-2,Rajasthan Royals,12,5.noballs,V Suryavanshi,Noor Ahmad,SV Samson,0,1,1,noballs,0,1,0,0,0,False,,,,death
-2,Rajasthan Royals,12,5,V Suryavanshi,Noor Ahmad,SV Samson,6,0,6,,0,0,0,0,0,False,,,,death
-2,Rajasthan Royals,12,6,V Suryavanshi,Noor Ahmad,SV Samson,0,0,0,,0,0,0,0,0,False,,,,death
-2,Rajasthan Royals,13,1,SV Samson,M Pathirana,V Suryavanshi,4,0,4,,0,0,0,0,0,False,,,,death
-2,Rajasthan Royals,13,2,SV Samson,M Pathirana,V Suryavanshi,1,0,1,,0,0,0,0,0,False,,,,death
-2,Rajasthan Royals,13,3,V Suryavanshi,M Pathirana,SV Samson,1,0,1,,0,0,0,0,0,False,,,,death
-2,Rajasthan Royals,13,4,SV Samson,M Pathirana,V Suryavanshi,1,0,1,,0,0,0,0,0,False,,,,death
-2,Rajasthan Royals,13,5.wides,V Suryavanshi,M Pathirana,SV Samson,0,1,1,wides,1,0,0,0,0,False,,,,death
-2,Rajasthan Royals,13,5,V Suryavanshi,M Pathirana,SV Samson,1,0,1,,0,0,0,0,0,False,,,,death
-2,Rajasthan Royals,13,6,SV Samson,M Pathirana,V Suryavanshi,4,0,4,,0,0,0,0,0,False,,,,death
-2,Rajasthan Royals,14,1,V Suryavanshi,R Ashwin,SV Samson,1,0,1,,0,0,0,0,0,False,,,,death
-2,Rajasthan Royals,14,2,SV Samson,R Ashwin,V Suryavanshi,0,0,0,,0,0,0,0,0,True,caught,SV Samson,D Brevis,death
-2,Rajasthan Royals,14,3,R Parag,R Ashwin,V Suryavanshi,1,0,1,,0,0,0,0,0,False,,,,death
-2,Rajasthan Royals,14,4,V Suryavanshi,R Ashwin,R Parag,1,0,1,,0,0,0,0,0,False,,,,death
-2,Rajasthan Royals,14,5,R Parag,R Ashwin,V Suryavanshi,1,0,1,,0,0,0,0,0,False,,,,death
-2,Rajasthan Royals,14,6,V Suryavanshi,R Ashwin,R Parag,0,0,0,,0,0,0,0,0,True,caught,V Suryavanshi,RA Jadeja,death
-2,Rajasthan Royals,15,1,R Parag,RA Jadeja,Dhruv Jurel,1,0,1,,0,0,0,0,0,False,,,,death
-2,Rajasthan Royals,15,2,Dhruv Jurel,RA Jadeja,R Parag,0,0,0,,0,0,0,0,0,False,,,,death
-2,Rajasthan Royals,15,3,Dhruv Jurel,RA Jadeja,R Parag,0,0,0,,0,0,0,0,0,False,,,,death
-2,Rajasthan Royals,15,4,Dhruv Jurel,RA Jadeja,R Parag,6,0,6,,0,0,0,0,0,False,,,,death
-2,Rajasthan Royals,15,5,Dhruv Jurel,RA Jadeja,R Parag,4,0,4,,0,0,0,0,0,False,,,,death
-2,Rajasthan Royals,15,6,Dhruv Jurel,RA Jadeja,R Parag,1,0,1,,0,0,0,0,0,False,,,,death
+2,Rajasthan Royals,12,2,V Suryavanshi,Noor Ahmad,SV Samson,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Rajasthan Royals,12,3,SV Samson,Noor Ahmad,V Suryavanshi,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Rajasthan Royals,12,4,SV Samson,Noor Ahmad,V Suryavanshi,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Rajasthan Royals,12,5.noballs,V Suryavanshi,Noor Ahmad,SV Samson,0,1,1,noballs,0,1,0,0,0,False,,,,middle
+2,Rajasthan Royals,12,5,V Suryavanshi,Noor Ahmad,SV Samson,6,0,6,,0,0,0,0,0,False,,,,middle
+2,Rajasthan Royals,12,6,V Suryavanshi,Noor Ahmad,SV Samson,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Rajasthan Royals,13,1,SV Samson,M Pathirana,V Suryavanshi,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Rajasthan Royals,13,2,SV Samson,M Pathirana,V Suryavanshi,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Rajasthan Royals,13,3,V Suryavanshi,M Pathirana,SV Samson,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Rajasthan Royals,13,4,SV Samson,M Pathirana,V Suryavanshi,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Rajasthan Royals,13,5.wides,V Suryavanshi,M Pathirana,SV Samson,0,1,1,wides,1,0,0,0,0,False,,,,middle
+2,Rajasthan Royals,13,5,V Suryavanshi,M Pathirana,SV Samson,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Rajasthan Royals,13,6,SV Samson,M Pathirana,V Suryavanshi,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Rajasthan Royals,14,1,V Suryavanshi,R Ashwin,SV Samson,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Rajasthan Royals,14,2,SV Samson,R Ashwin,V Suryavanshi,0,0,0,,0,0,0,0,0,True,caught,SV Samson,D Brevis,middle
+2,Rajasthan Royals,14,3,R Parag,R Ashwin,V Suryavanshi,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Rajasthan Royals,14,4,V Suryavanshi,R Ashwin,R Parag,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Rajasthan Royals,14,5,R Parag,R Ashwin,V Suryavanshi,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Rajasthan Royals,14,6,V Suryavanshi,R Ashwin,R Parag,0,0,0,,0,0,0,0,0,True,caught,V Suryavanshi,RA Jadeja,middle
+2,Rajasthan Royals,15,1,R Parag,RA Jadeja,Dhruv Jurel,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Rajasthan Royals,15,2,Dhruv Jurel,RA Jadeja,R Parag,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Rajasthan Royals,15,3,Dhruv Jurel,RA Jadeja,R Parag,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Rajasthan Royals,15,4,Dhruv Jurel,RA Jadeja,R Parag,6,0,6,,0,0,0,0,0,False,,,,middle
+2,Rajasthan Royals,15,5,Dhruv Jurel,RA Jadeja,R Parag,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Rajasthan Royals,15,6,Dhruv Jurel,RA Jadeja,R Parag,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Rajasthan Royals,16,1,Dhruv Jurel,Noor Ahmad,R Parag,2,0,2,,0,0,0,0,0,False,,,,death
 2,Rajasthan Royals,16,2,Dhruv Jurel,Noor Ahmad,R Parag,4,0,4,,0,0,0,0,0,False,,,,death
 2,Rajasthan Royals,16,3,Dhruv Jurel,Noor Ahmad,R Parag,1,0,1,,0,0,0,0,0,False,,,,death

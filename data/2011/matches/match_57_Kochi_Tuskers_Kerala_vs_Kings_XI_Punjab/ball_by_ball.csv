@@ -165,8 +165,8 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Kings XI Punjab,6,2,SE Marsh,S Sreesanth,KD Karthik,0,0,0,,0,0,0,0,0,False,,,,powerplay
 2,Kings XI Punjab,6,3,SE Marsh,S Sreesanth,KD Karthik,4,0,4,,0,0,0,0,0,False,,,,powerplay
 2,Kings XI Punjab,6,4,SE Marsh,S Sreesanth,KD Karthik,4,0,4,,0,0,0,0,0,False,,,,powerplay
-2,Kings XI Punjab,6,5,SE Marsh,S Sreesanth,KD Karthik,1,0,1,,0,0,0,0,0,False,,,,middle
-2,Kings XI Punjab,6,6,KD Karthik,S Sreesanth,SE Marsh,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,6,5,SE Marsh,S Sreesanth,KD Karthik,1,0,1,,0,0,0,0,0,False,,,,powerplay
+2,Kings XI Punjab,6,6,KD Karthik,S Sreesanth,SE Marsh,1,0,1,,0,0,0,0,0,False,,,,powerplay
 2,Kings XI Punjab,7,1,KD Karthik,R Vinay Kumar,SE Marsh,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Kings XI Punjab,7,2,KD Karthik,R Vinay Kumar,SE Marsh,4,0,4,,0,0,0,0,0,False,,,,middle
 2,Kings XI Punjab,7,3,KD Karthik,R Vinay Kumar,SE Marsh,0,0,0,,0,0,0,0,0,False,,,,middle
@@ -205,23 +205,23 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Kings XI Punjab,12,5,KD Karthik,BJ Hodge,SE Marsh,6,0,6,,0,0,0,0,0,False,,,,middle
 2,Kings XI Punjab,12,6,KD Karthik,BJ Hodge,SE Marsh,4,0,4,,0,0,0,0,0,False,,,,middle
 2,Kings XI Punjab,13,1,SE Marsh,RA Jadeja,KD Karthik,3,0,3,,0,0,0,0,0,False,,,,middle
-2,Kings XI Punjab,13,2,KD Karthik,RA Jadeja,SE Marsh,6,0,6,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,13,3,KD Karthik,RA Jadeja,SE Marsh,6,0,6,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,13,4,KD Karthik,RA Jadeja,SE Marsh,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,13,5,KD Karthik,RA Jadeja,SE Marsh,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,13,6,KD Karthik,RA Jadeja,SE Marsh,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,14,1,KD Karthik,P Parameswaran,SE Marsh,4,0,4,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,14,2,KD Karthik,P Parameswaran,SE Marsh,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,14,3,SE Marsh,P Parameswaran,KD Karthik,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,14,4,SE Marsh,P Parameswaran,KD Karthik,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,14,5,KD Karthik,P Parameswaran,SE Marsh,4,0,4,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,14,6,KD Karthik,P Parameswaran,SE Marsh,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,15,1,KD Karthik,RP Singh,SE Marsh,0,0,0,,0,0,0,0,0,True,caught,KD Karthik,DPMD Jayawardene,death
-2,Kings XI Punjab,15,2,DJ Hussey,RP Singh,SE Marsh,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,15,3,SE Marsh,RP Singh,DJ Hussey,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,15,4,SE Marsh,RP Singh,DJ Hussey,0,1,1,legbyes,0,0,0,1,0,False,,,,death
-2,Kings XI Punjab,15,5,DJ Hussey,RP Singh,SE Marsh,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,15,6,SE Marsh,RP Singh,DJ Hussey,0,0,0,,0,0,0,0,0,True,caught and bowled,SE Marsh,,death
+2,Kings XI Punjab,13,2,KD Karthik,RA Jadeja,SE Marsh,6,0,6,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,13,3,KD Karthik,RA Jadeja,SE Marsh,6,0,6,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,13,4,KD Karthik,RA Jadeja,SE Marsh,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,13,5,KD Karthik,RA Jadeja,SE Marsh,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,13,6,KD Karthik,RA Jadeja,SE Marsh,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,14,1,KD Karthik,P Parameswaran,SE Marsh,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,14,2,KD Karthik,P Parameswaran,SE Marsh,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,14,3,SE Marsh,P Parameswaran,KD Karthik,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,14,4,SE Marsh,P Parameswaran,KD Karthik,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,14,5,KD Karthik,P Parameswaran,SE Marsh,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,14,6,KD Karthik,P Parameswaran,SE Marsh,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,15,1,KD Karthik,RP Singh,SE Marsh,0,0,0,,0,0,0,0,0,True,caught,KD Karthik,DPMD Jayawardene,middle
+2,Kings XI Punjab,15,2,DJ Hussey,RP Singh,SE Marsh,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,15,3,SE Marsh,RP Singh,DJ Hussey,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,15,4,SE Marsh,RP Singh,DJ Hussey,0,1,1,legbyes,0,0,0,1,0,False,,,,middle
+2,Kings XI Punjab,15,5,DJ Hussey,RP Singh,SE Marsh,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,15,6,SE Marsh,RP Singh,DJ Hussey,0,0,0,,0,0,0,0,0,True,caught and bowled,SE Marsh,,middle
 2,Kings XI Punjab,16,1,DJ Hussey,RA Jadeja,Mandeep Singh,1,0,1,,0,0,0,0,0,False,,,,death
 2,Kings XI Punjab,16,2,Mandeep Singh,RA Jadeja,DJ Hussey,1,0,1,,0,0,0,0,0,False,,,,death
 2,Kings XI Punjab,16,3,DJ Hussey,RA Jadeja,Mandeep Singh,0,0,0,,0,0,0,0,0,False,,,,death

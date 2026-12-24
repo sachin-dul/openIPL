@@ -38,7 +38,7 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 1,Sunrisers Hyderabad,6,3,H Klaasen,Harshit Rana,RA Tripathi,4,0,4,,0,0,0,0,0,False,,,,powerplay
 1,Sunrisers Hyderabad,6,4,H Klaasen,Harshit Rana,RA Tripathi,0,0,0,,0,0,0,0,0,False,,,,powerplay
 1,Sunrisers Hyderabad,6,5,H Klaasen,Harshit Rana,RA Tripathi,0,0,0,,0,0,0,0,0,False,,,,powerplay
-1,Sunrisers Hyderabad,6,6,H Klaasen,Harshit Rana,RA Tripathi,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Sunrisers Hyderabad,6,6,H Klaasen,Harshit Rana,RA Tripathi,1,0,1,,0,0,0,0,0,False,,,,powerplay
 1,Sunrisers Hyderabad,7,1,H Klaasen,SP Narine,RA Tripathi,1,0,1,,0,0,0,0,0,False,,,,middle
 1,Sunrisers Hyderabad,7,2,RA Tripathi,SP Narine,H Klaasen,1,0,1,,0,0,0,0,0,False,,,,middle
 1,Sunrisers Hyderabad,7,3,H Klaasen,SP Narine,RA Tripathi,0,0,0,,0,0,0,0,0,False,,,,middle
@@ -82,20 +82,20 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 1,Sunrisers Hyderabad,13,2,Abdul Samad,CV Varun,RA Tripathi,0,0,0,,0,0,0,0,0,False,,,,middle
 1,Sunrisers Hyderabad,13,3,Abdul Samad,CV Varun,RA Tripathi,1,0,1,,0,0,0,0,0,False,,,,middle
 1,Sunrisers Hyderabad,13,4,RA Tripathi,CV Varun,Abdul Samad,0,0,0,,0,0,0,0,0,False,,,,middle
-1,Sunrisers Hyderabad,13,5,RA Tripathi,CV Varun,Abdul Samad,1,0,1,,0,0,0,0,0,False,,,,death
-1,Sunrisers Hyderabad,13,6,Abdul Samad,CV Varun,RA Tripathi,1,0,1,,0,0,0,0,0,False,,,,death
-1,Sunrisers Hyderabad,14,1,Abdul Samad,SP Narine,RA Tripathi,6,0,6,,0,0,0,0,0,False,,,,death
-1,Sunrisers Hyderabad,14,2,Abdul Samad,SP Narine,RA Tripathi,0,0,0,,0,0,0,0,0,True,run out,RA Tripathi,"Rahmanullah Gurbaz, AD Russell",death
-1,Sunrisers Hyderabad,14,3,Sanvir Singh,SP Narine,Abdul Samad,0,0,0,,0,0,0,0,0,True,bowled,Sanvir Singh,,death
-1,Sunrisers Hyderabad,14,4,PJ Cummins,SP Narine,Abdul Samad,2,0,2,,0,0,0,0,0,False,,,,death
-1,Sunrisers Hyderabad,14,5,PJ Cummins,SP Narine,Abdul Samad,0,0,0,,0,0,0,0,0,False,,,,death
-1,Sunrisers Hyderabad,14,6,PJ Cummins,SP Narine,Abdul Samad,0,0,0,,0,0,0,0,0,False,,,,death
-1,Sunrisers Hyderabad,15,1,Abdul Samad,Harshit Rana,PJ Cummins,0,0,0,,0,0,0,0,0,False,,,,death
-1,Sunrisers Hyderabad,15,2,Abdul Samad,Harshit Rana,PJ Cummins,1,0,1,,0,0,0,0,0,False,,,,death
-1,Sunrisers Hyderabad,15,3,PJ Cummins,Harshit Rana,Abdul Samad,1,0,1,,0,0,0,0,0,False,,,,death
-1,Sunrisers Hyderabad,15,4,Abdul Samad,Harshit Rana,PJ Cummins,0,0,0,,0,0,0,0,0,True,caught,Abdul Samad,SS Iyer,death
-1,Sunrisers Hyderabad,15,5,B Kumar,Harshit Rana,PJ Cummins,0,0,0,,0,0,0,0,0,False,,,,death
-1,Sunrisers Hyderabad,15,6,B Kumar,Harshit Rana,PJ Cummins,0,0,0,,0,0,0,0,0,False,,,,death
+1,Sunrisers Hyderabad,13,5,RA Tripathi,CV Varun,Abdul Samad,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Sunrisers Hyderabad,13,6,Abdul Samad,CV Varun,RA Tripathi,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Sunrisers Hyderabad,14,1,Abdul Samad,SP Narine,RA Tripathi,6,0,6,,0,0,0,0,0,False,,,,middle
+1,Sunrisers Hyderabad,14,2,Abdul Samad,SP Narine,RA Tripathi,0,0,0,,0,0,0,0,0,True,run out,RA Tripathi,"Rahmanullah Gurbaz, AD Russell",middle
+1,Sunrisers Hyderabad,14,3,Sanvir Singh,SP Narine,Abdul Samad,0,0,0,,0,0,0,0,0,True,bowled,Sanvir Singh,,middle
+1,Sunrisers Hyderabad,14,4,PJ Cummins,SP Narine,Abdul Samad,2,0,2,,0,0,0,0,0,False,,,,middle
+1,Sunrisers Hyderabad,14,5,PJ Cummins,SP Narine,Abdul Samad,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Sunrisers Hyderabad,14,6,PJ Cummins,SP Narine,Abdul Samad,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Sunrisers Hyderabad,15,1,Abdul Samad,Harshit Rana,PJ Cummins,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Sunrisers Hyderabad,15,2,Abdul Samad,Harshit Rana,PJ Cummins,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Sunrisers Hyderabad,15,3,PJ Cummins,Harshit Rana,Abdul Samad,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Sunrisers Hyderabad,15,4,Abdul Samad,Harshit Rana,PJ Cummins,0,0,0,,0,0,0,0,0,True,caught,Abdul Samad,SS Iyer,middle
+1,Sunrisers Hyderabad,15,5,B Kumar,Harshit Rana,PJ Cummins,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Sunrisers Hyderabad,15,6,B Kumar,Harshit Rana,PJ Cummins,0,0,0,,0,0,0,0,0,False,,,,middle
 1,Sunrisers Hyderabad,16,1,PJ Cummins,CV Varun,B Kumar,0,0,0,,0,0,0,0,0,False,,,,death
 1,Sunrisers Hyderabad,16,2,PJ Cummins,CV Varun,B Kumar,0,0,0,,0,0,0,0,0,False,,,,death
 1,Sunrisers Hyderabad,16,3,PJ Cummins,CV Varun,B Kumar,0,0,0,,0,0,0,0,0,False,,,,death
@@ -149,18 +149,18 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Kolkata Knight Riders,4,5,SP Narine,T Natarajan,VR Iyer,0,0,0,,0,0,0,0,0,False,,,,powerplay
 2,Kolkata Knight Riders,4,6,SP Narine,T Natarajan,VR Iyer,0,0,0,,0,0,0,0,0,False,,,,powerplay
 2,Kolkata Knight Riders,5,1,VR Iyer,B Kumar,SP Narine,0,0,0,,0,0,0,0,0,False,,,,powerplay
-2,Kolkata Knight Riders,5,2,VR Iyer,B Kumar,SP Narine,4,0,4,,0,0,0,0,0,False,,,,middle
-2,Kolkata Knight Riders,5,3,VR Iyer,B Kumar,SP Narine,4,0,4,,0,0,0,0,0,False,,,,middle
-2,Kolkata Knight Riders,5,4,VR Iyer,B Kumar,SP Narine,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Kolkata Knight Riders,5,5,VR Iyer,B Kumar,SP Narine,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Kolkata Knight Riders,5,6,VR Iyer,B Kumar,SP Narine,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Kolkata Knight Riders,6,1,SP Narine,T Natarajan,VR Iyer,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Kolkata Knight Riders,6,2,SP Narine,T Natarajan,VR Iyer,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Kolkata Knight Riders,6,3,SP Narine,T Natarajan,VR Iyer,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Kolkata Knight Riders,6,4,SP Narine,T Natarajan,VR Iyer,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Kolkata Knight Riders,6,5.wides,SP Narine,T Natarajan,VR Iyer,0,1,1,wides,1,0,0,0,0,False,,,,middle
-2,Kolkata Knight Riders,6,5,SP Narine,T Natarajan,VR Iyer,4,0,4,,0,0,0,0,0,False,,,,middle
-2,Kolkata Knight Riders,6,6,SP Narine,T Natarajan,VR Iyer,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,5,2,VR Iyer,B Kumar,SP Narine,4,0,4,,0,0,0,0,0,False,,,,powerplay
+2,Kolkata Knight Riders,5,3,VR Iyer,B Kumar,SP Narine,4,0,4,,0,0,0,0,0,False,,,,powerplay
+2,Kolkata Knight Riders,5,4,VR Iyer,B Kumar,SP Narine,0,0,0,,0,0,0,0,0,False,,,,powerplay
+2,Kolkata Knight Riders,5,5,VR Iyer,B Kumar,SP Narine,0,0,0,,0,0,0,0,0,False,,,,powerplay
+2,Kolkata Knight Riders,5,6,VR Iyer,B Kumar,SP Narine,0,0,0,,0,0,0,0,0,False,,,,powerplay
+2,Kolkata Knight Riders,6,1,SP Narine,T Natarajan,VR Iyer,0,0,0,,0,0,0,0,0,False,,,,powerplay
+2,Kolkata Knight Riders,6,2,SP Narine,T Natarajan,VR Iyer,0,0,0,,0,0,0,0,0,False,,,,powerplay
+2,Kolkata Knight Riders,6,3,SP Narine,T Natarajan,VR Iyer,0,0,0,,0,0,0,0,0,False,,,,powerplay
+2,Kolkata Knight Riders,6,4,SP Narine,T Natarajan,VR Iyer,0,0,0,,0,0,0,0,0,False,,,,powerplay
+2,Kolkata Knight Riders,6,5.wides,SP Narine,T Natarajan,VR Iyer,0,1,1,wides,1,0,0,0,0,False,,,,powerplay
+2,Kolkata Knight Riders,6,5,SP Narine,T Natarajan,VR Iyer,4,0,4,,0,0,0,0,0,False,,,,powerplay
+2,Kolkata Knight Riders,6,6,SP Narine,T Natarajan,VR Iyer,1,0,1,,0,0,0,0,0,False,,,,powerplay
 2,Kolkata Knight Riders,7,1,SP Narine,PJ Cummins,VR Iyer,4,0,4,,0,0,0,0,0,False,,,,middle
 2,Kolkata Knight Riders,7,2,SP Narine,PJ Cummins,VR Iyer,0,0,0,,0,0,0,0,0,True,caught,SP Narine,V Viyaskanth,middle
 2,Kolkata Knight Riders,7,3,SS Iyer,PJ Cummins,VR Iyer,1,0,1,,0,0,0,0,0,False,,,,middle
@@ -178,32 +178,32 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Kolkata Knight Riders,9,3,VR Iyer,PJ Cummins,SS Iyer,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Kolkata Knight Riders,9,4,VR Iyer,PJ Cummins,SS Iyer,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Kolkata Knight Riders,9,5,SS Iyer,PJ Cummins,VR Iyer,4,0,4,,0,0,0,0,0,False,,,,middle
-2,Kolkata Knight Riders,9,6,SS Iyer,PJ Cummins,VR Iyer,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,10,1,SS Iyer,V Viyaskanth,VR Iyer,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,10,2,SS Iyer,V Viyaskanth,VR Iyer,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,10,3,VR Iyer,V Viyaskanth,SS Iyer,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,10,4,SS Iyer,V Viyaskanth,VR Iyer,2,0,2,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,10,5,SS Iyer,V Viyaskanth,VR Iyer,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,10,6,VR Iyer,V Viyaskanth,SS Iyer,6,0,6,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,11,1,SS Iyer,T Natarajan,VR Iyer,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,11,2,SS Iyer,T Natarajan,VR Iyer,6,0,6,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,11,3,SS Iyer,T Natarajan,VR Iyer,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,11,4,VR Iyer,T Natarajan,SS Iyer,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,11,5,VR Iyer,T Natarajan,SS Iyer,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,11,6,SS Iyer,T Natarajan,VR Iyer,4,0,4,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,12,1,VR Iyer,TM Head,SS Iyer,4,0,4,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,12,2,VR Iyer,TM Head,SS Iyer,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,12,3,VR Iyer,TM Head,SS Iyer,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,12,4,SS Iyer,TM Head,VR Iyer,4,0,4,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,12,5,SS Iyer,TM Head,VR Iyer,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,12,6,VR Iyer,TM Head,SS Iyer,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,13,1,SS Iyer,Nithish Kumar Reddy,VR Iyer,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,13,2,VR Iyer,Nithish Kumar Reddy,SS Iyer,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,13,3,SS Iyer,Nithish Kumar Reddy,VR Iyer,4,0,4,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,13,4,SS Iyer,Nithish Kumar Reddy,VR Iyer,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,13,5,VR Iyer,Nithish Kumar Reddy,SS Iyer,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,13,6,VR Iyer,Nithish Kumar Reddy,SS Iyer,6,0,6,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,14,1,SS Iyer,TM Head,VR Iyer,6,0,6,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,14,2,SS Iyer,TM Head,VR Iyer,4,0,4,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,14,3,SS Iyer,TM Head,VR Iyer,6,0,6,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,14,4,SS Iyer,TM Head,VR Iyer,6,0,6,,0,0,0,0,0,False,,,,death
+2,Kolkata Knight Riders,9,6,SS Iyer,PJ Cummins,VR Iyer,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,10,1,SS Iyer,V Viyaskanth,VR Iyer,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,10,2,SS Iyer,V Viyaskanth,VR Iyer,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,10,3,VR Iyer,V Viyaskanth,SS Iyer,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,10,4,SS Iyer,V Viyaskanth,VR Iyer,2,0,2,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,10,5,SS Iyer,V Viyaskanth,VR Iyer,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,10,6,VR Iyer,V Viyaskanth,SS Iyer,6,0,6,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,11,1,SS Iyer,T Natarajan,VR Iyer,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,11,2,SS Iyer,T Natarajan,VR Iyer,6,0,6,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,11,3,SS Iyer,T Natarajan,VR Iyer,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,11,4,VR Iyer,T Natarajan,SS Iyer,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,11,5,VR Iyer,T Natarajan,SS Iyer,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,11,6,SS Iyer,T Natarajan,VR Iyer,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,12,1,VR Iyer,TM Head,SS Iyer,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,12,2,VR Iyer,TM Head,SS Iyer,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,12,3,VR Iyer,TM Head,SS Iyer,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,12,4,SS Iyer,TM Head,VR Iyer,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,12,5,SS Iyer,TM Head,VR Iyer,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,12,6,VR Iyer,TM Head,SS Iyer,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,13,1,SS Iyer,Nithish Kumar Reddy,VR Iyer,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,13,2,VR Iyer,Nithish Kumar Reddy,SS Iyer,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,13,3,SS Iyer,Nithish Kumar Reddy,VR Iyer,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,13,4,SS Iyer,Nithish Kumar Reddy,VR Iyer,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,13,5,VR Iyer,Nithish Kumar Reddy,SS Iyer,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,13,6,VR Iyer,Nithish Kumar Reddy,SS Iyer,6,0,6,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,14,1,SS Iyer,TM Head,VR Iyer,6,0,6,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,14,2,SS Iyer,TM Head,VR Iyer,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,14,3,SS Iyer,TM Head,VR Iyer,6,0,6,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,14,4,SS Iyer,TM Head,VR Iyer,6,0,6,,0,0,0,0,0,False,,,,middle

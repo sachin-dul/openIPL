@@ -162,7 +162,7 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Delhi Daredevils,6,3,DA Warner,WD Parnell,V Sehwag,2,0,2,,0,0,0,0,0,False,,,,powerplay
 2,Delhi Daredevils,6,4,DA Warner,WD Parnell,V Sehwag,0,0,0,,0,0,0,0,0,False,,,,powerplay
 2,Delhi Daredevils,6,5,DA Warner,WD Parnell,V Sehwag,0,1,1,byes,0,0,1,0,0,False,,,,powerplay
-2,Delhi Daredevils,6,6,V Sehwag,WD Parnell,DA Warner,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Delhi Daredevils,6,6,V Sehwag,WD Parnell,DA Warner,1,0,1,,0,0,0,0,0,False,,,,powerplay
 2,Delhi Daredevils,7,1,V Sehwag,R Sharma,DA Warner,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Delhi Daredevils,7,2,V Sehwag,R Sharma,DA Warner,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Delhi Daredevils,7,3,V Sehwag,R Sharma,DA Warner,4,0,4,,0,0,0,0,0,False,,,,middle
@@ -203,21 +203,21 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Delhi Daredevils,13,1,NV Ojha,Yuvraj Singh,IK Pathan,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Delhi Daredevils,13,2,IK Pathan,Yuvraj Singh,NV Ojha,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Delhi Daredevils,13,3,IK Pathan,Yuvraj Singh,NV Ojha,0,0,0,,0,0,0,0,0,True,caught,IK Pathan,SB Wagh,middle
-2,Delhi Daredevils,13,4,NV Ojha,Yuvraj Singh,MS Wade,0,0,0,,0,0,0,0,0,True,stumped,NV Ojha,RV Uthappa,death
-2,Delhi Daredevils,13,5,Y Venugopal Rao,Yuvraj Singh,MS Wade,0,0,0,,0,0,0,0,0,False,,,,death
-2,Delhi Daredevils,13,6,Y Venugopal Rao,Yuvraj Singh,MS Wade,0,0,0,,0,0,0,0,0,False,,,,death
-2,Delhi Daredevils,14,1,MS Wade,R Sharma,Y Venugopal Rao,0,0,0,,0,0,0,0,0,False,,,,death
-2,Delhi Daredevils,14,2,MS Wade,R Sharma,Y Venugopal Rao,2,0,2,,0,0,0,0,0,False,,,,death
-2,Delhi Daredevils,14,3,MS Wade,R Sharma,Y Venugopal Rao,1,0,1,,0,0,0,0,0,False,,,,death
-2,Delhi Daredevils,14,4,Y Venugopal Rao,R Sharma,MS Wade,0,0,0,,0,0,0,0,0,False,,,,death
-2,Delhi Daredevils,14,5,Y Venugopal Rao,R Sharma,MS Wade,1,0,1,,0,0,0,0,0,False,,,,death
-2,Delhi Daredevils,14,6,MS Wade,R Sharma,Y Venugopal Rao,0,0,0,,0,0,0,0,0,True,lbw,MS Wade,,death
-2,Delhi Daredevils,15,1,Y Venugopal Rao,Yuvraj Singh,AJ Finch,0,0,0,,0,0,0,0,0,False,,,,death
-2,Delhi Daredevils,15,2,Y Venugopal Rao,Yuvraj Singh,AJ Finch,6,0,6,,0,0,0,0,0,False,,,,death
-2,Delhi Daredevils,15,3,Y Venugopal Rao,Yuvraj Singh,AJ Finch,1,0,1,,0,0,0,0,0,False,,,,death
-2,Delhi Daredevils,15,4,AJ Finch,Yuvraj Singh,Y Venugopal Rao,1,0,1,,0,0,0,0,0,False,,,,death
-2,Delhi Daredevils,15,5,Y Venugopal Rao,Yuvraj Singh,AJ Finch,0,0,0,,0,0,0,0,0,False,,,,death
-2,Delhi Daredevils,15,6,Y Venugopal Rao,Yuvraj Singh,AJ Finch,0,0,0,,0,0,0,0,0,False,,,,death
+2,Delhi Daredevils,13,4,NV Ojha,Yuvraj Singh,MS Wade,0,0,0,,0,0,0,0,0,True,stumped,NV Ojha,RV Uthappa,middle
+2,Delhi Daredevils,13,5,Y Venugopal Rao,Yuvraj Singh,MS Wade,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Delhi Daredevils,13,6,Y Venugopal Rao,Yuvraj Singh,MS Wade,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Delhi Daredevils,14,1,MS Wade,R Sharma,Y Venugopal Rao,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Delhi Daredevils,14,2,MS Wade,R Sharma,Y Venugopal Rao,2,0,2,,0,0,0,0,0,False,,,,middle
+2,Delhi Daredevils,14,3,MS Wade,R Sharma,Y Venugopal Rao,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Delhi Daredevils,14,4,Y Venugopal Rao,R Sharma,MS Wade,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Delhi Daredevils,14,5,Y Venugopal Rao,R Sharma,MS Wade,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Delhi Daredevils,14,6,MS Wade,R Sharma,Y Venugopal Rao,0,0,0,,0,0,0,0,0,True,lbw,MS Wade,,middle
+2,Delhi Daredevils,15,1,Y Venugopal Rao,Yuvraj Singh,AJ Finch,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Delhi Daredevils,15,2,Y Venugopal Rao,Yuvraj Singh,AJ Finch,6,0,6,,0,0,0,0,0,False,,,,middle
+2,Delhi Daredevils,15,3,Y Venugopal Rao,Yuvraj Singh,AJ Finch,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Delhi Daredevils,15,4,AJ Finch,Yuvraj Singh,Y Venugopal Rao,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Delhi Daredevils,15,5,Y Venugopal Rao,Yuvraj Singh,AJ Finch,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Delhi Daredevils,15,6,Y Venugopal Rao,Yuvraj Singh,AJ Finch,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Delhi Daredevils,16,1,AJ Finch,R Sharma,Y Venugopal Rao,1,0,1,,0,0,0,0,0,False,,,,death
 2,Delhi Daredevils,16,2,Y Venugopal Rao,R Sharma,AJ Finch,6,0,6,,0,0,0,0,0,False,,,,death
 2,Delhi Daredevils,16,3,Y Venugopal Rao,R Sharma,AJ Finch,1,0,1,,0,0,0,0,0,False,,,,death

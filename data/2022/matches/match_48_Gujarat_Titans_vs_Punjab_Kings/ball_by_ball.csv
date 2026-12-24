@@ -37,7 +37,7 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 1,Gujarat Titans,6,4,HH Pandya,Arshdeep Singh,B Sai Sudharsan,0,0,0,,0,0,0,0,0,False,,,,powerplay
 1,Gujarat Titans,6,5,HH Pandya,Arshdeep Singh,B Sai Sudharsan,1,0,1,,0,0,0,0,0,False,,,,powerplay
 1,Gujarat Titans,6,6,B Sai Sudharsan,Arshdeep Singh,HH Pandya,1,0,1,,0,0,0,0,0,False,,,,powerplay
-1,Gujarat Titans,7,1.wides,B Sai Sudharsan,R Dhawan,HH Pandya,0,1,1,wides,1,0,0,0,0,False,,,,powerplay
+1,Gujarat Titans,7,1.wides,B Sai Sudharsan,R Dhawan,HH Pandya,0,1,1,wides,1,0,0,0,0,False,,,,middle
 1,Gujarat Titans,7,1,B Sai Sudharsan,R Dhawan,HH Pandya,1,0,1,,0,0,0,0,0,False,,,,middle
 1,Gujarat Titans,7,2,HH Pandya,R Dhawan,B Sai Sudharsan,0,0,0,,0,0,0,0,0,True,caught,HH Pandya,JM Sharma,middle
 1,Gujarat Titans,7,3,DA Miller,R Dhawan,B Sai Sudharsan,0,0,0,,0,0,0,0,0,False,,,,middle
@@ -157,14 +157,14 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Punjab Kings,5,3,S Dhawan,Mohammed Shami,PBB Rajapaksa,0,0,0,,0,0,0,0,0,False,,,,powerplay
 2,Punjab Kings,5,4,S Dhawan,Mohammed Shami,PBB Rajapaksa,0,0,0,,0,0,0,0,0,False,,,,powerplay
 2,Punjab Kings,5,5,S Dhawan,Mohammed Shami,PBB Rajapaksa,0,0,0,,0,0,0,0,0,False,,,,powerplay
-2,Punjab Kings,5,6,S Dhawan,Mohammed Shami,PBB Rajapaksa,4,0,4,,0,0,0,0,0,False,,,,middle
-2,Punjab Kings,6,1.wides,PBB Rajapaksa,LH Ferguson,S Dhawan,0,1,1,wides,1,0,0,0,0,False,,,,middle
-2,Punjab Kings,6,1,PBB Rajapaksa,LH Ferguson,S Dhawan,1,0,1,,0,0,0,0,0,False,,,,middle
-2,Punjab Kings,6,2,S Dhawan,LH Ferguson,PBB Rajapaksa,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Punjab Kings,6,3,S Dhawan,LH Ferguson,PBB Rajapaksa,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Punjab Kings,6,4,S Dhawan,LH Ferguson,PBB Rajapaksa,4,0,4,,0,0,0,0,0,False,,,,middle
-2,Punjab Kings,6,5,S Dhawan,LH Ferguson,PBB Rajapaksa,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Punjab Kings,6,6,S Dhawan,LH Ferguson,PBB Rajapaksa,2,0,2,,0,0,0,0,0,False,,,,middle
+2,Punjab Kings,5,6,S Dhawan,Mohammed Shami,PBB Rajapaksa,4,0,4,,0,0,0,0,0,False,,,,powerplay
+2,Punjab Kings,6,1.wides,PBB Rajapaksa,LH Ferguson,S Dhawan,0,1,1,wides,1,0,0,0,0,False,,,,powerplay
+2,Punjab Kings,6,1,PBB Rajapaksa,LH Ferguson,S Dhawan,1,0,1,,0,0,0,0,0,False,,,,powerplay
+2,Punjab Kings,6,2,S Dhawan,LH Ferguson,PBB Rajapaksa,0,0,0,,0,0,0,0,0,False,,,,powerplay
+2,Punjab Kings,6,3,S Dhawan,LH Ferguson,PBB Rajapaksa,0,0,0,,0,0,0,0,0,False,,,,powerplay
+2,Punjab Kings,6,4,S Dhawan,LH Ferguson,PBB Rajapaksa,4,0,4,,0,0,0,0,0,False,,,,powerplay
+2,Punjab Kings,6,5,S Dhawan,LH Ferguson,PBB Rajapaksa,0,0,0,,0,0,0,0,0,False,,,,powerplay
+2,Punjab Kings,6,6,S Dhawan,LH Ferguson,PBB Rajapaksa,2,0,2,,0,0,0,0,0,False,,,,powerplay
 2,Punjab Kings,7,1,PBB Rajapaksa,PJ Sangwan,S Dhawan,4,0,4,,0,0,0,0,0,False,,,,middle
 2,Punjab Kings,7,2,PBB Rajapaksa,PJ Sangwan,S Dhawan,4,0,4,,0,0,0,0,0,False,,,,middle
 2,Punjab Kings,7,3,PBB Rajapaksa,PJ Sangwan,S Dhawan,1,0,1,,0,0,0,0,0,False,,,,middle
@@ -191,37 +191,37 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Punjab Kings,10,6,PBB Rajapaksa,Rashid Khan,S Dhawan,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Punjab Kings,11,1,S Dhawan,AS Joseph,PBB Rajapaksa,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Punjab Kings,11,2,S Dhawan,AS Joseph,PBB Rajapaksa,1,0,1,,0,0,0,0,0,False,,,,middle
-2,Punjab Kings,11,3,PBB Rajapaksa,AS Joseph,S Dhawan,2,0,2,,0,0,0,0,0,False,,,,death
-2,Punjab Kings,11,4.noballs,PBB Rajapaksa,AS Joseph,S Dhawan,1,1,2,noballs,0,1,0,0,0,False,,,,death
-2,Punjab Kings,11,4,S Dhawan,AS Joseph,PBB Rajapaksa,1,0,1,,0,0,0,0,0,False,,,,death
-2,Punjab Kings,11,5,PBB Rajapaksa,AS Joseph,S Dhawan,0,1,1,byes,0,0,1,0,0,False,,,,death
-2,Punjab Kings,11,6,S Dhawan,AS Joseph,PBB Rajapaksa,1,0,1,,0,0,0,0,0,False,,,,death
-2,Punjab Kings,12,1,S Dhawan,LH Ferguson,PBB Rajapaksa,1,0,1,,0,0,0,0,0,False,,,,death
-2,Punjab Kings,12,2,PBB Rajapaksa,LH Ferguson,S Dhawan,1,0,1,,0,0,0,0,0,False,,,,death
-2,Punjab Kings,12,3,S Dhawan,LH Ferguson,PBB Rajapaksa,4,0,4,,0,0,0,0,0,False,,,,death
-2,Punjab Kings,12,4,S Dhawan,LH Ferguson,PBB Rajapaksa,0,1,1,legbyes,0,0,0,1,0,False,,,,death
-2,Punjab Kings,12,5,PBB Rajapaksa,LH Ferguson,S Dhawan,6,0,6,,0,0,0,0,0,False,,,,death
-2,Punjab Kings,12,6,PBB Rajapaksa,LH Ferguson,S Dhawan,0,0,0,,0,0,0,0,0,True,lbw,PBB Rajapaksa,,death
-2,Punjab Kings,13,1,S Dhawan,Rashid Khan,LS Livingstone,4,0,4,,0,0,0,0,0,False,,,,death
-2,Punjab Kings,13,2,S Dhawan,Rashid Khan,LS Livingstone,0,0,0,,0,0,0,0,0,False,,,,death
-2,Punjab Kings,13,3,S Dhawan,Rashid Khan,LS Livingstone,0,0,0,,0,0,0,0,0,False,,,,death
-2,Punjab Kings,13,4,S Dhawan,Rashid Khan,LS Livingstone,1,0,1,,0,0,0,0,0,False,,,,death
-2,Punjab Kings,13,5,LS Livingstone,Rashid Khan,S Dhawan,1,0,1,,0,0,0,0,0,False,,,,death
-2,Punjab Kings,13,6,S Dhawan,Rashid Khan,LS Livingstone,1,0,1,,0,0,0,0,0,False,,,,death
-2,Punjab Kings,14,1,S Dhawan,LH Ferguson,LS Livingstone,0,0,0,,0,0,0,0,0,False,,,,death
-2,Punjab Kings,14,2,S Dhawan,LH Ferguson,LS Livingstone,2,0,2,,0,0,0,0,0,False,,,,death
-2,Punjab Kings,14,3.wides,S Dhawan,LH Ferguson,LS Livingstone,0,1,1,wides,1,0,0,0,0,False,,,,death
-2,Punjab Kings,14,3.wides,S Dhawan,LH Ferguson,LS Livingstone,0,5,5,wides,5,0,0,0,0,False,,,,death
-2,Punjab Kings,14,3,S Dhawan,LH Ferguson,LS Livingstone,0,0,0,,0,0,0,0,0,False,,,,death
-2,Punjab Kings,14,4,S Dhawan,LH Ferguson,LS Livingstone,0,0,0,,0,0,0,0,0,False,,,,death
-2,Punjab Kings,14,5,S Dhawan,LH Ferguson,LS Livingstone,0,0,0,,0,0,0,0,0,False,,,,death
-2,Punjab Kings,14,6,S Dhawan,LH Ferguson,LS Livingstone,1,0,1,,0,0,0,0,0,False,,,,death
-2,Punjab Kings,15,1,S Dhawan,Rashid Khan,LS Livingstone,0,0,0,,0,0,0,0,0,False,,,,death
-2,Punjab Kings,15,2,S Dhawan,Rashid Khan,LS Livingstone,1,0,1,,0,0,0,0,0,False,,,,death
-2,Punjab Kings,15,3,LS Livingstone,Rashid Khan,S Dhawan,1,0,1,,0,0,0,0,0,False,,,,death
-2,Punjab Kings,15,4,S Dhawan,Rashid Khan,LS Livingstone,1,0,1,,0,0,0,0,0,False,,,,death
-2,Punjab Kings,15,5,LS Livingstone,Rashid Khan,S Dhawan,0,0,0,,0,0,0,0,0,False,,,,death
-2,Punjab Kings,15,6,LS Livingstone,Rashid Khan,S Dhawan,0,1,1,legbyes,0,0,0,1,0,False,,,,death
+2,Punjab Kings,11,3,PBB Rajapaksa,AS Joseph,S Dhawan,2,0,2,,0,0,0,0,0,False,,,,middle
+2,Punjab Kings,11,4.noballs,PBB Rajapaksa,AS Joseph,S Dhawan,1,1,2,noballs,0,1,0,0,0,False,,,,middle
+2,Punjab Kings,11,4,S Dhawan,AS Joseph,PBB Rajapaksa,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Punjab Kings,11,5,PBB Rajapaksa,AS Joseph,S Dhawan,0,1,1,byes,0,0,1,0,0,False,,,,middle
+2,Punjab Kings,11,6,S Dhawan,AS Joseph,PBB Rajapaksa,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Punjab Kings,12,1,S Dhawan,LH Ferguson,PBB Rajapaksa,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Punjab Kings,12,2,PBB Rajapaksa,LH Ferguson,S Dhawan,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Punjab Kings,12,3,S Dhawan,LH Ferguson,PBB Rajapaksa,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Punjab Kings,12,4,S Dhawan,LH Ferguson,PBB Rajapaksa,0,1,1,legbyes,0,0,0,1,0,False,,,,middle
+2,Punjab Kings,12,5,PBB Rajapaksa,LH Ferguson,S Dhawan,6,0,6,,0,0,0,0,0,False,,,,middle
+2,Punjab Kings,12,6,PBB Rajapaksa,LH Ferguson,S Dhawan,0,0,0,,0,0,0,0,0,True,lbw,PBB Rajapaksa,,middle
+2,Punjab Kings,13,1,S Dhawan,Rashid Khan,LS Livingstone,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Punjab Kings,13,2,S Dhawan,Rashid Khan,LS Livingstone,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Punjab Kings,13,3,S Dhawan,Rashid Khan,LS Livingstone,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Punjab Kings,13,4,S Dhawan,Rashid Khan,LS Livingstone,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Punjab Kings,13,5,LS Livingstone,Rashid Khan,S Dhawan,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Punjab Kings,13,6,S Dhawan,Rashid Khan,LS Livingstone,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Punjab Kings,14,1,S Dhawan,LH Ferguson,LS Livingstone,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Punjab Kings,14,2,S Dhawan,LH Ferguson,LS Livingstone,2,0,2,,0,0,0,0,0,False,,,,middle
+2,Punjab Kings,14,3.wides,S Dhawan,LH Ferguson,LS Livingstone,0,1,1,wides,1,0,0,0,0,False,,,,middle
+2,Punjab Kings,14,3.wides,S Dhawan,LH Ferguson,LS Livingstone,0,5,5,wides,5,0,0,0,0,False,,,,middle
+2,Punjab Kings,14,3,S Dhawan,LH Ferguson,LS Livingstone,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Punjab Kings,14,4,S Dhawan,LH Ferguson,LS Livingstone,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Punjab Kings,14,5,S Dhawan,LH Ferguson,LS Livingstone,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Punjab Kings,14,6,S Dhawan,LH Ferguson,LS Livingstone,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Punjab Kings,15,1,S Dhawan,Rashid Khan,LS Livingstone,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Punjab Kings,15,2,S Dhawan,Rashid Khan,LS Livingstone,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Punjab Kings,15,3,LS Livingstone,Rashid Khan,S Dhawan,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Punjab Kings,15,4,S Dhawan,Rashid Khan,LS Livingstone,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Punjab Kings,15,5,LS Livingstone,Rashid Khan,S Dhawan,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Punjab Kings,15,6,LS Livingstone,Rashid Khan,S Dhawan,0,1,1,legbyes,0,0,0,1,0,False,,,,middle
 2,Punjab Kings,16,1,LS Livingstone,Mohammed Shami,S Dhawan,6,0,6,,0,0,0,0,0,False,,,,death
 2,Punjab Kings,16,2,LS Livingstone,Mohammed Shami,S Dhawan,6,0,6,,0,0,0,0,0,False,,,,death
 2,Punjab Kings,16,3,LS Livingstone,Mohammed Shami,S Dhawan,6,0,6,,0,0,0,0,0,False,,,,death

@@ -93,7 +93,7 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 1,Lucknow Super Giants,15,4,N Pooran,E Malinga,AK Markram,4,0,4,,0,0,0,0,0,False,,,,middle
 1,Lucknow Super Giants,15,5,N Pooran,E Malinga,AK Markram,1,0,1,,0,0,0,0,0,False,,,,middle
 1,Lucknow Super Giants,15,6,AK Markram,E Malinga,N Pooran,1,0,1,,0,0,0,0,0,False,,,,middle
-1,Lucknow Super Giants,16,1.noballs,AK Markram,HV Patel,N Pooran,6,1,7,noballs,0,1,0,0,0,False,,,,middle
+1,Lucknow Super Giants,16,1.noballs,AK Markram,HV Patel,N Pooran,6,1,7,noballs,0,1,0,0,0,False,,,,death
 1,Lucknow Super Giants,16,1,AK Markram,HV Patel,N Pooran,1,0,1,,0,0,0,0,0,False,,,,death
 1,Lucknow Super Giants,16,2,N Pooran,HV Patel,AK Markram,4,0,4,,0,0,0,0,0,False,,,,death
 1,Lucknow Super Giants,16,3,N Pooran,HV Patel,AK Markram,1,0,1,,0,0,0,0,0,False,,,,death
@@ -169,9 +169,9 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Sunrisers Hyderabad,6,2,Abhishek Sharma,Avesh Khan,Ishan Kishan,4,0,4,,0,0,0,0,0,False,,,,powerplay
 2,Sunrisers Hyderabad,6,3,Abhishek Sharma,Avesh Khan,Ishan Kishan,0,0,0,,0,0,0,0,0,False,,,,powerplay
 2,Sunrisers Hyderabad,6,4.wides,Abhishek Sharma,Avesh Khan,Ishan Kishan,0,1,1,wides,1,0,0,0,0,False,,,,powerplay
-2,Sunrisers Hyderabad,6,4,Abhishek Sharma,Avesh Khan,Ishan Kishan,2,0,2,,0,0,0,0,0,False,,,,middle
-2,Sunrisers Hyderabad,6,5,Abhishek Sharma,Avesh Khan,Ishan Kishan,1,0,1,,0,0,0,0,0,False,,,,middle
-2,Sunrisers Hyderabad,6,6,Ishan Kishan,Avesh Khan,Abhishek Sharma,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,6,4,Abhishek Sharma,Avesh Khan,Ishan Kishan,2,0,2,,0,0,0,0,0,False,,,,powerplay
+2,Sunrisers Hyderabad,6,5,Abhishek Sharma,Avesh Khan,Ishan Kishan,1,0,1,,0,0,0,0,0,False,,,,powerplay
+2,Sunrisers Hyderabad,6,6,Ishan Kishan,Avesh Khan,Abhishek Sharma,1,0,1,,0,0,0,0,0,False,,,,powerplay
 2,Sunrisers Hyderabad,7,1.wides,Ishan Kishan,Ravi Bishnoi,Abhishek Sharma,0,1,1,wides,1,0,0,0,0,False,,,,middle
 2,Sunrisers Hyderabad,7,1,Ishan Kishan,Ravi Bishnoi,Abhishek Sharma,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Sunrisers Hyderabad,7,2,Ishan Kishan,Ravi Bishnoi,Abhishek Sharma,1,0,1,,0,0,0,0,0,False,,,,middle
@@ -208,26 +208,26 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Sunrisers Hyderabad,12,3,Ishan Kishan,DS Rathi,H Klaasen,0,0,0,,0,0,0,0,0,True,bowled,Ishan Kishan,,middle
 2,Sunrisers Hyderabad,12,4,PHKD Mendis,DS Rathi,H Klaasen,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Sunrisers Hyderabad,12,5,PHKD Mendis,DS Rathi,H Klaasen,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Sunrisers Hyderabad,12,6,PHKD Mendis,DS Rathi,H Klaasen,2,0,2,,0,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,13,1,H Klaasen,SN Thakur,PHKD Mendis,1,0,1,,0,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,13,2,PHKD Mendis,SN Thakur,H Klaasen,1,0,1,,0,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,13,3,H Klaasen,SN Thakur,PHKD Mendis,1,0,1,,0,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,13,4,PHKD Mendis,SN Thakur,H Klaasen,2,0,2,,0,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,13,5,PHKD Mendis,SN Thakur,H Klaasen,0,0,0,,0,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,13,6,PHKD Mendis,SN Thakur,H Klaasen,1,0,1,,0,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,14,1,PHKD Mendis,DS Rathi,H Klaasen,4,0,4,,0,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,14,2,PHKD Mendis,DS Rathi,H Klaasen,4,0,4,,0,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,14,3,PHKD Mendis,DS Rathi,H Klaasen,4,0,4,,0,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,14,4,PHKD Mendis,DS Rathi,H Klaasen,2,0,2,,0,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,14,5,PHKD Mendis,DS Rathi,H Klaasen,1,0,1,,0,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,14,6.wides,H Klaasen,DS Rathi,PHKD Mendis,0,1,1,wides,1,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,14,6,H Klaasen,DS Rathi,PHKD Mendis,1,0,1,,0,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,15,1,H Klaasen,SN Thakur,PHKD Mendis,0,0,0,,0,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,15,2,H Klaasen,SN Thakur,PHKD Mendis,1,0,1,,0,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,15,3,PHKD Mendis,SN Thakur,H Klaasen,2,0,2,,0,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,15,4,PHKD Mendis,SN Thakur,H Klaasen,1,0,1,,0,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,15,5,H Klaasen,SN Thakur,PHKD Mendis,1,0,1,,0,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,15,6,PHKD Mendis,SN Thakur,H Klaasen,1,0,1,,0,0,0,0,0,False,,,,death
+2,Sunrisers Hyderabad,12,6,PHKD Mendis,DS Rathi,H Klaasen,2,0,2,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,13,1,H Klaasen,SN Thakur,PHKD Mendis,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,13,2,PHKD Mendis,SN Thakur,H Klaasen,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,13,3,H Klaasen,SN Thakur,PHKD Mendis,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,13,4,PHKD Mendis,SN Thakur,H Klaasen,2,0,2,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,13,5,PHKD Mendis,SN Thakur,H Klaasen,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,13,6,PHKD Mendis,SN Thakur,H Klaasen,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,14,1,PHKD Mendis,DS Rathi,H Klaasen,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,14,2,PHKD Mendis,DS Rathi,H Klaasen,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,14,3,PHKD Mendis,DS Rathi,H Klaasen,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,14,4,PHKD Mendis,DS Rathi,H Klaasen,2,0,2,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,14,5,PHKD Mendis,DS Rathi,H Klaasen,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,14,6.wides,H Klaasen,DS Rathi,PHKD Mendis,0,1,1,wides,1,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,14,6,H Klaasen,DS Rathi,PHKD Mendis,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,15,1,H Klaasen,SN Thakur,PHKD Mendis,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,15,2,H Klaasen,SN Thakur,PHKD Mendis,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,15,3,PHKD Mendis,SN Thakur,H Klaasen,2,0,2,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,15,4,PHKD Mendis,SN Thakur,H Klaasen,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,15,5,H Klaasen,SN Thakur,PHKD Mendis,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,15,6,PHKD Mendis,SN Thakur,H Klaasen,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Sunrisers Hyderabad,16,1,PHKD Mendis,Avesh Khan,H Klaasen,1,0,1,,0,0,0,0,0,False,,,,death
 2,Sunrisers Hyderabad,16,2,H Klaasen,Avesh Khan,PHKD Mendis,1,0,1,,0,0,0,0,0,False,,,,death
 2,Sunrisers Hyderabad,16,3,PHKD Mendis,Avesh Khan,H Klaasen,2,0,2,,0,0,0,0,0,False,,,,death

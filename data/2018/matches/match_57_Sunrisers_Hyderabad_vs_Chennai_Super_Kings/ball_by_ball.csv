@@ -163,8 +163,8 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Chennai Super Kings,6,2,MS Dhoni,S Kaul,F du Plessis,0,0,0,,0,0,0,0,0,False,,,,powerplay
 2,Chennai Super Kings,6,3,MS Dhoni,S Kaul,F du Plessis,2,0,2,,0,0,0,0,0,False,,,,powerplay
 2,Chennai Super Kings,6,4,MS Dhoni,S Kaul,F du Plessis,4,0,4,,0,0,0,0,0,False,,,,powerplay
-2,Chennai Super Kings,6,5,MS Dhoni,S Kaul,F du Plessis,1,0,1,,0,0,0,0,0,False,,,,middle
-2,Chennai Super Kings,6,6,F du Plessis,S Kaul,MS Dhoni,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Chennai Super Kings,6,5,MS Dhoni,S Kaul,F du Plessis,1,0,1,,0,0,0,0,0,False,,,,powerplay
+2,Chennai Super Kings,6,6,F du Plessis,S Kaul,MS Dhoni,0,0,0,,0,0,0,0,0,False,,,,powerplay
 2,Chennai Super Kings,7,1.wides,MS Dhoni,CR Brathwaite,F du Plessis,0,1,1,wides,1,0,0,0,0,False,,,,middle
 2,Chennai Super Kings,7,1,MS Dhoni,CR Brathwaite,F du Plessis,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Chennai Super Kings,7,2,F du Plessis,CR Brathwaite,MS Dhoni,0,0,0,,0,0,0,0,0,False,,,,middle
@@ -204,22 +204,22 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Chennai Super Kings,12,6,RA Jadeja,Rashid Khan,F du Plessis,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Chennai Super Kings,13,1,F du Plessis,Sandeep Sharma,RA Jadeja,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Chennai Super Kings,13,2,RA Jadeja,Sandeep Sharma,F du Plessis,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Chennai Super Kings,13,3,RA Jadeja,Sandeep Sharma,F du Plessis,0,0,0,,0,0,0,0,0,True,caught and bowled,RA Jadeja,,death
-2,Chennai Super Kings,13,4,DL Chahar,Sandeep Sharma,F du Plessis,1,0,1,,0,0,0,0,0,False,,,,death
-2,Chennai Super Kings,13,5,F du Plessis,Sandeep Sharma,DL Chahar,2,0,2,,0,0,0,0,0,False,,,,death
-2,Chennai Super Kings,13,6,F du Plessis,Sandeep Sharma,DL Chahar,1,0,1,,0,0,0,0,0,False,,,,death
-2,Chennai Super Kings,14,1,F du Plessis,Shakib Al Hasan,DL Chahar,1,0,1,,0,0,0,0,0,False,,,,death
-2,Chennai Super Kings,14,2,DL Chahar,Shakib Al Hasan,F du Plessis,1,0,1,,0,0,0,0,0,False,,,,death
-2,Chennai Super Kings,14,3,F du Plessis,Shakib Al Hasan,DL Chahar,1,0,1,,0,0,0,0,0,False,,,,death
-2,Chennai Super Kings,14,4,DL Chahar,Shakib Al Hasan,F du Plessis,1,0,1,,0,0,0,0,0,False,,,,death
-2,Chennai Super Kings,14,5,F du Plessis,Shakib Al Hasan,DL Chahar,4,0,4,,0,0,0,0,0,False,,,,death
-2,Chennai Super Kings,14,6,F du Plessis,Shakib Al Hasan,DL Chahar,6,0,6,,0,0,0,0,0,False,,,,death
-2,Chennai Super Kings,15,1,DL Chahar,Sandeep Sharma,F du Plessis,6,0,6,,0,0,0,0,0,False,,,,death
-2,Chennai Super Kings,15,2,DL Chahar,Sandeep Sharma,F du Plessis,1,0,1,,0,0,0,0,0,False,,,,death
-2,Chennai Super Kings,15,3,F du Plessis,Sandeep Sharma,DL Chahar,0,0,0,,0,0,0,0,0,False,,,,death
-2,Chennai Super Kings,15,4,F du Plessis,Sandeep Sharma,DL Chahar,4,0,4,,0,0,0,0,0,False,,,,death
-2,Chennai Super Kings,15,5,F du Plessis,Sandeep Sharma,DL Chahar,1,0,1,,0,0,0,0,0,False,,,,death
-2,Chennai Super Kings,15,6,DL Chahar,Sandeep Sharma,F du Plessis,0,0,0,,0,0,0,0,0,True,caught,DL Chahar,CR Brathwaite,death
+2,Chennai Super Kings,13,3,RA Jadeja,Sandeep Sharma,F du Plessis,0,0,0,,0,0,0,0,0,True,caught and bowled,RA Jadeja,,middle
+2,Chennai Super Kings,13,4,DL Chahar,Sandeep Sharma,F du Plessis,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Chennai Super Kings,13,5,F du Plessis,Sandeep Sharma,DL Chahar,2,0,2,,0,0,0,0,0,False,,,,middle
+2,Chennai Super Kings,13,6,F du Plessis,Sandeep Sharma,DL Chahar,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Chennai Super Kings,14,1,F du Plessis,Shakib Al Hasan,DL Chahar,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Chennai Super Kings,14,2,DL Chahar,Shakib Al Hasan,F du Plessis,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Chennai Super Kings,14,3,F du Plessis,Shakib Al Hasan,DL Chahar,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Chennai Super Kings,14,4,DL Chahar,Shakib Al Hasan,F du Plessis,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Chennai Super Kings,14,5,F du Plessis,Shakib Al Hasan,DL Chahar,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Chennai Super Kings,14,6,F du Plessis,Shakib Al Hasan,DL Chahar,6,0,6,,0,0,0,0,0,False,,,,middle
+2,Chennai Super Kings,15,1,DL Chahar,Sandeep Sharma,F du Plessis,6,0,6,,0,0,0,0,0,False,,,,middle
+2,Chennai Super Kings,15,2,DL Chahar,Sandeep Sharma,F du Plessis,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Chennai Super Kings,15,3,F du Plessis,Sandeep Sharma,DL Chahar,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Chennai Super Kings,15,4,F du Plessis,Sandeep Sharma,DL Chahar,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Chennai Super Kings,15,5,F du Plessis,Sandeep Sharma,DL Chahar,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Chennai Super Kings,15,6,DL Chahar,Sandeep Sharma,F du Plessis,0,0,0,,0,0,0,0,0,True,caught,DL Chahar,CR Brathwaite,middle
 2,Chennai Super Kings,16,1,F du Plessis,Rashid Khan,Harbhajan Singh,0,0,0,,0,0,0,0,0,False,,,,death
 2,Chennai Super Kings,16,2,F du Plessis,Rashid Khan,Harbhajan Singh,1,0,1,,0,0,0,0,0,False,,,,death
 2,Chennai Super Kings,16,3,Harbhajan Singh,Rashid Khan,F du Plessis,0,0,0,,0,0,0,0,0,False,,,,death

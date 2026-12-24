@@ -96,7 +96,7 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 1,Chennai Super Kings,15,4,DP Conway,A Nortje,S Dube,1,0,1,,0,0,0,0,0,False,,,,middle
 1,Chennai Super Kings,15,5,S Dube,A Nortje,DP Conway,4,0,4,,0,0,0,0,0,False,,,,middle
 1,Chennai Super Kings,15,6,S Dube,A Nortje,DP Conway,1,0,1,,0,0,0,0,0,False,,,,middle
-1,Chennai Super Kings,16,1.wides,S Dube,SN Thakur,DP Conway,0,1,1,wides,1,0,0,0,0,False,,,,middle
+1,Chennai Super Kings,16,1.wides,S Dube,SN Thakur,DP Conway,0,1,1,wides,1,0,0,0,0,False,,,,death
 1,Chennai Super Kings,16,1,S Dube,SN Thakur,DP Conway,1,0,1,,0,0,0,0,0,False,,,,death
 1,Chennai Super Kings,16,2,DP Conway,SN Thakur,S Dube,1,0,1,,0,0,0,0,0,False,,,,death
 1,Chennai Super Kings,16,3,S Dube,SN Thakur,DP Conway,6,0,6,,0,0,0,0,0,False,,,,death
@@ -162,10 +162,10 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Delhi Capitals,5,6,RR Pant,M Theekshana,MR Marsh,4,0,4,,0,0,0,0,0,False,,,,powerplay
 2,Delhi Capitals,6,1,MR Marsh,Simarjeet Singh,RR Pant,6,0,6,,0,0,0,0,0,False,,,,powerplay
 2,Delhi Capitals,6,2,MR Marsh,Simarjeet Singh,RR Pant,0,0,0,,0,0,0,0,0,False,,,,powerplay
-2,Delhi Capitals,6,3,MR Marsh,Simarjeet Singh,RR Pant,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Delhi Capitals,6,4,MR Marsh,Simarjeet Singh,RR Pant,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Delhi Capitals,6,5,MR Marsh,Simarjeet Singh,RR Pant,1,0,1,,0,0,0,0,0,False,,,,middle
-2,Delhi Capitals,6,6,RR Pant,Simarjeet Singh,MR Marsh,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Delhi Capitals,6,3,MR Marsh,Simarjeet Singh,RR Pant,0,0,0,,0,0,0,0,0,False,,,,powerplay
+2,Delhi Capitals,6,4,MR Marsh,Simarjeet Singh,RR Pant,0,0,0,,0,0,0,0,0,False,,,,powerplay
+2,Delhi Capitals,6,5,MR Marsh,Simarjeet Singh,RR Pant,1,0,1,,0,0,0,0,0,False,,,,powerplay
+2,Delhi Capitals,6,6,RR Pant,Simarjeet Singh,MR Marsh,4,0,4,,0,0,0,0,0,False,,,,powerplay
 2,Delhi Capitals,7,1,MR Marsh,DJ Bravo,RR Pant,4,0,4,,0,0,0,0,0,False,,,,middle
 2,Delhi Capitals,7,2,MR Marsh,DJ Bravo,RR Pant,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Delhi Capitals,7,3,RR Pant,DJ Bravo,MR Marsh,2,0,2,,0,0,0,0,0,False,,,,middle
@@ -199,28 +199,28 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Delhi Capitals,12,1,SN Thakur,MM Ali,Kuldeep Yadav,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Delhi Capitals,12,2,SN Thakur,MM Ali,Kuldeep Yadav,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Delhi Capitals,12,3,Kuldeep Yadav,MM Ali,SN Thakur,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Delhi Capitals,12,4,Kuldeep Yadav,MM Ali,SN Thakur,0,0,0,,0,0,0,0,0,False,,,,death
-2,Delhi Capitals,12,5,Kuldeep Yadav,MM Ali,SN Thakur,0,0,0,,0,0,0,0,0,False,,,,death
-2,Delhi Capitals,12,6,Kuldeep Yadav,MM Ali,SN Thakur,0,0,0,,0,0,0,0,0,False,,,,death
-2,Delhi Capitals,13,1,SN Thakur,DJ Bravo,Kuldeep Yadav,0,1,1,legbyes,0,0,0,1,0,False,,,,death
-2,Delhi Capitals,13,2.wides,Kuldeep Yadav,DJ Bravo,SN Thakur,0,1,1,wides,1,0,0,0,0,False,,,,death
-2,Delhi Capitals,13,2,Kuldeep Yadav,DJ Bravo,SN Thakur,1,0,1,,0,0,0,0,0,False,,,,death
-2,Delhi Capitals,13,3,SN Thakur,DJ Bravo,Kuldeep Yadav,0,0,0,,0,0,0,0,0,False,,,,death
-2,Delhi Capitals,13,4,SN Thakur,DJ Bravo,Kuldeep Yadav,1,0,1,,0,0,0,0,0,False,,,,death
-2,Delhi Capitals,13,5,Kuldeep Yadav,DJ Bravo,SN Thakur,0,0,0,,0,0,0,0,0,False,,,,death
-2,Delhi Capitals,13,6,Kuldeep Yadav,DJ Bravo,SN Thakur,1,0,1,,0,0,0,0,0,False,,,,death
-2,Delhi Capitals,14,1,Kuldeep Yadav,MM Ali,SN Thakur,0,0,0,,0,0,0,0,0,False,,,,death
-2,Delhi Capitals,14,2,Kuldeep Yadav,MM Ali,SN Thakur,0,0,0,,0,0,0,0,0,False,,,,death
-2,Delhi Capitals,14,3,Kuldeep Yadav,MM Ali,SN Thakur,1,0,1,,0,0,0,0,0,False,,,,death
-2,Delhi Capitals,14,4,SN Thakur,MM Ali,Kuldeep Yadav,1,0,1,,0,0,0,0,0,False,,,,death
-2,Delhi Capitals,14,5,Kuldeep Yadav,MM Ali,SN Thakur,0,0,0,,0,0,0,0,0,False,,,,death
-2,Delhi Capitals,14,6,Kuldeep Yadav,MM Ali,SN Thakur,1,0,1,,0,0,0,0,0,False,,,,death
-2,Delhi Capitals,15,1,Kuldeep Yadav,M Theekshana,SN Thakur,0,1,1,legbyes,0,0,0,1,0,False,,,,death
-2,Delhi Capitals,15,2,SN Thakur,M Theekshana,Kuldeep Yadav,0,0,0,,0,0,0,0,0,False,,,,death
-2,Delhi Capitals,15,3,SN Thakur,M Theekshana,Kuldeep Yadav,2,0,2,,0,0,0,0,0,False,,,,death
-2,Delhi Capitals,15,4,SN Thakur,M Theekshana,Kuldeep Yadav,0,0,0,,0,0,0,0,0,False,,,,death
-2,Delhi Capitals,15,5,SN Thakur,M Theekshana,Kuldeep Yadav,1,0,1,,0,0,0,0,0,False,,,,death
-2,Delhi Capitals,15,6,Kuldeep Yadav,M Theekshana,SN Thakur,1,0,1,,0,0,0,0,0,False,,,,death
+2,Delhi Capitals,12,4,Kuldeep Yadav,MM Ali,SN Thakur,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Delhi Capitals,12,5,Kuldeep Yadav,MM Ali,SN Thakur,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Delhi Capitals,12,6,Kuldeep Yadav,MM Ali,SN Thakur,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Delhi Capitals,13,1,SN Thakur,DJ Bravo,Kuldeep Yadav,0,1,1,legbyes,0,0,0,1,0,False,,,,middle
+2,Delhi Capitals,13,2.wides,Kuldeep Yadav,DJ Bravo,SN Thakur,0,1,1,wides,1,0,0,0,0,False,,,,middle
+2,Delhi Capitals,13,2,Kuldeep Yadav,DJ Bravo,SN Thakur,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Delhi Capitals,13,3,SN Thakur,DJ Bravo,Kuldeep Yadav,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Delhi Capitals,13,4,SN Thakur,DJ Bravo,Kuldeep Yadav,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Delhi Capitals,13,5,Kuldeep Yadav,DJ Bravo,SN Thakur,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Delhi Capitals,13,6,Kuldeep Yadav,DJ Bravo,SN Thakur,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Delhi Capitals,14,1,Kuldeep Yadav,MM Ali,SN Thakur,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Delhi Capitals,14,2,Kuldeep Yadav,MM Ali,SN Thakur,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Delhi Capitals,14,3,Kuldeep Yadav,MM Ali,SN Thakur,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Delhi Capitals,14,4,SN Thakur,MM Ali,Kuldeep Yadav,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Delhi Capitals,14,5,Kuldeep Yadav,MM Ali,SN Thakur,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Delhi Capitals,14,6,Kuldeep Yadav,MM Ali,SN Thakur,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Delhi Capitals,15,1,Kuldeep Yadav,M Theekshana,SN Thakur,0,1,1,legbyes,0,0,0,1,0,False,,,,middle
+2,Delhi Capitals,15,2,SN Thakur,M Theekshana,Kuldeep Yadav,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Delhi Capitals,15,3,SN Thakur,M Theekshana,Kuldeep Yadav,2,0,2,,0,0,0,0,0,False,,,,middle
+2,Delhi Capitals,15,4,SN Thakur,M Theekshana,Kuldeep Yadav,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Delhi Capitals,15,5,SN Thakur,M Theekshana,Kuldeep Yadav,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Delhi Capitals,15,6,Kuldeep Yadav,M Theekshana,SN Thakur,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Delhi Capitals,16,1,Kuldeep Yadav,Simarjeet Singh,SN Thakur,0,0,0,,0,0,0,0,0,False,,,,death
 2,Delhi Capitals,16,2,Kuldeep Yadav,Simarjeet Singh,SN Thakur,0,0,0,,0,0,0,0,0,True,caught,Kuldeep Yadav,RV Uthappa,death
 2,Delhi Capitals,16,3.wides,A Nortje,Simarjeet Singh,SN Thakur,0,1,1,wides,1,0,0,0,0,False,,,,death

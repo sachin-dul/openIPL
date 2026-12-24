@@ -34,9 +34,9 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 1,Punjab Kings,6,1,LS Livingstone,TG Southee,S Dhawan,0,0,0,,0,0,0,0,0,False,,,,powerplay
 1,Punjab Kings,6,2,LS Livingstone,TG Southee,S Dhawan,6,0,6,,0,0,0,0,0,False,,,,powerplay
 1,Punjab Kings,6,3,LS Livingstone,TG Southee,S Dhawan,0,1,1,legbyes,0,0,0,1,0,False,,,,powerplay
-1,Punjab Kings,6,4,S Dhawan,TG Southee,LS Livingstone,4,0,4,,0,0,0,0,0,False,,,,middle
-1,Punjab Kings,6,5,S Dhawan,TG Southee,LS Livingstone,0,0,0,,0,0,0,0,0,True,caught,S Dhawan,SW Billings,middle
-1,Punjab Kings,6,6,RA Bawa,TG Southee,LS Livingstone,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Punjab Kings,6,4,S Dhawan,TG Southee,LS Livingstone,4,0,4,,0,0,0,0,0,False,,,,powerplay
+1,Punjab Kings,6,5,S Dhawan,TG Southee,LS Livingstone,0,0,0,,0,0,0,0,0,True,caught,S Dhawan,SW Billings,powerplay
+1,Punjab Kings,6,6,RA Bawa,TG Southee,LS Livingstone,0,0,0,,0,0,0,0,0,False,,,,powerplay
 1,Punjab Kings,7,1,LS Livingstone,CV Varun,RA Bawa,1,0,1,,0,0,0,0,0,False,,,,middle
 1,Punjab Kings,7,2,RA Bawa,CV Varun,LS Livingstone,0,0,0,,0,0,0,0,0,False,,,,middle
 1,Punjab Kings,7,3,RA Bawa,CV Varun,LS Livingstone,0,0,0,,0,0,0,0,0,False,,,,middle
@@ -74,26 +74,26 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 1,Punjab Kings,12,3,Harpreet Brar,SP Narine,M Shahrukh Khan,0,0,0,,0,0,0,0,0,False,,,,middle
 1,Punjab Kings,12,4,Harpreet Brar,SP Narine,M Shahrukh Khan,0,0,0,,0,0,0,0,0,False,,,,middle
 1,Punjab Kings,12,5,Harpreet Brar,SP Narine,M Shahrukh Khan,0,0,0,,0,0,0,0,0,False,,,,middle
-1,Punjab Kings,12,6,Harpreet Brar,SP Narine,M Shahrukh Khan,6,0,6,,0,0,0,0,0,False,,,,death
-1,Punjab Kings,13,1,M Shahrukh Khan,TG Southee,Harpreet Brar,0,0,0,,0,0,0,0,0,True,caught,M Shahrukh Khan,N Rana,death
-1,Punjab Kings,13,2,OF Smith,TG Southee,Harpreet Brar,0,0,0,,0,0,0,0,0,False,,,,death
-1,Punjab Kings,13,3,OF Smith,TG Southee,Harpreet Brar,1,0,1,,0,0,0,0,0,False,,,,death
-1,Punjab Kings,13,4,Harpreet Brar,TG Southee,OF Smith,4,0,4,,0,0,0,0,0,False,,,,death
-1,Punjab Kings,13,5,Harpreet Brar,TG Southee,OF Smith,0,0,0,,0,0,0,0,0,False,,,,death
-1,Punjab Kings,13,6,Harpreet Brar,TG Southee,OF Smith,0,0,0,,0,0,0,0,0,False,,,,death
-1,Punjab Kings,14,1.wides,OF Smith,SP Narine,Harpreet Brar,0,2,2,wides,2,0,0,0,0,False,,,,death
-1,Punjab Kings,14,1,Harpreet Brar,SP Narine,OF Smith,1,0,1,,0,0,0,0,0,False,,,,death
-1,Punjab Kings,14,2,OF Smith,SP Narine,Harpreet Brar,0,0,0,,0,0,0,0,0,False,,,,death
-1,Punjab Kings,14,3,OF Smith,SP Narine,Harpreet Brar,0,0,0,,0,0,0,0,0,False,,,,death
-1,Punjab Kings,14,4,OF Smith,SP Narine,Harpreet Brar,1,0,1,,0,0,0,0,0,False,,,,death
-1,Punjab Kings,14,5,Harpreet Brar,SP Narine,OF Smith,1,0,1,,0,0,0,0,0,False,,,,death
-1,Punjab Kings,14,6,OF Smith,SP Narine,Harpreet Brar,0,0,0,,0,0,0,0,0,False,,,,death
-1,Punjab Kings,15,1,Harpreet Brar,UT Yadav,OF Smith,0,0,0,,0,0,0,0,0,False,,,,death
-1,Punjab Kings,15,2,Harpreet Brar,UT Yadav,OF Smith,0,0,0,,0,0,0,0,0,True,bowled,Harpreet Brar,,death
-1,Punjab Kings,15,3,RD Chahar,UT Yadav,OF Smith,0,0,0,,0,0,0,0,0,False,,,,death
-1,Punjab Kings,15,4,RD Chahar,UT Yadav,OF Smith,0,0,0,,0,0,0,0,0,True,caught,RD Chahar,N Rana,death
-1,Punjab Kings,15,5,K Rabada,UT Yadav,OF Smith,0,0,0,,0,0,0,0,0,False,,,,death
-1,Punjab Kings,15,6,K Rabada,UT Yadav,OF Smith,0,0,0,,0,0,0,0,0,False,,,,death
+1,Punjab Kings,12,6,Harpreet Brar,SP Narine,M Shahrukh Khan,6,0,6,,0,0,0,0,0,False,,,,middle
+1,Punjab Kings,13,1,M Shahrukh Khan,TG Southee,Harpreet Brar,0,0,0,,0,0,0,0,0,True,caught,M Shahrukh Khan,N Rana,middle
+1,Punjab Kings,13,2,OF Smith,TG Southee,Harpreet Brar,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Punjab Kings,13,3,OF Smith,TG Southee,Harpreet Brar,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Punjab Kings,13,4,Harpreet Brar,TG Southee,OF Smith,4,0,4,,0,0,0,0,0,False,,,,middle
+1,Punjab Kings,13,5,Harpreet Brar,TG Southee,OF Smith,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Punjab Kings,13,6,Harpreet Brar,TG Southee,OF Smith,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Punjab Kings,14,1.wides,OF Smith,SP Narine,Harpreet Brar,0,2,2,wides,2,0,0,0,0,False,,,,middle
+1,Punjab Kings,14,1,Harpreet Brar,SP Narine,OF Smith,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Punjab Kings,14,2,OF Smith,SP Narine,Harpreet Brar,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Punjab Kings,14,3,OF Smith,SP Narine,Harpreet Brar,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Punjab Kings,14,4,OF Smith,SP Narine,Harpreet Brar,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Punjab Kings,14,5,Harpreet Brar,SP Narine,OF Smith,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Punjab Kings,14,6,OF Smith,SP Narine,Harpreet Brar,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Punjab Kings,15,1,Harpreet Brar,UT Yadav,OF Smith,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Punjab Kings,15,2,Harpreet Brar,UT Yadav,OF Smith,0,0,0,,0,0,0,0,0,True,bowled,Harpreet Brar,,middle
+1,Punjab Kings,15,3,RD Chahar,UT Yadav,OF Smith,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Punjab Kings,15,4,RD Chahar,UT Yadav,OF Smith,0,0,0,,0,0,0,0,0,True,caught,RD Chahar,N Rana,middle
+1,Punjab Kings,15,5,K Rabada,UT Yadav,OF Smith,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Punjab Kings,15,6,K Rabada,UT Yadav,OF Smith,0,0,0,,0,0,0,0,0,False,,,,middle
 1,Punjab Kings,16,1,OF Smith,CV Varun,K Rabada,1,0,1,,0,0,0,0,0,False,,,,death
 1,Punjab Kings,16,2,K Rabada,CV Varun,OF Smith,0,0,0,,0,0,0,0,0,False,,,,death
 1,Punjab Kings,16,3,K Rabada,CV Varun,OF Smith,0,0,0,,0,0,0,0,0,False,,,,death
@@ -144,16 +144,16 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Kolkata Knight Riders,4,6,SS Iyer,K Rabada,VR Iyer,1,0,1,,0,0,0,0,0,False,,,,powerplay
 2,Kolkata Knight Riders,5,1,SS Iyer,OF Smith,VR Iyer,4,0,4,,0,0,0,0,0,False,,,,powerplay
 2,Kolkata Knight Riders,5,2,SS Iyer,OF Smith,VR Iyer,1,0,1,,0,0,0,0,0,False,,,,powerplay
-2,Kolkata Knight Riders,5,3,VR Iyer,OF Smith,SS Iyer,0,0,0,,0,0,0,0,0,True,caught,VR Iyer,Harpreet Brar,middle
-2,Kolkata Knight Riders,5,4,SW Billings,OF Smith,SS Iyer,4,0,4,,0,0,0,0,0,False,,,,middle
-2,Kolkata Knight Riders,5,5,SW Billings,OF Smith,SS Iyer,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Kolkata Knight Riders,5,6,SW Billings,OF Smith,SS Iyer,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Kolkata Knight Riders,6,1,SS Iyer,K Rabada,SW Billings,4,0,4,,0,0,0,0,0,False,,,,middle
-2,Kolkata Knight Riders,6,2,SS Iyer,K Rabada,SW Billings,1,0,1,,0,0,0,0,0,False,,,,middle
-2,Kolkata Knight Riders,6,3,SW Billings,K Rabada,SS Iyer,2,0,2,,0,0,0,0,0,False,,,,middle
-2,Kolkata Knight Riders,6,4,SW Billings,K Rabada,SS Iyer,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Kolkata Knight Riders,6,5,SW Billings,K Rabada,SS Iyer,2,0,2,,0,0,0,0,0,False,,,,middle
-2,Kolkata Knight Riders,6,6,SW Billings,K Rabada,SS Iyer,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,5,3,VR Iyer,OF Smith,SS Iyer,0,0,0,,0,0,0,0,0,True,caught,VR Iyer,Harpreet Brar,powerplay
+2,Kolkata Knight Riders,5,4,SW Billings,OF Smith,SS Iyer,4,0,4,,0,0,0,0,0,False,,,,powerplay
+2,Kolkata Knight Riders,5,5,SW Billings,OF Smith,SS Iyer,0,0,0,,0,0,0,0,0,False,,,,powerplay
+2,Kolkata Knight Riders,5,6,SW Billings,OF Smith,SS Iyer,0,0,0,,0,0,0,0,0,False,,,,powerplay
+2,Kolkata Knight Riders,6,1,SS Iyer,K Rabada,SW Billings,4,0,4,,0,0,0,0,0,False,,,,powerplay
+2,Kolkata Knight Riders,6,2,SS Iyer,K Rabada,SW Billings,1,0,1,,0,0,0,0,0,False,,,,powerplay
+2,Kolkata Knight Riders,6,3,SW Billings,K Rabada,SS Iyer,2,0,2,,0,0,0,0,0,False,,,,powerplay
+2,Kolkata Knight Riders,6,4,SW Billings,K Rabada,SS Iyer,0,0,0,,0,0,0,0,0,False,,,,powerplay
+2,Kolkata Knight Riders,6,5,SW Billings,K Rabada,SS Iyer,2,0,2,,0,0,0,0,0,False,,,,powerplay
+2,Kolkata Knight Riders,6,6,SW Billings,K Rabada,SS Iyer,0,0,0,,0,0,0,0,0,False,,,,powerplay
 2,Kolkata Knight Riders,7,1,SS Iyer,RD Chahar,SW Billings,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Kolkata Knight Riders,7,2,SS Iyer,RD Chahar,SW Billings,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Kolkata Knight Riders,7,3,SS Iyer,RD Chahar,SW Billings,0,0,0,,0,0,0,0,0,False,,,,middle
@@ -175,37 +175,37 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Kolkata Knight Riders,10,1.wides,AD Russell,Harpreet Brar,SW Billings,0,1,1,wides,1,0,0,0,0,False,,,,middle
 2,Kolkata Knight Riders,10,1,AD Russell,Harpreet Brar,SW Billings,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Kolkata Knight Riders,10,2,AD Russell,Harpreet Brar,SW Billings,6,0,6,,0,0,0,0,0,False,,,,middle
-2,Kolkata Knight Riders,10,3,AD Russell,Harpreet Brar,SW Billings,2,0,2,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,10,4,AD Russell,Harpreet Brar,SW Billings,6,0,6,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,10,5,AD Russell,Harpreet Brar,SW Billings,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,10,6,SW Billings,Harpreet Brar,AD Russell,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,11,1,SW Billings,RD Chahar,AD Russell,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,11,2,AD Russell,RD Chahar,SW Billings,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,11,3,AD Russell,RD Chahar,SW Billings,2,0,2,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,11,4,AD Russell,RD Chahar,SW Billings,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,11,5,SW Billings,RD Chahar,AD Russell,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,11,6,AD Russell,RD Chahar,SW Billings,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,12,1,AD Russell,OF Smith,SW Billings,4,0,4,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,12,2,AD Russell,OF Smith,SW Billings,6,0,6,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,12,3,AD Russell,OF Smith,SW Billings,6,0,6,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,12,4,AD Russell,OF Smith,SW Billings,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,12,5,AD Russell,OF Smith,SW Billings,6,0,6,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,12,6.noballs,AD Russell,OF Smith,SW Billings,1,1,2,noballs,0,1,0,0,0,False,,,,death
-2,Kolkata Knight Riders,12,6,SW Billings,OF Smith,AD Russell,6,0,6,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,13,1,AD Russell,RD Chahar,SW Billings,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,13,2,SW Billings,RD Chahar,AD Russell,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,13,3,AD Russell,RD Chahar,SW Billings,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,13,4,SW Billings,RD Chahar,AD Russell,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,13,5.wides,AD Russell,RD Chahar,SW Billings,0,1,1,wides,1,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,13,5,AD Russell,RD Chahar,SW Billings,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,13,6,AD Russell,RD Chahar,SW Billings,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,14,1,SW Billings,Arshdeep Singh,AD Russell,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,14,2,SW Billings,Arshdeep Singh,AD Russell,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,14,3,SW Billings,Arshdeep Singh,AD Russell,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,14,4.noballs,AD Russell,Arshdeep Singh,SW Billings,4,1,5,noballs,0,1,0,0,0,False,,,,death
-2,Kolkata Knight Riders,14,4,AD Russell,Arshdeep Singh,SW Billings,2,0,2,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,14,5,AD Russell,Arshdeep Singh,SW Billings,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,14,6,AD Russell,Arshdeep Singh,SW Billings,6,0,6,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,15,1,SW Billings,LS Livingstone,AD Russell,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,15,2,AD Russell,LS Livingstone,SW Billings,6,0,6,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,15,3,AD Russell,LS Livingstone,SW Billings,6,0,6,,0,0,0,0,0,False,,,,death
+2,Kolkata Knight Riders,10,3,AD Russell,Harpreet Brar,SW Billings,2,0,2,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,10,4,AD Russell,Harpreet Brar,SW Billings,6,0,6,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,10,5,AD Russell,Harpreet Brar,SW Billings,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,10,6,SW Billings,Harpreet Brar,AD Russell,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,11,1,SW Billings,RD Chahar,AD Russell,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,11,2,AD Russell,RD Chahar,SW Billings,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,11,3,AD Russell,RD Chahar,SW Billings,2,0,2,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,11,4,AD Russell,RD Chahar,SW Billings,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,11,5,SW Billings,RD Chahar,AD Russell,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,11,6,AD Russell,RD Chahar,SW Billings,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,12,1,AD Russell,OF Smith,SW Billings,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,12,2,AD Russell,OF Smith,SW Billings,6,0,6,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,12,3,AD Russell,OF Smith,SW Billings,6,0,6,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,12,4,AD Russell,OF Smith,SW Billings,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,12,5,AD Russell,OF Smith,SW Billings,6,0,6,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,12,6.noballs,AD Russell,OF Smith,SW Billings,1,1,2,noballs,0,1,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,12,6,SW Billings,OF Smith,AD Russell,6,0,6,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,13,1,AD Russell,RD Chahar,SW Billings,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,13,2,SW Billings,RD Chahar,AD Russell,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,13,3,AD Russell,RD Chahar,SW Billings,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,13,4,SW Billings,RD Chahar,AD Russell,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,13,5.wides,AD Russell,RD Chahar,SW Billings,0,1,1,wides,1,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,13,5,AD Russell,RD Chahar,SW Billings,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,13,6,AD Russell,RD Chahar,SW Billings,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,14,1,SW Billings,Arshdeep Singh,AD Russell,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,14,2,SW Billings,Arshdeep Singh,AD Russell,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,14,3,SW Billings,Arshdeep Singh,AD Russell,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,14,4.noballs,AD Russell,Arshdeep Singh,SW Billings,4,1,5,noballs,0,1,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,14,4,AD Russell,Arshdeep Singh,SW Billings,2,0,2,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,14,5,AD Russell,Arshdeep Singh,SW Billings,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,14,6,AD Russell,Arshdeep Singh,SW Billings,6,0,6,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,15,1,SW Billings,LS Livingstone,AD Russell,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,15,2,AD Russell,LS Livingstone,SW Billings,6,0,6,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,15,3,AD Russell,LS Livingstone,SW Billings,6,0,6,,0,0,0,0,0,False,,,,middle

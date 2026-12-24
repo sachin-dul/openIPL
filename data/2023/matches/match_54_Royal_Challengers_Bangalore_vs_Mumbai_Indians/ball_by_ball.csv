@@ -153,13 +153,13 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Mumbai Indians,5,4,Ishan Kishan,PWH de Silva,RG Sharma,0,0,0,,0,0,0,0,0,True,caught,Ishan Kishan,Anuj Rawat,powerplay
 2,Mumbai Indians,5,5,SA Yadav,PWH de Silva,RG Sharma,1,0,1,,0,0,0,0,0,False,,,,powerplay
 2,Mumbai Indians,5,6,RG Sharma,PWH de Silva,SA Yadav,0,0,0,,0,0,0,0,0,True,lbw,RG Sharma,,powerplay
-2,Mumbai Indians,6,1,SA Yadav,Vijaykumar Vyshak,N Wadhera,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Mumbai Indians,6,2,SA Yadav,Vijaykumar Vyshak,N Wadhera,1,0,1,,0,0,0,0,0,False,,,,middle
-2,Mumbai Indians,6,3,N Wadhera,Vijaykumar Vyshak,SA Yadav,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Mumbai Indians,6,4,N Wadhera,Vijaykumar Vyshak,SA Yadav,6,0,6,,0,0,0,0,0,False,,,,middle
-2,Mumbai Indians,6,5,N Wadhera,Vijaykumar Vyshak,SA Yadav,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Mumbai Indians,6,6.wides,N Wadhera,Vijaykumar Vyshak,SA Yadav,0,1,1,wides,1,0,0,0,0,False,,,,middle
-2,Mumbai Indians,6,6,N Wadhera,Vijaykumar Vyshak,SA Yadav,2,0,2,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,6,1,SA Yadav,Vijaykumar Vyshak,N Wadhera,0,0,0,,0,0,0,0,0,False,,,,powerplay
+2,Mumbai Indians,6,2,SA Yadav,Vijaykumar Vyshak,N Wadhera,1,0,1,,0,0,0,0,0,False,,,,powerplay
+2,Mumbai Indians,6,3,N Wadhera,Vijaykumar Vyshak,SA Yadav,0,0,0,,0,0,0,0,0,False,,,,powerplay
+2,Mumbai Indians,6,4,N Wadhera,Vijaykumar Vyshak,SA Yadav,6,0,6,,0,0,0,0,0,False,,,,powerplay
+2,Mumbai Indians,6,5,N Wadhera,Vijaykumar Vyshak,SA Yadav,0,0,0,,0,0,0,0,0,False,,,,powerplay
+2,Mumbai Indians,6,6.wides,N Wadhera,Vijaykumar Vyshak,SA Yadav,0,1,1,wides,1,0,0,0,0,False,,,,powerplay
+2,Mumbai Indians,6,6,N Wadhera,Vijaykumar Vyshak,SA Yadav,2,0,2,,0,0,0,0,0,False,,,,powerplay
 2,Mumbai Indians,7,1,SA Yadav,HV Patel,N Wadhera,4,0,4,,0,0,0,0,0,False,,,,middle
 2,Mumbai Indians,7,2,SA Yadav,HV Patel,N Wadhera,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Mumbai Indians,7,3,N Wadhera,HV Patel,SA Yadav,4,0,4,,0,0,0,0,0,False,,,,middle
@@ -190,34 +190,34 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Mumbai Indians,11,2,SA Yadav,PWH de Silva,N Wadhera,6,0,6,,0,0,0,0,0,False,,,,middle
 2,Mumbai Indians,11,3,SA Yadav,PWH de Silva,N Wadhera,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Mumbai Indians,11,4,N Wadhera,PWH de Silva,SA Yadav,6,0,6,,0,0,0,0,0,False,,,,middle
-2,Mumbai Indians,11,5,N Wadhera,PWH de Silva,SA Yadav,0,0,0,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,11,6,N Wadhera,PWH de Silva,SA Yadav,1,0,1,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,12,1.wides,N Wadhera,JR Hazlewood,SA Yadav,0,1,1,wides,1,0,0,0,0,False,,,,death
-2,Mumbai Indians,12,1,N Wadhera,JR Hazlewood,SA Yadav,0,0,0,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,12,2,N Wadhera,JR Hazlewood,SA Yadav,0,0,0,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,12,3,N Wadhera,JR Hazlewood,SA Yadav,1,0,1,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,12,4,SA Yadav,JR Hazlewood,N Wadhera,0,0,0,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,12,5,SA Yadav,JR Hazlewood,N Wadhera,4,0,4,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,12,6,SA Yadav,JR Hazlewood,N Wadhera,4,0,4,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,13,1,N Wadhera,HV Patel,SA Yadav,1,0,1,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,13,2,SA Yadav,HV Patel,N Wadhera,1,0,1,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,13,"3.legbyes, noballs",N Wadhera,HV Patel,SA Yadav,0,5,5,"legbyes, noballs",0,1,0,4,0,False,,,,death
-2,Mumbai Indians,13,3,N Wadhera,HV Patel,SA Yadav,4,0,4,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,13,4,N Wadhera,HV Patel,SA Yadav,1,0,1,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,13,5,SA Yadav,HV Patel,N Wadhera,4,0,4,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,13,6,SA Yadav,HV Patel,N Wadhera,1,0,1,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,14,1,SA Yadav,Mohammed Siraj,N Wadhera,0,0,0,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,14,2,SA Yadav,Mohammed Siraj,N Wadhera,4,0,4,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,14,3,SA Yadav,Mohammed Siraj,N Wadhera,6,0,6,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,14,4,SA Yadav,Mohammed Siraj,N Wadhera,2,0,2,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,14,5,SA Yadav,Mohammed Siraj,N Wadhera,1,0,1,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,14,6,N Wadhera,Mohammed Siraj,SA Yadav,0,0,0,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,15,1,SA Yadav,PWH de Silva,N Wadhera,6,0,6,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,15,2,SA Yadav,PWH de Silva,N Wadhera,2,0,2,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,15,3,SA Yadav,PWH de Silva,N Wadhera,6,0,6,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,15,4,SA Yadav,PWH de Silva,N Wadhera,1,0,1,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,15,5,N Wadhera,PWH de Silva,SA Yadav,4,0,4,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,15,6,N Wadhera,PWH de Silva,SA Yadav,1,0,1,,0,0,0,0,0,False,,,,death
+2,Mumbai Indians,11,5,N Wadhera,PWH de Silva,SA Yadav,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,11,6,N Wadhera,PWH de Silva,SA Yadav,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,12,1.wides,N Wadhera,JR Hazlewood,SA Yadav,0,1,1,wides,1,0,0,0,0,False,,,,middle
+2,Mumbai Indians,12,1,N Wadhera,JR Hazlewood,SA Yadav,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,12,2,N Wadhera,JR Hazlewood,SA Yadav,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,12,3,N Wadhera,JR Hazlewood,SA Yadav,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,12,4,SA Yadav,JR Hazlewood,N Wadhera,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,12,5,SA Yadav,JR Hazlewood,N Wadhera,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,12,6,SA Yadav,JR Hazlewood,N Wadhera,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,13,1,N Wadhera,HV Patel,SA Yadav,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,13,2,SA Yadav,HV Patel,N Wadhera,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,13,"3.legbyes, noballs",N Wadhera,HV Patel,SA Yadav,0,5,5,"legbyes, noballs",0,1,0,4,0,False,,,,middle
+2,Mumbai Indians,13,3,N Wadhera,HV Patel,SA Yadav,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,13,4,N Wadhera,HV Patel,SA Yadav,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,13,5,SA Yadav,HV Patel,N Wadhera,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,13,6,SA Yadav,HV Patel,N Wadhera,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,14,1,SA Yadav,Mohammed Siraj,N Wadhera,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,14,2,SA Yadav,Mohammed Siraj,N Wadhera,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,14,3,SA Yadav,Mohammed Siraj,N Wadhera,6,0,6,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,14,4,SA Yadav,Mohammed Siraj,N Wadhera,2,0,2,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,14,5,SA Yadav,Mohammed Siraj,N Wadhera,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,14,6,N Wadhera,Mohammed Siraj,SA Yadav,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,15,1,SA Yadav,PWH de Silva,N Wadhera,6,0,6,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,15,2,SA Yadav,PWH de Silva,N Wadhera,2,0,2,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,15,3,SA Yadav,PWH de Silva,N Wadhera,6,0,6,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,15,4,SA Yadav,PWH de Silva,N Wadhera,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,15,5,N Wadhera,PWH de Silva,SA Yadav,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,15,6,N Wadhera,PWH de Silva,SA Yadav,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Mumbai Indians,16,1,N Wadhera,Vijaykumar Vyshak,SA Yadav,1,0,1,,0,0,0,0,0,False,,,,death
 2,Mumbai Indians,16,2.noballs,SA Yadav,Vijaykumar Vyshak,N Wadhera,6,1,7,noballs,0,1,0,0,0,False,,,,death
 2,Mumbai Indians,16,2,SA Yadav,Vijaykumar Vyshak,N Wadhera,4,0,4,,0,0,0,0,0,False,,,,death

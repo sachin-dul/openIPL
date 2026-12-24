@@ -157,11 +157,11 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Mumbai Indians,5,6,Tilak Varma,AD Russell,Ishan Kishan,0,0,0,,0,0,0,0,0,True,caught,Tilak Varma,N Rana,powerplay
 2,Mumbai Indians,6,1,Ishan Kishan,SP Narine,Ramandeep Singh,0,0,0,,0,0,0,0,0,False,,,,powerplay
 2,Mumbai Indians,6,2,Ishan Kishan,SP Narine,Ramandeep Singh,1,0,1,,0,0,0,0,0,False,,,,powerplay
-2,Mumbai Indians,6,3,Ramandeep Singh,SP Narine,Ishan Kishan,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Mumbai Indians,6,4.wides,Ramandeep Singh,SP Narine,Ishan Kishan,0,1,1,wides,1,0,0,0,0,False,,,,middle
-2,Mumbai Indians,6,4,Ramandeep Singh,SP Narine,Ishan Kishan,1,0,1,,0,0,0,0,0,False,,,,middle
-2,Mumbai Indians,6,5,Ishan Kishan,SP Narine,Ramandeep Singh,1,0,1,,0,0,0,0,0,False,,,,middle
-2,Mumbai Indians,6,6,Ramandeep Singh,SP Narine,Ishan Kishan,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,6,3,Ramandeep Singh,SP Narine,Ishan Kishan,0,0,0,,0,0,0,0,0,False,,,,powerplay
+2,Mumbai Indians,6,4.wides,Ramandeep Singh,SP Narine,Ishan Kishan,0,1,1,wides,1,0,0,0,0,False,,,,powerplay
+2,Mumbai Indians,6,4,Ramandeep Singh,SP Narine,Ishan Kishan,1,0,1,,0,0,0,0,0,False,,,,powerplay
+2,Mumbai Indians,6,5,Ishan Kishan,SP Narine,Ramandeep Singh,1,0,1,,0,0,0,0,0,False,,,,powerplay
+2,Mumbai Indians,6,6,Ramandeep Singh,SP Narine,Ishan Kishan,1,0,1,,0,0,0,0,0,False,,,,powerplay
 2,Mumbai Indians,7,1,Ramandeep Singh,CV Varun,Ishan Kishan,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Mumbai Indians,7,2,Ishan Kishan,CV Varun,Ramandeep Singh,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Mumbai Indians,7,3,Ramandeep Singh,CV Varun,Ishan Kishan,1,0,1,,0,0,0,0,0,False,,,,middle
@@ -194,28 +194,28 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Mumbai Indians,11,6,TH David,AD Russell,Ishan Kishan,4,0,4,,0,0,0,0,0,False,,,,middle
 2,Mumbai Indians,12,1,Ishan Kishan,SP Narine,TH David,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Mumbai Indians,12,2,Ishan Kishan,SP Narine,TH David,1,0,1,,0,0,0,0,0,False,,,,middle
-2,Mumbai Indians,12,3,TH David,SP Narine,Ishan Kishan,0,0,0,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,12,4,TH David,SP Narine,Ishan Kishan,0,0,0,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,12,5,TH David,SP Narine,Ishan Kishan,0,0,0,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,12,6,TH David,SP Narine,Ishan Kishan,1,0,1,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,13,1,TH David,CV Varun,Ishan Kishan,0,0,0,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,13,2,TH David,CV Varun,Ishan Kishan,0,0,0,,0,0,0,0,0,True,caught,TH David,AM Rahane,death
-2,Mumbai Indians,13,3,KA Pollard,CV Varun,Ishan Kishan,0,0,0,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,13,4,KA Pollard,CV Varun,Ishan Kishan,6,0,6,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,13,5,KA Pollard,CV Varun,Ishan Kishan,1,0,1,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,13,6,Ishan Kishan,CV Varun,KA Pollard,0,0,0,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,14,1,KA Pollard,SP Narine,Ishan Kishan,1,0,1,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,14,2,Ishan Kishan,SP Narine,KA Pollard,6,0,6,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,14,3,Ishan Kishan,SP Narine,KA Pollard,1,0,1,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,14,4,KA Pollard,SP Narine,Ishan Kishan,0,0,0,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,14,5,KA Pollard,SP Narine,Ishan Kishan,1,0,1,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,14,6,Ishan Kishan,SP Narine,KA Pollard,1,0,1,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,15,1,Ishan Kishan,PJ Cummins,KA Pollard,0,0,0,,0,0,0,0,0,True,caught,Ishan Kishan,RK Singh,death
-2,Mumbai Indians,15,2,DR Sams,PJ Cummins,KA Pollard,1,0,1,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,15,3,KA Pollard,PJ Cummins,DR Sams,1,0,1,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,15,4,DR Sams,PJ Cummins,KA Pollard,0,0,0,,0,0,0,0,0,True,caught,DR Sams,SP Jackson,death
-2,Mumbai Indians,15,5,M Ashwin,PJ Cummins,KA Pollard,0,0,0,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,15,6,M Ashwin,PJ Cummins,KA Pollard,0,0,0,,0,0,0,0,0,True,caught,M Ashwin,CV Varun,death
+2,Mumbai Indians,12,3,TH David,SP Narine,Ishan Kishan,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,12,4,TH David,SP Narine,Ishan Kishan,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,12,5,TH David,SP Narine,Ishan Kishan,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,12,6,TH David,SP Narine,Ishan Kishan,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,13,1,TH David,CV Varun,Ishan Kishan,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,13,2,TH David,CV Varun,Ishan Kishan,0,0,0,,0,0,0,0,0,True,caught,TH David,AM Rahane,middle
+2,Mumbai Indians,13,3,KA Pollard,CV Varun,Ishan Kishan,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,13,4,KA Pollard,CV Varun,Ishan Kishan,6,0,6,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,13,5,KA Pollard,CV Varun,Ishan Kishan,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,13,6,Ishan Kishan,CV Varun,KA Pollard,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,14,1,KA Pollard,SP Narine,Ishan Kishan,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,14,2,Ishan Kishan,SP Narine,KA Pollard,6,0,6,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,14,3,Ishan Kishan,SP Narine,KA Pollard,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,14,4,KA Pollard,SP Narine,Ishan Kishan,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,14,5,KA Pollard,SP Narine,Ishan Kishan,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,14,6,Ishan Kishan,SP Narine,KA Pollard,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,15,1,Ishan Kishan,PJ Cummins,KA Pollard,0,0,0,,0,0,0,0,0,True,caught,Ishan Kishan,RK Singh,middle
+2,Mumbai Indians,15,2,DR Sams,PJ Cummins,KA Pollard,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,15,3,KA Pollard,PJ Cummins,DR Sams,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,15,4,DR Sams,PJ Cummins,KA Pollard,0,0,0,,0,0,0,0,0,True,caught,DR Sams,SP Jackson,middle
+2,Mumbai Indians,15,5,M Ashwin,PJ Cummins,KA Pollard,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,15,6,M Ashwin,PJ Cummins,KA Pollard,0,0,0,,0,0,0,0,0,True,caught,M Ashwin,CV Varun,middle
 2,Mumbai Indians,16,1,KA Pollard,TG Southee,K Kartikeya,2,0,2,,0,0,0,0,0,False,,,,death
 2,Mumbai Indians,16,2,KA Pollard,TG Southee,K Kartikeya,0,1,1,legbyes,0,0,0,1,0,False,,,,death
 2,Mumbai Indians,16,3,K Kartikeya,TG Southee,KA Pollard,1,0,1,,0,0,0,0,0,False,,,,death

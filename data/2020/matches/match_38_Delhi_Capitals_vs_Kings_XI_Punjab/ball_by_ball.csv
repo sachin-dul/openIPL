@@ -159,8 +159,8 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Kings XI Punjab,6,2,CH Gayle,R Ashwin,MA Agarwal,0,0,0,,0,0,0,0,0,True,bowled,CH Gayle,,powerplay
 2,Kings XI Punjab,6,3,N Pooran,R Ashwin,MA Agarwal,4,0,4,,0,0,0,0,0,False,,,,powerplay
 2,Kings XI Punjab,6,4,N Pooran,R Ashwin,MA Agarwal,0,0,0,,0,0,0,0,0,False,,,,powerplay
-2,Kings XI Punjab,6,5,N Pooran,R Ashwin,MA Agarwal,0,0,0,,0,0,0,0,0,True,run out,MA Agarwal,,middle
-2,Kings XI Punjab,6,6,GJ Maxwell,R Ashwin,N Pooran,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,6,5,N Pooran,R Ashwin,MA Agarwal,0,0,0,,0,0,0,0,0,True,run out,MA Agarwal,,powerplay
+2,Kings XI Punjab,6,6,GJ Maxwell,R Ashwin,N Pooran,1,0,1,,0,0,0,0,0,False,,,,powerplay
 2,Kings XI Punjab,7,1.wides,GJ Maxwell,K Rabada,N Pooran,0,1,1,wides,1,0,0,0,0,False,,,,middle
 2,Kings XI Punjab,7,1,GJ Maxwell,K Rabada,N Pooran,2,0,2,,0,0,0,0,0,False,,,,middle
 2,Kings XI Punjab,7,2,GJ Maxwell,K Rabada,N Pooran,0,0,0,,0,0,0,0,0,False,,,,middle
@@ -202,22 +202,22 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Kings XI Punjab,12,6,GJ Maxwell,R Ashwin,N Pooran,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Kings XI Punjab,13,1,GJ Maxwell,K Rabada,N Pooran,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Kings XI Punjab,13,2,N Pooran,K Rabada,GJ Maxwell,4,0,4,,0,0,0,0,0,False,,,,middle
-2,Kings XI Punjab,13,3,N Pooran,K Rabada,GJ Maxwell,0,0,0,,0,0,0,0,0,True,caught,N Pooran,RR Pant,death
-2,Kings XI Punjab,13,4,DJ Hooda,K Rabada,GJ Maxwell,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,13,5,DJ Hooda,K Rabada,GJ Maxwell,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,13,6,GJ Maxwell,K Rabada,DJ Hooda,4,0,4,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,14,1,DJ Hooda,DR Sams,GJ Maxwell,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,14,2,GJ Maxwell,DR Sams,DJ Hooda,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,14,3,GJ Maxwell,DR Sams,DJ Hooda,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,14,4,DJ Hooda,DR Sams,GJ Maxwell,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,14,5,DJ Hooda,DR Sams,GJ Maxwell,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,14,6,GJ Maxwell,DR Sams,DJ Hooda,4,0,4,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,15,1,DJ Hooda,AR Patel,GJ Maxwell,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,15,2,DJ Hooda,AR Patel,GJ Maxwell,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,15,3,GJ Maxwell,AR Patel,DJ Hooda,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,15,4,DJ Hooda,AR Patel,GJ Maxwell,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,15,5,DJ Hooda,AR Patel,GJ Maxwell,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,15,6,GJ Maxwell,AR Patel,DJ Hooda,1,0,1,,0,0,0,0,0,False,,,,death
+2,Kings XI Punjab,13,3,N Pooran,K Rabada,GJ Maxwell,0,0,0,,0,0,0,0,0,True,caught,N Pooran,RR Pant,middle
+2,Kings XI Punjab,13,4,DJ Hooda,K Rabada,GJ Maxwell,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,13,5,DJ Hooda,K Rabada,GJ Maxwell,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,13,6,GJ Maxwell,K Rabada,DJ Hooda,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,14,1,DJ Hooda,DR Sams,GJ Maxwell,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,14,2,GJ Maxwell,DR Sams,DJ Hooda,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,14,3,GJ Maxwell,DR Sams,DJ Hooda,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,14,4,DJ Hooda,DR Sams,GJ Maxwell,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,14,5,DJ Hooda,DR Sams,GJ Maxwell,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,14,6,GJ Maxwell,DR Sams,DJ Hooda,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,15,1,DJ Hooda,AR Patel,GJ Maxwell,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,15,2,DJ Hooda,AR Patel,GJ Maxwell,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,15,3,GJ Maxwell,AR Patel,DJ Hooda,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,15,4,DJ Hooda,AR Patel,GJ Maxwell,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,15,5,DJ Hooda,AR Patel,GJ Maxwell,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,15,6,GJ Maxwell,AR Patel,DJ Hooda,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Kings XI Punjab,16,1,GJ Maxwell,K Rabada,DJ Hooda,1,0,1,,0,0,0,0,0,False,,,,death
 2,Kings XI Punjab,16,2,DJ Hooda,K Rabada,GJ Maxwell,0,0,0,,0,0,0,0,0,False,,,,death
 2,Kings XI Punjab,16,3,DJ Hooda,K Rabada,GJ Maxwell,1,0,1,,0,0,0,0,0,False,,,,death

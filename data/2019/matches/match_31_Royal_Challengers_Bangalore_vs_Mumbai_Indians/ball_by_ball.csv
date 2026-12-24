@@ -156,8 +156,8 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Mumbai Indians,6,2,RG Sharma,Navdeep Saini,Q de Kock,4,0,4,,0,0,0,0,0,False,,,,powerplay
 2,Mumbai Indians,6,3,RG Sharma,Navdeep Saini,Q de Kock,1,0,1,,0,0,0,0,0,False,,,,powerplay
 2,Mumbai Indians,6,4,Q de Kock,Navdeep Saini,RG Sharma,6,0,6,,0,0,0,0,0,False,,,,powerplay
-2,Mumbai Indians,6,5,Q de Kock,Navdeep Saini,RG Sharma,1,0,1,,0,0,0,0,0,False,,,,middle
-2,Mumbai Indians,6,6,RG Sharma,Navdeep Saini,Q de Kock,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,6,5,Q de Kock,Navdeep Saini,RG Sharma,1,0,1,,0,0,0,0,0,False,,,,powerplay
+2,Mumbai Indians,6,6,RG Sharma,Navdeep Saini,Q de Kock,1,0,1,,0,0,0,0,0,False,,,,powerplay
 2,Mumbai Indians,7,1,RG Sharma,P Negi,Q de Kock,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Mumbai Indians,7,2,RG Sharma,P Negi,Q de Kock,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Mumbai Indians,7,3,Q de Kock,P Negi,RG Sharma,0,0,0,,0,0,0,0,0,False,,,,middle
@@ -196,23 +196,23 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Mumbai Indians,12,6,SA Yadav,MM Ali,KH Pandya,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Mumbai Indians,13,1,KH Pandya,YS Chahal,SA Yadav,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Mumbai Indians,13,2,SA Yadav,YS Chahal,KH Pandya,4,0,4,,0,0,0,0,0,False,,,,middle
-2,Mumbai Indians,13,3,SA Yadav,YS Chahal,KH Pandya,0,0,0,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,13,4,SA Yadav,YS Chahal,KH Pandya,1,0,1,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,13,5,KH Pandya,YS Chahal,SA Yadav,0,0,0,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,13,6,KH Pandya,YS Chahal,SA Yadav,0,0,0,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,14,1,SA Yadav,MM Ali,KH Pandya,1,0,1,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,14,2,KH Pandya,MM Ali,SA Yadav,1,0,1,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,14,3,SA Yadav,MM Ali,KH Pandya,1,0,1,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,14,4,KH Pandya,MM Ali,SA Yadav,0,0,0,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,14,5,KH Pandya,MM Ali,SA Yadav,0,0,0,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,14,6,KH Pandya,MM Ali,SA Yadav,0,0,0,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,15,1,SA Yadav,P Negi,KH Pandya,0,0,0,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,15,2,SA Yadav,P Negi,KH Pandya,4,0,4,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,15,3,SA Yadav,P Negi,KH Pandya,1,0,1,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,15,4.wides,KH Pandya,P Negi,SA Yadav,0,1,1,wides,1,0,0,0,0,False,,,,death
-2,Mumbai Indians,15,4,KH Pandya,P Negi,SA Yadav,0,0,0,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,15,5,KH Pandya,P Negi,SA Yadav,1,0,1,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,15,6,SA Yadav,P Negi,KH Pandya,1,0,1,,0,0,0,0,0,False,,,,death
+2,Mumbai Indians,13,3,SA Yadav,YS Chahal,KH Pandya,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,13,4,SA Yadav,YS Chahal,KH Pandya,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,13,5,KH Pandya,YS Chahal,SA Yadav,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,13,6,KH Pandya,YS Chahal,SA Yadav,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,14,1,SA Yadav,MM Ali,KH Pandya,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,14,2,KH Pandya,MM Ali,SA Yadav,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,14,3,SA Yadav,MM Ali,KH Pandya,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,14,4,KH Pandya,MM Ali,SA Yadav,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,14,5,KH Pandya,MM Ali,SA Yadav,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,14,6,KH Pandya,MM Ali,SA Yadav,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,15,1,SA Yadav,P Negi,KH Pandya,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,15,2,SA Yadav,P Negi,KH Pandya,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,15,3,SA Yadav,P Negi,KH Pandya,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,15,4.wides,KH Pandya,P Negi,SA Yadav,0,1,1,wides,1,0,0,0,0,False,,,,middle
+2,Mumbai Indians,15,4,KH Pandya,P Negi,SA Yadav,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,15,5,KH Pandya,P Negi,SA Yadav,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,15,6,SA Yadav,P Negi,KH Pandya,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Mumbai Indians,16,1,SA Yadav,YS Chahal,KH Pandya,0,0,0,,0,0,0,0,0,False,,,,death
 2,Mumbai Indians,16,2,SA Yadav,YS Chahal,KH Pandya,2,0,2,,0,0,0,0,0,False,,,,death
 2,Mumbai Indians,16,3,SA Yadav,YS Chahal,KH Pandya,0,0,0,,0,0,0,0,0,True,caught,SA Yadav,Navdeep Saini,death

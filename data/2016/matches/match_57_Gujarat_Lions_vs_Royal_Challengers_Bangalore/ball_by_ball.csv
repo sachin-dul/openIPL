@@ -35,7 +35,7 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 1,Gujarat Lions,6,4,KD Karthik,SR Watson,DR Smith,0,0,0,,0,0,0,0,0,False,,,,powerplay
 1,Gujarat Lions,6,5,KD Karthik,SR Watson,DR Smith,0,0,0,,0,0,0,0,0,False,,,,powerplay
 1,Gujarat Lions,6,6,KD Karthik,SR Watson,DR Smith,1,0,1,,0,0,0,0,0,False,,,,powerplay
-1,Gujarat Lions,7,1.wides,KD Karthik,CJ Jordan,DR Smith,0,1,1,wides,1,0,0,0,0,False,,,,powerplay
+1,Gujarat Lions,7,1.wides,KD Karthik,CJ Jordan,DR Smith,0,1,1,wides,1,0,0,0,0,False,,,,middle
 1,Gujarat Lions,7,1,KD Karthik,CJ Jordan,DR Smith,0,1,1,legbyes,0,0,0,1,0,False,,,,middle
 1,Gujarat Lions,7,2,DR Smith,CJ Jordan,KD Karthik,0,0,0,,0,0,0,0,0,False,,,,middle
 1,Gujarat Lions,7,3,DR Smith,CJ Jordan,KD Karthik,0,0,0,,0,0,0,0,0,False,,,,middle
@@ -159,9 +159,9 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Royal Challengers Bangalore,6,1,AB de Villiers,DS Kulkarni,Sachin Baby,1,0,1,,0,0,0,0,0,False,,,,powerplay
 2,Royal Challengers Bangalore,6,2,Sachin Baby,DS Kulkarni,AB de Villiers,0,0,0,,0,0,0,0,0,False,,,,powerplay
 2,Royal Challengers Bangalore,6,3,Sachin Baby,DS Kulkarni,AB de Villiers,0,0,0,,0,0,0,0,0,True,caught,Sachin Baby,SB Jakati,powerplay
-2,Royal Challengers Bangalore,6,4,STR Binny,DS Kulkarni,AB de Villiers,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Royal Challengers Bangalore,6,5,STR Binny,DS Kulkarni,AB de Villiers,1,0,1,,0,0,0,0,0,False,,,,middle
-2,Royal Challengers Bangalore,6,6,AB de Villiers,DS Kulkarni,STR Binny,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,6,4,STR Binny,DS Kulkarni,AB de Villiers,0,0,0,,0,0,0,0,0,False,,,,powerplay
+2,Royal Challengers Bangalore,6,5,STR Binny,DS Kulkarni,AB de Villiers,1,0,1,,0,0,0,0,0,False,,,,powerplay
+2,Royal Challengers Bangalore,6,6,AB de Villiers,DS Kulkarni,STR Binny,1,0,1,,0,0,0,0,0,False,,,,powerplay
 2,Royal Challengers Bangalore,7,1,AB de Villiers,RA Jadeja,STR Binny,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Royal Challengers Bangalore,7,2,STR Binny,RA Jadeja,AB de Villiers,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Royal Challengers Bangalore,7,3,STR Binny,RA Jadeja,AB de Villiers,0,0,0,,0,0,0,0,0,False,,,,middle
@@ -199,25 +199,25 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Royal Challengers Bangalore,12,3,Iqbal Abdulla,DJ Bravo,AB de Villiers,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Royal Challengers Bangalore,12,4,AB de Villiers,DJ Bravo,Iqbal Abdulla,4,0,4,,0,0,0,0,0,False,,,,middle
 2,Royal Challengers Bangalore,12,5,AB de Villiers,DJ Bravo,Iqbal Abdulla,1,0,1,,0,0,0,0,0,False,,,,middle
-2,Royal Challengers Bangalore,12,6,Iqbal Abdulla,DJ Bravo,AB de Villiers,0,0,0,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,13,1,AB de Villiers,RA Jadeja,Iqbal Abdulla,0,0,0,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,13,2,AB de Villiers,RA Jadeja,Iqbal Abdulla,1,0,1,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,13,3,Iqbal Abdulla,RA Jadeja,AB de Villiers,0,0,0,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,13,4,Iqbal Abdulla,RA Jadeja,AB de Villiers,1,0,1,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,13,5,AB de Villiers,RA Jadeja,Iqbal Abdulla,1,0,1,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,13,6,Iqbal Abdulla,RA Jadeja,AB de Villiers,0,0,0,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,14,1,AB de Villiers,DJ Bravo,Iqbal Abdulla,1,0,1,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,14,2,Iqbal Abdulla,DJ Bravo,AB de Villiers,0,0,0,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,14,3,Iqbal Abdulla,DJ Bravo,AB de Villiers,1,0,1,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,14,4,AB de Villiers,DJ Bravo,Iqbal Abdulla,1,0,1,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,14,5,Iqbal Abdulla,DJ Bravo,AB de Villiers,0,0,0,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,14,6,Iqbal Abdulla,DJ Bravo,AB de Villiers,1,0,1,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,15,1,Iqbal Abdulla,DR Smith,AB de Villiers,0,0,0,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,15,2,Iqbal Abdulla,DR Smith,AB de Villiers,1,0,1,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,15,3,AB de Villiers,DR Smith,Iqbal Abdulla,4,0,4,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,15,4,AB de Villiers,DR Smith,Iqbal Abdulla,6,0,6,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,15,5,AB de Villiers,DR Smith,Iqbal Abdulla,1,0,1,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,15,6,Iqbal Abdulla,DR Smith,AB de Villiers,2,0,2,,0,0,0,0,0,False,,,,death
+2,Royal Challengers Bangalore,12,6,Iqbal Abdulla,DJ Bravo,AB de Villiers,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,13,1,AB de Villiers,RA Jadeja,Iqbal Abdulla,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,13,2,AB de Villiers,RA Jadeja,Iqbal Abdulla,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,13,3,Iqbal Abdulla,RA Jadeja,AB de Villiers,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,13,4,Iqbal Abdulla,RA Jadeja,AB de Villiers,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,13,5,AB de Villiers,RA Jadeja,Iqbal Abdulla,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,13,6,Iqbal Abdulla,RA Jadeja,AB de Villiers,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,14,1,AB de Villiers,DJ Bravo,Iqbal Abdulla,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,14,2,Iqbal Abdulla,DJ Bravo,AB de Villiers,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,14,3,Iqbal Abdulla,DJ Bravo,AB de Villiers,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,14,4,AB de Villiers,DJ Bravo,Iqbal Abdulla,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,14,5,Iqbal Abdulla,DJ Bravo,AB de Villiers,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,14,6,Iqbal Abdulla,DJ Bravo,AB de Villiers,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,15,1,Iqbal Abdulla,DR Smith,AB de Villiers,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,15,2,Iqbal Abdulla,DR Smith,AB de Villiers,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,15,3,AB de Villiers,DR Smith,Iqbal Abdulla,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,15,4,AB de Villiers,DR Smith,Iqbal Abdulla,6,0,6,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,15,5,AB de Villiers,DR Smith,Iqbal Abdulla,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,15,6,Iqbal Abdulla,DR Smith,AB de Villiers,2,0,2,,0,0,0,0,0,False,,,,middle
 2,Royal Challengers Bangalore,16,1,AB de Villiers,SB Jakati,Iqbal Abdulla,6,0,6,,0,0,0,0,0,False,,,,death
 2,Royal Challengers Bangalore,16,2,AB de Villiers,SB Jakati,Iqbal Abdulla,1,0,1,,0,0,0,0,0,False,,,,death
 2,Royal Challengers Bangalore,16,3,Iqbal Abdulla,SB Jakati,AB de Villiers,1,0,1,,0,0,0,0,0,False,,,,death

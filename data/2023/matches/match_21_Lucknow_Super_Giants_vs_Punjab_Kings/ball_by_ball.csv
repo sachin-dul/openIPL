@@ -161,7 +161,7 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Punjab Kings,6,3,Harpreet Singh,K Gowtham,MW Short,1,0,1,,0,0,0,0,0,False,,,,powerplay
 2,Punjab Kings,6,4,MW Short,K Gowtham,Harpreet Singh,6,0,6,,0,0,0,0,0,False,,,,powerplay
 2,Punjab Kings,6,5,MW Short,K Gowtham,Harpreet Singh,0,0,0,,0,0,0,0,0,False,,,,powerplay
-2,Punjab Kings,6,6,MW Short,K Gowtham,Harpreet Singh,0,0,0,,0,0,0,0,0,True,caught,MW Short,MP Stoinis,middle
+2,Punjab Kings,6,6,MW Short,K Gowtham,Harpreet Singh,0,0,0,,0,0,0,0,0,True,caught,MW Short,MP Stoinis,powerplay
 2,Punjab Kings,7,1,Harpreet Singh,Avesh Khan,Sikandar Raza,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Punjab Kings,7,2,Harpreet Singh,Avesh Khan,Sikandar Raza,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Punjab Kings,7,3,Sikandar Raza,Avesh Khan,Harpreet Singh,0,0,0,,0,0,0,0,0,False,,,,middle
@@ -202,21 +202,21 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Punjab Kings,13,2,Sikandar Raza,KH Pandya,SM Curran,6,0,6,,0,0,0,0,0,False,,,,middle
 2,Punjab Kings,13,3,Sikandar Raza,KH Pandya,SM Curran,6,0,6,,0,0,0,0,0,False,,,,middle
 2,Punjab Kings,13,4,Sikandar Raza,KH Pandya,SM Curran,4,0,4,,0,0,0,0,0,False,,,,middle
-2,Punjab Kings,13,5,Sikandar Raza,KH Pandya,SM Curran,1,0,1,,0,0,0,0,0,False,,,,death
-2,Punjab Kings,13,6,SM Curran,KH Pandya,Sikandar Raza,0,0,0,,0,0,0,0,0,False,,,,death
-2,Punjab Kings,14,1,Sikandar Raza,K Gowtham,SM Curran,4,0,4,,0,0,0,0,0,False,,,,death
-2,Punjab Kings,14,2,Sikandar Raza,K Gowtham,SM Curran,0,0,0,,0,0,0,0,0,False,,,,death
-2,Punjab Kings,14,3.wides,Sikandar Raza,K Gowtham,SM Curran,0,1,1,wides,1,0,0,0,0,False,,,,death
-2,Punjab Kings,14,3,Sikandar Raza,K Gowtham,SM Curran,1,0,1,,0,0,0,0,0,False,,,,death
-2,Punjab Kings,14,4,SM Curran,K Gowtham,Sikandar Raza,1,0,1,,0,0,0,0,0,False,,,,death
-2,Punjab Kings,14,5,Sikandar Raza,K Gowtham,SM Curran,1,0,1,,0,0,0,0,0,False,,,,death
-2,Punjab Kings,14,6,SM Curran,K Gowtham,Sikandar Raza,1,0,1,,0,0,0,0,0,False,,,,death
-2,Punjab Kings,15,1,SM Curran,Ravi Bishnoi,Sikandar Raza,0,0,0,,0,0,0,0,0,False,,,,death
-2,Punjab Kings,15,2,SM Curran,Ravi Bishnoi,Sikandar Raza,4,0,4,,0,0,0,0,0,False,,,,death
-2,Punjab Kings,15,3,SM Curran,Ravi Bishnoi,Sikandar Raza,0,0,0,,0,0,0,0,0,True,caught,SM Curran,KH Pandya,death
-2,Punjab Kings,15,4,JM Sharma,Ravi Bishnoi,Sikandar Raza,1,0,1,,0,0,0,0,0,False,,,,death
-2,Punjab Kings,15,5,Sikandar Raza,Ravi Bishnoi,JM Sharma,0,0,0,,0,0,0,0,0,False,,,,death
-2,Punjab Kings,15,6,Sikandar Raza,Ravi Bishnoi,JM Sharma,2,0,2,,0,0,0,0,0,False,,,,death
+2,Punjab Kings,13,5,Sikandar Raza,KH Pandya,SM Curran,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Punjab Kings,13,6,SM Curran,KH Pandya,Sikandar Raza,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Punjab Kings,14,1,Sikandar Raza,K Gowtham,SM Curran,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Punjab Kings,14,2,Sikandar Raza,K Gowtham,SM Curran,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Punjab Kings,14,3.wides,Sikandar Raza,K Gowtham,SM Curran,0,1,1,wides,1,0,0,0,0,False,,,,middle
+2,Punjab Kings,14,3,Sikandar Raza,K Gowtham,SM Curran,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Punjab Kings,14,4,SM Curran,K Gowtham,Sikandar Raza,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Punjab Kings,14,5,Sikandar Raza,K Gowtham,SM Curran,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Punjab Kings,14,6,SM Curran,K Gowtham,Sikandar Raza,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Punjab Kings,15,1,SM Curran,Ravi Bishnoi,Sikandar Raza,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Punjab Kings,15,2,SM Curran,Ravi Bishnoi,Sikandar Raza,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Punjab Kings,15,3,SM Curran,Ravi Bishnoi,Sikandar Raza,0,0,0,,0,0,0,0,0,True,caught,SM Curran,KH Pandya,middle
+2,Punjab Kings,15,4,JM Sharma,Ravi Bishnoi,Sikandar Raza,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Punjab Kings,15,5,Sikandar Raza,Ravi Bishnoi,JM Sharma,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Punjab Kings,15,6,Sikandar Raza,Ravi Bishnoi,JM Sharma,2,0,2,,0,0,0,0,0,False,,,,middle
 2,Punjab Kings,16,1,JM Sharma,MA Wood,Sikandar Raza,0,0,0,,0,0,0,0,0,False,,,,death
 2,Punjab Kings,16,2,JM Sharma,MA Wood,Sikandar Raza,1,0,1,,0,0,0,0,0,False,,,,death
 2,Punjab Kings,16,3,Sikandar Raza,MA Wood,JM Sharma,4,0,4,,0,0,0,0,0,False,,,,death

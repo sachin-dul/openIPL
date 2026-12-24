@@ -33,8 +33,8 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 1,Deccan Chargers,6,2,PA Patel,RP Singh,S Dhawan,0,0,0,,0,0,0,0,0,False,,,,powerplay
 1,Deccan Chargers,6,3,PA Patel,RP Singh,S Dhawan,0,0,0,,0,0,0,0,0,True,caught,PA Patel,MM Patel,powerplay
 1,Deccan Chargers,6,4,IR Jaggi,RP Singh,S Dhawan,1,0,1,,0,0,0,0,0,False,,,,powerplay
-1,Deccan Chargers,6,5,S Dhawan,RP Singh,IR Jaggi,0,0,0,,0,0,0,0,0,False,,,,middle
-1,Deccan Chargers,6,6,S Dhawan,RP Singh,IR Jaggi,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Deccan Chargers,6,5,S Dhawan,RP Singh,IR Jaggi,0,0,0,,0,0,0,0,0,False,,,,powerplay
+1,Deccan Chargers,6,6,S Dhawan,RP Singh,IR Jaggi,0,0,0,,0,0,0,0,0,False,,,,powerplay
 1,Deccan Chargers,7,1,IR Jaggi,MM Patel,S Dhawan,0,0,0,,0,0,0,0,0,False,,,,middle
 1,Deccan Chargers,7,2,IR Jaggi,MM Patel,S Dhawan,1,0,1,,0,0,0,0,0,False,,,,middle
 1,Deccan Chargers,7,3,S Dhawan,MM Patel,IR Jaggi,1,0,1,,0,0,0,0,0,False,,,,middle
@@ -74,23 +74,23 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 1,Deccan Chargers,12,5,DT Christian,Harbhajan Singh,JP Duminy,1,0,1,,0,0,0,0,0,False,,,,middle
 1,Deccan Chargers,12,6,JP Duminy,Harbhajan Singh,DT Christian,0,0,0,,0,0,0,0,0,False,,,,middle
 1,Deccan Chargers,13,1,DT Christian,JEC Franklin,JP Duminy,0,0,0,,0,0,0,0,0,True,caught,DT Christian,RG Sharma,middle
-1,Deccan Chargers,13,2,B Chipli,JEC Franklin,JP Duminy,0,0,0,,0,0,0,0,0,False,,,,death
-1,Deccan Chargers,13,3,B Chipli,JEC Franklin,JP Duminy,1,0,1,,0,0,0,0,0,False,,,,death
-1,Deccan Chargers,13,4,JP Duminy,JEC Franklin,B Chipli,0,0,0,,0,0,0,0,0,False,,,,death
-1,Deccan Chargers,13,5,JP Duminy,JEC Franklin,B Chipli,1,0,1,,0,0,0,0,0,False,,,,death
-1,Deccan Chargers,13,6,B Chipli,JEC Franklin,JP Duminy,0,0,0,,0,0,0,0,0,True,caught,B Chipli,Harbhajan Singh,death
-1,Deccan Chargers,14,1,A Ashish Reddy,RJ Peterson,JP Duminy,0,0,0,,0,0,0,0,0,False,,,,death
-1,Deccan Chargers,14,2,A Ashish Reddy,RJ Peterson,JP Duminy,0,0,0,,0,0,0,0,0,False,,,,death
-1,Deccan Chargers,14,3,A Ashish Reddy,RJ Peterson,JP Duminy,0,0,0,,0,0,0,0,0,False,,,,death
-1,Deccan Chargers,14,4,A Ashish Reddy,RJ Peterson,JP Duminy,1,0,1,,0,0,0,0,0,False,,,,death
-1,Deccan Chargers,14,5,JP Duminy,RJ Peterson,A Ashish Reddy,1,0,1,,0,0,0,0,0,False,,,,death
-1,Deccan Chargers,14,6,A Ashish Reddy,RJ Peterson,JP Duminy,6,0,6,,0,0,0,0,0,False,,,,death
-1,Deccan Chargers,15,1,JP Duminy,JEC Franklin,A Ashish Reddy,4,0,4,,0,0,0,0,0,False,,,,death
-1,Deccan Chargers,15,2,JP Duminy,JEC Franklin,A Ashish Reddy,0,0,0,,0,0,0,0,0,False,,,,death
-1,Deccan Chargers,15,3,JP Duminy,JEC Franklin,A Ashish Reddy,1,0,1,,0,0,0,0,0,False,,,,death
-1,Deccan Chargers,15,4,A Ashish Reddy,JEC Franklin,JP Duminy,2,0,2,,0,0,0,0,0,False,,,,death
-1,Deccan Chargers,15,5,A Ashish Reddy,JEC Franklin,JP Duminy,0,0,0,,0,0,0,0,0,False,,,,death
-1,Deccan Chargers,15,6,A Ashish Reddy,JEC Franklin,JP Duminy,1,0,1,,0,0,0,0,0,False,,,,death
+1,Deccan Chargers,13,2,B Chipli,JEC Franklin,JP Duminy,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Deccan Chargers,13,3,B Chipli,JEC Franklin,JP Duminy,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Deccan Chargers,13,4,JP Duminy,JEC Franklin,B Chipli,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Deccan Chargers,13,5,JP Duminy,JEC Franklin,B Chipli,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Deccan Chargers,13,6,B Chipli,JEC Franklin,JP Duminy,0,0,0,,0,0,0,0,0,True,caught,B Chipli,Harbhajan Singh,middle
+1,Deccan Chargers,14,1,A Ashish Reddy,RJ Peterson,JP Duminy,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Deccan Chargers,14,2,A Ashish Reddy,RJ Peterson,JP Duminy,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Deccan Chargers,14,3,A Ashish Reddy,RJ Peterson,JP Duminy,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Deccan Chargers,14,4,A Ashish Reddy,RJ Peterson,JP Duminy,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Deccan Chargers,14,5,JP Duminy,RJ Peterson,A Ashish Reddy,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Deccan Chargers,14,6,A Ashish Reddy,RJ Peterson,JP Duminy,6,0,6,,0,0,0,0,0,False,,,,middle
+1,Deccan Chargers,15,1,JP Duminy,JEC Franklin,A Ashish Reddy,4,0,4,,0,0,0,0,0,False,,,,middle
+1,Deccan Chargers,15,2,JP Duminy,JEC Franklin,A Ashish Reddy,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Deccan Chargers,15,3,JP Duminy,JEC Franklin,A Ashish Reddy,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Deccan Chargers,15,4,A Ashish Reddy,JEC Franklin,JP Duminy,2,0,2,,0,0,0,0,0,False,,,,middle
+1,Deccan Chargers,15,5,A Ashish Reddy,JEC Franklin,JP Duminy,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Deccan Chargers,15,6,A Ashish Reddy,JEC Franklin,JP Duminy,1,0,1,,0,0,0,0,0,False,,,,middle
 1,Deccan Chargers,16,1,A Ashish Reddy,MM Patel,JP Duminy,0,0,0,,0,0,0,0,0,False,,,,death
 1,Deccan Chargers,16,2,A Ashish Reddy,MM Patel,JP Duminy,0,0,0,,0,0,0,0,0,True,caught,A Ashish Reddy,RG Sharma,death
 1,Deccan Chargers,16,3,JP Duminy,MM Patel,A Mishra,4,0,4,,0,0,0,0,0,False,,,,death
@@ -150,9 +150,9 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Mumbai Indians,6,1,SR Tendulkar,V Pratap Singh,RG Sharma,1,0,1,,0,0,0,0,0,False,,,,powerplay
 2,Mumbai Indians,6,2,RG Sharma,V Pratap Singh,SR Tendulkar,0,0,0,,0,0,0,0,0,False,,,,powerplay
 2,Mumbai Indians,6,3,RG Sharma,V Pratap Singh,SR Tendulkar,1,0,1,,0,0,0,0,0,False,,,,powerplay
-2,Mumbai Indians,6,4,SR Tendulkar,V Pratap Singh,RG Sharma,2,0,2,,0,0,0,0,0,False,,,,middle
-2,Mumbai Indians,6,5,SR Tendulkar,V Pratap Singh,RG Sharma,0,0,0,,0,0,0,0,0,True,caught,SR Tendulkar,DT Christian,middle
-2,Mumbai Indians,6,6,KD Karthik,V Pratap Singh,RG Sharma,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,6,4,SR Tendulkar,V Pratap Singh,RG Sharma,2,0,2,,0,0,0,0,0,False,,,,powerplay
+2,Mumbai Indians,6,5,SR Tendulkar,V Pratap Singh,RG Sharma,0,0,0,,0,0,0,0,0,True,caught,SR Tendulkar,DT Christian,powerplay
+2,Mumbai Indians,6,6,KD Karthik,V Pratap Singh,RG Sharma,0,0,0,,0,0,0,0,0,False,,,,powerplay
 2,Mumbai Indians,7,1.wides,RG Sharma,DT Christian,KD Karthik,0,1,1,wides,1,0,0,0,0,False,,,,middle
 2,Mumbai Indians,7,1,RG Sharma,DT Christian,KD Karthik,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Mumbai Indians,7,2,KD Karthik,DT Christian,RG Sharma,0,0,0,,0,0,0,0,0,False,,,,middle
@@ -191,25 +191,25 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Mumbai Indians,12,3,JEC Franklin,A Mishra,RG Sharma,2,0,2,,0,0,0,0,0,False,,,,middle
 2,Mumbai Indians,12,4,JEC Franklin,A Mishra,RG Sharma,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Mumbai Indians,12,5,RG Sharma,A Mishra,JEC Franklin,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Mumbai Indians,12,6,RG Sharma,A Mishra,JEC Franklin,0,0,0,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,13,1,JEC Franklin,DW Steyn,RG Sharma,0,0,0,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,13,2,JEC Franklin,DW Steyn,RG Sharma,0,0,0,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,13,3,JEC Franklin,DW Steyn,RG Sharma,1,0,1,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,13,4,RG Sharma,DW Steyn,JEC Franklin,1,0,1,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,13,5,JEC Franklin,DW Steyn,RG Sharma,1,0,1,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,13,6,RG Sharma,DW Steyn,JEC Franklin,1,0,1,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,14,1,RG Sharma,JP Duminy,JEC Franklin,1,0,1,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,14,2,JEC Franklin,JP Duminy,RG Sharma,1,0,1,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,14,3,RG Sharma,JP Duminy,JEC Franklin,1,0,1,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,14,4,JEC Franklin,JP Duminy,RG Sharma,1,0,1,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,14,5,RG Sharma,JP Duminy,JEC Franklin,4,0,4,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,14,6,RG Sharma,JP Duminy,JEC Franklin,0,0,0,,0,0,0,0,0,True,caught,RG Sharma,IR Jaggi,death
-2,Mumbai Indians,15,1,JEC Franklin,DT Christian,AT Rayudu,0,0,0,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,15,2,JEC Franklin,DT Christian,AT Rayudu,1,0,1,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,15,3,AT Rayudu,DT Christian,JEC Franklin,0,0,0,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,15,4,AT Rayudu,DT Christian,JEC Franklin,0,0,0,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,15,5,AT Rayudu,DT Christian,JEC Franklin,0,0,0,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,15,6,AT Rayudu,DT Christian,JEC Franklin,1,0,1,,0,0,0,0,0,False,,,,death
+2,Mumbai Indians,12,6,RG Sharma,A Mishra,JEC Franklin,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,13,1,JEC Franklin,DW Steyn,RG Sharma,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,13,2,JEC Franklin,DW Steyn,RG Sharma,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,13,3,JEC Franklin,DW Steyn,RG Sharma,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,13,4,RG Sharma,DW Steyn,JEC Franklin,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,13,5,JEC Franklin,DW Steyn,RG Sharma,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,13,6,RG Sharma,DW Steyn,JEC Franklin,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,14,1,RG Sharma,JP Duminy,JEC Franklin,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,14,2,JEC Franklin,JP Duminy,RG Sharma,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,14,3,RG Sharma,JP Duminy,JEC Franklin,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,14,4,JEC Franklin,JP Duminy,RG Sharma,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,14,5,RG Sharma,JP Duminy,JEC Franklin,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,14,6,RG Sharma,JP Duminy,JEC Franklin,0,0,0,,0,0,0,0,0,True,caught,RG Sharma,IR Jaggi,middle
+2,Mumbai Indians,15,1,JEC Franklin,DT Christian,AT Rayudu,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,15,2,JEC Franklin,DT Christian,AT Rayudu,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,15,3,AT Rayudu,DT Christian,JEC Franklin,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,15,4,AT Rayudu,DT Christian,JEC Franklin,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,15,5,AT Rayudu,DT Christian,JEC Franklin,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,15,6,AT Rayudu,DT Christian,JEC Franklin,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Mumbai Indians,16,1,AT Rayudu,A Mishra,JEC Franklin,1,0,1,,0,0,0,0,0,False,,,,death
 2,Mumbai Indians,16,2,JEC Franklin,A Mishra,AT Rayudu,1,0,1,,0,0,0,0,0,False,,,,death
 2,Mumbai Indians,16,3,AT Rayudu,A Mishra,JEC Franklin,0,0,0,,0,0,0,0,0,False,,,,death

@@ -36,8 +36,8 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 1,Royal Challengers Bangalore,6,2,D Padikkal,LH Ferguson,KS Bharat,1,0,1,,0,0,0,0,0,False,,,,powerplay
 1,Royal Challengers Bangalore,6,3,KS Bharat,LH Ferguson,D Padikkal,0,0,0,,0,0,0,0,0,False,,,,powerplay
 1,Royal Challengers Bangalore,6,4,KS Bharat,LH Ferguson,D Padikkal,1,0,1,,0,0,0,0,0,False,,,,powerplay
-1,Royal Challengers Bangalore,6,5,D Padikkal,LH Ferguson,KS Bharat,0,0,0,,0,0,0,0,0,False,,,,middle
-1,Royal Challengers Bangalore,6,6,D Padikkal,LH Ferguson,KS Bharat,0,0,0,,0,0,0,0,0,True,caught,D Padikkal,KD Karthik,middle
+1,Royal Challengers Bangalore,6,5,D Padikkal,LH Ferguson,KS Bharat,0,0,0,,0,0,0,0,0,False,,,,powerplay
+1,Royal Challengers Bangalore,6,6,D Padikkal,LH Ferguson,KS Bharat,0,0,0,,0,0,0,0,0,True,caught,D Padikkal,KD Karthik,powerplay
 1,Royal Challengers Bangalore,7,1,KS Bharat,AD Russell,GJ Maxwell,1,0,1,,0,0,0,0,0,False,,,,middle
 1,Royal Challengers Bangalore,7,2,GJ Maxwell,AD Russell,KS Bharat,1,0,1,,0,0,0,0,0,False,,,,middle
 1,Royal Challengers Bangalore,7,3,KS Bharat,AD Russell,GJ Maxwell,1,0,1,,0,0,0,0,0,False,,,,middle
@@ -77,22 +77,22 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 1,Royal Challengers Bangalore,12,6,KA Jamieson,CV Varun,Sachin Baby,0,0,0,,0,0,0,0,0,False,,,,middle
 1,Royal Challengers Bangalore,13,1,Sachin Baby,SP Narine,KA Jamieson,1,0,1,,0,0,0,0,0,False,,,,middle
 1,Royal Challengers Bangalore,13,2,KA Jamieson,SP Narine,Sachin Baby,0,0,0,,0,0,0,0,0,False,,,,middle
-1,Royal Challengers Bangalore,13,3,KA Jamieson,SP Narine,Sachin Baby,0,0,0,,0,0,0,0,0,False,,,,death
-1,Royal Challengers Bangalore,13,4,KA Jamieson,SP Narine,Sachin Baby,2,0,2,,0,0,0,0,0,False,,,,death
-1,Royal Challengers Bangalore,13,5,KA Jamieson,SP Narine,Sachin Baby,0,0,0,,0,0,0,0,0,False,,,,death
-1,Royal Challengers Bangalore,13,6,KA Jamieson,SP Narine,Sachin Baby,0,0,0,,0,0,0,0,0,False,,,,death
-1,Royal Challengers Bangalore,14,1,Sachin Baby,CV Varun,KA Jamieson,0,0,0,,0,0,0,0,0,False,,,,death
-1,Royal Challengers Bangalore,14,2,Sachin Baby,CV Varun,KA Jamieson,0,0,0,,0,0,0,0,0,False,,,,death
-1,Royal Challengers Bangalore,14,3,Sachin Baby,CV Varun,KA Jamieson,0,0,0,,0,0,0,0,0,False,,,,death
-1,Royal Challengers Bangalore,14,4,Sachin Baby,CV Varun,KA Jamieson,0,0,0,,0,0,0,0,0,True,caught,Sachin Baby,N Rana,death
-1,Royal Challengers Bangalore,14,5,HV Patel,CV Varun,KA Jamieson,0,0,0,,0,0,0,0,0,False,,,,death
-1,Royal Challengers Bangalore,14,6,HV Patel,CV Varun,KA Jamieson,2,0,2,,0,0,0,0,0,False,,,,death
-1,Royal Challengers Bangalore,15,1,KA Jamieson,SP Narine,HV Patel,0,0,0,,0,0,0,0,0,False,,,,death
-1,Royal Challengers Bangalore,15,2,KA Jamieson,SP Narine,HV Patel,1,0,1,,0,0,0,0,0,False,,,,death
-1,Royal Challengers Bangalore,15,3,HV Patel,SP Narine,KA Jamieson,4,0,4,,0,0,0,0,0,False,,,,death
-1,Royal Challengers Bangalore,15,4,HV Patel,SP Narine,KA Jamieson,1,0,1,,0,0,0,0,0,False,,,,death
-1,Royal Challengers Bangalore,15,5,KA Jamieson,SP Narine,HV Patel,0,0,0,,0,0,0,0,0,False,,,,death
-1,Royal Challengers Bangalore,15,6,KA Jamieson,SP Narine,HV Patel,0,1,1,legbyes,0,0,0,1,0,False,,,,death
+1,Royal Challengers Bangalore,13,3,KA Jamieson,SP Narine,Sachin Baby,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Royal Challengers Bangalore,13,4,KA Jamieson,SP Narine,Sachin Baby,2,0,2,,0,0,0,0,0,False,,,,middle
+1,Royal Challengers Bangalore,13,5,KA Jamieson,SP Narine,Sachin Baby,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Royal Challengers Bangalore,13,6,KA Jamieson,SP Narine,Sachin Baby,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Royal Challengers Bangalore,14,1,Sachin Baby,CV Varun,KA Jamieson,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Royal Challengers Bangalore,14,2,Sachin Baby,CV Varun,KA Jamieson,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Royal Challengers Bangalore,14,3,Sachin Baby,CV Varun,KA Jamieson,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Royal Challengers Bangalore,14,4,Sachin Baby,CV Varun,KA Jamieson,0,0,0,,0,0,0,0,0,True,caught,Sachin Baby,N Rana,middle
+1,Royal Challengers Bangalore,14,5,HV Patel,CV Varun,KA Jamieson,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Royal Challengers Bangalore,14,6,HV Patel,CV Varun,KA Jamieson,2,0,2,,0,0,0,0,0,False,,,,middle
+1,Royal Challengers Bangalore,15,1,KA Jamieson,SP Narine,HV Patel,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Royal Challengers Bangalore,15,2,KA Jamieson,SP Narine,HV Patel,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Royal Challengers Bangalore,15,3,HV Patel,SP Narine,KA Jamieson,4,0,4,,0,0,0,0,0,False,,,,middle
+1,Royal Challengers Bangalore,15,4,HV Patel,SP Narine,KA Jamieson,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Royal Challengers Bangalore,15,5,KA Jamieson,SP Narine,HV Patel,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Royal Challengers Bangalore,15,6,KA Jamieson,SP Narine,HV Patel,0,1,1,legbyes,0,0,0,1,0,False,,,,middle
 1,Royal Challengers Bangalore,16,1,KA Jamieson,CV Varun,HV Patel,0,0,0,,0,0,0,0,0,False,,,,death
 1,Royal Challengers Bangalore,16,2,KA Jamieson,CV Varun,HV Patel,1,0,1,,0,0,0,0,0,False,,,,death
 1,Royal Challengers Bangalore,16,3,HV Patel,CV Varun,KA Jamieson,0,0,0,,0,0,0,0,0,True,run out,KA Jamieson,CV Varun,death
@@ -138,47 +138,47 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Kolkata Knight Riders,3,4,VR Iyer,Mohammed Siraj,Shubman Gill,0,0,0,,0,0,0,0,0,False,,,,powerplay
 2,Kolkata Knight Riders,3,5,VR Iyer,Mohammed Siraj,Shubman Gill,0,0,0,,0,0,0,0,0,False,,,,powerplay
 2,Kolkata Knight Riders,3,6,VR Iyer,Mohammed Siraj,Shubman Gill,0,0,0,,0,0,0,0,0,False,,,,powerplay
-2,Kolkata Knight Riders,4,1,Shubman Gill,PWH de Silva,VR Iyer,1,0,1,,0,0,0,0,0,False,,,,middle
-2,Kolkata Knight Riders,4,2,VR Iyer,PWH de Silva,Shubman Gill,1,0,1,,0,0,0,0,0,False,,,,middle
-2,Kolkata Knight Riders,4,3,Shubman Gill,PWH de Silva,VR Iyer,1,0,1,,0,0,0,0,0,False,,,,middle
-2,Kolkata Knight Riders,4,4,VR Iyer,PWH de Silva,Shubman Gill,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Kolkata Knight Riders,4,5,VR Iyer,PWH de Silva,Shubman Gill,4,0,4,,0,0,0,0,0,False,,,,middle
-2,Kolkata Knight Riders,4,6,VR Iyer,PWH de Silva,Shubman Gill,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Kolkata Knight Riders,5,1,Shubman Gill,KA Jamieson,VR Iyer,4,0,4,,0,0,0,0,0,False,,,,middle
-2,Kolkata Knight Riders,5,2,Shubman Gill,KA Jamieson,VR Iyer,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Kolkata Knight Riders,5,3.noballs,Shubman Gill,KA Jamieson,VR Iyer,0,1,1,noballs,0,1,0,0,0,False,,,,middle
-2,Kolkata Knight Riders,5,3,Shubman Gill,KA Jamieson,VR Iyer,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Kolkata Knight Riders,5,4,Shubman Gill,KA Jamieson,VR Iyer,4,0,4,,0,0,0,0,0,False,,,,middle
-2,Kolkata Knight Riders,5,5,Shubman Gill,KA Jamieson,VR Iyer,1,0,1,,0,0,0,0,0,False,,,,middle
-2,Kolkata Knight Riders,5,6,VR Iyer,KA Jamieson,Shubman Gill,6,0,6,,0,0,0,0,0,False,,,,middle
-2,Kolkata Knight Riders,6,1,Shubman Gill,YS Chahal,VR Iyer,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Kolkata Knight Riders,6,2,Shubman Gill,YS Chahal,VR Iyer,4,0,4,,0,0,0,0,0,False,,,,middle
-2,Kolkata Knight Riders,6,3,Shubman Gill,YS Chahal,VR Iyer,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Kolkata Knight Riders,6,4,Shubman Gill,YS Chahal,VR Iyer,4,0,4,,0,0,0,0,0,False,,,,middle
-2,Kolkata Knight Riders,6,5,Shubman Gill,YS Chahal,VR Iyer,2,0,2,,0,0,0,0,0,False,,,,middle
-2,Kolkata Knight Riders,6,6,Shubman Gill,YS Chahal,VR Iyer,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,4,1,Shubman Gill,PWH de Silva,VR Iyer,1,0,1,,0,0,0,0,0,False,,,,powerplay
+2,Kolkata Knight Riders,4,2,VR Iyer,PWH de Silva,Shubman Gill,1,0,1,,0,0,0,0,0,False,,,,powerplay
+2,Kolkata Knight Riders,4,3,Shubman Gill,PWH de Silva,VR Iyer,1,0,1,,0,0,0,0,0,False,,,,powerplay
+2,Kolkata Knight Riders,4,4,VR Iyer,PWH de Silva,Shubman Gill,0,0,0,,0,0,0,0,0,False,,,,powerplay
+2,Kolkata Knight Riders,4,5,VR Iyer,PWH de Silva,Shubman Gill,4,0,4,,0,0,0,0,0,False,,,,powerplay
+2,Kolkata Knight Riders,4,6,VR Iyer,PWH de Silva,Shubman Gill,0,0,0,,0,0,0,0,0,False,,,,powerplay
+2,Kolkata Knight Riders,5,1,Shubman Gill,KA Jamieson,VR Iyer,4,0,4,,0,0,0,0,0,False,,,,powerplay
+2,Kolkata Knight Riders,5,2,Shubman Gill,KA Jamieson,VR Iyer,0,0,0,,0,0,0,0,0,False,,,,powerplay
+2,Kolkata Knight Riders,5,3.noballs,Shubman Gill,KA Jamieson,VR Iyer,0,1,1,noballs,0,1,0,0,0,False,,,,powerplay
+2,Kolkata Knight Riders,5,3,Shubman Gill,KA Jamieson,VR Iyer,0,0,0,,0,0,0,0,0,False,,,,powerplay
+2,Kolkata Knight Riders,5,4,Shubman Gill,KA Jamieson,VR Iyer,4,0,4,,0,0,0,0,0,False,,,,powerplay
+2,Kolkata Knight Riders,5,5,Shubman Gill,KA Jamieson,VR Iyer,1,0,1,,0,0,0,0,0,False,,,,powerplay
+2,Kolkata Knight Riders,5,6,VR Iyer,KA Jamieson,Shubman Gill,6,0,6,,0,0,0,0,0,False,,,,powerplay
+2,Kolkata Knight Riders,6,1,Shubman Gill,YS Chahal,VR Iyer,0,0,0,,0,0,0,0,0,False,,,,powerplay
+2,Kolkata Knight Riders,6,2,Shubman Gill,YS Chahal,VR Iyer,4,0,4,,0,0,0,0,0,False,,,,powerplay
+2,Kolkata Knight Riders,6,3,Shubman Gill,YS Chahal,VR Iyer,0,0,0,,0,0,0,0,0,False,,,,powerplay
+2,Kolkata Knight Riders,6,4,Shubman Gill,YS Chahal,VR Iyer,4,0,4,,0,0,0,0,0,False,,,,powerplay
+2,Kolkata Knight Riders,6,5,Shubman Gill,YS Chahal,VR Iyer,2,0,2,,0,0,0,0,0,False,,,,powerplay
+2,Kolkata Knight Riders,6,6,Shubman Gill,YS Chahal,VR Iyer,1,0,1,,0,0,0,0,0,False,,,,powerplay
 2,Kolkata Knight Riders,7,1,Shubman Gill,HV Patel,VR Iyer,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Kolkata Knight Riders,7,2,VR Iyer,HV Patel,Shubman Gill,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Kolkata Knight Riders,7,3.wides,Shubman Gill,HV Patel,VR Iyer,0,1,1,wides,1,0,0,0,0,False,,,,middle
 2,Kolkata Knight Riders,7,3,Shubman Gill,HV Patel,VR Iyer,1,0,1,,0,0,0,0,0,False,,,,middle
-2,Kolkata Knight Riders,7,4,VR Iyer,HV Patel,Shubman Gill,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,7,5,Shubman Gill,HV Patel,VR Iyer,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,7,6,VR Iyer,HV Patel,Shubman Gill,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,8,1,Shubman Gill,PWH de Silva,VR Iyer,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,8,2,Shubman Gill,PWH de Silva,VR Iyer,6,0,6,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,8,3,Shubman Gill,PWH de Silva,VR Iyer,2,0,2,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,8,4,Shubman Gill,PWH de Silva,VR Iyer,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,8,5,Shubman Gill,PWH de Silva,VR Iyer,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,8,6,VR Iyer,PWH de Silva,Shubman Gill,4,0,4,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,9,1,Shubman Gill,HV Patel,VR Iyer,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,9,2,VR Iyer,HV Patel,Shubman Gill,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,9,3,VR Iyer,HV Patel,Shubman Gill,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,9,4,Shubman Gill,HV Patel,VR Iyer,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,9,5,Shubman Gill,HV Patel,VR Iyer,4,0,4,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,9,6,Shubman Gill,HV Patel,VR Iyer,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,10,1,Shubman Gill,YS Chahal,VR Iyer,0,0,0,,0,0,0,0,0,True,caught,Shubman Gill,Mohammed Siraj,death
-2,Kolkata Knight Riders,10,2,VR Iyer,YS Chahal,AD Russell,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,10,3,VR Iyer,YS Chahal,AD Russell,4,0,4,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,10,4,VR Iyer,YS Chahal,AD Russell,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,10,5,VR Iyer,YS Chahal,AD Russell,4,0,4,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,10,6,VR Iyer,YS Chahal,AD Russell,4,0,4,,0,0,0,0,0,False,,,,death
+2,Kolkata Knight Riders,7,4,VR Iyer,HV Patel,Shubman Gill,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,7,5,Shubman Gill,HV Patel,VR Iyer,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,7,6,VR Iyer,HV Patel,Shubman Gill,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,8,1,Shubman Gill,PWH de Silva,VR Iyer,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,8,2,Shubman Gill,PWH de Silva,VR Iyer,6,0,6,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,8,3,Shubman Gill,PWH de Silva,VR Iyer,2,0,2,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,8,4,Shubman Gill,PWH de Silva,VR Iyer,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,8,5,Shubman Gill,PWH de Silva,VR Iyer,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,8,6,VR Iyer,PWH de Silva,Shubman Gill,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,9,1,Shubman Gill,HV Patel,VR Iyer,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,9,2,VR Iyer,HV Patel,Shubman Gill,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,9,3,VR Iyer,HV Patel,Shubman Gill,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,9,4,Shubman Gill,HV Patel,VR Iyer,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,9,5,Shubman Gill,HV Patel,VR Iyer,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,9,6,Shubman Gill,HV Patel,VR Iyer,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,10,1,Shubman Gill,YS Chahal,VR Iyer,0,0,0,,0,0,0,0,0,True,caught,Shubman Gill,Mohammed Siraj,middle
+2,Kolkata Knight Riders,10,2,VR Iyer,YS Chahal,AD Russell,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,10,3,VR Iyer,YS Chahal,AD Russell,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,10,4,VR Iyer,YS Chahal,AD Russell,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,10,5,VR Iyer,YS Chahal,AD Russell,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,10,6,VR Iyer,YS Chahal,AD Russell,4,0,4,,0,0,0,0,0,False,,,,middle

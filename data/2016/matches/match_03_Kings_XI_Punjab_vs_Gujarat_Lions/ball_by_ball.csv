@@ -157,10 +157,10 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Gujarat Lions,5,6,AJ Finch,MG Johnson,SK Raina,1,0,1,,0,0,0,0,0,False,,,,powerplay
 2,Gujarat Lions,6,1,AJ Finch,MP Stoinis,SK Raina,1,0,1,,0,0,0,0,0,False,,,,powerplay
 2,Gujarat Lions,6,2,SK Raina,MP Stoinis,AJ Finch,6,0,6,,0,0,0,0,0,False,,,,powerplay
-2,Gujarat Lions,6,3,SK Raina,MP Stoinis,AJ Finch,0,0,0,,0,0,0,0,0,True,caught,SK Raina,MG Johnson,middle
-2,Gujarat Lions,6,4,AJ Finch,MP Stoinis,KD Karthik,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Gujarat Lions,6,5,AJ Finch,MP Stoinis,KD Karthik,4,0,4,,0,0,0,0,0,False,,,,middle
-2,Gujarat Lions,6,6,AJ Finch,MP Stoinis,KD Karthik,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Gujarat Lions,6,3,SK Raina,MP Stoinis,AJ Finch,0,0,0,,0,0,0,0,0,True,caught,SK Raina,MG Johnson,powerplay
+2,Gujarat Lions,6,4,AJ Finch,MP Stoinis,KD Karthik,0,0,0,,0,0,0,0,0,False,,,,powerplay
+2,Gujarat Lions,6,5,AJ Finch,MP Stoinis,KD Karthik,4,0,4,,0,0,0,0,0,False,,,,powerplay
+2,Gujarat Lions,6,6,AJ Finch,MP Stoinis,KD Karthik,1,0,1,,0,0,0,0,0,False,,,,powerplay
 2,Gujarat Lions,7,1,AJ Finch,AR Patel,KD Karthik,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Gujarat Lions,7,2,AJ Finch,AR Patel,KD Karthik,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Gujarat Lions,7,3,KD Karthik,AR Patel,AJ Finch,4,0,4,,0,0,0,0,0,False,,,,middle
@@ -195,27 +195,27 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Gujarat Lions,12,1,AJ Finch,P Sahu,KD Karthik,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Gujarat Lions,12,2,KD Karthik,P Sahu,AJ Finch,4,0,4,,0,0,0,0,0,False,,,,middle
 2,Gujarat Lions,12,3,KD Karthik,P Sahu,AJ Finch,1,0,1,,0,0,0,0,0,False,,,,middle
-2,Gujarat Lions,12,4,AJ Finch,P Sahu,KD Karthik,4,0,4,,0,0,0,0,0,False,,,,death
-2,Gujarat Lions,12,5,AJ Finch,P Sahu,KD Karthik,0,0,0,,0,0,0,0,0,True,stumped,AJ Finch,WP Saha,death
-2,Gujarat Lions,12,6,RA Jadeja,P Sahu,KD Karthik,0,0,0,,0,0,0,0,0,False,,,,death
-2,Gujarat Lions,13,1,KD Karthik,MM Sharma,RA Jadeja,1,0,1,,0,0,0,0,0,False,,,,death
-2,Gujarat Lions,13,2,RA Jadeja,MM Sharma,KD Karthik,0,0,0,,0,0,0,0,0,False,,,,death
-2,Gujarat Lions,13,3,RA Jadeja,MM Sharma,KD Karthik,0,0,0,,0,0,0,0,0,False,,,,death
-2,Gujarat Lions,13,4,RA Jadeja,MM Sharma,KD Karthik,2,0,2,,0,0,0,0,0,False,,,,death
-2,Gujarat Lions,13,5,RA Jadeja,MM Sharma,KD Karthik,0,0,0,,0,0,0,0,0,False,,,,death
-2,Gujarat Lions,13,6,RA Jadeja,MM Sharma,KD Karthik,1,0,1,,0,0,0,0,0,False,,,,death
-2,Gujarat Lions,14,1,RA Jadeja,P Sahu,KD Karthik,1,0,1,,0,0,0,0,0,False,,,,death
-2,Gujarat Lions,14,2,KD Karthik,P Sahu,RA Jadeja,1,0,1,,0,0,0,0,0,False,,,,death
-2,Gujarat Lions,14,3,RA Jadeja,P Sahu,KD Karthik,0,0,0,,0,0,0,0,0,False,,,,death
-2,Gujarat Lions,14,4,RA Jadeja,P Sahu,KD Karthik,2,0,2,,0,0,0,0,0,False,,,,death
-2,Gujarat Lions,14,5,RA Jadeja,P Sahu,KD Karthik,1,0,1,,0,0,0,0,0,False,,,,death
-2,Gujarat Lions,14,6,KD Karthik,P Sahu,RA Jadeja,4,0,4,,0,0,0,0,0,False,,,,death
-2,Gujarat Lions,15,1,RA Jadeja,MG Johnson,KD Karthik,0,2,2,legbyes,0,0,0,2,0,False,,,,death
-2,Gujarat Lions,15,2,RA Jadeja,MG Johnson,KD Karthik,1,0,1,,0,0,0,0,0,False,,,,death
-2,Gujarat Lions,15,3,KD Karthik,MG Johnson,RA Jadeja,0,0,0,,0,0,0,0,0,True,run out,RA Jadeja,MG Johnson,death
-2,Gujarat Lions,15,4,Ishan Kishan,MG Johnson,KD Karthik,1,0,1,,0,0,0,0,0,False,,,,death
-2,Gujarat Lions,15,5,KD Karthik,MG Johnson,Ishan Kishan,0,0,0,,0,0,0,0,0,False,,,,death
-2,Gujarat Lions,15,6,KD Karthik,MG Johnson,Ishan Kishan,0,0,0,,0,0,0,0,0,False,,,,death
+2,Gujarat Lions,12,4,AJ Finch,P Sahu,KD Karthik,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Gujarat Lions,12,5,AJ Finch,P Sahu,KD Karthik,0,0,0,,0,0,0,0,0,True,stumped,AJ Finch,WP Saha,middle
+2,Gujarat Lions,12,6,RA Jadeja,P Sahu,KD Karthik,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Gujarat Lions,13,1,KD Karthik,MM Sharma,RA Jadeja,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Gujarat Lions,13,2,RA Jadeja,MM Sharma,KD Karthik,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Gujarat Lions,13,3,RA Jadeja,MM Sharma,KD Karthik,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Gujarat Lions,13,4,RA Jadeja,MM Sharma,KD Karthik,2,0,2,,0,0,0,0,0,False,,,,middle
+2,Gujarat Lions,13,5,RA Jadeja,MM Sharma,KD Karthik,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Gujarat Lions,13,6,RA Jadeja,MM Sharma,KD Karthik,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Gujarat Lions,14,1,RA Jadeja,P Sahu,KD Karthik,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Gujarat Lions,14,2,KD Karthik,P Sahu,RA Jadeja,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Gujarat Lions,14,3,RA Jadeja,P Sahu,KD Karthik,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Gujarat Lions,14,4,RA Jadeja,P Sahu,KD Karthik,2,0,2,,0,0,0,0,0,False,,,,middle
+2,Gujarat Lions,14,5,RA Jadeja,P Sahu,KD Karthik,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Gujarat Lions,14,6,KD Karthik,P Sahu,RA Jadeja,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Gujarat Lions,15,1,RA Jadeja,MG Johnson,KD Karthik,0,2,2,legbyes,0,0,0,2,0,False,,,,middle
+2,Gujarat Lions,15,2,RA Jadeja,MG Johnson,KD Karthik,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Gujarat Lions,15,3,KD Karthik,MG Johnson,RA Jadeja,0,0,0,,0,0,0,0,0,True,run out,RA Jadeja,MG Johnson,middle
+2,Gujarat Lions,15,4,Ishan Kishan,MG Johnson,KD Karthik,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Gujarat Lions,15,5,KD Karthik,MG Johnson,Ishan Kishan,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Gujarat Lions,15,6,KD Karthik,MG Johnson,Ishan Kishan,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Gujarat Lions,16,1,Ishan Kishan,P Sahu,KD Karthik,0,1,1,legbyes,0,0,0,1,0,False,,,,death
 2,Gujarat Lions,16,2,KD Karthik,P Sahu,Ishan Kishan,0,0,0,,0,0,0,0,0,False,,,,death
 2,Gujarat Lions,16,3,KD Karthik,P Sahu,Ishan Kishan,1,0,1,,0,0,0,0,0,False,,,,death

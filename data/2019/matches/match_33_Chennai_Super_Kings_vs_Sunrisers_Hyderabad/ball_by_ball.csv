@@ -90,7 +90,7 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 1,Chennai Super Kings,15,4,SW Billings,KK Ahmed,AT Rayudu,0,0,0,,0,0,0,0,0,True,caught,SW Billings,V Shankar,middle
 1,Chennai Super Kings,15,5,RA Jadeja,KK Ahmed,AT Rayudu,0,0,0,,0,0,0,0,0,False,,,,middle
 1,Chennai Super Kings,15,6,RA Jadeja,KK Ahmed,AT Rayudu,1,0,1,,0,0,0,0,0,False,,,,middle
-1,Chennai Super Kings,16,1.wides,RA Jadeja,Sandeep Sharma,AT Rayudu,0,1,1,wides,1,0,0,0,0,False,,,,middle
+1,Chennai Super Kings,16,1.wides,RA Jadeja,Sandeep Sharma,AT Rayudu,0,1,1,wides,1,0,0,0,0,False,,,,death
 1,Chennai Super Kings,16,1,RA Jadeja,Sandeep Sharma,AT Rayudu,0,0,0,,0,0,0,0,0,False,,,,death
 1,Chennai Super Kings,16,2,RA Jadeja,Sandeep Sharma,AT Rayudu,0,0,0,,0,0,0,0,0,False,,,,death
 1,Chennai Super Kings,16,3,RA Jadeja,Sandeep Sharma,AT Rayudu,0,0,0,,0,0,0,0,0,False,,,,death
@@ -153,12 +153,12 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Sunrisers Hyderabad,5,4,DA Warner,Imran Tahir,JM Bairstow,4,0,4,,0,0,0,0,0,False,,,,powerplay
 2,Sunrisers Hyderabad,5,5,DA Warner,Imran Tahir,JM Bairstow,1,0,1,,0,0,0,0,0,False,,,,powerplay
 2,Sunrisers Hyderabad,5,6,JM Bairstow,Imran Tahir,DA Warner,0,0,0,,0,0,0,0,0,False,,,,powerplay
-2,Sunrisers Hyderabad,6,1,DA Warner,DL Chahar,JM Bairstow,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Sunrisers Hyderabad,6,2,DA Warner,DL Chahar,JM Bairstow,4,0,4,,0,0,0,0,0,False,,,,middle
-2,Sunrisers Hyderabad,6,3,DA Warner,DL Chahar,JM Bairstow,4,0,4,,0,0,0,0,0,False,,,,middle
-2,Sunrisers Hyderabad,6,4,DA Warner,DL Chahar,JM Bairstow,0,0,0,,0,0,0,0,0,True,caught,DA Warner,F du Plessis,middle
-2,Sunrisers Hyderabad,6,5,KS Williamson,DL Chahar,JM Bairstow,2,0,2,,0,0,0,0,0,False,,,,middle
-2,Sunrisers Hyderabad,6,6,KS Williamson,DL Chahar,JM Bairstow,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,6,1,DA Warner,DL Chahar,JM Bairstow,0,0,0,,0,0,0,0,0,False,,,,powerplay
+2,Sunrisers Hyderabad,6,2,DA Warner,DL Chahar,JM Bairstow,4,0,4,,0,0,0,0,0,False,,,,powerplay
+2,Sunrisers Hyderabad,6,3,DA Warner,DL Chahar,JM Bairstow,4,0,4,,0,0,0,0,0,False,,,,powerplay
+2,Sunrisers Hyderabad,6,4,DA Warner,DL Chahar,JM Bairstow,0,0,0,,0,0,0,0,0,True,caught,DA Warner,F du Plessis,powerplay
+2,Sunrisers Hyderabad,6,5,KS Williamson,DL Chahar,JM Bairstow,2,0,2,,0,0,0,0,0,False,,,,powerplay
+2,Sunrisers Hyderabad,6,6,KS Williamson,DL Chahar,JM Bairstow,0,0,0,,0,0,0,0,0,False,,,,powerplay
 2,Sunrisers Hyderabad,7,1,JM Bairstow,Imran Tahir,KS Williamson,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Sunrisers Hyderabad,7,2,JM Bairstow,Imran Tahir,KS Williamson,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Sunrisers Hyderabad,7,3,KS Williamson,Imran Tahir,JM Bairstow,0,0,0,,0,0,0,0,0,False,,,,middle
@@ -188,31 +188,31 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Sunrisers Hyderabad,11,3,JM Bairstow,KV Sharma,V Shankar,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Sunrisers Hyderabad,11,4,JM Bairstow,KV Sharma,V Shankar,6,0,6,,0,0,0,0,0,False,,,,middle
 2,Sunrisers Hyderabad,11,5,JM Bairstow,KV Sharma,V Shankar,1,0,1,,0,0,0,0,0,False,,,,middle
-2,Sunrisers Hyderabad,11,6,V Shankar,KV Sharma,JM Bairstow,1,0,1,,0,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,12,1,V Shankar,RA Jadeja,JM Bairstow,0,0,0,,0,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,12,2,V Shankar,RA Jadeja,JM Bairstow,1,0,1,,0,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,12,3,JM Bairstow,RA Jadeja,V Shankar,1,0,1,,0,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,12,4,V Shankar,RA Jadeja,JM Bairstow,1,0,1,,0,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,12,5,JM Bairstow,RA Jadeja,V Shankar,1,0,1,,0,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,12,6,V Shankar,RA Jadeja,JM Bairstow,0,0,0,,0,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,13,1,JM Bairstow,Imran Tahir,V Shankar,1,0,1,,0,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,13,2,V Shankar,Imran Tahir,JM Bairstow,0,0,0,,0,0,0,0,0,True,caught,V Shankar,SW Billings,death
-2,Sunrisers Hyderabad,13,3,DJ Hooda,Imran Tahir,JM Bairstow,0,0,0,,0,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,13,4,DJ Hooda,Imran Tahir,JM Bairstow,0,0,0,,0,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,13,5,DJ Hooda,Imran Tahir,JM Bairstow,0,0,0,,0,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,13,6,DJ Hooda,Imran Tahir,JM Bairstow,0,0,0,,0,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,14,1,JM Bairstow,RA Jadeja,DJ Hooda,2,0,2,,0,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,14,2,JM Bairstow,RA Jadeja,DJ Hooda,1,0,1,,0,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,14,3,DJ Hooda,RA Jadeja,JM Bairstow,1,0,1,,0,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,14,4,JM Bairstow,RA Jadeja,DJ Hooda,1,0,1,,0,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,14,5,DJ Hooda,RA Jadeja,JM Bairstow,0,0,0,,0,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,14,6,DJ Hooda,RA Jadeja,JM Bairstow,1,0,1,,0,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,15,1,DJ Hooda,KV Sharma,JM Bairstow,0,0,0,,0,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,15,2,DJ Hooda,KV Sharma,JM Bairstow,1,0,1,,0,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,15,3,JM Bairstow,KV Sharma,DJ Hooda,1,0,1,,0,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,15,4,DJ Hooda,KV Sharma,JM Bairstow,1,0,1,,0,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,15,5,JM Bairstow,KV Sharma,DJ Hooda,0,0,0,,0,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,15,6,JM Bairstow,KV Sharma,DJ Hooda,2,0,2,,0,0,0,0,0,False,,,,death
+2,Sunrisers Hyderabad,11,6,V Shankar,KV Sharma,JM Bairstow,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,12,1,V Shankar,RA Jadeja,JM Bairstow,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,12,2,V Shankar,RA Jadeja,JM Bairstow,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,12,3,JM Bairstow,RA Jadeja,V Shankar,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,12,4,V Shankar,RA Jadeja,JM Bairstow,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,12,5,JM Bairstow,RA Jadeja,V Shankar,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,12,6,V Shankar,RA Jadeja,JM Bairstow,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,13,1,JM Bairstow,Imran Tahir,V Shankar,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,13,2,V Shankar,Imran Tahir,JM Bairstow,0,0,0,,0,0,0,0,0,True,caught,V Shankar,SW Billings,middle
+2,Sunrisers Hyderabad,13,3,DJ Hooda,Imran Tahir,JM Bairstow,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,13,4,DJ Hooda,Imran Tahir,JM Bairstow,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,13,5,DJ Hooda,Imran Tahir,JM Bairstow,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,13,6,DJ Hooda,Imran Tahir,JM Bairstow,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,14,1,JM Bairstow,RA Jadeja,DJ Hooda,2,0,2,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,14,2,JM Bairstow,RA Jadeja,DJ Hooda,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,14,3,DJ Hooda,RA Jadeja,JM Bairstow,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,14,4,JM Bairstow,RA Jadeja,DJ Hooda,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,14,5,DJ Hooda,RA Jadeja,JM Bairstow,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,14,6,DJ Hooda,RA Jadeja,JM Bairstow,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,15,1,DJ Hooda,KV Sharma,JM Bairstow,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,15,2,DJ Hooda,KV Sharma,JM Bairstow,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,15,3,JM Bairstow,KV Sharma,DJ Hooda,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,15,4,DJ Hooda,KV Sharma,JM Bairstow,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,15,5,JM Bairstow,KV Sharma,DJ Hooda,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,15,6,JM Bairstow,KV Sharma,DJ Hooda,2,0,2,,0,0,0,0,0,False,,,,middle
 2,Sunrisers Hyderabad,16,1,DJ Hooda,SN Thakur,JM Bairstow,1,0,1,,0,0,0,0,0,False,,,,death
 2,Sunrisers Hyderabad,16,2.wides,JM Bairstow,SN Thakur,DJ Hooda,0,1,1,wides,1,0,0,0,0,False,,,,death
 2,Sunrisers Hyderabad,16,2,JM Bairstow,SN Thakur,DJ Hooda,1,0,1,,0,0,0,0,0,False,,,,death

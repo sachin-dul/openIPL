@@ -156,8 +156,8 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Royal Challengers Bangalore,6,2,R Dravid,AM Salvi,JH Kallis,1,0,1,,0,0,0,0,0,False,,,,powerplay
 2,Royal Challengers Bangalore,6,3,JH Kallis,AM Salvi,R Dravid,1,0,1,,0,0,0,0,0,False,,,,powerplay
 2,Royal Challengers Bangalore,6,4,R Dravid,AM Salvi,JH Kallis,4,0,4,,0,0,0,0,0,False,,,,powerplay
-2,Royal Challengers Bangalore,6,5,R Dravid,AM Salvi,JH Kallis,1,0,1,,0,0,0,0,0,False,,,,middle
-2,Royal Challengers Bangalore,6,6,JH Kallis,AM Salvi,R Dravid,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,6,5,R Dravid,AM Salvi,JH Kallis,1,0,1,,0,0,0,0,0,False,,,,powerplay
+2,Royal Challengers Bangalore,6,6,JH Kallis,AM Salvi,R Dravid,1,0,1,,0,0,0,0,0,False,,,,powerplay
 2,Royal Challengers Bangalore,7,1,JH Kallis,MF Maharoof,R Dravid,2,0,2,,0,0,0,0,0,False,,,,middle
 2,Royal Challengers Bangalore,7,2,JH Kallis,MF Maharoof,R Dravid,2,0,2,,0,0,0,0,0,False,,,,middle
 2,Royal Challengers Bangalore,7,3,JH Kallis,MF Maharoof,R Dravid,0,0,0,,0,0,0,0,0,False,,,,middle
@@ -196,23 +196,23 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Royal Challengers Bangalore,12,6,R Dravid,AB McDonald,JH Kallis,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Royal Challengers Bangalore,13,1,R Dravid,Y Nagar,JH Kallis,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Royal Challengers Bangalore,13,2,JH Kallis,Y Nagar,R Dravid,1,0,1,,0,0,0,0,0,False,,,,middle
-2,Royal Challengers Bangalore,13,3,R Dravid,Y Nagar,JH Kallis,0,0,0,,0,0,0,0,0,True,caught and bowled,R Dravid,,death
-2,Royal Challengers Bangalore,13,4.noballs,LRPL Taylor,Y Nagar,JH Kallis,0,1,1,noballs,0,1,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,13,4,LRPL Taylor,Y Nagar,JH Kallis,1,0,1,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,13,5,JH Kallis,Y Nagar,LRPL Taylor,1,0,1,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,13,6,LRPL Taylor,Y Nagar,JH Kallis,1,0,1,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,14,1,LRPL Taylor,AM Salvi,JH Kallis,1,0,1,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,14,2,JH Kallis,AM Salvi,LRPL Taylor,1,0,1,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,14,3,LRPL Taylor,AM Salvi,JH Kallis,0,0,0,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,14,4,LRPL Taylor,AM Salvi,JH Kallis,0,0,0,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,14,5,LRPL Taylor,AM Salvi,JH Kallis,4,0,4,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,14,6,LRPL Taylor,AM Salvi,JH Kallis,6,0,6,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,15,1,JH Kallis,Y Nagar,LRPL Taylor,1,0,1,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,15,2,LRPL Taylor,Y Nagar,JH Kallis,0,0,0,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,15,3,LRPL Taylor,Y Nagar,JH Kallis,6,0,6,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,15,4,LRPL Taylor,Y Nagar,JH Kallis,6,0,6,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,15,5,LRPL Taylor,Y Nagar,JH Kallis,0,0,0,,0,0,0,0,0,True,caught,LRPL Taylor,DL Vettori,death
-2,Royal Challengers Bangalore,15,6,JH Kallis,Y Nagar,MV Boucher,1,0,1,,0,0,0,0,0,False,,,,death
+2,Royal Challengers Bangalore,13,3,R Dravid,Y Nagar,JH Kallis,0,0,0,,0,0,0,0,0,True,caught and bowled,R Dravid,,middle
+2,Royal Challengers Bangalore,13,4.noballs,LRPL Taylor,Y Nagar,JH Kallis,0,1,1,noballs,0,1,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,13,4,LRPL Taylor,Y Nagar,JH Kallis,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,13,5,JH Kallis,Y Nagar,LRPL Taylor,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,13,6,LRPL Taylor,Y Nagar,JH Kallis,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,14,1,LRPL Taylor,AM Salvi,JH Kallis,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,14,2,JH Kallis,AM Salvi,LRPL Taylor,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,14,3,LRPL Taylor,AM Salvi,JH Kallis,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,14,4,LRPL Taylor,AM Salvi,JH Kallis,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,14,5,LRPL Taylor,AM Salvi,JH Kallis,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,14,6,LRPL Taylor,AM Salvi,JH Kallis,6,0,6,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,15,1,JH Kallis,Y Nagar,LRPL Taylor,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,15,2,LRPL Taylor,Y Nagar,JH Kallis,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,15,3,LRPL Taylor,Y Nagar,JH Kallis,6,0,6,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,15,4,LRPL Taylor,Y Nagar,JH Kallis,6,0,6,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,15,5,LRPL Taylor,Y Nagar,JH Kallis,0,0,0,,0,0,0,0,0,True,caught,LRPL Taylor,DL Vettori,middle
+2,Royal Challengers Bangalore,15,6,JH Kallis,Y Nagar,MV Boucher,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Royal Challengers Bangalore,16,1,JH Kallis,DL Vettori,MV Boucher,0,0,0,,0,0,0,0,0,False,,,,death
 2,Royal Challengers Bangalore,16,2,JH Kallis,DL Vettori,MV Boucher,0,0,0,,0,0,0,0,0,False,,,,death
 2,Royal Challengers Bangalore,16,3,JH Kallis,DL Vettori,MV Boucher,1,0,1,,0,0,0,0,0,False,,,,death

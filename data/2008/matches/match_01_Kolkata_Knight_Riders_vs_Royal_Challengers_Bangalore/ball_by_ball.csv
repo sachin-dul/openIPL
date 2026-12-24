@@ -152,15 +152,15 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Royal Challengers Bangalore,5,1,JH Kallis,AB Agarkar,W Jaffer,1,0,1,,0,0,0,0,0,False,,,,powerplay
 2,Royal Challengers Bangalore,5,2,W Jaffer,AB Agarkar,JH Kallis,1,0,1,,0,0,0,0,0,False,,,,powerplay
 2,Royal Challengers Bangalore,5,3,JH Kallis,AB Agarkar,W Jaffer,0,0,0,,0,0,0,0,0,False,,,,powerplay
-2,Royal Challengers Bangalore,5,4,JH Kallis,AB Agarkar,W Jaffer,6,0,6,,0,0,0,0,0,False,,,,middle
-2,Royal Challengers Bangalore,5,5,JH Kallis,AB Agarkar,W Jaffer,0,0,0,,0,0,0,0,0,True,caught,JH Kallis,M Kartik,middle
-2,Royal Challengers Bangalore,5,6,CL White,AB Agarkar,W Jaffer,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Royal Challengers Bangalore,6,1,W Jaffer,AB Dinda,CL White,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Royal Challengers Bangalore,6,2,W Jaffer,AB Dinda,CL White,0,0,0,,0,0,0,0,0,True,caught,W Jaffer,RT Ponting,middle
-2,Royal Challengers Bangalore,6,3,MV Boucher,AB Dinda,CL White,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Royal Challengers Bangalore,6,4,MV Boucher,AB Dinda,CL White,1,0,1,,0,0,0,0,0,False,,,,middle
-2,Royal Challengers Bangalore,6,5,CL White,AB Dinda,MV Boucher,1,0,1,,0,0,0,0,0,False,,,,middle
-2,Royal Challengers Bangalore,6,6,MV Boucher,AB Dinda,CL White,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,5,4,JH Kallis,AB Agarkar,W Jaffer,6,0,6,,0,0,0,0,0,False,,,,powerplay
+2,Royal Challengers Bangalore,5,5,JH Kallis,AB Agarkar,W Jaffer,0,0,0,,0,0,0,0,0,True,caught,JH Kallis,M Kartik,powerplay
+2,Royal Challengers Bangalore,5,6,CL White,AB Agarkar,W Jaffer,0,0,0,,0,0,0,0,0,False,,,,powerplay
+2,Royal Challengers Bangalore,6,1,W Jaffer,AB Dinda,CL White,0,0,0,,0,0,0,0,0,False,,,,powerplay
+2,Royal Challengers Bangalore,6,2,W Jaffer,AB Dinda,CL White,0,0,0,,0,0,0,0,0,True,caught,W Jaffer,RT Ponting,powerplay
+2,Royal Challengers Bangalore,6,3,MV Boucher,AB Dinda,CL White,0,0,0,,0,0,0,0,0,False,,,,powerplay
+2,Royal Challengers Bangalore,6,4,MV Boucher,AB Dinda,CL White,1,0,1,,0,0,0,0,0,False,,,,powerplay
+2,Royal Challengers Bangalore,6,5,CL White,AB Dinda,MV Boucher,1,0,1,,0,0,0,0,0,False,,,,powerplay
+2,Royal Challengers Bangalore,6,6,MV Boucher,AB Dinda,CL White,0,0,0,,0,0,0,0,0,False,,,,powerplay
 2,Royal Challengers Bangalore,7,1,CL White,AB Agarkar,MV Boucher,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Royal Challengers Bangalore,7,2,CL White,AB Agarkar,MV Boucher,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Royal Challengers Bangalore,7,3,CL White,AB Agarkar,MV Boucher,1,0,1,,0,0,0,0,0,False,,,,middle
@@ -189,38 +189,38 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Royal Challengers Bangalore,10,4.wides,P Kumar,SC Ganguly,AA Noffke,0,1,1,wides,1,0,0,0,0,False,,,,middle
 2,Royal Challengers Bangalore,10,4,P Kumar,SC Ganguly,AA Noffke,0,1,1,legbyes,0,0,0,1,0,False,,,,middle
 2,Royal Challengers Bangalore,10,5,AA Noffke,SC Ganguly,P Kumar,4,0,4,,0,0,0,0,0,False,,,,middle
-2,Royal Challengers Bangalore,10,6,AA Noffke,SC Ganguly,P Kumar,1,0,1,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,11,1,AA Noffke,AB Agarkar,P Kumar,0,0,0,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,11,2,AA Noffke,AB Agarkar,P Kumar,0,0,0,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,11,3,AA Noffke,AB Agarkar,P Kumar,0,0,0,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,11,4,AA Noffke,AB Agarkar,P Kumar,1,0,1,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,11,5,P Kumar,AB Agarkar,AA Noffke,4,0,4,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,11,6,P Kumar,AB Agarkar,AA Noffke,0,0,0,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,12,1,AA Noffke,SC Ganguly,P Kumar,1,0,1,,0,0,0,0,0,True,run out,AA Noffke,"AB Agarkar, WP Saha",death
-2,Royal Challengers Bangalore,12,2,Z Khan,SC Ganguly,P Kumar,0,0,0,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,12,3,Z Khan,SC Ganguly,P Kumar,0,0,0,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,12,4,Z Khan,SC Ganguly,P Kumar,1,0,1,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,12,5,P Kumar,SC Ganguly,Z Khan,0,0,0,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,12,6,P Kumar,SC Ganguly,Z Khan,1,0,1,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,13,1,P Kumar,LR Shukla,Z Khan,6,0,6,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,13,2.wides,P Kumar,LR Shukla,Z Khan,0,2,2,wides,2,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,13,2,Z Khan,LR Shukla,P Kumar,1,0,1,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,13,3,P Kumar,LR Shukla,Z Khan,1,0,1,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,13,4,Z Khan,LR Shukla,P Kumar,0,0,0,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,13,5,Z Khan,LR Shukla,P Kumar,0,0,0,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,13,6,Z Khan,LR Shukla,P Kumar,1,0,1,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,14,1,Z Khan,SC Ganguly,P Kumar,0,0,0,,0,0,0,0,0,True,bowled,Z Khan,,death
-2,Royal Challengers Bangalore,14,2,SB Joshi,SC Ganguly,P Kumar,1,0,1,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,14,3,P Kumar,SC Ganguly,SB Joshi,0,0,0,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,14,4,P Kumar,SC Ganguly,SB Joshi,0,0,0,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,14,5,P Kumar,SC Ganguly,SB Joshi,0,0,0,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,14,6,P Kumar,SC Ganguly,SB Joshi,6,0,6,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,15,1.wides,SB Joshi,I Sharma,P Kumar,0,1,1,wides,1,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,15,1,SB Joshi,I Sharma,P Kumar,0,0,0,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,15,2,SB Joshi,I Sharma,P Kumar,0,0,0,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,15,3,SB Joshi,I Sharma,P Kumar,1,0,1,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,15,4,P Kumar,I Sharma,SB Joshi,0,1,1,legbyes,0,0,0,1,0,False,,,,death
-2,Royal Challengers Bangalore,15,5,SB Joshi,I Sharma,P Kumar,1,0,1,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,15,6,P Kumar,I Sharma,SB Joshi,0,0,0,,0,0,0,0,0,False,,,,death
+2,Royal Challengers Bangalore,10,6,AA Noffke,SC Ganguly,P Kumar,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,11,1,AA Noffke,AB Agarkar,P Kumar,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,11,2,AA Noffke,AB Agarkar,P Kumar,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,11,3,AA Noffke,AB Agarkar,P Kumar,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,11,4,AA Noffke,AB Agarkar,P Kumar,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,11,5,P Kumar,AB Agarkar,AA Noffke,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,11,6,P Kumar,AB Agarkar,AA Noffke,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,12,1,AA Noffke,SC Ganguly,P Kumar,1,0,1,,0,0,0,0,0,True,run out,AA Noffke,"AB Agarkar, WP Saha",middle
+2,Royal Challengers Bangalore,12,2,Z Khan,SC Ganguly,P Kumar,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,12,3,Z Khan,SC Ganguly,P Kumar,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,12,4,Z Khan,SC Ganguly,P Kumar,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,12,5,P Kumar,SC Ganguly,Z Khan,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,12,6,P Kumar,SC Ganguly,Z Khan,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,13,1,P Kumar,LR Shukla,Z Khan,6,0,6,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,13,2.wides,P Kumar,LR Shukla,Z Khan,0,2,2,wides,2,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,13,2,Z Khan,LR Shukla,P Kumar,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,13,3,P Kumar,LR Shukla,Z Khan,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,13,4,Z Khan,LR Shukla,P Kumar,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,13,5,Z Khan,LR Shukla,P Kumar,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,13,6,Z Khan,LR Shukla,P Kumar,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,14,1,Z Khan,SC Ganguly,P Kumar,0,0,0,,0,0,0,0,0,True,bowled,Z Khan,,middle
+2,Royal Challengers Bangalore,14,2,SB Joshi,SC Ganguly,P Kumar,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,14,3,P Kumar,SC Ganguly,SB Joshi,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,14,4,P Kumar,SC Ganguly,SB Joshi,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,14,5,P Kumar,SC Ganguly,SB Joshi,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,14,6,P Kumar,SC Ganguly,SB Joshi,6,0,6,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,15,1.wides,SB Joshi,I Sharma,P Kumar,0,1,1,wides,1,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,15,1,SB Joshi,I Sharma,P Kumar,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,15,2,SB Joshi,I Sharma,P Kumar,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,15,3,SB Joshi,I Sharma,P Kumar,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,15,4,P Kumar,I Sharma,SB Joshi,0,1,1,legbyes,0,0,0,1,0,False,,,,middle
+2,Royal Challengers Bangalore,15,5,SB Joshi,I Sharma,P Kumar,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,15,6,P Kumar,I Sharma,SB Joshi,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Royal Challengers Bangalore,16,1.wides,SB Joshi,LR Shukla,P Kumar,0,1,1,wides,1,0,0,0,0,False,,,,death
 2,Royal Challengers Bangalore,16,1,SB Joshi,LR Shukla,P Kumar,0,0,0,,0,0,0,0,0,True,caught,SB Joshi,BB McCullum,death

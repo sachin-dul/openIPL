@@ -161,7 +161,7 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Punjab Kings,6,3,P Simran Singh,MR Marsh,SM Curran,1,0,1,,0,0,0,0,0,False,,,,powerplay
 2,Punjab Kings,6,4,SM Curran,MR Marsh,P Simran Singh,0,0,0,,0,0,0,0,0,False,,,,powerplay
 2,Punjab Kings,6,5,SM Curran,MR Marsh,P Simran Singh,0,0,0,,0,0,0,0,0,False,,,,powerplay
-2,Punjab Kings,6,6,SM Curran,MR Marsh,P Simran Singh,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Punjab Kings,6,6,SM Curran,MR Marsh,P Simran Singh,1,0,1,,0,0,0,0,0,False,,,,powerplay
 2,Punjab Kings,7,1,SM Curran,AR Patel,P Simran Singh,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Punjab Kings,7,2,P Simran Singh,AR Patel,SM Curran,0,1,1,legbyes,0,0,0,1,0,False,,,,middle
 2,Punjab Kings,7,3,SM Curran,AR Patel,P Simran Singh,2,0,2,,0,0,0,0,0,False,,,,middle
@@ -201,22 +201,22 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Punjab Kings,13,1,LS Livingstone,AR Patel,SM Curran,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Punjab Kings,13,2,SM Curran,AR Patel,LS Livingstone,2,0,2,,0,0,0,0,0,False,,,,middle
 2,Punjab Kings,13,3,SM Curran,AR Patel,LS Livingstone,1,0,1,,0,0,0,0,0,False,,,,middle
-2,Punjab Kings,13,4,LS Livingstone,AR Patel,SM Curran,0,0,0,,0,0,0,0,0,False,,,,death
-2,Punjab Kings,13,5,LS Livingstone,AR Patel,SM Curran,0,0,0,,0,0,0,0,0,False,,,,death
-2,Punjab Kings,13,6,LS Livingstone,AR Patel,SM Curran,1,0,1,,0,0,0,0,0,False,,,,death
-2,Punjab Kings,14,1,LS Livingstone,Kuldeep Yadav,SM Curran,1,0,1,,0,0,0,0,0,False,,,,death
-2,Punjab Kings,14,2,SM Curran,Kuldeep Yadav,LS Livingstone,1,0,1,,0,0,0,0,0,False,,,,death
-2,Punjab Kings,14,3,LS Livingstone,Kuldeep Yadav,SM Curran,1,0,1,,0,0,0,0,0,False,,,,death
-2,Punjab Kings,14,4,SM Curran,Kuldeep Yadav,LS Livingstone,0,0,0,,0,0,0,0,0,False,,,,death
-2,Punjab Kings,14,5,SM Curran,Kuldeep Yadav,LS Livingstone,0,0,0,,0,0,0,0,0,False,,,,death
-2,Punjab Kings,14,6,SM Curran,Kuldeep Yadav,LS Livingstone,1,0,1,,0,0,0,0,0,False,,,,death
-2,Punjab Kings,15,1,SM Curran,MR Marsh,LS Livingstone,4,0,4,,0,0,0,0,0,False,,,,death
-2,Punjab Kings,15,2,SM Curran,MR Marsh,LS Livingstone,0,0,0,,0,0,0,0,0,False,,,,death
-2,Punjab Kings,15,3,SM Curran,MR Marsh,LS Livingstone,4,0,4,,0,0,0,0,0,False,,,,death
-2,Punjab Kings,15,4.wides,SM Curran,MR Marsh,LS Livingstone,0,1,1,wides,1,0,0,0,0,False,,,,death
-2,Punjab Kings,15,4,SM Curran,MR Marsh,LS Livingstone,2,0,2,,0,0,0,0,0,False,,,,death
-2,Punjab Kings,15,5,SM Curran,MR Marsh,LS Livingstone,1,0,1,,0,0,0,0,0,False,,,,death
-2,Punjab Kings,15,6,LS Livingstone,MR Marsh,SM Curran,6,0,6,,0,0,0,0,0,False,,,,death
+2,Punjab Kings,13,4,LS Livingstone,AR Patel,SM Curran,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Punjab Kings,13,5,LS Livingstone,AR Patel,SM Curran,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Punjab Kings,13,6,LS Livingstone,AR Patel,SM Curran,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Punjab Kings,14,1,LS Livingstone,Kuldeep Yadav,SM Curran,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Punjab Kings,14,2,SM Curran,Kuldeep Yadav,LS Livingstone,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Punjab Kings,14,3,LS Livingstone,Kuldeep Yadav,SM Curran,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Punjab Kings,14,4,SM Curran,Kuldeep Yadav,LS Livingstone,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Punjab Kings,14,5,SM Curran,Kuldeep Yadav,LS Livingstone,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Punjab Kings,14,6,SM Curran,Kuldeep Yadav,LS Livingstone,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Punjab Kings,15,1,SM Curran,MR Marsh,LS Livingstone,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Punjab Kings,15,2,SM Curran,MR Marsh,LS Livingstone,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Punjab Kings,15,3,SM Curran,MR Marsh,LS Livingstone,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Punjab Kings,15,4.wides,SM Curran,MR Marsh,LS Livingstone,0,1,1,wides,1,0,0,0,0,False,,,,middle
+2,Punjab Kings,15,4,SM Curran,MR Marsh,LS Livingstone,2,0,2,,0,0,0,0,0,False,,,,middle
+2,Punjab Kings,15,5,SM Curran,MR Marsh,LS Livingstone,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Punjab Kings,15,6,LS Livingstone,MR Marsh,SM Curran,6,0,6,,0,0,0,0,0,False,,,,middle
 2,Punjab Kings,16,1,SM Curran,AR Patel,LS Livingstone,1,0,1,,0,0,0,0,0,False,,,,death
 2,Punjab Kings,16,2,LS Livingstone,AR Patel,SM Curran,1,0,1,,0,0,0,0,0,False,,,,death
 2,Punjab Kings,16,3,SM Curran,AR Patel,LS Livingstone,2,0,2,,0,0,0,0,0,False,,,,death

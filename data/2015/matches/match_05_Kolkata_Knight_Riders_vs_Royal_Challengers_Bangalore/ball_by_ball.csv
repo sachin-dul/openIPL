@@ -156,8 +156,8 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Royal Challengers Bangalore,6,2,CH Gayle,KC Cariappa,KD Karthik,6,0,6,,0,0,0,0,0,False,,,,powerplay
 2,Royal Challengers Bangalore,6,3,CH Gayle,KC Cariappa,KD Karthik,0,0,0,,0,0,0,0,0,False,,,,powerplay
 2,Royal Challengers Bangalore,6,4,CH Gayle,KC Cariappa,KD Karthik,4,0,4,,0,0,0,0,0,False,,,,powerplay
-2,Royal Challengers Bangalore,6,5,CH Gayle,KC Cariappa,KD Karthik,1,0,1,,0,0,0,0,0,False,,,,middle
-2,Royal Challengers Bangalore,6,6,KD Karthik,KC Cariappa,CH Gayle,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,6,5,CH Gayle,KC Cariappa,KD Karthik,1,0,1,,0,0,0,0,0,False,,,,powerplay
+2,Royal Challengers Bangalore,6,6,KD Karthik,KC Cariappa,CH Gayle,1,0,1,,0,0,0,0,0,False,,,,powerplay
 2,Royal Challengers Bangalore,7,1,KD Karthik,AD Russell,CH Gayle,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Royal Challengers Bangalore,7,2,KD Karthik,AD Russell,CH Gayle,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Royal Challengers Bangalore,7,3,KD Karthik,AD Russell,CH Gayle,4,0,4,,0,0,0,0,0,False,,,,middle
@@ -196,22 +196,22 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Royal Challengers Bangalore,12,6,CH Gayle,YK Pathan,DJG Sammy,6,0,6,,0,0,0,0,0,False,,,,middle
 2,Royal Challengers Bangalore,13,1,DJG Sammy,PP Chawla,CH Gayle,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Royal Challengers Bangalore,13,2,CH Gayle,PP Chawla,DJG Sammy,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Royal Challengers Bangalore,13,3,CH Gayle,PP Chawla,DJG Sammy,6,0,6,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,13,4,CH Gayle,PP Chawla,DJG Sammy,1,0,1,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,13,5,DJG Sammy,PP Chawla,CH Gayle,1,0,1,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,13,6,CH Gayle,PP Chawla,DJG Sammy,1,0,1,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,14,1,CH Gayle,SP Narine,DJG Sammy,0,0,0,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,14,2,CH Gayle,SP Narine,DJG Sammy,1,0,1,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,14,3,DJG Sammy,SP Narine,CH Gayle,1,0,1,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,14,4,CH Gayle,SP Narine,DJG Sammy,0,0,0,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,14,5,CH Gayle,SP Narine,DJG Sammy,1,0,1,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,14,6,DJG Sammy,SP Narine,CH Gayle,1,0,1,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,15,1,DJG Sammy,Shakib Al Hasan,CH Gayle,0,0,0,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,15,2,DJG Sammy,Shakib Al Hasan,CH Gayle,1,0,1,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,15,3,CH Gayle,Shakib Al Hasan,DJG Sammy,1,0,1,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,15,4,DJG Sammy,Shakib Al Hasan,CH Gayle,0,0,0,,0,0,0,0,0,True,stumped,DJG Sammy,RV Uthappa,death
-2,Royal Challengers Bangalore,15,5,SA Abbott,Shakib Al Hasan,CH Gayle,0,0,0,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,15,6,SA Abbott,Shakib Al Hasan,CH Gayle,0,0,0,,0,0,0,0,0,False,,,,death
+2,Royal Challengers Bangalore,13,3,CH Gayle,PP Chawla,DJG Sammy,6,0,6,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,13,4,CH Gayle,PP Chawla,DJG Sammy,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,13,5,DJG Sammy,PP Chawla,CH Gayle,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,13,6,CH Gayle,PP Chawla,DJG Sammy,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,14,1,CH Gayle,SP Narine,DJG Sammy,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,14,2,CH Gayle,SP Narine,DJG Sammy,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,14,3,DJG Sammy,SP Narine,CH Gayle,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,14,4,CH Gayle,SP Narine,DJG Sammy,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,14,5,CH Gayle,SP Narine,DJG Sammy,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,14,6,DJG Sammy,SP Narine,CH Gayle,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,15,1,DJG Sammy,Shakib Al Hasan,CH Gayle,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,15,2,DJG Sammy,Shakib Al Hasan,CH Gayle,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,15,3,CH Gayle,Shakib Al Hasan,DJG Sammy,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,15,4,DJG Sammy,Shakib Al Hasan,CH Gayle,0,0,0,,0,0,0,0,0,True,stumped,DJG Sammy,RV Uthappa,middle
+2,Royal Challengers Bangalore,15,5,SA Abbott,Shakib Al Hasan,CH Gayle,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,15,6,SA Abbott,Shakib Al Hasan,CH Gayle,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Royal Challengers Bangalore,16,1,CH Gayle,YK Pathan,SA Abbott,4,0,4,,0,0,0,0,0,False,,,,death
 2,Royal Challengers Bangalore,16,2,CH Gayle,YK Pathan,SA Abbott,6,0,6,,0,0,0,0,0,False,,,,death
 2,Royal Challengers Bangalore,16,3,CH Gayle,YK Pathan,SA Abbott,1,0,1,,0,0,0,0,0,False,,,,death

@@ -158,8 +158,8 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Rajasthan Royals,6,2,AM Rahane,MA Starc,SPD Smith,0,0,0,,0,0,0,0,0,False,,,,powerplay
 2,Rajasthan Royals,6,3,AM Rahane,MA Starc,SPD Smith,1,0,1,,0,0,0,0,0,False,,,,powerplay
 2,Rajasthan Royals,6,4,SPD Smith,MA Starc,AM Rahane,0,0,0,,0,0,0,0,0,False,,,,powerplay
-2,Rajasthan Royals,6,5,SPD Smith,MA Starc,AM Rahane,4,0,4,,0,0,0,0,0,False,,,,middle
-2,Rajasthan Royals,6,6,SPD Smith,MA Starc,AM Rahane,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Rajasthan Royals,6,5,SPD Smith,MA Starc,AM Rahane,4,0,4,,0,0,0,0,0,False,,,,powerplay
+2,Rajasthan Royals,6,6,SPD Smith,MA Starc,AM Rahane,0,0,0,,0,0,0,0,0,False,,,,powerplay
 2,Rajasthan Royals,7,1,AM Rahane,D Wiese,SPD Smith,2,0,2,,0,0,0,0,0,False,,,,middle
 2,Rajasthan Royals,7,2,AM Rahane,D Wiese,SPD Smith,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Rajasthan Royals,7,3,SPD Smith,D Wiese,AM Rahane,1,0,1,,0,0,0,0,0,False,,,,middle
@@ -199,23 +199,23 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Rajasthan Royals,12,6,AM Rahane,D Wiese,KK Nair,2,0,2,,0,0,0,0,0,False,,,,middle
 2,Rajasthan Royals,13,1,KK Nair,HV Patel,AM Rahane,0,0,0,,0,0,0,0,0,True,caught,KK Nair,KD Karthik,middle
 2,Rajasthan Royals,13,2,DJ Hooda,HV Patel,AM Rahane,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Rajasthan Royals,13,3,DJ Hooda,HV Patel,AM Rahane,2,0,2,,0,0,0,0,0,False,,,,death
-2,Rajasthan Royals,13,4,DJ Hooda,HV Patel,AM Rahane,0,0,0,,0,0,0,0,0,False,,,,death
-2,Rajasthan Royals,13,5,DJ Hooda,HV Patel,AM Rahane,0,0,0,,0,0,0,0,0,False,,,,death
-2,Rajasthan Royals,13,6,DJ Hooda,HV Patel,AM Rahane,2,0,2,,0,0,0,0,0,False,,,,death
-2,Rajasthan Royals,14,1,AM Rahane,YS Chahal,DJ Hooda,0,0,0,,0,0,0,0,0,False,,,,death
-2,Rajasthan Royals,14,2,AM Rahane,YS Chahal,DJ Hooda,1,0,1,,0,0,0,0,0,False,,,,death
-2,Rajasthan Royals,14,3,DJ Hooda,YS Chahal,AM Rahane,1,0,1,,0,0,0,0,0,False,,,,death
-2,Rajasthan Royals,14,4,AM Rahane,YS Chahal,DJ Hooda,0,0,0,,0,0,0,0,0,False,,,,death
-2,Rajasthan Royals,14,5,AM Rahane,YS Chahal,DJ Hooda,2,0,2,,0,0,0,0,0,False,,,,death
-2,Rajasthan Royals,14,6,AM Rahane,YS Chahal,DJ Hooda,0,0,0,,0,0,0,0,0,True,caught,AM Rahane,AB de Villiers,death
-2,Rajasthan Royals,15,1,JP Faulkner,S Aravind,DJ Hooda,0,0,0,,0,0,0,0,0,False,,,,death
-2,Rajasthan Royals,15,2.wides,JP Faulkner,S Aravind,DJ Hooda,0,1,1,wides,1,0,0,0,0,False,,,,death
-2,Rajasthan Royals,15,2,JP Faulkner,S Aravind,DJ Hooda,4,0,4,,0,0,0,0,0,False,,,,death
-2,Rajasthan Royals,15,3,JP Faulkner,S Aravind,DJ Hooda,0,0,0,,0,0,0,0,0,False,,,,death
-2,Rajasthan Royals,15,4,JP Faulkner,S Aravind,DJ Hooda,0,0,0,,0,0,0,0,0,True,caught and bowled,JP Faulkner,,death
-2,Rajasthan Royals,15,5,STR Binny,S Aravind,DJ Hooda,0,0,0,,0,0,0,0,0,True,run out,STR Binny,"YS Chahal, KD Karthik",death
-2,Rajasthan Royals,15,6,CH Morris,S Aravind,DJ Hooda,0,0,0,,0,0,0,0,0,False,,,,death
+2,Rajasthan Royals,13,3,DJ Hooda,HV Patel,AM Rahane,2,0,2,,0,0,0,0,0,False,,,,middle
+2,Rajasthan Royals,13,4,DJ Hooda,HV Patel,AM Rahane,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Rajasthan Royals,13,5,DJ Hooda,HV Patel,AM Rahane,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Rajasthan Royals,13,6,DJ Hooda,HV Patel,AM Rahane,2,0,2,,0,0,0,0,0,False,,,,middle
+2,Rajasthan Royals,14,1,AM Rahane,YS Chahal,DJ Hooda,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Rajasthan Royals,14,2,AM Rahane,YS Chahal,DJ Hooda,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Rajasthan Royals,14,3,DJ Hooda,YS Chahal,AM Rahane,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Rajasthan Royals,14,4,AM Rahane,YS Chahal,DJ Hooda,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Rajasthan Royals,14,5,AM Rahane,YS Chahal,DJ Hooda,2,0,2,,0,0,0,0,0,False,,,,middle
+2,Rajasthan Royals,14,6,AM Rahane,YS Chahal,DJ Hooda,0,0,0,,0,0,0,0,0,True,caught,AM Rahane,AB de Villiers,middle
+2,Rajasthan Royals,15,1,JP Faulkner,S Aravind,DJ Hooda,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Rajasthan Royals,15,2.wides,JP Faulkner,S Aravind,DJ Hooda,0,1,1,wides,1,0,0,0,0,False,,,,middle
+2,Rajasthan Royals,15,2,JP Faulkner,S Aravind,DJ Hooda,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Rajasthan Royals,15,3,JP Faulkner,S Aravind,DJ Hooda,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Rajasthan Royals,15,4,JP Faulkner,S Aravind,DJ Hooda,0,0,0,,0,0,0,0,0,True,caught and bowled,JP Faulkner,,middle
+2,Rajasthan Royals,15,5,STR Binny,S Aravind,DJ Hooda,0,0,0,,0,0,0,0,0,True,run out,STR Binny,"YS Chahal, KD Karthik",middle
+2,Rajasthan Royals,15,6,CH Morris,S Aravind,DJ Hooda,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Rajasthan Royals,16,1,DJ Hooda,MA Starc,CH Morris,0,0,0,,0,0,0,0,0,False,,,,death
 2,Rajasthan Royals,16,2,DJ Hooda,MA Starc,CH Morris,2,0,2,,0,0,0,0,0,False,,,,death
 2,Rajasthan Royals,16,3,DJ Hooda,MA Starc,CH Morris,0,0,0,,0,0,0,0,0,False,,,,death

@@ -36,8 +36,8 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 1,Deccan Chargers,6,2,AC Gilchrist,AB Agarkar,A Symonds,0,0,0,,0,0,0,0,0,False,,,,powerplay
 1,Deccan Chargers,6,3,AC Gilchrist,AB Agarkar,A Symonds,6,0,6,,0,0,0,0,0,False,,,,powerplay
 1,Deccan Chargers,6,4,AC Gilchrist,AB Agarkar,A Symonds,4,0,4,,0,0,0,0,0,False,,,,powerplay
-1,Deccan Chargers,6,5,AC Gilchrist,AB Agarkar,A Symonds,0,0,0,,0,0,0,0,0,False,,,,middle
-1,Deccan Chargers,6,6,AC Gilchrist,AB Agarkar,A Symonds,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Deccan Chargers,6,5,AC Gilchrist,AB Agarkar,A Symonds,0,0,0,,0,0,0,0,0,False,,,,powerplay
+1,Deccan Chargers,6,6,AC Gilchrist,AB Agarkar,A Symonds,0,0,0,,0,0,0,0,0,False,,,,powerplay
 1,Deccan Chargers,7,1,A Symonds,M Kartik,AC Gilchrist,1,0,1,,0,0,0,0,0,False,,,,middle
 1,Deccan Chargers,7,2,AC Gilchrist,M Kartik,A Symonds,0,0,0,,0,0,0,0,0,False,,,,middle
 1,Deccan Chargers,7,3,AC Gilchrist,M Kartik,A Symonds,1,0,1,,0,0,0,0,0,False,,,,middle
@@ -76,23 +76,23 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 1,Deccan Chargers,12,5,AS Yadav,Mohammad Hafeez,A Symonds,1,0,1,,0,0,0,0,0,False,,,,middle
 1,Deccan Chargers,12,6,A Symonds,Mohammad Hafeez,AS Yadav,0,0,0,,0,0,0,0,0,False,,,,middle
 1,Deccan Chargers,13,1,AS Yadav,DJ Hussey,A Symonds,1,0,1,,0,0,0,0,0,False,,,,middle
-1,Deccan Chargers,13,2,A Symonds,DJ Hussey,AS Yadav,1,0,1,,0,0,0,0,0,False,,,,death
-1,Deccan Chargers,13,3,AS Yadav,DJ Hussey,A Symonds,0,0,0,,0,0,0,0,0,False,,,,death
-1,Deccan Chargers,13,4,AS Yadav,DJ Hussey,A Symonds,1,0,1,,0,0,0,0,0,False,,,,death
-1,Deccan Chargers,13,5,A Symonds,DJ Hussey,AS Yadav,0,0,0,,0,0,0,0,0,False,,,,death
-1,Deccan Chargers,13,6,A Symonds,DJ Hussey,AS Yadav,0,0,0,,0,0,0,0,0,False,,,,death
-1,Deccan Chargers,14,1,AS Yadav,Mohammad Hafeez,A Symonds,0,0,0,,0,0,0,0,0,False,,,,death
-1,Deccan Chargers,14,2,AS Yadav,Mohammad Hafeez,A Symonds,0,1,1,legbyes,0,0,0,1,0,False,,,,death
-1,Deccan Chargers,14,3,A Symonds,Mohammad Hafeez,AS Yadav,0,0,0,,0,0,0,0,0,False,,,,death
-1,Deccan Chargers,14,4,A Symonds,Mohammad Hafeez,AS Yadav,0,0,0,,0,0,0,0,0,False,,,,death
-1,Deccan Chargers,14,5,A Symonds,Mohammad Hafeez,AS Yadav,1,0,1,,0,0,0,0,0,False,,,,death
-1,Deccan Chargers,14,6,AS Yadav,Mohammad Hafeez,A Symonds,1,0,1,,0,0,0,0,0,False,,,,death
-1,Deccan Chargers,15,1,AS Yadav,DJ Hussey,A Symonds,6,0,6,,0,0,0,0,0,False,,,,death
-1,Deccan Chargers,15,2,AS Yadav,DJ Hussey,A Symonds,0,0,0,,0,0,0,0,0,False,,,,death
-1,Deccan Chargers,15,3,AS Yadav,DJ Hussey,A Symonds,0,0,0,,0,0,0,0,0,True,caught,AS Yadav,AB Dinda,death
-1,Deccan Chargers,15,4,A Symonds,DJ Hussey,SB Bangar,1,0,1,,0,0,0,0,0,False,,,,death
-1,Deccan Chargers,15,5,SB Bangar,DJ Hussey,A Symonds,1,0,1,,0,0,0,0,0,False,,,,death
-1,Deccan Chargers,15,6,A Symonds,DJ Hussey,SB Bangar,4,0,4,,0,0,0,0,0,False,,,,death
+1,Deccan Chargers,13,2,A Symonds,DJ Hussey,AS Yadav,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Deccan Chargers,13,3,AS Yadav,DJ Hussey,A Symonds,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Deccan Chargers,13,4,AS Yadav,DJ Hussey,A Symonds,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Deccan Chargers,13,5,A Symonds,DJ Hussey,AS Yadav,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Deccan Chargers,13,6,A Symonds,DJ Hussey,AS Yadav,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Deccan Chargers,14,1,AS Yadav,Mohammad Hafeez,A Symonds,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Deccan Chargers,14,2,AS Yadav,Mohammad Hafeez,A Symonds,0,1,1,legbyes,0,0,0,1,0,False,,,,middle
+1,Deccan Chargers,14,3,A Symonds,Mohammad Hafeez,AS Yadav,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Deccan Chargers,14,4,A Symonds,Mohammad Hafeez,AS Yadav,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Deccan Chargers,14,5,A Symonds,Mohammad Hafeez,AS Yadav,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Deccan Chargers,14,6,AS Yadav,Mohammad Hafeez,A Symonds,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Deccan Chargers,15,1,AS Yadav,DJ Hussey,A Symonds,6,0,6,,0,0,0,0,0,False,,,,middle
+1,Deccan Chargers,15,2,AS Yadav,DJ Hussey,A Symonds,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Deccan Chargers,15,3,AS Yadav,DJ Hussey,A Symonds,0,0,0,,0,0,0,0,0,True,caught,AS Yadav,AB Dinda,middle
+1,Deccan Chargers,15,4,A Symonds,DJ Hussey,SB Bangar,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Deccan Chargers,15,5,SB Bangar,DJ Hussey,A Symonds,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Deccan Chargers,15,6,A Symonds,DJ Hussey,SB Bangar,4,0,4,,0,0,0,0,0,False,,,,middle
 1,Deccan Chargers,16,1,SB Bangar,I Sharma,A Symonds,0,0,0,,0,0,0,0,0,False,,,,death
 1,Deccan Chargers,16,2,SB Bangar,I Sharma,A Symonds,1,0,1,,0,0,0,0,0,False,,,,death
 1,Deccan Chargers,16,3,A Symonds,I Sharma,SB Bangar,0,0,0,,0,0,0,0,0,False,,,,death
@@ -151,8 +151,8 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Kolkata Knight Riders,6,2,DJ Hussey,SB Styris,SC Ganguly,0,0,0,,0,0,0,0,0,False,,,,powerplay
 2,Kolkata Knight Riders,6,3,DJ Hussey,SB Styris,SC Ganguly,0,0,0,,0,0,0,0,0,False,,,,powerplay
 2,Kolkata Knight Riders,6,4,DJ Hussey,SB Styris,SC Ganguly,0,0,0,,0,0,0,0,0,False,,,,powerplay
-2,Kolkata Knight Riders,6,5,DJ Hussey,SB Styris,SC Ganguly,1,0,1,,0,0,0,0,0,False,,,,middle
-2,Kolkata Knight Riders,6,6,SC Ganguly,SB Styris,DJ Hussey,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,6,5,DJ Hussey,SB Styris,SC Ganguly,1,0,1,,0,0,0,0,0,False,,,,powerplay
+2,Kolkata Knight Riders,6,6,SC Ganguly,SB Styris,DJ Hussey,1,0,1,,0,0,0,0,0,False,,,,powerplay
 2,Kolkata Knight Riders,7,1,SC Ganguly,SB Bangar,DJ Hussey,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Kolkata Knight Riders,7,2,SC Ganguly,SB Bangar,DJ Hussey,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Kolkata Knight Riders,7,3,SC Ganguly,SB Bangar,DJ Hussey,0,0,0,,0,0,0,0,0,False,,,,middle
@@ -198,23 +198,23 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Kolkata Knight Riders,13,1.wides,SC Ganguly,PP Ojha,DJ Hussey,0,1,1,wides,1,0,0,0,0,False,,,,middle
 2,Kolkata Knight Riders,13,1,SC Ganguly,PP Ojha,DJ Hussey,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Kolkata Knight Riders,13,2,SC Ganguly,PP Ojha,DJ Hussey,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Kolkata Knight Riders,13,3,SC Ganguly,PP Ojha,DJ Hussey,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,13,4.wides,DJ Hussey,PP Ojha,SC Ganguly,0,1,1,wides,1,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,13,4,DJ Hussey,PP Ojha,SC Ganguly,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,13,5,DJ Hussey,PP Ojha,SC Ganguly,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,13,6,SC Ganguly,PP Ojha,DJ Hussey,0,0,0,,0,0,0,0,0,True,bowled,SC Ganguly,,death
-2,Kolkata Knight Riders,14,1,DJ Hussey,A Symonds,Mohammad Hafeez,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,14,2,Mohammad Hafeez,A Symonds,DJ Hussey,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,14,3,Mohammad Hafeez,A Symonds,DJ Hussey,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,14,4,Mohammad Hafeez,A Symonds,DJ Hussey,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,14,5,DJ Hussey,A Symonds,Mohammad Hafeez,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,14,6,Mohammad Hafeez,A Symonds,DJ Hussey,6,0,6,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,15,1,DJ Hussey,PP Ojha,Mohammad Hafeez,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,15,2,Mohammad Hafeez,PP Ojha,DJ Hussey,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,15,3,Mohammad Hafeez,PP Ojha,DJ Hussey,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,15,4,DJ Hussey,PP Ojha,Mohammad Hafeez,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,15,5,Mohammad Hafeez,PP Ojha,DJ Hussey,0,1,1,legbyes,0,0,0,1,0,False,,,,death
-2,Kolkata Knight Riders,15,6,DJ Hussey,PP Ojha,Mohammad Hafeez,0,0,0,,0,0,0,0,0,False,,,,death
+2,Kolkata Knight Riders,13,3,SC Ganguly,PP Ojha,DJ Hussey,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,13,4.wides,DJ Hussey,PP Ojha,SC Ganguly,0,1,1,wides,1,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,13,4,DJ Hussey,PP Ojha,SC Ganguly,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,13,5,DJ Hussey,PP Ojha,SC Ganguly,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,13,6,SC Ganguly,PP Ojha,DJ Hussey,0,0,0,,0,0,0,0,0,True,bowled,SC Ganguly,,middle
+2,Kolkata Knight Riders,14,1,DJ Hussey,A Symonds,Mohammad Hafeez,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,14,2,Mohammad Hafeez,A Symonds,DJ Hussey,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,14,3,Mohammad Hafeez,A Symonds,DJ Hussey,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,14,4,Mohammad Hafeez,A Symonds,DJ Hussey,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,14,5,DJ Hussey,A Symonds,Mohammad Hafeez,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,14,6,Mohammad Hafeez,A Symonds,DJ Hussey,6,0,6,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,15,1,DJ Hussey,PP Ojha,Mohammad Hafeez,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,15,2,Mohammad Hafeez,PP Ojha,DJ Hussey,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,15,3,Mohammad Hafeez,PP Ojha,DJ Hussey,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,15,4,DJ Hussey,PP Ojha,Mohammad Hafeez,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,15,5,Mohammad Hafeez,PP Ojha,DJ Hussey,0,1,1,legbyes,0,0,0,1,0,False,,,,middle
+2,Kolkata Knight Riders,15,6,DJ Hussey,PP Ojha,Mohammad Hafeez,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Kolkata Knight Riders,16,1,Mohammad Hafeez,RP Singh,DJ Hussey,0,0,0,,0,0,0,0,0,False,,,,death
 2,Kolkata Knight Riders,16,2,Mohammad Hafeez,RP Singh,DJ Hussey,1,0,1,,0,0,0,0,0,False,,,,death
 2,Kolkata Knight Riders,16,3,DJ Hussey,RP Singh,Mohammad Hafeez,1,0,1,,0,0,0,0,0,False,,,,death

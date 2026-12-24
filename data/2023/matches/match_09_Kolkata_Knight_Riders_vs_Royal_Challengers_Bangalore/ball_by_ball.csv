@@ -160,10 +160,10 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Royal Challengers Bangalore,5,6,MG Bracewell,SP Narine,F du Plessis,1,0,1,,0,0,0,0,0,False,,,,powerplay
 2,Royal Challengers Bangalore,6,1,MG Bracewell,CV Varun,F du Plessis,1,0,1,,0,0,0,0,0,False,,,,powerplay
 2,Royal Challengers Bangalore,6,2,F du Plessis,CV Varun,MG Bracewell,0,0,0,,0,0,0,0,0,True,bowled,F du Plessis,,powerplay
-2,Royal Challengers Bangalore,6,3,GJ Maxwell,CV Varun,MG Bracewell,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Royal Challengers Bangalore,6,4,GJ Maxwell,CV Varun,MG Bracewell,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Royal Challengers Bangalore,6,5,GJ Maxwell,CV Varun,MG Bracewell,4,0,4,,0,0,0,0,0,False,,,,middle
-2,Royal Challengers Bangalore,6,6,GJ Maxwell,CV Varun,MG Bracewell,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,6,3,GJ Maxwell,CV Varun,MG Bracewell,0,0,0,,0,0,0,0,0,False,,,,powerplay
+2,Royal Challengers Bangalore,6,4,GJ Maxwell,CV Varun,MG Bracewell,0,0,0,,0,0,0,0,0,False,,,,powerplay
+2,Royal Challengers Bangalore,6,5,GJ Maxwell,CV Varun,MG Bracewell,4,0,4,,0,0,0,0,0,False,,,,powerplay
+2,Royal Challengers Bangalore,6,6,GJ Maxwell,CV Varun,MG Bracewell,0,0,0,,0,0,0,0,0,False,,,,powerplay
 2,Royal Challengers Bangalore,7,1,MG Bracewell,SP Narine,GJ Maxwell,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Royal Challengers Bangalore,7,2,GJ Maxwell,SP Narine,MG Bracewell,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Royal Challengers Bangalore,7,3,MG Bracewell,SP Narine,GJ Maxwell,0,0,0,,0,0,0,0,0,False,,,,middle
@@ -197,28 +197,28 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Royal Challengers Bangalore,12,1,KD Karthik,SN Thakur,MG Bracewell,4,0,4,,0,0,0,0,0,False,,,,middle
 2,Royal Challengers Bangalore,12,2,KD Karthik,SN Thakur,MG Bracewell,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Royal Challengers Bangalore,12,3,MG Bracewell,SN Thakur,KD Karthik,0,0,0,,0,0,0,0,0,True,caught,MG Bracewell,N Rana,middle
-2,Royal Challengers Bangalore,12,4,Anuj Rawat,SN Thakur,KD Karthik,0,0,0,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,12,5,Anuj Rawat,SN Thakur,KD Karthik,0,0,0,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,12,6,Anuj Rawat,SN Thakur,KD Karthik,1,0,1,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,13,1,Anuj Rawat,Suyash Sharma,KD Karthik,0,0,0,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,13,2,Anuj Rawat,Suyash Sharma,KD Karthik,0,0,0,,0,0,0,0,0,True,caught,Anuj Rawat,SP Narine,death
-2,Royal Challengers Bangalore,13,3,DJ Willey,Suyash Sharma,KD Karthik,0,0,0,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,13,4,DJ Willey,Suyash Sharma,KD Karthik,1,0,1,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,13,5.wides,KD Karthik,Suyash Sharma,DJ Willey,0,1,1,wides,1,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,13,5,KD Karthik,Suyash Sharma,DJ Willey,0,0,0,,0,0,0,0,0,True,caught,KD Karthik,CV Varun,death
-2,Royal Challengers Bangalore,13,6,KV Sharma,Suyash Sharma,DJ Willey,0,0,0,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,14,1,DJ Willey,SN Thakur,KV Sharma,1,0,1,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,14,2,KV Sharma,SN Thakur,DJ Willey,1,0,1,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,14,3,DJ Willey,SN Thakur,KV Sharma,4,0,4,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,14,4,DJ Willey,SN Thakur,KV Sharma,2,0,2,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,14,5,DJ Willey,SN Thakur,KV Sharma,0,0,0,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,14,6,DJ Willey,SN Thakur,KV Sharma,1,0,1,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,15,1,DJ Willey,Suyash Sharma,KV Sharma,0,0,0,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,15,2,DJ Willey,Suyash Sharma,KV Sharma,1,0,1,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,15,3,KV Sharma,Suyash Sharma,DJ Willey,0,0,0,,0,0,0,0,0,True,caught,KV Sharma,N Rana,death
-2,Royal Challengers Bangalore,15,4,Akash Deep,Suyash Sharma,DJ Willey,1,0,1,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,15,5,DJ Willey,Suyash Sharma,Akash Deep,1,0,1,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,15,6,Akash Deep,Suyash Sharma,DJ Willey,4,0,4,,0,0,0,0,0,False,,,,death
+2,Royal Challengers Bangalore,12,4,Anuj Rawat,SN Thakur,KD Karthik,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,12,5,Anuj Rawat,SN Thakur,KD Karthik,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,12,6,Anuj Rawat,SN Thakur,KD Karthik,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,13,1,Anuj Rawat,Suyash Sharma,KD Karthik,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,13,2,Anuj Rawat,Suyash Sharma,KD Karthik,0,0,0,,0,0,0,0,0,True,caught,Anuj Rawat,SP Narine,middle
+2,Royal Challengers Bangalore,13,3,DJ Willey,Suyash Sharma,KD Karthik,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,13,4,DJ Willey,Suyash Sharma,KD Karthik,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,13,5.wides,KD Karthik,Suyash Sharma,DJ Willey,0,1,1,wides,1,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,13,5,KD Karthik,Suyash Sharma,DJ Willey,0,0,0,,0,0,0,0,0,True,caught,KD Karthik,CV Varun,middle
+2,Royal Challengers Bangalore,13,6,KV Sharma,Suyash Sharma,DJ Willey,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,14,1,DJ Willey,SN Thakur,KV Sharma,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,14,2,KV Sharma,SN Thakur,DJ Willey,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,14,3,DJ Willey,SN Thakur,KV Sharma,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,14,4,DJ Willey,SN Thakur,KV Sharma,2,0,2,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,14,5,DJ Willey,SN Thakur,KV Sharma,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,14,6,DJ Willey,SN Thakur,KV Sharma,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,15,1,DJ Willey,Suyash Sharma,KV Sharma,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,15,2,DJ Willey,Suyash Sharma,KV Sharma,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,15,3,KV Sharma,Suyash Sharma,DJ Willey,0,0,0,,0,0,0,0,0,True,caught,KV Sharma,N Rana,middle
+2,Royal Challengers Bangalore,15,4,Akash Deep,Suyash Sharma,DJ Willey,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,15,5,DJ Willey,Suyash Sharma,Akash Deep,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,15,6,Akash Deep,Suyash Sharma,DJ Willey,4,0,4,,0,0,0,0,0,False,,,,middle
 2,Royal Challengers Bangalore,16,1,DJ Willey,SP Narine,Akash Deep,2,0,2,,0,0,0,0,0,False,,,,death
 2,Royal Challengers Bangalore,16,2,DJ Willey,SP Narine,Akash Deep,0,0,0,,0,0,0,0,0,False,,,,death
 2,Royal Challengers Bangalore,16,3,DJ Willey,SP Narine,Akash Deep,0,0,0,,0,0,0,0,0,False,,,,death

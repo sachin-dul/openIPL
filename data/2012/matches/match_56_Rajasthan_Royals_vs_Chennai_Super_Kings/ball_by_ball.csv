@@ -162,9 +162,9 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Chennai Super Kings,6,1,SK Raina,Pankaj Singh,MEK Hussey,4,0,4,,0,0,0,0,0,False,,,,powerplay
 2,Chennai Super Kings,6,2,SK Raina,Pankaj Singh,MEK Hussey,2,0,2,,0,0,0,0,0,False,,,,powerplay
 2,Chennai Super Kings,6,3,SK Raina,Pankaj Singh,MEK Hussey,0,0,0,,0,0,0,0,0,False,,,,powerplay
-2,Chennai Super Kings,6,4,SK Raina,Pankaj Singh,MEK Hussey,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Chennai Super Kings,6,5,SK Raina,Pankaj Singh,MEK Hussey,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Chennai Super Kings,6,6,SK Raina,Pankaj Singh,MEK Hussey,0,0,0,,0,0,0,0,0,True,caught,SK Raina,AM Rahane,middle
+2,Chennai Super Kings,6,4,SK Raina,Pankaj Singh,MEK Hussey,0,0,0,,0,0,0,0,0,False,,,,powerplay
+2,Chennai Super Kings,6,5,SK Raina,Pankaj Singh,MEK Hussey,0,0,0,,0,0,0,0,0,False,,,,powerplay
+2,Chennai Super Kings,6,6,SK Raina,Pankaj Singh,MEK Hussey,0,0,0,,0,0,0,0,0,True,caught,SK Raina,AM Rahane,powerplay
 2,Chennai Super Kings,7,1,DJ Bravo,J Botha,MEK Hussey,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Chennai Super Kings,7,2,MEK Hussey,J Botha,DJ Bravo,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Chennai Super Kings,7,3,DJ Bravo,J Botha,MEK Hussey,0,0,0,,0,0,0,0,0,False,,,,middle
@@ -201,25 +201,25 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Chennai Super Kings,12,4,MS Dhoni,SK Trivedi,MEK Hussey,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Chennai Super Kings,12,5.wides,MS Dhoni,SK Trivedi,MEK Hussey,0,1,1,wides,1,0,0,0,0,False,,,,middle
 2,Chennai Super Kings,12,5,MS Dhoni,SK Trivedi,MEK Hussey,2,0,2,,0,0,0,0,0,False,,,,middle
-2,Chennai Super Kings,12,6,MS Dhoni,SK Trivedi,MEK Hussey,0,0,0,,0,0,0,0,0,False,,,,death
-2,Chennai Super Kings,13,1,MEK Hussey,SW Tait,MS Dhoni,0,0,0,,0,0,0,0,0,True,run out,MEK Hussey,SW Tait,death
-2,Chennai Super Kings,13,2,RA Jadeja,SW Tait,MS Dhoni,0,0,0,,0,0,0,0,0,False,,,,death
-2,Chennai Super Kings,13,3,RA Jadeja,SW Tait,MS Dhoni,0,0,0,,0,0,0,0,0,False,,,,death
-2,Chennai Super Kings,13,4,RA Jadeja,SW Tait,MS Dhoni,0,0,0,,0,0,0,0,0,False,,,,death
-2,Chennai Super Kings,13,5,RA Jadeja,SW Tait,MS Dhoni,1,0,1,,0,0,0,0,0,False,,,,death
-2,Chennai Super Kings,13,6,MS Dhoni,SW Tait,RA Jadeja,0,0,0,,0,0,0,0,0,False,,,,death
-2,Chennai Super Kings,14,1,RA Jadeja,SK Trivedi,MS Dhoni,6,0,6,,0,0,0,0,0,False,,,,death
-2,Chennai Super Kings,14,2,RA Jadeja,SK Trivedi,MS Dhoni,1,0,1,,0,0,0,0,0,False,,,,death
-2,Chennai Super Kings,14,3,MS Dhoni,SK Trivedi,RA Jadeja,0,0,0,,0,0,0,0,0,False,,,,death
-2,Chennai Super Kings,14,4,MS Dhoni,SK Trivedi,RA Jadeja,0,0,0,,0,0,0,0,0,False,,,,death
-2,Chennai Super Kings,14,5,MS Dhoni,SK Trivedi,RA Jadeja,0,0,0,,0,0,0,0,0,False,,,,death
-2,Chennai Super Kings,14,6,MS Dhoni,SK Trivedi,RA Jadeja,1,0,1,,0,0,0,0,0,False,,,,death
-2,Chennai Super Kings,15,1,MS Dhoni,J Botha,RA Jadeja,4,0,4,,0,0,0,0,0,False,,,,death
-2,Chennai Super Kings,15,2,MS Dhoni,J Botha,RA Jadeja,0,0,0,,0,0,0,0,0,False,,,,death
-2,Chennai Super Kings,15,3,MS Dhoni,J Botha,RA Jadeja,1,0,1,,0,0,0,0,0,False,,,,death
-2,Chennai Super Kings,15,4,RA Jadeja,J Botha,MS Dhoni,1,0,1,,0,0,0,0,0,False,,,,death
-2,Chennai Super Kings,15,5,MS Dhoni,J Botha,RA Jadeja,1,0,1,,0,0,0,0,0,False,,,,death
-2,Chennai Super Kings,15,6,RA Jadeja,J Botha,MS Dhoni,1,0,1,,0,0,0,0,0,False,,,,death
+2,Chennai Super Kings,12,6,MS Dhoni,SK Trivedi,MEK Hussey,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Chennai Super Kings,13,1,MEK Hussey,SW Tait,MS Dhoni,0,0,0,,0,0,0,0,0,True,run out,MEK Hussey,SW Tait,middle
+2,Chennai Super Kings,13,2,RA Jadeja,SW Tait,MS Dhoni,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Chennai Super Kings,13,3,RA Jadeja,SW Tait,MS Dhoni,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Chennai Super Kings,13,4,RA Jadeja,SW Tait,MS Dhoni,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Chennai Super Kings,13,5,RA Jadeja,SW Tait,MS Dhoni,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Chennai Super Kings,13,6,MS Dhoni,SW Tait,RA Jadeja,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Chennai Super Kings,14,1,RA Jadeja,SK Trivedi,MS Dhoni,6,0,6,,0,0,0,0,0,False,,,,middle
+2,Chennai Super Kings,14,2,RA Jadeja,SK Trivedi,MS Dhoni,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Chennai Super Kings,14,3,MS Dhoni,SK Trivedi,RA Jadeja,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Chennai Super Kings,14,4,MS Dhoni,SK Trivedi,RA Jadeja,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Chennai Super Kings,14,5,MS Dhoni,SK Trivedi,RA Jadeja,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Chennai Super Kings,14,6,MS Dhoni,SK Trivedi,RA Jadeja,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Chennai Super Kings,15,1,MS Dhoni,J Botha,RA Jadeja,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Chennai Super Kings,15,2,MS Dhoni,J Botha,RA Jadeja,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Chennai Super Kings,15,3,MS Dhoni,J Botha,RA Jadeja,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Chennai Super Kings,15,4,RA Jadeja,J Botha,MS Dhoni,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Chennai Super Kings,15,5,MS Dhoni,J Botha,RA Jadeja,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Chennai Super Kings,15,6,RA Jadeja,J Botha,MS Dhoni,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Chennai Super Kings,16,1,RA Jadeja,SK Trivedi,MS Dhoni,1,0,1,,0,0,0,0,0,False,,,,death
 2,Chennai Super Kings,16,2,MS Dhoni,SK Trivedi,RA Jadeja,0,0,0,,0,0,0,0,0,False,,,,death
 2,Chennai Super Kings,16,3,MS Dhoni,SK Trivedi,RA Jadeja,1,0,1,,0,0,0,0,0,False,,,,death

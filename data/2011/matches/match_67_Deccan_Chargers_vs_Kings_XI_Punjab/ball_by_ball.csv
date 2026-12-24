@@ -157,8 +157,8 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Kings XI Punjab,6,2,KD Karthik,PP Ojha,AC Gilchrist,4,0,4,,0,0,0,0,0,False,,,,powerplay
 2,Kings XI Punjab,6,3,KD Karthik,PP Ojha,AC Gilchrist,1,0,1,,0,0,0,0,0,False,,,,powerplay
 2,Kings XI Punjab,6,4,AC Gilchrist,PP Ojha,KD Karthik,0,0,0,,0,0,0,0,0,False,,,,powerplay
-2,Kings XI Punjab,6,5,AC Gilchrist,PP Ojha,KD Karthik,4,0,4,,0,0,0,0,0,False,,,,middle
-2,Kings XI Punjab,6,6,AC Gilchrist,PP Ojha,KD Karthik,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,6,5,AC Gilchrist,PP Ojha,KD Karthik,4,0,4,,0,0,0,0,0,False,,,,powerplay
+2,Kings XI Punjab,6,6,AC Gilchrist,PP Ojha,KD Karthik,0,0,0,,0,0,0,0,0,False,,,,powerplay
 2,Kings XI Punjab,7,1.wides,KD Karthik,DT Christian,AC Gilchrist,0,1,1,wides,1,0,0,0,0,False,,,,middle
 2,Kings XI Punjab,7,1,KD Karthik,DT Christian,AC Gilchrist,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Kings XI Punjab,7,2,KD Karthik,DT Christian,AC Gilchrist,0,0,0,,0,0,0,0,0,False,,,,middle
@@ -198,22 +198,22 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Kings XI Punjab,12,6,R McLaren,A Mishra,AM Nayar,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Kings XI Punjab,13,1,AM Nayar,JP Duminy,R McLaren,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Kings XI Punjab,13,2,R McLaren,JP Duminy,AM Nayar,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Kings XI Punjab,13,3,R McLaren,JP Duminy,AM Nayar,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,13,4,AM Nayar,JP Duminy,R McLaren,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,13,5,AM Nayar,JP Duminy,R McLaren,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,13,6,R McLaren,JP Duminy,AM Nayar,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,14,1,R McLaren,PP Ojha,AM Nayar,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,14,2,R McLaren,PP Ojha,AM Nayar,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,14,3,AM Nayar,PP Ojha,R McLaren,0,0,0,,0,0,0,0,0,True,caught,AM Nayar,DT Christian,death
-2,Kings XI Punjab,14,4,Mandeep Singh,PP Ojha,R McLaren,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,14,5,Mandeep Singh,PP Ojha,R McLaren,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,14,6,R McLaren,PP Ojha,Mandeep Singh,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,15,1,R McLaren,DT Christian,Mandeep Singh,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,15,2,R McLaren,DT Christian,Mandeep Singh,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,15,3,Mandeep Singh,DT Christian,R McLaren,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,15,4,Mandeep Singh,DT Christian,R McLaren,4,0,4,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,15,5,Mandeep Singh,DT Christian,R McLaren,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,15,6,Mandeep Singh,DT Christian,R McLaren,1,0,1,,0,0,0,0,0,False,,,,death
+2,Kings XI Punjab,13,3,R McLaren,JP Duminy,AM Nayar,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,13,4,AM Nayar,JP Duminy,R McLaren,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,13,5,AM Nayar,JP Duminy,R McLaren,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,13,6,R McLaren,JP Duminy,AM Nayar,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,14,1,R McLaren,PP Ojha,AM Nayar,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,14,2,R McLaren,PP Ojha,AM Nayar,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,14,3,AM Nayar,PP Ojha,R McLaren,0,0,0,,0,0,0,0,0,True,caught,AM Nayar,DT Christian,middle
+2,Kings XI Punjab,14,4,Mandeep Singh,PP Ojha,R McLaren,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,14,5,Mandeep Singh,PP Ojha,R McLaren,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,14,6,R McLaren,PP Ojha,Mandeep Singh,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,15,1,R McLaren,DT Christian,Mandeep Singh,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,15,2,R McLaren,DT Christian,Mandeep Singh,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,15,3,Mandeep Singh,DT Christian,R McLaren,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,15,4,Mandeep Singh,DT Christian,R McLaren,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,15,5,Mandeep Singh,DT Christian,R McLaren,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,15,6,Mandeep Singh,DT Christian,R McLaren,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Kings XI Punjab,16,1,Mandeep Singh,A Mishra,R McLaren,1,0,1,,0,0,0,0,0,False,,,,death
 2,Kings XI Punjab,16,2,R McLaren,A Mishra,Mandeep Singh,2,0,2,,0,0,0,0,0,False,,,,death
 2,Kings XI Punjab,16,3,R McLaren,A Mishra,Mandeep Singh,0,0,0,,0,0,0,0,0,True,caught,R McLaren,DT Christian,death

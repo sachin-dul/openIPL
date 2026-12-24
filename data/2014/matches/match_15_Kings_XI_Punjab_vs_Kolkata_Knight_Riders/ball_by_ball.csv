@@ -155,9 +155,9 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Kolkata Knight Riders,6,1,JH Kallis,L Balaji,CA Lynn,0,0,0,,0,0,0,0,0,True,caught,JH Kallis,GJ Maxwell,powerplay
 2,Kolkata Knight Riders,6,2,RV Uthappa,L Balaji,CA Lynn,4,0,4,,0,0,0,0,0,False,,,,powerplay
 2,Kolkata Knight Riders,6,3,RV Uthappa,L Balaji,CA Lynn,0,0,0,,0,0,0,0,0,False,,,,powerplay
-2,Kolkata Knight Riders,6,4,RV Uthappa,L Balaji,CA Lynn,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Kolkata Knight Riders,6,5,RV Uthappa,L Balaji,CA Lynn,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Kolkata Knight Riders,6,6,RV Uthappa,L Balaji,CA Lynn,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,6,4,RV Uthappa,L Balaji,CA Lynn,0,0,0,,0,0,0,0,0,False,,,,powerplay
+2,Kolkata Knight Riders,6,5,RV Uthappa,L Balaji,CA Lynn,0,0,0,,0,0,0,0,0,False,,,,powerplay
+2,Kolkata Knight Riders,6,6,RV Uthappa,L Balaji,CA Lynn,1,0,1,,0,0,0,0,0,False,,,,powerplay
 2,Kolkata Knight Riders,7,1,RV Uthappa,R Dhawan,CA Lynn,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Kolkata Knight Riders,7,2.wides,CA Lynn,R Dhawan,RV Uthappa,0,1,1,wides,1,0,0,0,0,False,,,,middle
 2,Kolkata Knight Riders,7,2,CA Lynn,R Dhawan,RV Uthappa,0,0,0,,0,0,0,0,0,False,,,,middle
@@ -195,25 +195,25 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Kolkata Knight Riders,12,3,RV Uthappa,AR Patel,YK Pathan,4,0,4,,0,0,0,0,0,False,,,,middle
 2,Kolkata Knight Riders,12,4,RV Uthappa,AR Patel,YK Pathan,0,1,1,legbyes,0,0,0,1,0,False,,,,middle
 2,Kolkata Knight Riders,12,5,YK Pathan,AR Patel,RV Uthappa,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Kolkata Knight Riders,12,6,YK Pathan,AR Patel,RV Uthappa,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,13,1,YK Pathan,R Dhawan,RV Uthappa,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,13,2,RV Uthappa,R Dhawan,YK Pathan,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,13,3,YK Pathan,R Dhawan,RV Uthappa,0,0,0,,0,0,0,0,0,True,lbw,YK Pathan,,death
-2,Kolkata Knight Riders,13,4,SA Yadav,R Dhawan,RV Uthappa,2,0,2,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,13,5,SA Yadav,R Dhawan,RV Uthappa,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,13,6,RV Uthappa,R Dhawan,SA Yadav,0,0,0,,0,0,0,0,0,True,run out,RV Uthappa,GJ Bailey,death
-2,Kolkata Knight Riders,14,1,SA Yadav,AR Patel,PP Chawla,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,14,2,PP Chawla,AR Patel,SA Yadav,0,1,1,legbyes,0,0,0,1,0,False,,,,death
-2,Kolkata Knight Riders,14,3,SA Yadav,AR Patel,PP Chawla,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,14,4,PP Chawla,AR Patel,SA Yadav,0,0,0,,0,0,0,0,0,True,stumped,PP Chawla,WP Saha,death
-2,Kolkata Knight Riders,14,5,SP Narine,AR Patel,SA Yadav,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,14,6,SA Yadav,AR Patel,SP Narine,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,15,1,SP Narine,R Dhawan,SA Yadav,0,1,1,legbyes,0,0,0,1,0,False,,,,death
-2,Kolkata Knight Riders,15,2,SA Yadav,R Dhawan,SP Narine,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,15,3,SP Narine,R Dhawan,SA Yadav,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,15,4,SA Yadav,R Dhawan,SP Narine,2,0,2,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,15,5,SA Yadav,R Dhawan,SP Narine,3,0,3,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,15,6,SP Narine,R Dhawan,SA Yadav,1,0,1,,0,0,0,0,0,False,,,,death
+2,Kolkata Knight Riders,12,6,YK Pathan,AR Patel,RV Uthappa,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,13,1,YK Pathan,R Dhawan,RV Uthappa,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,13,2,RV Uthappa,R Dhawan,YK Pathan,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,13,3,YK Pathan,R Dhawan,RV Uthappa,0,0,0,,0,0,0,0,0,True,lbw,YK Pathan,,middle
+2,Kolkata Knight Riders,13,4,SA Yadav,R Dhawan,RV Uthappa,2,0,2,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,13,5,SA Yadav,R Dhawan,RV Uthappa,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,13,6,RV Uthappa,R Dhawan,SA Yadav,0,0,0,,0,0,0,0,0,True,run out,RV Uthappa,GJ Bailey,middle
+2,Kolkata Knight Riders,14,1,SA Yadav,AR Patel,PP Chawla,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,14,2,PP Chawla,AR Patel,SA Yadav,0,1,1,legbyes,0,0,0,1,0,False,,,,middle
+2,Kolkata Knight Riders,14,3,SA Yadav,AR Patel,PP Chawla,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,14,4,PP Chawla,AR Patel,SA Yadav,0,0,0,,0,0,0,0,0,True,stumped,PP Chawla,WP Saha,middle
+2,Kolkata Knight Riders,14,5,SP Narine,AR Patel,SA Yadav,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,14,6,SA Yadav,AR Patel,SP Narine,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,15,1,SP Narine,R Dhawan,SA Yadav,0,1,1,legbyes,0,0,0,1,0,False,,,,middle
+2,Kolkata Knight Riders,15,2,SA Yadav,R Dhawan,SP Narine,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,15,3,SP Narine,R Dhawan,SA Yadav,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,15,4,SA Yadav,R Dhawan,SP Narine,2,0,2,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,15,5,SA Yadav,R Dhawan,SP Narine,3,0,3,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,15,6,SP Narine,R Dhawan,SA Yadav,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Kolkata Knight Riders,16,1,SP Narine,MG Johnson,SA Yadav,2,0,2,,0,0,0,0,0,False,,,,death
 2,Kolkata Knight Riders,16,2,SP Narine,MG Johnson,SA Yadav,1,0,1,,0,0,0,0,0,False,,,,death
 2,Kolkata Knight Riders,16,3,SA Yadav,MG Johnson,SP Narine,6,0,6,,0,0,0,0,0,False,,,,death

@@ -162,7 +162,7 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Kolkata Knight Riders,6,3,DB Das,S Sreesanth,SC Ganguly,0,0,0,,0,0,0,0,0,True,lbw,DB Das,,powerplay
 2,Kolkata Knight Riders,6,4,DJ Hussey,S Sreesanth,SC Ganguly,1,0,1,,0,0,0,0,0,False,,,,powerplay
 2,Kolkata Knight Riders,6,5,SC Ganguly,S Sreesanth,DJ Hussey,1,0,1,,0,0,0,0,0,False,,,,powerplay
-2,Kolkata Knight Riders,6,6,DJ Hussey,S Sreesanth,SC Ganguly,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,6,6,DJ Hussey,S Sreesanth,SC Ganguly,4,0,4,,0,0,0,0,0,False,,,,powerplay
 2,Kolkata Knight Riders,7,1,SC Ganguly,RR Powar,DJ Hussey,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Kolkata Knight Riders,7,2,SC Ganguly,RR Powar,DJ Hussey,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Kolkata Knight Riders,7,3,DJ Hussey,RR Powar,SC Ganguly,1,0,1,,0,0,0,0,0,False,,,,middle
@@ -205,20 +205,20 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Kolkata Knight Riders,13,2,SC Ganguly,IK Pathan,WP Saha,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Kolkata Knight Riders,13,3,WP Saha,IK Pathan,SC Ganguly,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Kolkata Knight Riders,13,4,WP Saha,IK Pathan,SC Ganguly,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Kolkata Knight Riders,13,5,WP Saha,IK Pathan,SC Ganguly,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,13,6,WP Saha,IK Pathan,SC Ganguly,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,14,1,WP Saha,JR Hopes,SC Ganguly,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,14,2,SC Ganguly,JR Hopes,WP Saha,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,14,3,SC Ganguly,JR Hopes,WP Saha,6,0,6,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,14,4,SC Ganguly,JR Hopes,WP Saha,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,14,5,WP Saha,JR Hopes,SC Ganguly,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,14,6,SC Ganguly,JR Hopes,WP Saha,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,15,1,WP Saha,PP Chawla,SC Ganguly,4,0,4,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,15,2,WP Saha,PP Chawla,SC Ganguly,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,15,3,SC Ganguly,PP Chawla,WP Saha,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,15,4,WP Saha,PP Chawla,SC Ganguly,0,0,0,,0,0,0,0,0,True,caught,WP Saha,IK Pathan,death
-2,Kolkata Knight Riders,15,5,SC Ganguly,PP Chawla,A Chopra,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,15,6,A Chopra,PP Chawla,SC Ganguly,1,0,1,,0,0,0,0,0,False,,,,death
+2,Kolkata Knight Riders,13,5,WP Saha,IK Pathan,SC Ganguly,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,13,6,WP Saha,IK Pathan,SC Ganguly,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,14,1,WP Saha,JR Hopes,SC Ganguly,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,14,2,SC Ganguly,JR Hopes,WP Saha,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,14,3,SC Ganguly,JR Hopes,WP Saha,6,0,6,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,14,4,SC Ganguly,JR Hopes,WP Saha,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,14,5,WP Saha,JR Hopes,SC Ganguly,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,14,6,SC Ganguly,JR Hopes,WP Saha,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,15,1,WP Saha,PP Chawla,SC Ganguly,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,15,2,WP Saha,PP Chawla,SC Ganguly,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,15,3,SC Ganguly,PP Chawla,WP Saha,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,15,4,WP Saha,PP Chawla,SC Ganguly,0,0,0,,0,0,0,0,0,True,caught,WP Saha,IK Pathan,middle
+2,Kolkata Knight Riders,15,5,SC Ganguly,PP Chawla,A Chopra,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,15,6,A Chopra,PP Chawla,SC Ganguly,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Kolkata Knight Riders,16,1,A Chopra,JR Hopes,SC Ganguly,1,0,1,,0,0,0,0,0,False,,,,death
 2,Kolkata Knight Riders,16,2,SC Ganguly,JR Hopes,A Chopra,1,0,1,,0,0,0,0,0,False,,,,death
 2,Kolkata Knight Riders,16,3,A Chopra,JR Hopes,SC Ganguly,0,0,0,,0,0,0,0,0,True,caught,A Chopra,KC Sangakkara,death

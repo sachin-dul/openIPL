@@ -156,7 +156,7 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Rising Pune Supergiant,6,3,RA Tripathi,NM Coulter-Nile,MK Tiwary,6,0,6,,0,0,0,0,0,False,,,,powerplay
 2,Rising Pune Supergiant,6,4,RA Tripathi,NM Coulter-Nile,MK Tiwary,4,0,4,,0,0,0,0,0,False,,,,powerplay
 2,Rising Pune Supergiant,6,5,RA Tripathi,NM Coulter-Nile,MK Tiwary,0,0,0,,0,0,0,0,0,False,,,,powerplay
-2,Rising Pune Supergiant,6,6,RA Tripathi,NM Coulter-Nile,MK Tiwary,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Rising Pune Supergiant,6,6,RA Tripathi,NM Coulter-Nile,MK Tiwary,4,0,4,,0,0,0,0,0,False,,,,powerplay
 2,Rising Pune Supergiant,7,1,MK Tiwary,CR Woakes,RA Tripathi,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Rising Pune Supergiant,7,2,MK Tiwary,CR Woakes,RA Tripathi,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Rising Pune Supergiant,7,3,RA Tripathi,CR Woakes,MK Tiwary,1,0,1,,0,0,0,0,0,False,,,,middle
@@ -196,21 +196,21 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Rising Pune Supergiant,13,1,BA Stokes,Kuldeep Yadav,RA Tripathi,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Rising Pune Supergiant,13,2,RA Tripathi,Kuldeep Yadav,BA Stokes,6,0,6,,0,0,0,0,0,False,,,,middle
 2,Rising Pune Supergiant,13,3,RA Tripathi,Kuldeep Yadav,BA Stokes,6,0,6,,0,0,0,0,0,False,,,,middle
-2,Rising Pune Supergiant,13,4,RA Tripathi,Kuldeep Yadav,BA Stokes,6,0,6,,0,0,0,0,0,False,,,,death
-2,Rising Pune Supergiant,13,5,RA Tripathi,Kuldeep Yadav,BA Stokes,0,0,0,,0,0,0,0,0,False,,,,death
-2,Rising Pune Supergiant,13,6,RA Tripathi,Kuldeep Yadav,BA Stokes,1,0,1,,0,0,0,0,0,False,,,,death
-2,Rising Pune Supergiant,14,1,RA Tripathi,SP Narine,BA Stokes,1,0,1,,0,0,0,0,0,False,,,,death
-2,Rising Pune Supergiant,14,2,BA Stokes,SP Narine,RA Tripathi,0,0,0,,0,0,0,0,0,False,,,,death
-2,Rising Pune Supergiant,14,3,BA Stokes,SP Narine,RA Tripathi,0,0,0,,0,0,0,0,0,True,caught and bowled,BA Stokes,,death
-2,Rising Pune Supergiant,14,4,RA Tripathi,SP Narine,MS Dhoni,0,0,0,,0,0,0,0,0,False,,,,death
-2,Rising Pune Supergiant,14,5,RA Tripathi,SP Narine,MS Dhoni,0,0,0,,0,0,0,0,0,False,,,,death
-2,Rising Pune Supergiant,14,6,RA Tripathi,SP Narine,MS Dhoni,0,0,0,,0,0,0,0,0,False,,,,death
-2,Rising Pune Supergiant,15,1,MS Dhoni,Kuldeep Yadav,RA Tripathi,0,0,0,,0,0,0,0,0,False,,,,death
-2,Rising Pune Supergiant,15,2,MS Dhoni,Kuldeep Yadav,RA Tripathi,0,0,0,,0,0,0,0,0,False,,,,death
-2,Rising Pune Supergiant,15,3,MS Dhoni,Kuldeep Yadav,RA Tripathi,0,0,0,,0,0,0,0,0,False,,,,death
-2,Rising Pune Supergiant,15,4,MS Dhoni,Kuldeep Yadav,RA Tripathi,1,0,1,,0,0,0,0,0,False,,,,death
-2,Rising Pune Supergiant,15,5,RA Tripathi,Kuldeep Yadav,MS Dhoni,1,0,1,,0,0,0,0,0,False,,,,death
-2,Rising Pune Supergiant,15,6,MS Dhoni,Kuldeep Yadav,RA Tripathi,1,0,1,,0,0,0,0,0,False,,,,death
+2,Rising Pune Supergiant,13,4,RA Tripathi,Kuldeep Yadav,BA Stokes,6,0,6,,0,0,0,0,0,False,,,,middle
+2,Rising Pune Supergiant,13,5,RA Tripathi,Kuldeep Yadav,BA Stokes,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Rising Pune Supergiant,13,6,RA Tripathi,Kuldeep Yadav,BA Stokes,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Rising Pune Supergiant,14,1,RA Tripathi,SP Narine,BA Stokes,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Rising Pune Supergiant,14,2,BA Stokes,SP Narine,RA Tripathi,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Rising Pune Supergiant,14,3,BA Stokes,SP Narine,RA Tripathi,0,0,0,,0,0,0,0,0,True,caught and bowled,BA Stokes,,middle
+2,Rising Pune Supergiant,14,4,RA Tripathi,SP Narine,MS Dhoni,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Rising Pune Supergiant,14,5,RA Tripathi,SP Narine,MS Dhoni,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Rising Pune Supergiant,14,6,RA Tripathi,SP Narine,MS Dhoni,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Rising Pune Supergiant,15,1,MS Dhoni,Kuldeep Yadav,RA Tripathi,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Rising Pune Supergiant,15,2,MS Dhoni,Kuldeep Yadav,RA Tripathi,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Rising Pune Supergiant,15,3,MS Dhoni,Kuldeep Yadav,RA Tripathi,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Rising Pune Supergiant,15,4,MS Dhoni,Kuldeep Yadav,RA Tripathi,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Rising Pune Supergiant,15,5,RA Tripathi,Kuldeep Yadav,MS Dhoni,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Rising Pune Supergiant,15,6,MS Dhoni,Kuldeep Yadav,RA Tripathi,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Rising Pune Supergiant,16,1,MS Dhoni,UT Yadav,RA Tripathi,1,0,1,,0,0,0,0,0,False,,,,death
 2,Rising Pune Supergiant,16,2,RA Tripathi,UT Yadav,MS Dhoni,1,0,1,,0,0,0,0,0,False,,,,death
 2,Rising Pune Supergiant,16,3,MS Dhoni,UT Yadav,RA Tripathi,1,0,1,,0,0,0,0,0,False,,,,death

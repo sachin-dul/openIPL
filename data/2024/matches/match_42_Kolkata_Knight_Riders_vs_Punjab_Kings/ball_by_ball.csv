@@ -96,7 +96,7 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 1,Kolkata Knight Riders,15,4,AD Russell,Harpreet Brar,VR Iyer,0,0,0,,0,0,0,0,0,False,,,,middle
 1,Kolkata Knight Riders,15,5,AD Russell,Harpreet Brar,VR Iyer,1,0,1,,0,0,0,0,0,False,,,,middle
 1,Kolkata Knight Riders,15,6,VR Iyer,Harpreet Brar,AD Russell,6,0,6,,0,0,0,0,0,False,,,,middle
-1,Kolkata Knight Riders,16,1.wides,AD Russell,Arshdeep Singh,VR Iyer,0,1,1,wides,1,0,0,0,0,False,,,,middle
+1,Kolkata Knight Riders,16,1.wides,AD Russell,Arshdeep Singh,VR Iyer,0,1,1,wides,1,0,0,0,0,False,,,,death
 1,Kolkata Knight Riders,16,1,AD Russell,Arshdeep Singh,VR Iyer,6,0,6,,0,0,0,0,0,False,,,,death
 1,Kolkata Knight Riders,16,2.wides,AD Russell,Arshdeep Singh,VR Iyer,0,1,1,wides,1,0,0,0,0,False,,,,death
 1,Kolkata Knight Riders,16,2.wides,AD Russell,Arshdeep Singh,VR Iyer,0,1,1,wides,1,0,0,0,0,False,,,,death
@@ -165,8 +165,8 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Punjab Kings,6,2,JM Bairstow,AS Roy,P Simran Singh,6,0,6,,0,0,0,0,0,False,,,,powerplay
 2,Punjab Kings,6,3,JM Bairstow,AS Roy,P Simran Singh,4,0,4,,0,0,0,0,0,False,,,,powerplay
 2,Punjab Kings,6,4,JM Bairstow,AS Roy,P Simran Singh,4,0,4,,0,0,0,0,0,False,,,,powerplay
-2,Punjab Kings,6,5,JM Bairstow,AS Roy,P Simran Singh,6,0,6,,0,0,0,0,0,False,,,,middle
-2,Punjab Kings,6,6,JM Bairstow,AS Roy,P Simran Singh,0,0,0,,0,0,0,0,0,True,run out,P Simran Singh,SP Narine,middle
+2,Punjab Kings,6,5,JM Bairstow,AS Roy,P Simran Singh,6,0,6,,0,0,0,0,0,False,,,,powerplay
+2,Punjab Kings,6,6,JM Bairstow,AS Roy,P Simran Singh,0,0,0,,0,0,0,0,0,True,run out,P Simran Singh,SP Narine,powerplay
 2,Punjab Kings,7,1,JM Bairstow,SP Narine,RR Rossouw,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Punjab Kings,7,2,JM Bairstow,SP Narine,RR Rossouw,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Punjab Kings,7,3,RR Rossouw,SP Narine,JM Bairstow,0,0,0,,0,0,0,0,0,False,,,,middle
@@ -206,23 +206,23 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Punjab Kings,12,5,JM Bairstow,AD Russell,RR Rossouw,2,0,2,,0,0,0,0,0,False,,,,middle
 2,Punjab Kings,12,6,JM Bairstow,AD Russell,RR Rossouw,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Punjab Kings,13,1,JM Bairstow,SP Narine,RR Rossouw,4,0,4,,0,0,0,0,0,False,,,,middle
-2,Punjab Kings,13,2,JM Bairstow,SP Narine,RR Rossouw,1,0,1,,0,0,0,0,0,False,,,,death
-2,Punjab Kings,13,3,RR Rossouw,SP Narine,JM Bairstow,0,0,0,,0,0,0,0,0,True,caught,RR Rossouw,SS Iyer,death
-2,Punjab Kings,13,4,Shashank Singh,SP Narine,JM Bairstow,0,0,0,,0,0,0,0,0,False,,,,death
-2,Punjab Kings,13,5,Shashank Singh,SP Narine,JM Bairstow,0,0,0,,0,0,0,0,0,False,,,,death
-2,Punjab Kings,13,6,Shashank Singh,SP Narine,JM Bairstow,1,0,1,,0,0,0,0,0,False,,,,death
-2,Punjab Kings,14,1,Shashank Singh,CV Varun,JM Bairstow,6,0,6,,0,0,0,0,0,False,,,,death
-2,Punjab Kings,14,2,Shashank Singh,CV Varun,JM Bairstow,6,0,6,,0,0,0,0,0,False,,,,death
-2,Punjab Kings,14,3,Shashank Singh,CV Varun,JM Bairstow,2,0,2,,0,0,0,0,0,False,,,,death
-2,Punjab Kings,14,4,Shashank Singh,CV Varun,JM Bairstow,1,0,1,,0,0,0,0,0,False,,,,death
-2,Punjab Kings,14,5,JM Bairstow,CV Varun,Shashank Singh,1,0,1,,0,0,0,0,0,False,,,,death
-2,Punjab Kings,14,6,Shashank Singh,CV Varun,JM Bairstow,1,0,1,,0,0,0,0,0,False,,,,death
-2,Punjab Kings,15,1,Shashank Singh,SP Narine,JM Bairstow,1,0,1,,0,0,0,0,0,False,,,,death
-2,Punjab Kings,15,2,JM Bairstow,SP Narine,Shashank Singh,1,0,1,,0,0,0,0,0,False,,,,death
-2,Punjab Kings,15,3,Shashank Singh,SP Narine,JM Bairstow,0,0,0,,0,0,0,0,0,False,,,,death
-2,Punjab Kings,15,4,Shashank Singh,SP Narine,JM Bairstow,0,0,0,,0,0,0,0,0,False,,,,death
-2,Punjab Kings,15,5,Shashank Singh,SP Narine,JM Bairstow,1,0,1,,0,0,0,0,0,False,,,,death
-2,Punjab Kings,15,6,JM Bairstow,SP Narine,Shashank Singh,2,0,2,,0,0,0,0,0,False,,,,death
+2,Punjab Kings,13,2,JM Bairstow,SP Narine,RR Rossouw,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Punjab Kings,13,3,RR Rossouw,SP Narine,JM Bairstow,0,0,0,,0,0,0,0,0,True,caught,RR Rossouw,SS Iyer,middle
+2,Punjab Kings,13,4,Shashank Singh,SP Narine,JM Bairstow,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Punjab Kings,13,5,Shashank Singh,SP Narine,JM Bairstow,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Punjab Kings,13,6,Shashank Singh,SP Narine,JM Bairstow,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Punjab Kings,14,1,Shashank Singh,CV Varun,JM Bairstow,6,0,6,,0,0,0,0,0,False,,,,middle
+2,Punjab Kings,14,2,Shashank Singh,CV Varun,JM Bairstow,6,0,6,,0,0,0,0,0,False,,,,middle
+2,Punjab Kings,14,3,Shashank Singh,CV Varun,JM Bairstow,2,0,2,,0,0,0,0,0,False,,,,middle
+2,Punjab Kings,14,4,Shashank Singh,CV Varun,JM Bairstow,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Punjab Kings,14,5,JM Bairstow,CV Varun,Shashank Singh,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Punjab Kings,14,6,Shashank Singh,CV Varun,JM Bairstow,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Punjab Kings,15,1,Shashank Singh,SP Narine,JM Bairstow,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Punjab Kings,15,2,JM Bairstow,SP Narine,Shashank Singh,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Punjab Kings,15,3,Shashank Singh,SP Narine,JM Bairstow,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Punjab Kings,15,4,Shashank Singh,SP Narine,JM Bairstow,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Punjab Kings,15,5,Shashank Singh,SP Narine,JM Bairstow,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Punjab Kings,15,6,JM Bairstow,SP Narine,Shashank Singh,2,0,2,,0,0,0,0,0,False,,,,middle
 2,Punjab Kings,16,1,Shashank Singh,Harshit Rana,JM Bairstow,4,0,4,,0,0,0,0,0,False,,,,death
 2,Punjab Kings,16,2,Shashank Singh,Harshit Rana,JM Bairstow,1,0,1,,0,0,0,0,0,False,,,,death
 2,Punjab Kings,16,3,JM Bairstow,Harshit Rana,Shashank Singh,0,0,0,,0,0,0,0,0,False,,,,death

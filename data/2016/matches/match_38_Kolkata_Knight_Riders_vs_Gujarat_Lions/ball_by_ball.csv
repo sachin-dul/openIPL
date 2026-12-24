@@ -155,10 +155,10 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Gujarat Lions,5,6,BB McCullum,PP Chawla,DR Smith,0,0,0,,0,0,0,0,0,False,,,,powerplay
 2,Gujarat Lions,6,1,DR Smith,Shakib Al Hasan,BB McCullum,0,0,0,,0,0,0,0,0,False,,,,powerplay
 2,Gujarat Lions,6,2,DR Smith,Shakib Al Hasan,BB McCullum,6,0,6,,0,0,0,0,0,False,,,,powerplay
-2,Gujarat Lions,6,3,DR Smith,Shakib Al Hasan,BB McCullum,0,0,0,,0,0,0,0,0,True,bowled,DR Smith,,middle
-2,Gujarat Lions,6,4,SK Raina,Shakib Al Hasan,BB McCullum,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Gujarat Lions,6,5,SK Raina,Shakib Al Hasan,BB McCullum,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Gujarat Lions,6,6,SK Raina,Shakib Al Hasan,BB McCullum,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Gujarat Lions,6,3,DR Smith,Shakib Al Hasan,BB McCullum,0,0,0,,0,0,0,0,0,True,bowled,DR Smith,,powerplay
+2,Gujarat Lions,6,4,SK Raina,Shakib Al Hasan,BB McCullum,0,0,0,,0,0,0,0,0,False,,,,powerplay
+2,Gujarat Lions,6,5,SK Raina,Shakib Al Hasan,BB McCullum,0,0,0,,0,0,0,0,0,False,,,,powerplay
+2,Gujarat Lions,6,6,SK Raina,Shakib Al Hasan,BB McCullum,4,0,4,,0,0,0,0,0,False,,,,powerplay
 2,Gujarat Lions,7,1,BB McCullum,M Morkel,SK Raina,4,0,4,,0,0,0,0,0,False,,,,middle
 2,Gujarat Lions,7,2,BB McCullum,M Morkel,SK Raina,6,0,6,,0,0,0,0,0,False,,,,middle
 2,Gujarat Lions,7,3,BB McCullum,M Morkel,SK Raina,0,0,0,,0,0,0,0,0,False,,,,middle
@@ -193,26 +193,26 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Gujarat Lions,12,2,KD Karthik,UT Yadav,SK Raina,6,0,6,,0,0,0,0,0,False,,,,middle
 2,Gujarat Lions,12,3,KD Karthik,UT Yadav,SK Raina,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Gujarat Lions,12,4,SK Raina,UT Yadav,KD Karthik,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Gujarat Lions,12,5,SK Raina,UT Yadav,KD Karthik,1,0,1,,0,0,0,0,0,False,,,,death
-2,Gujarat Lions,12,6,KD Karthik,UT Yadav,SK Raina,2,0,2,,0,0,0,0,0,False,,,,death
-2,Gujarat Lions,13,1,SK Raina,M Morkel,KD Karthik,1,0,1,,0,0,0,0,0,False,,,,death
-2,Gujarat Lions,13,2,KD Karthik,M Morkel,SK Raina,1,0,1,,0,0,0,0,0,False,,,,death
-2,Gujarat Lions,13,3,SK Raina,M Morkel,KD Karthik,1,0,1,,0,0,0,0,0,False,,,,death
-2,Gujarat Lions,13,4,KD Karthik,M Morkel,SK Raina,4,0,4,,0,0,0,0,0,False,,,,death
-2,Gujarat Lions,13,5,KD Karthik,M Morkel,SK Raina,1,0,1,,0,0,0,0,0,False,,,,death
-2,Gujarat Lions,13,6,SK Raina,M Morkel,KD Karthik,0,0,0,,0,0,0,0,0,False,,,,death
-2,Gujarat Lions,14,1,KD Karthik,AD Russell,SK Raina,0,0,0,,0,0,0,0,0,False,,,,death
-2,Gujarat Lions,14,2,KD Karthik,AD Russell,SK Raina,4,0,4,,0,0,0,0,0,False,,,,death
-2,Gujarat Lions,14,3,KD Karthik,AD Russell,SK Raina,0,0,0,,0,0,0,0,0,False,,,,death
-2,Gujarat Lions,14,4,KD Karthik,AD Russell,SK Raina,1,0,1,,0,0,0,0,0,False,,,,death
-2,Gujarat Lions,14,5,SK Raina,AD Russell,KD Karthik,0,0,0,,0,0,0,0,0,True,caught,SK Raina,GB Hogg,death
-2,Gujarat Lions,14,6,KD Karthik,AD Russell,AJ Finch,4,0,4,,0,0,0,0,0,False,,,,death
-2,Gujarat Lions,15,1,AJ Finch,Shakib Al Hasan,KD Karthik,4,0,4,,0,0,0,0,0,False,,,,death
-2,Gujarat Lions,15,2,AJ Finch,Shakib Al Hasan,KD Karthik,2,0,2,,0,0,0,0,0,False,,,,death
-2,Gujarat Lions,15,3,AJ Finch,Shakib Al Hasan,KD Karthik,6,0,6,,0,0,0,0,0,False,,,,death
-2,Gujarat Lions,15,4,AJ Finch,Shakib Al Hasan,KD Karthik,1,0,1,,0,0,0,0,0,False,,,,death
-2,Gujarat Lions,15,5,KD Karthik,Shakib Al Hasan,AJ Finch,1,0,1,,0,0,0,0,0,False,,,,death
-2,Gujarat Lions,15,6,AJ Finch,Shakib Al Hasan,KD Karthik,1,0,1,,0,0,0,0,0,False,,,,death
+2,Gujarat Lions,12,5,SK Raina,UT Yadav,KD Karthik,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Gujarat Lions,12,6,KD Karthik,UT Yadav,SK Raina,2,0,2,,0,0,0,0,0,False,,,,middle
+2,Gujarat Lions,13,1,SK Raina,M Morkel,KD Karthik,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Gujarat Lions,13,2,KD Karthik,M Morkel,SK Raina,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Gujarat Lions,13,3,SK Raina,M Morkel,KD Karthik,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Gujarat Lions,13,4,KD Karthik,M Morkel,SK Raina,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Gujarat Lions,13,5,KD Karthik,M Morkel,SK Raina,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Gujarat Lions,13,6,SK Raina,M Morkel,KD Karthik,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Gujarat Lions,14,1,KD Karthik,AD Russell,SK Raina,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Gujarat Lions,14,2,KD Karthik,AD Russell,SK Raina,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Gujarat Lions,14,3,KD Karthik,AD Russell,SK Raina,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Gujarat Lions,14,4,KD Karthik,AD Russell,SK Raina,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Gujarat Lions,14,5,SK Raina,AD Russell,KD Karthik,0,0,0,,0,0,0,0,0,True,caught,SK Raina,GB Hogg,middle
+2,Gujarat Lions,14,6,KD Karthik,AD Russell,AJ Finch,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Gujarat Lions,15,1,AJ Finch,Shakib Al Hasan,KD Karthik,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Gujarat Lions,15,2,AJ Finch,Shakib Al Hasan,KD Karthik,2,0,2,,0,0,0,0,0,False,,,,middle
+2,Gujarat Lions,15,3,AJ Finch,Shakib Al Hasan,KD Karthik,6,0,6,,0,0,0,0,0,False,,,,middle
+2,Gujarat Lions,15,4,AJ Finch,Shakib Al Hasan,KD Karthik,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Gujarat Lions,15,5,KD Karthik,Shakib Al Hasan,AJ Finch,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Gujarat Lions,15,6,AJ Finch,Shakib Al Hasan,KD Karthik,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Gujarat Lions,16,1,AJ Finch,PP Chawla,KD Karthik,1,0,1,,0,0,0,0,0,False,,,,death
 2,Gujarat Lions,16,2,KD Karthik,PP Chawla,AJ Finch,1,0,1,,0,0,0,0,0,False,,,,death
 2,Gujarat Lions,16,3,AJ Finch,PP Chawla,KD Karthik,4,0,4,,0,0,0,0,0,False,,,,death

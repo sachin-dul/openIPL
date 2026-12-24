@@ -32,10 +32,10 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 1,Delhi Daredevils,5,6,NV Ojha,AG Murtaza,AJ Finch,0,0,0,,0,0,0,0,0,False,,,,powerplay
 1,Delhi Daredevils,6,1,AJ Finch,MM Patel,NV Ojha,1,0,1,,0,0,0,0,0,False,,,,powerplay
 1,Delhi Daredevils,6,2,NV Ojha,MM Patel,AJ Finch,4,0,4,,0,0,0,0,0,False,,,,powerplay
-1,Delhi Daredevils,6,3,NV Ojha,MM Patel,AJ Finch,0,0,0,,0,0,0,0,0,False,,,,middle
-1,Delhi Daredevils,6,4,NV Ojha,MM Patel,AJ Finch,0,0,0,,0,0,0,0,0,False,,,,middle
-1,Delhi Daredevils,6,5,NV Ojha,MM Patel,AJ Finch,6,0,6,,0,0,0,0,0,False,,,,middle
-1,Delhi Daredevils,6,6,NV Ojha,MM Patel,AJ Finch,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Delhi Daredevils,6,3,NV Ojha,MM Patel,AJ Finch,0,0,0,,0,0,0,0,0,False,,,,powerplay
+1,Delhi Daredevils,6,4,NV Ojha,MM Patel,AJ Finch,0,0,0,,0,0,0,0,0,False,,,,powerplay
+1,Delhi Daredevils,6,5,NV Ojha,MM Patel,AJ Finch,6,0,6,,0,0,0,0,0,False,,,,powerplay
+1,Delhi Daredevils,6,6,NV Ojha,MM Patel,AJ Finch,0,0,0,,0,0,0,0,0,False,,,,powerplay
 1,Delhi Daredevils,7,1,AJ Finch,Harbhajan Singh,NV Ojha,0,0,0,,0,0,0,0,0,False,,,,middle
 1,Delhi Daredevils,7,2,AJ Finch,Harbhajan Singh,NV Ojha,1,0,1,,0,0,0,0,0,False,,,,middle
 1,Delhi Daredevils,7,3,NV Ojha,Harbhajan Singh,AJ Finch,0,0,0,,0,0,0,0,0,False,,,,middle
@@ -70,28 +70,28 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 1,Delhi Daredevils,12,1,Y Venugopal Rao,JEC Franklin,NV Ojha,1,0,1,,0,0,0,0,0,False,,,,middle
 1,Delhi Daredevils,12,2,NV Ojha,JEC Franklin,Y Venugopal Rao,1,0,1,,0,0,0,0,0,False,,,,middle
 1,Delhi Daredevils,12,3,Y Venugopal Rao,JEC Franklin,NV Ojha,1,0,1,,0,0,0,0,0,False,,,,middle
-1,Delhi Daredevils,12,4,NV Ojha,JEC Franklin,Y Venugopal Rao,4,0,4,,0,0,0,0,0,False,,,,death
-1,Delhi Daredevils,12,5,NV Ojha,JEC Franklin,Y Venugopal Rao,1,0,1,,0,0,0,0,0,False,,,,death
-1,Delhi Daredevils,12,6,Y Venugopal Rao,JEC Franklin,NV Ojha,1,0,1,,0,0,0,0,0,False,,,,death
-1,Delhi Daredevils,13,1,Y Venugopal Rao,AG Murtaza,NV Ojha,1,0,1,,0,0,0,0,0,False,,,,death
-1,Delhi Daredevils,13,2,NV Ojha,AG Murtaza,Y Venugopal Rao,0,0,0,,0,0,0,0,0,False,,,,death
-1,Delhi Daredevils,13,3,NV Ojha,AG Murtaza,Y Venugopal Rao,0,0,0,,0,0,0,0,0,False,,,,death
-1,Delhi Daredevils,13,4,NV Ojha,AG Murtaza,Y Venugopal Rao,1,0,1,,0,0,0,0,0,False,,,,death
-1,Delhi Daredevils,13,5,Y Venugopal Rao,AG Murtaza,NV Ojha,1,0,1,,0,0,0,0,0,False,,,,death
-1,Delhi Daredevils,13,6.wides,NV Ojha,AG Murtaza,Y Venugopal Rao,0,1,1,wides,1,0,0,0,0,False,,,,death
-1,Delhi Daredevils,13,6,NV Ojha,AG Murtaza,Y Venugopal Rao,1,0,1,,0,0,0,0,0,False,,,,death
-1,Delhi Daredevils,14,1,NV Ojha,KA Pollard,Y Venugopal Rao,1,0,1,,0,0,0,0,0,False,,,,death
-1,Delhi Daredevils,14,2,Y Venugopal Rao,KA Pollard,NV Ojha,4,0,4,,0,0,0,0,0,False,,,,death
-1,Delhi Daredevils,14,3,Y Venugopal Rao,KA Pollard,NV Ojha,1,0,1,,0,0,0,0,0,False,,,,death
-1,Delhi Daredevils,14,4,NV Ojha,KA Pollard,Y Venugopal Rao,1,0,1,,0,0,0,0,0,False,,,,death
-1,Delhi Daredevils,14,5,Y Venugopal Rao,KA Pollard,NV Ojha,1,0,1,,0,0,0,0,0,False,,,,death
-1,Delhi Daredevils,14,6,NV Ojha,KA Pollard,Y Venugopal Rao,0,0,0,,0,0,0,0,0,False,,,,death
-1,Delhi Daredevils,15,1,Y Venugopal Rao,AG Murtaza,NV Ojha,1,0,1,,0,0,0,0,0,False,,,,death
-1,Delhi Daredevils,15,2,NV Ojha,AG Murtaza,Y Venugopal Rao,0,0,0,,0,0,0,0,0,True,caught,NV Ojha,SL Malinga,death
-1,Delhi Daredevils,15,3,IK Pathan,AG Murtaza,Y Venugopal Rao,0,0,0,,0,0,0,0,0,True,run out,IK Pathan,"R Sathish, DJ Jacobs",death
-1,Delhi Daredevils,15,4,RE van der Merwe,AG Murtaza,Y Venugopal Rao,0,0,0,,0,0,0,0,0,False,,,,death
-1,Delhi Daredevils,15,5,RE van der Merwe,AG Murtaza,Y Venugopal Rao,1,0,1,,0,0,0,0,0,False,,,,death
-1,Delhi Daredevils,15,6,Y Venugopal Rao,AG Murtaza,RE van der Merwe,4,0,4,,0,0,0,0,0,False,,,,death
+1,Delhi Daredevils,12,4,NV Ojha,JEC Franklin,Y Venugopal Rao,4,0,4,,0,0,0,0,0,False,,,,middle
+1,Delhi Daredevils,12,5,NV Ojha,JEC Franklin,Y Venugopal Rao,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Delhi Daredevils,12,6,Y Venugopal Rao,JEC Franklin,NV Ojha,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Delhi Daredevils,13,1,Y Venugopal Rao,AG Murtaza,NV Ojha,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Delhi Daredevils,13,2,NV Ojha,AG Murtaza,Y Venugopal Rao,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Delhi Daredevils,13,3,NV Ojha,AG Murtaza,Y Venugopal Rao,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Delhi Daredevils,13,4,NV Ojha,AG Murtaza,Y Venugopal Rao,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Delhi Daredevils,13,5,Y Venugopal Rao,AG Murtaza,NV Ojha,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Delhi Daredevils,13,6.wides,NV Ojha,AG Murtaza,Y Venugopal Rao,0,1,1,wides,1,0,0,0,0,False,,,,middle
+1,Delhi Daredevils,13,6,NV Ojha,AG Murtaza,Y Venugopal Rao,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Delhi Daredevils,14,1,NV Ojha,KA Pollard,Y Venugopal Rao,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Delhi Daredevils,14,2,Y Venugopal Rao,KA Pollard,NV Ojha,4,0,4,,0,0,0,0,0,False,,,,middle
+1,Delhi Daredevils,14,3,Y Venugopal Rao,KA Pollard,NV Ojha,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Delhi Daredevils,14,4,NV Ojha,KA Pollard,Y Venugopal Rao,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Delhi Daredevils,14,5,Y Venugopal Rao,KA Pollard,NV Ojha,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Delhi Daredevils,14,6,NV Ojha,KA Pollard,Y Venugopal Rao,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Delhi Daredevils,15,1,Y Venugopal Rao,AG Murtaza,NV Ojha,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Delhi Daredevils,15,2,NV Ojha,AG Murtaza,Y Venugopal Rao,0,0,0,,0,0,0,0,0,True,caught,NV Ojha,SL Malinga,middle
+1,Delhi Daredevils,15,3,IK Pathan,AG Murtaza,Y Venugopal Rao,0,0,0,,0,0,0,0,0,True,run out,IK Pathan,"R Sathish, DJ Jacobs",middle
+1,Delhi Daredevils,15,4,RE van der Merwe,AG Murtaza,Y Venugopal Rao,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Delhi Daredevils,15,5,RE van der Merwe,AG Murtaza,Y Venugopal Rao,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Delhi Daredevils,15,6,Y Venugopal Rao,AG Murtaza,RE van der Merwe,4,0,4,,0,0,0,0,0,False,,,,middle
 1,Delhi Daredevils,16,1,RE van der Merwe,SL Malinga,Y Venugopal Rao,1,0,1,,0,0,0,0,0,False,,,,death
 1,Delhi Daredevils,16,2,Y Venugopal Rao,SL Malinga,RE van der Merwe,0,0,0,,0,0,0,0,0,True,bowled,Y Venugopal Rao,,death
 1,Delhi Daredevils,16,3,M Morkel,SL Malinga,RE van der Merwe,0,0,0,,0,0,0,0,0,False,,,,death
@@ -142,12 +142,12 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Mumbai Indians,5,4,AT Rayudu,IK Pathan,SR Tendulkar,0,0,0,,0,0,0,0,0,False,,,,powerplay
 2,Mumbai Indians,5,5,AT Rayudu,IK Pathan,SR Tendulkar,0,0,0,,0,0,0,0,0,False,,,,powerplay
 2,Mumbai Indians,5,6,AT Rayudu,IK Pathan,SR Tendulkar,1,0,1,,0,0,0,0,0,False,,,,powerplay
-2,Mumbai Indians,6,1,AT Rayudu,UT Yadav,SR Tendulkar,0,1,1,legbyes,0,0,0,1,0,False,,,,middle
-2,Mumbai Indians,6,2,SR Tendulkar,UT Yadav,AT Rayudu,1,0,1,,0,0,0,0,0,False,,,,middle
-2,Mumbai Indians,6,3,AT Rayudu,UT Yadav,SR Tendulkar,4,0,4,,0,0,0,0,0,False,,,,middle
-2,Mumbai Indians,6,4,AT Rayudu,UT Yadav,SR Tendulkar,1,0,1,,0,0,0,0,0,False,,,,middle
-2,Mumbai Indians,6,5,SR Tendulkar,UT Yadav,AT Rayudu,2,0,2,,0,0,0,0,0,False,,,,middle
-2,Mumbai Indians,6,6,SR Tendulkar,UT Yadav,AT Rayudu,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,6,1,AT Rayudu,UT Yadav,SR Tendulkar,0,1,1,legbyes,0,0,0,1,0,False,,,,powerplay
+2,Mumbai Indians,6,2,SR Tendulkar,UT Yadav,AT Rayudu,1,0,1,,0,0,0,0,0,False,,,,powerplay
+2,Mumbai Indians,6,3,AT Rayudu,UT Yadav,SR Tendulkar,4,0,4,,0,0,0,0,0,False,,,,powerplay
+2,Mumbai Indians,6,4,AT Rayudu,UT Yadav,SR Tendulkar,1,0,1,,0,0,0,0,0,False,,,,powerplay
+2,Mumbai Indians,6,5,SR Tendulkar,UT Yadav,AT Rayudu,2,0,2,,0,0,0,0,0,False,,,,powerplay
+2,Mumbai Indians,6,6,SR Tendulkar,UT Yadav,AT Rayudu,0,0,0,,0,0,0,0,0,False,,,,powerplay
 2,Mumbai Indians,7,1,AT Rayudu,IK Pathan,SR Tendulkar,0,0,0,,0,0,0,0,0,True,run out,AT Rayudu,RE van der Merwe,middle
 2,Mumbai Indians,7,2,SR Tendulkar,IK Pathan,RG Sharma,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Mumbai Indians,7,3,RG Sharma,IK Pathan,SR Tendulkar,0,0,0,,0,0,0,0,0,False,,,,middle
@@ -177,33 +177,33 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Mumbai Indians,11,3,RG Sharma,RE van der Merwe,SR Tendulkar,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Mumbai Indians,11,4,SR Tendulkar,RE van der Merwe,RG Sharma,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Mumbai Indians,11,5,SR Tendulkar,RE van der Merwe,RG Sharma,1,0,1,,0,0,0,0,0,False,,,,middle
-2,Mumbai Indians,11,6,RG Sharma,RE van der Merwe,SR Tendulkar,1,0,1,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,12,1,RG Sharma,M Morkel,SR Tendulkar,4,0,4,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,12,2,RG Sharma,M Morkel,SR Tendulkar,4,0,4,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,12,3,RG Sharma,M Morkel,SR Tendulkar,1,0,1,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,12,4.wides,SR Tendulkar,M Morkel,RG Sharma,0,1,1,wides,1,0,0,0,0,False,,,,death
-2,Mumbai Indians,12,4,SR Tendulkar,M Morkel,RG Sharma,0,0,0,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,12,5,SR Tendulkar,M Morkel,RG Sharma,1,0,1,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,12,6,RG Sharma,M Morkel,SR Tendulkar,4,0,4,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,13,1,SR Tendulkar,RE van der Merwe,RG Sharma,1,0,1,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,13,2,RG Sharma,RE van der Merwe,SR Tendulkar,1,0,1,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,13,3,SR Tendulkar,RE van der Merwe,RG Sharma,1,0,1,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,13,4,RG Sharma,RE van der Merwe,SR Tendulkar,0,0,0,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,13,5,RG Sharma,RE van der Merwe,SR Tendulkar,0,0,0,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,13,6,RG Sharma,RE van der Merwe,SR Tendulkar,0,0,0,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,14,1,SR Tendulkar,AJ Finch,RG Sharma,1,0,1,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,14,2,RG Sharma,AJ Finch,SR Tendulkar,1,0,1,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,14,3.wides,SR Tendulkar,AJ Finch,RG Sharma,0,1,1,wides,1,0,0,0,0,False,,,,death
-2,Mumbai Indians,14,3,SR Tendulkar,AJ Finch,RG Sharma,2,0,2,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,14,4,SR Tendulkar,AJ Finch,RG Sharma,1,0,1,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,14,5,RG Sharma,AJ Finch,SR Tendulkar,0,0,0,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,14,6,RG Sharma,AJ Finch,SR Tendulkar,2,0,2,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,15,1,SR Tendulkar,RE van der Merwe,RG Sharma,0,0,0,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,15,2,SR Tendulkar,RE van der Merwe,RG Sharma,6,0,6,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,15,3,SR Tendulkar,RE van der Merwe,RG Sharma,0,0,0,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,15,4,SR Tendulkar,RE van der Merwe,RG Sharma,0,0,0,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,15,5,SR Tendulkar,RE van der Merwe,RG Sharma,2,0,2,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,15,6,SR Tendulkar,RE van der Merwe,RG Sharma,0,0,0,,0,0,0,0,0,False,,,,death
+2,Mumbai Indians,11,6,RG Sharma,RE van der Merwe,SR Tendulkar,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,12,1,RG Sharma,M Morkel,SR Tendulkar,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,12,2,RG Sharma,M Morkel,SR Tendulkar,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,12,3,RG Sharma,M Morkel,SR Tendulkar,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,12,4.wides,SR Tendulkar,M Morkel,RG Sharma,0,1,1,wides,1,0,0,0,0,False,,,,middle
+2,Mumbai Indians,12,4,SR Tendulkar,M Morkel,RG Sharma,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,12,5,SR Tendulkar,M Morkel,RG Sharma,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,12,6,RG Sharma,M Morkel,SR Tendulkar,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,13,1,SR Tendulkar,RE van der Merwe,RG Sharma,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,13,2,RG Sharma,RE van der Merwe,SR Tendulkar,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,13,3,SR Tendulkar,RE van der Merwe,RG Sharma,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,13,4,RG Sharma,RE van der Merwe,SR Tendulkar,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,13,5,RG Sharma,RE van der Merwe,SR Tendulkar,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,13,6,RG Sharma,RE van der Merwe,SR Tendulkar,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,14,1,SR Tendulkar,AJ Finch,RG Sharma,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,14,2,RG Sharma,AJ Finch,SR Tendulkar,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,14,3.wides,SR Tendulkar,AJ Finch,RG Sharma,0,1,1,wides,1,0,0,0,0,False,,,,middle
+2,Mumbai Indians,14,3,SR Tendulkar,AJ Finch,RG Sharma,2,0,2,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,14,4,SR Tendulkar,AJ Finch,RG Sharma,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,14,5,RG Sharma,AJ Finch,SR Tendulkar,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,14,6,RG Sharma,AJ Finch,SR Tendulkar,2,0,2,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,15,1,SR Tendulkar,RE van der Merwe,RG Sharma,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,15,2,SR Tendulkar,RE van der Merwe,RG Sharma,6,0,6,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,15,3,SR Tendulkar,RE van der Merwe,RG Sharma,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,15,4,SR Tendulkar,RE van der Merwe,RG Sharma,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,15,5,SR Tendulkar,RE van der Merwe,RG Sharma,2,0,2,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,15,6,SR Tendulkar,RE van der Merwe,RG Sharma,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Mumbai Indians,16,1,RG Sharma,AJ Finch,SR Tendulkar,1,0,1,,0,0,0,0,0,False,,,,death
 2,Mumbai Indians,16,2,SR Tendulkar,AJ Finch,RG Sharma,0,0,0,,0,0,0,0,0,False,,,,death
 2,Mumbai Indians,16,3,SR Tendulkar,AJ Finch,RG Sharma,0,0,0,,0,0,0,0,0,False,,,,death

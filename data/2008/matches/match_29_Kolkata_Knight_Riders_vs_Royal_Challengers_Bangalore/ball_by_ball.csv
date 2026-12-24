@@ -25,11 +25,11 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 1,Kolkata Knight Riders,4,4,SC Ganguly,Z Khan,DJ Hussey,0,0,0,,0,0,0,0,0,False,,,,powerplay
 1,Kolkata Knight Riders,4,5,SC Ganguly,Z Khan,DJ Hussey,5,0,5,,0,0,0,0,0,False,,,,powerplay
 1,Kolkata Knight Riders,4,6,DJ Hussey,Z Khan,SC Ganguly,0,0,0,,0,0,0,0,0,False,,,,powerplay
-1,Kolkata Knight Riders,5,1,SC Ganguly,P Kumar,DJ Hussey,0,0,0,,0,0,0,0,0,False,,,,powerplay
-1,Kolkata Knight Riders,5,2,SC Ganguly,P Kumar,DJ Hussey,0,0,0,,0,0,0,0,0,False,,,,powerplay
-1,Kolkata Knight Riders,5,3,SC Ganguly,P Kumar,DJ Hussey,1,0,1,,0,0,0,0,0,False,,,,powerplay
-1,Kolkata Knight Riders,5,4,DJ Hussey,P Kumar,SC Ganguly,0,0,0,,0,0,0,0,0,False,,,,powerplay
-1,Kolkata Knight Riders,5,5,DJ Hussey,P Kumar,SC Ganguly,6,0,6,,0,0,0,0,0,False,,,,powerplay
+1,Kolkata Knight Riders,5,1,SC Ganguly,P Kumar,DJ Hussey,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Kolkata Knight Riders,5,2,SC Ganguly,P Kumar,DJ Hussey,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Kolkata Knight Riders,5,3,SC Ganguly,P Kumar,DJ Hussey,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Kolkata Knight Riders,5,4,DJ Hussey,P Kumar,SC Ganguly,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Kolkata Knight Riders,5,5,DJ Hussey,P Kumar,SC Ganguly,6,0,6,,0,0,0,0,0,False,,,,middle
 1,Kolkata Knight Riders,5,6,DJ Hussey,P Kumar,SC Ganguly,4,0,4,,0,0,0,0,0,False,,,,middle
 1,Kolkata Knight Riders,6,1,SC Ganguly,R Vinay Kumar,DJ Hussey,0,0,0,,0,0,0,0,0,False,,,,middle
 1,Kolkata Knight Riders,6,2,SC Ganguly,R Vinay Kumar,DJ Hussey,2,0,2,,0,0,0,0,0,False,,,,middle
@@ -63,28 +63,28 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 1,Kolkata Knight Riders,10,6,T Taibu,P Kumar,LR Shukla,4,0,4,,0,0,0,0,0,False,,,,middle
 1,Kolkata Knight Riders,11,1,LR Shukla,A Kumble,T Taibu,0,0,0,,0,0,0,0,0,False,,,,middle
 1,Kolkata Knight Riders,11,2,LR Shukla,A Kumble,T Taibu,1,0,1,,0,0,0,0,0,False,,,,middle
-1,Kolkata Knight Riders,11,3,T Taibu,A Kumble,LR Shukla,0,0,0,,0,0,0,0,0,False,,,,death
-1,Kolkata Knight Riders,11,4,T Taibu,A Kumble,LR Shukla,1,0,1,,0,0,0,0,0,False,,,,death
-1,Kolkata Knight Riders,11,5,LR Shukla,A Kumble,T Taibu,0,0,0,,0,0,0,0,0,False,,,,death
-1,Kolkata Knight Riders,11,6,LR Shukla,A Kumble,T Taibu,1,0,1,,0,0,0,0,0,False,,,,death
-1,Kolkata Knight Riders,12,1,LR Shukla,DW Steyn,T Taibu,0,1,1,legbyes,0,0,0,1,0,False,,,,death
-1,Kolkata Knight Riders,12,2,T Taibu,DW Steyn,LR Shukla,0,0,0,,0,0,0,0,0,True,caught,T Taibu,MV Boucher,death
-1,Kolkata Knight Riders,12,3,LR Shukla,DW Steyn,WP Saha,4,0,4,,0,0,0,0,0,False,,,,death
-1,Kolkata Knight Riders,12,4,LR Shukla,DW Steyn,WP Saha,4,0,4,,0,0,0,0,0,False,,,,death
-1,Kolkata Knight Riders,12,5,LR Shukla,DW Steyn,WP Saha,0,0,0,,0,0,0,0,0,True,bowled,LR Shukla,,death
-1,Kolkata Knight Riders,12,6,M Kartik,DW Steyn,WP Saha,1,0,1,,0,0,0,0,0,False,,,,death
-1,Kolkata Knight Riders,13,1,M Kartik,R Vinay Kumar,WP Saha,0,0,0,,0,0,0,0,0,False,,,,death
-1,Kolkata Knight Riders,13,2,M Kartik,R Vinay Kumar,WP Saha,0,0,0,,0,0,0,0,0,False,,,,death
-1,Kolkata Knight Riders,13,3,M Kartik,R Vinay Kumar,WP Saha,1,0,1,,0,0,0,0,0,False,,,,death
-1,Kolkata Knight Riders,13,4,WP Saha,R Vinay Kumar,M Kartik,0,0,0,,0,0,0,0,0,False,,,,death
-1,Kolkata Knight Riders,13,5,WP Saha,R Vinay Kumar,M Kartik,1,0,1,,0,0,0,0,0,False,,,,death
-1,Kolkata Knight Riders,13,6,M Kartik,R Vinay Kumar,WP Saha,4,0,4,,0,0,0,0,0,False,,,,death
-1,Kolkata Knight Riders,14,1,WP Saha,DW Steyn,M Kartik,1,0,1,,0,0,0,0,0,False,,,,death
-1,Kolkata Knight Riders,14,2,M Kartik,DW Steyn,WP Saha,0,0,0,,0,0,0,0,0,False,,,,death
-1,Kolkata Knight Riders,14,3,M Kartik,DW Steyn,WP Saha,2,0,2,,0,0,0,0,0,False,,,,death
-1,Kolkata Knight Riders,14,4,M Kartik,DW Steyn,WP Saha,1,0,1,,0,0,0,0,0,False,,,,death
-1,Kolkata Knight Riders,14,5,WP Saha,DW Steyn,M Kartik,1,0,1,,0,0,0,0,0,False,,,,death
-1,Kolkata Knight Riders,14,6,M Kartik,DW Steyn,WP Saha,1,0,1,,0,0,0,0,0,False,,,,death
+1,Kolkata Knight Riders,11,3,T Taibu,A Kumble,LR Shukla,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Kolkata Knight Riders,11,4,T Taibu,A Kumble,LR Shukla,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Kolkata Knight Riders,11,5,LR Shukla,A Kumble,T Taibu,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Kolkata Knight Riders,11,6,LR Shukla,A Kumble,T Taibu,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Kolkata Knight Riders,12,1,LR Shukla,DW Steyn,T Taibu,0,1,1,legbyes,0,0,0,1,0,False,,,,middle
+1,Kolkata Knight Riders,12,2,T Taibu,DW Steyn,LR Shukla,0,0,0,,0,0,0,0,0,True,caught,T Taibu,MV Boucher,middle
+1,Kolkata Knight Riders,12,3,LR Shukla,DW Steyn,WP Saha,4,0,4,,0,0,0,0,0,False,,,,middle
+1,Kolkata Knight Riders,12,4,LR Shukla,DW Steyn,WP Saha,4,0,4,,0,0,0,0,0,False,,,,middle
+1,Kolkata Knight Riders,12,5,LR Shukla,DW Steyn,WP Saha,0,0,0,,0,0,0,0,0,True,bowled,LR Shukla,,middle
+1,Kolkata Knight Riders,12,6,M Kartik,DW Steyn,WP Saha,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Kolkata Knight Riders,13,1,M Kartik,R Vinay Kumar,WP Saha,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Kolkata Knight Riders,13,2,M Kartik,R Vinay Kumar,WP Saha,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Kolkata Knight Riders,13,3,M Kartik,R Vinay Kumar,WP Saha,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Kolkata Knight Riders,13,4,WP Saha,R Vinay Kumar,M Kartik,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Kolkata Knight Riders,13,5,WP Saha,R Vinay Kumar,M Kartik,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Kolkata Knight Riders,13,6,M Kartik,R Vinay Kumar,WP Saha,4,0,4,,0,0,0,0,0,False,,,,middle
+1,Kolkata Knight Riders,14,1,WP Saha,DW Steyn,M Kartik,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Kolkata Knight Riders,14,2,M Kartik,DW Steyn,WP Saha,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Kolkata Knight Riders,14,3,M Kartik,DW Steyn,WP Saha,2,0,2,,0,0,0,0,0,False,,,,middle
+1,Kolkata Knight Riders,14,4,M Kartik,DW Steyn,WP Saha,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Kolkata Knight Riders,14,5,WP Saha,DW Steyn,M Kartik,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Kolkata Knight Riders,14,6,M Kartik,DW Steyn,WP Saha,1,0,1,,0,0,0,0,0,False,,,,middle
 1,Kolkata Knight Riders,15,1,M Kartik,Z Khan,WP Saha,4,0,4,,0,0,0,0,0,False,,,,death
 1,Kolkata Knight Riders,15,2,M Kartik,Z Khan,WP Saha,2,0,2,,0,0,0,0,0,False,,,,death
 1,Kolkata Knight Riders,15,3,M Kartik,Z Khan,WP Saha,1,0,1,,0,0,0,0,0,False,,,,death
@@ -122,12 +122,12 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Royal Challengers Bangalore,4,4,MV Boucher,I Sharma,J Arunkumar,1,0,1,,0,0,0,0,0,False,,,,powerplay
 2,Royal Challengers Bangalore,4,5,J Arunkumar,I Sharma,MV Boucher,0,0,0,,0,0,0,0,0,False,,,,powerplay
 2,Royal Challengers Bangalore,4,6,J Arunkumar,I Sharma,MV Boucher,1,0,1,,0,0,0,0,0,False,,,,powerplay
-2,Royal Challengers Bangalore,5,1,J Arunkumar,Umar Gul,MV Boucher,0,0,0,,0,0,0,0,0,False,,,,powerplay
-2,Royal Challengers Bangalore,5,2,J Arunkumar,Umar Gul,MV Boucher,4,0,4,,0,0,0,0,0,False,,,,powerplay
-2,Royal Challengers Bangalore,5,3.wides,J Arunkumar,Umar Gul,MV Boucher,0,1,1,wides,1,0,0,0,0,False,,,,powerplay
-2,Royal Challengers Bangalore,5,3,J Arunkumar,Umar Gul,MV Boucher,4,0,4,,0,0,0,0,0,False,,,,powerplay
-2,Royal Challengers Bangalore,5,4,J Arunkumar,Umar Gul,MV Boucher,4,0,4,,0,0,0,0,0,False,,,,powerplay
-2,Royal Challengers Bangalore,5,5,J Arunkumar,Umar Gul,MV Boucher,0,0,0,,0,0,0,0,0,True,run out,J Arunkumar,BJ Hodge,powerplay
+2,Royal Challengers Bangalore,5,1,J Arunkumar,Umar Gul,MV Boucher,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,5,2,J Arunkumar,Umar Gul,MV Boucher,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,5,3.wides,J Arunkumar,Umar Gul,MV Boucher,0,1,1,wides,1,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,5,3,J Arunkumar,Umar Gul,MV Boucher,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,5,4,J Arunkumar,Umar Gul,MV Boucher,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,5,5,J Arunkumar,Umar Gul,MV Boucher,0,0,0,,0,0,0,0,0,True,run out,J Arunkumar,BJ Hodge,middle
 2,Royal Challengers Bangalore,5,6,R Dravid,Umar Gul,MV Boucher,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Royal Challengers Bangalore,6,1,MV Boucher,SC Ganguly,R Dravid,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Royal Challengers Bangalore,6,2,MV Boucher,SC Ganguly,R Dravid,0,0,0,,0,0,0,0,0,False,,,,middle
@@ -161,16 +161,16 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Royal Challengers Bangalore,10,6,MV Boucher,SC Ganguly,CL White,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Royal Challengers Bangalore,11,1,MV Boucher,LR Shukla,CL White,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Royal Challengers Bangalore,11,2,CL White,LR Shukla,MV Boucher,4,0,4,,0,0,0,0,0,False,,,,middle
-2,Royal Challengers Bangalore,11,3,CL White,LR Shukla,MV Boucher,2,0,2,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,11,4,CL White,LR Shukla,MV Boucher,1,0,1,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,11,5,MV Boucher,LR Shukla,CL White,1,0,1,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,11,6,CL White,LR Shukla,MV Boucher,6,0,6,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,12,1,MV Boucher,AB Dinda,CL White,1,0,1,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,12,2,CL White,AB Dinda,MV Boucher,1,0,1,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,12,3,MV Boucher,AB Dinda,CL White,4,0,4,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,12,4,MV Boucher,AB Dinda,CL White,0,0,0,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,12,5,MV Boucher,AB Dinda,CL White,1,0,1,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,12,6,CL White,AB Dinda,MV Boucher,1,0,1,,0,0,0,0,0,False,,,,death
+2,Royal Challengers Bangalore,11,3,CL White,LR Shukla,MV Boucher,2,0,2,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,11,4,CL White,LR Shukla,MV Boucher,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,11,5,MV Boucher,LR Shukla,CL White,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,11,6,CL White,LR Shukla,MV Boucher,6,0,6,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,12,1,MV Boucher,AB Dinda,CL White,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,12,2,CL White,AB Dinda,MV Boucher,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,12,3,MV Boucher,AB Dinda,CL White,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,12,4,MV Boucher,AB Dinda,CL White,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,12,5,MV Boucher,AB Dinda,CL White,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,12,6,CL White,AB Dinda,MV Boucher,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Royal Challengers Bangalore,13,1,CL White,Umar Gul,MV Boucher,4,0,4,,0,0,0,0,0,False,,,,death
 2,Royal Challengers Bangalore,13,2,CL White,Umar Gul,MV Boucher,2,0,2,,0,0,0,0,0,False,,,,death
 2,Royal Challengers Bangalore,13,3,CL White,Umar Gul,MV Boucher,1,0,1,,0,0,0,0,0,False,,,,death

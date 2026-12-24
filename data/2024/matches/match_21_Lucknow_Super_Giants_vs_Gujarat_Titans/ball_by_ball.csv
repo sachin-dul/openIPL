@@ -158,8 +158,8 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Gujarat Titans,6,2,Shubman Gill,Yash Thakur,B Sai Sudharsan,4,0,4,,0,0,0,0,0,False,,,,powerplay
 2,Gujarat Titans,6,3,Shubman Gill,Yash Thakur,B Sai Sudharsan,1,0,1,,0,0,0,0,0,False,,,,powerplay
 2,Gujarat Titans,6,4,B Sai Sudharsan,Yash Thakur,Shubman Gill,1,0,1,,0,0,0,0,0,False,,,,powerplay
-2,Gujarat Titans,6,5,Shubman Gill,Yash Thakur,B Sai Sudharsan,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Gujarat Titans,6,6,Shubman Gill,Yash Thakur,B Sai Sudharsan,0,0,0,,0,0,0,0,0,True,bowled,Shubman Gill,,middle
+2,Gujarat Titans,6,5,Shubman Gill,Yash Thakur,B Sai Sudharsan,0,0,0,,0,0,0,0,0,False,,,,powerplay
+2,Gujarat Titans,6,6,Shubman Gill,Yash Thakur,B Sai Sudharsan,0,0,0,,0,0,0,0,0,True,bowled,Shubman Gill,,powerplay
 2,Gujarat Titans,7,1,B Sai Sudharsan,KH Pandya,KS Williamson,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Gujarat Titans,7,2,B Sai Sudharsan,KH Pandya,KS Williamson,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Gujarat Titans,7,3,B Sai Sudharsan,KH Pandya,KS Williamson,1,0,1,,0,0,0,0,0,False,,,,middle
@@ -198,23 +198,23 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Gujarat Titans,12,5,V Shankar,M Siddharth,DG Nalkande,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Gujarat Titans,12,6,DG Nalkande,M Siddharth,V Shankar,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Gujarat Titans,13,1,DG Nalkande,KH Pandya,V Shankar,0,0,0,,0,0,0,0,0,True,caught,DG Nalkande,Yash Thakur,middle
-2,Gujarat Titans,13,2,R Tewatia,KH Pandya,V Shankar,0,0,0,,0,0,0,0,0,False,,,,death
-2,Gujarat Titans,13,3,R Tewatia,KH Pandya,V Shankar,1,0,1,,0,0,0,0,0,False,,,,death
-2,Gujarat Titans,13,4,V Shankar,KH Pandya,R Tewatia,1,0,1,,0,0,0,0,0,False,,,,death
-2,Gujarat Titans,13,5,R Tewatia,KH Pandya,V Shankar,0,0,0,,0,0,0,0,0,False,,,,death
-2,Gujarat Titans,13,6,R Tewatia,KH Pandya,V Shankar,0,0,0,,0,0,0,0,0,False,,,,death
-2,Gujarat Titans,14,1,V Shankar,Naveen-ul-Haq,R Tewatia,0,0,0,,0,0,0,0,0,False,,,,death
-2,Gujarat Titans,14,2,V Shankar,Naveen-ul-Haq,R Tewatia,1,0,1,,0,0,0,0,0,False,,,,death
-2,Gujarat Titans,14,3,R Tewatia,Naveen-ul-Haq,V Shankar,1,0,1,,0,0,0,0,0,False,,,,death
-2,Gujarat Titans,14,4,V Shankar,Naveen-ul-Haq,R Tewatia,6,0,6,,0,0,0,0,0,False,,,,death
-2,Gujarat Titans,14,5,V Shankar,Naveen-ul-Haq,R Tewatia,1,0,1,,0,0,0,0,0,False,,,,death
-2,Gujarat Titans,14,6,R Tewatia,Naveen-ul-Haq,V Shankar,1,0,1,,0,0,0,0,0,False,,,,death
-2,Gujarat Titans,15,1,R Tewatia,Yash Thakur,V Shankar,0,1,1,legbyes,0,0,0,1,0,False,,,,death
-2,Gujarat Titans,15,2,V Shankar,Yash Thakur,R Tewatia,0,0,0,,0,0,0,0,0,True,caught,V Shankar,KL Rahul,death
-2,Gujarat Titans,15,3,Rashid Khan,Yash Thakur,R Tewatia,0,0,0,,0,0,0,0,0,False,,,,death
-2,Gujarat Titans,15,4,Rashid Khan,Yash Thakur,R Tewatia,0,0,0,,0,0,0,0,0,False,,,,death
-2,Gujarat Titans,15,5,Rashid Khan,Yash Thakur,R Tewatia,0,0,0,,0,0,0,0,0,True,caught,Rashid Khan,DJ Hooda,death
-2,Gujarat Titans,15,6,UT Yadav,Yash Thakur,R Tewatia,0,0,0,,0,0,0,0,0,False,,,,death
+2,Gujarat Titans,13,2,R Tewatia,KH Pandya,V Shankar,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Gujarat Titans,13,3,R Tewatia,KH Pandya,V Shankar,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Gujarat Titans,13,4,V Shankar,KH Pandya,R Tewatia,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Gujarat Titans,13,5,R Tewatia,KH Pandya,V Shankar,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Gujarat Titans,13,6,R Tewatia,KH Pandya,V Shankar,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Gujarat Titans,14,1,V Shankar,Naveen-ul-Haq,R Tewatia,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Gujarat Titans,14,2,V Shankar,Naveen-ul-Haq,R Tewatia,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Gujarat Titans,14,3,R Tewatia,Naveen-ul-Haq,V Shankar,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Gujarat Titans,14,4,V Shankar,Naveen-ul-Haq,R Tewatia,6,0,6,,0,0,0,0,0,False,,,,middle
+2,Gujarat Titans,14,5,V Shankar,Naveen-ul-Haq,R Tewatia,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Gujarat Titans,14,6,R Tewatia,Naveen-ul-Haq,V Shankar,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Gujarat Titans,15,1,R Tewatia,Yash Thakur,V Shankar,0,1,1,legbyes,0,0,0,1,0,False,,,,middle
+2,Gujarat Titans,15,2,V Shankar,Yash Thakur,R Tewatia,0,0,0,,0,0,0,0,0,True,caught,V Shankar,KL Rahul,middle
+2,Gujarat Titans,15,3,Rashid Khan,Yash Thakur,R Tewatia,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Gujarat Titans,15,4,Rashid Khan,Yash Thakur,R Tewatia,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Gujarat Titans,15,5,Rashid Khan,Yash Thakur,R Tewatia,0,0,0,,0,0,0,0,0,True,caught,Rashid Khan,DJ Hooda,middle
+2,Gujarat Titans,15,6,UT Yadav,Yash Thakur,R Tewatia,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Gujarat Titans,16,1,R Tewatia,Naveen-ul-Haq,UT Yadav,1,0,1,,0,0,0,0,0,False,,,,death
 2,Gujarat Titans,16,2,UT Yadav,Naveen-ul-Haq,R Tewatia,1,0,1,,0,0,0,0,0,False,,,,death
 2,Gujarat Titans,16,3,R Tewatia,Naveen-ul-Haq,UT Yadav,1,0,1,,0,0,0,0,0,False,,,,death

@@ -156,8 +156,8 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Kings XI Punjab,6,2,PC Valthaty,JA Morkel,AC Gilchrist,6,0,6,,0,0,0,0,0,False,,,,powerplay
 2,Kings XI Punjab,6,3,PC Valthaty,JA Morkel,AC Gilchrist,4,0,4,,0,0,0,0,0,False,,,,powerplay
 2,Kings XI Punjab,6,4,PC Valthaty,JA Morkel,AC Gilchrist,1,0,1,,0,0,0,0,0,False,,,,powerplay
-2,Kings XI Punjab,6,5,AC Gilchrist,JA Morkel,PC Valthaty,0,0,0,,0,0,0,0,0,True,caught,AC Gilchrist,S Randiv,middle
-2,Kings XI Punjab,6,6,PC Valthaty,JA Morkel,SE Marsh,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,6,5,AC Gilchrist,JA Morkel,PC Valthaty,0,0,0,,0,0,0,0,0,True,caught,AC Gilchrist,S Randiv,powerplay
+2,Kings XI Punjab,6,6,PC Valthaty,JA Morkel,SE Marsh,4,0,4,,0,0,0,0,0,False,,,,powerplay
 2,Kings XI Punjab,7,1,SE Marsh,S Randiv,PC Valthaty,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Kings XI Punjab,7,2,PC Valthaty,S Randiv,SE Marsh,4,0,4,,0,0,0,0,0,False,,,,middle
 2,Kings XI Punjab,7,3,PC Valthaty,S Randiv,SE Marsh,1,0,1,,0,0,0,0,0,False,,,,middle
@@ -196,22 +196,22 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Kings XI Punjab,12,6,Sunny Singh,SB Jakati,PC Valthaty,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Kings XI Punjab,13,1,Sunny Singh,SK Raina,PC Valthaty,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Kings XI Punjab,13,2,PC Valthaty,SK Raina,Sunny Singh,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Kings XI Punjab,13,3,PC Valthaty,SK Raina,Sunny Singh,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,13,4,Sunny Singh,SK Raina,PC Valthaty,6,0,6,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,13,5,Sunny Singh,SK Raina,PC Valthaty,4,0,4,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,13,6,Sunny Singh,SK Raina,PC Valthaty,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,14,1,PC Valthaty,S Randiv,Sunny Singh,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,14,2,Sunny Singh,S Randiv,PC Valthaty,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,14,3,PC Valthaty,S Randiv,Sunny Singh,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,14,4,PC Valthaty,S Randiv,Sunny Singh,2,0,2,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,14,5,PC Valthaty,S Randiv,Sunny Singh,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,14,6,Sunny Singh,S Randiv,PC Valthaty,0,0,0,,0,0,0,0,0,True,caught,Sunny Singh,SB Jakati,death
-2,Kings XI Punjab,15,1,AM Nayar,TG Southee,PC Valthaty,0,0,0,,0,0,0,0,0,True,lbw,AM Nayar,,death
-2,Kings XI Punjab,15,2,KD Karthik,TG Southee,PC Valthaty,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,15,3,KD Karthik,TG Southee,PC Valthaty,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,15,4,KD Karthik,TG Southee,PC Valthaty,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,15,5,PC Valthaty,TG Southee,KD Karthik,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,15,6,PC Valthaty,TG Southee,KD Karthik,1,0,1,,0,0,0,0,0,False,,,,death
+2,Kings XI Punjab,13,3,PC Valthaty,SK Raina,Sunny Singh,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,13,4,Sunny Singh,SK Raina,PC Valthaty,6,0,6,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,13,5,Sunny Singh,SK Raina,PC Valthaty,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,13,6,Sunny Singh,SK Raina,PC Valthaty,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,14,1,PC Valthaty,S Randiv,Sunny Singh,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,14,2,Sunny Singh,S Randiv,PC Valthaty,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,14,3,PC Valthaty,S Randiv,Sunny Singh,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,14,4,PC Valthaty,S Randiv,Sunny Singh,2,0,2,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,14,5,PC Valthaty,S Randiv,Sunny Singh,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,14,6,Sunny Singh,S Randiv,PC Valthaty,0,0,0,,0,0,0,0,0,True,caught,Sunny Singh,SB Jakati,middle
+2,Kings XI Punjab,15,1,AM Nayar,TG Southee,PC Valthaty,0,0,0,,0,0,0,0,0,True,lbw,AM Nayar,,middle
+2,Kings XI Punjab,15,2,KD Karthik,TG Southee,PC Valthaty,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,15,3,KD Karthik,TG Southee,PC Valthaty,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,15,4,KD Karthik,TG Southee,PC Valthaty,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,15,5,PC Valthaty,TG Southee,KD Karthik,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,15,6,PC Valthaty,TG Southee,KD Karthik,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Kings XI Punjab,16,1,PC Valthaty,SB Jakati,KD Karthik,4,0,4,,0,0,0,0,0,False,,,,death
 2,Kings XI Punjab,16,2,PC Valthaty,SB Jakati,KD Karthik,1,0,1,,0,0,0,0,0,False,,,,death
 2,Kings XI Punjab,16,3,KD Karthik,SB Jakati,PC Valthaty,4,0,4,,0,0,0,0,0,False,,,,death

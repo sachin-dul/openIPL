@@ -158,9 +158,9 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Kolkata Knight Riders,6,1,JH Kallis,SL Malinga,MS Bisla,1,0,1,,0,0,0,0,0,False,,,,powerplay
 2,Kolkata Knight Riders,6,2,MS Bisla,SL Malinga,JH Kallis,0,0,0,,0,0,0,0,0,False,,,,powerplay
 2,Kolkata Knight Riders,6,3,MS Bisla,SL Malinga,JH Kallis,0,0,0,,0,0,0,0,0,False,,,,powerplay
-2,Kolkata Knight Riders,6,4,MS Bisla,SL Malinga,JH Kallis,2,0,2,,0,0,0,0,0,False,,,,middle
-2,Kolkata Knight Riders,6,5,MS Bisla,SL Malinga,JH Kallis,4,0,4,,0,0,0,0,0,False,,,,middle
-2,Kolkata Knight Riders,6,6,MS Bisla,SL Malinga,JH Kallis,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,6,4,MS Bisla,SL Malinga,JH Kallis,2,0,2,,0,0,0,0,0,False,,,,powerplay
+2,Kolkata Knight Riders,6,5,MS Bisla,SL Malinga,JH Kallis,4,0,4,,0,0,0,0,0,False,,,,powerplay
+2,Kolkata Knight Riders,6,6,MS Bisla,SL Malinga,JH Kallis,1,0,1,,0,0,0,0,0,False,,,,powerplay
 2,Kolkata Knight Riders,7,1,MS Bisla,PP Ojha,JH Kallis,0,0,0,,0,0,0,0,0,True,stumped,MS Bisla,KD Karthik,middle
 2,Kolkata Knight Riders,7,2,YK Pathan,PP Ojha,JH Kallis,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Kolkata Knight Riders,7,3,JH Kallis,PP Ojha,YK Pathan,0,0,0,,0,0,0,0,0,False,,,,middle
@@ -196,25 +196,25 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Kolkata Knight Riders,12,3,DB Das,Harbhajan Singh,EJG Morgan,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Kolkata Knight Riders,12,4,EJG Morgan,Harbhajan Singh,DB Das,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Kolkata Knight Riders,12,5,DB Das,Harbhajan Singh,EJG Morgan,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Kolkata Knight Riders,12,6,DB Das,Harbhajan Singh,EJG Morgan,6,0,6,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,13,1,EJG Morgan,AN Ahmed,DB Das,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,13,2,EJG Morgan,AN Ahmed,DB Das,0,0,0,,0,0,0,0,0,True,caught,EJG Morgan,RG Sharma,death
-2,Kolkata Knight Riders,13,3,R McLaren,AN Ahmed,DB Das,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,13,4,DB Das,AN Ahmed,R McLaren,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,13,5,DB Das,AN Ahmed,R McLaren,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,13,6,R McLaren,AN Ahmed,DB Das,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,14,1,DB Das,Harbhajan Singh,R McLaren,6,0,6,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,14,2,DB Das,Harbhajan Singh,R McLaren,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,14,3,DB Das,Harbhajan Singh,R McLaren,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,14,4,DB Das,Harbhajan Singh,R McLaren,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,14,5,DB Das,Harbhajan Singh,R McLaren,4,0,4,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,14,6,DB Das,Harbhajan Singh,R McLaren,0,0,0,,0,0,0,0,0,True,caught and bowled,DB Das,,death
-2,Kolkata Knight Riders,15,1,R McLaren,SL Malinga,R Bhatia,0,0,0,,0,0,0,0,0,True,run out,R McLaren,"RG Sharma, KD Karthik",death
-2,Kolkata Knight Riders,15,2,Iqbal Abdulla,SL Malinga,R Bhatia,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,15,3,Iqbal Abdulla,SL Malinga,R Bhatia,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,15,4,R Bhatia,SL Malinga,Iqbal Abdulla,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,15,5,R Bhatia,SL Malinga,Iqbal Abdulla,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,15,6,Iqbal Abdulla,SL Malinga,R Bhatia,1,0,1,,0,0,0,0,0,False,,,,death
+2,Kolkata Knight Riders,12,6,DB Das,Harbhajan Singh,EJG Morgan,6,0,6,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,13,1,EJG Morgan,AN Ahmed,DB Das,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,13,2,EJG Morgan,AN Ahmed,DB Das,0,0,0,,0,0,0,0,0,True,caught,EJG Morgan,RG Sharma,middle
+2,Kolkata Knight Riders,13,3,R McLaren,AN Ahmed,DB Das,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,13,4,DB Das,AN Ahmed,R McLaren,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,13,5,DB Das,AN Ahmed,R McLaren,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,13,6,R McLaren,AN Ahmed,DB Das,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,14,1,DB Das,Harbhajan Singh,R McLaren,6,0,6,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,14,2,DB Das,Harbhajan Singh,R McLaren,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,14,3,DB Das,Harbhajan Singh,R McLaren,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,14,4,DB Das,Harbhajan Singh,R McLaren,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,14,5,DB Das,Harbhajan Singh,R McLaren,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,14,6,DB Das,Harbhajan Singh,R McLaren,0,0,0,,0,0,0,0,0,True,caught and bowled,DB Das,,middle
+2,Kolkata Knight Riders,15,1,R McLaren,SL Malinga,R Bhatia,0,0,0,,0,0,0,0,0,True,run out,R McLaren,"RG Sharma, KD Karthik",middle
+2,Kolkata Knight Riders,15,2,Iqbal Abdulla,SL Malinga,R Bhatia,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,15,3,Iqbal Abdulla,SL Malinga,R Bhatia,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,15,4,R Bhatia,SL Malinga,Iqbal Abdulla,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,15,5,R Bhatia,SL Malinga,Iqbal Abdulla,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,15,6,Iqbal Abdulla,SL Malinga,R Bhatia,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Kolkata Knight Riders,16,1,Iqbal Abdulla,Harbhajan Singh,R Bhatia,0,0,0,,0,0,0,0,0,False,,,,death
 2,Kolkata Knight Riders,16,2,Iqbal Abdulla,Harbhajan Singh,R Bhatia,1,0,1,,0,0,0,0,0,False,,,,death
 2,Kolkata Knight Riders,16,3,R Bhatia,Harbhajan Singh,Iqbal Abdulla,2,0,2,,0,0,0,0,0,False,,,,death

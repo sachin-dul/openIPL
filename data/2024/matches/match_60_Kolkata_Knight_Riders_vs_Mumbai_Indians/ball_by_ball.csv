@@ -29,7 +29,7 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 1,Kolkata Knight Riders,5,3,N Rana,A Kamboj,VR Iyer,0,0,0,,0,0,0,0,0,False,,,,powerplay
 1,Kolkata Knight Riders,5,4,N Rana,A Kamboj,VR Iyer,4,0,4,,0,0,0,0,0,False,,,,powerplay
 1,Kolkata Knight Riders,5,5,N Rana,A Kamboj,VR Iyer,1,0,1,,0,0,0,0,0,False,,,,powerplay
-1,Kolkata Knight Riders,5,6,VR Iyer,A Kamboj,N Rana,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Kolkata Knight Riders,5,6,VR Iyer,A Kamboj,N Rana,0,0,0,,0,0,0,0,0,False,,,,powerplay
 1,Kolkata Knight Riders,6,1,N Rana,HH Pandya,VR Iyer,0,1,1,legbyes,0,0,0,1,0,False,,,,middle
 1,Kolkata Knight Riders,6,2,VR Iyer,HH Pandya,N Rana,1,0,1,,0,0,0,0,0,False,,,,middle
 1,Kolkata Knight Riders,6,3,N Rana,HH Pandya,VR Iyer,0,1,1,legbyes,0,0,0,1,0,False,,,,middle
@@ -63,35 +63,35 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 1,Kolkata Knight Riders,10,6,AD Russell,N Thushara,N Rana,0,0,0,,0,0,0,0,0,False,,,,middle
 1,Kolkata Knight Riders,11,1,N Rana,PP Chawla,AD Russell,2,0,2,,0,0,0,0,0,False,,,,middle
 1,Kolkata Knight Riders,11,2,N Rana,PP Chawla,AD Russell,1,0,1,,0,0,0,0,0,False,,,,middle
-1,Kolkata Knight Riders,11,3,AD Russell,PP Chawla,N Rana,4,0,4,,0,0,0,0,0,False,,,,death
-1,Kolkata Knight Riders,11,4,AD Russell,PP Chawla,N Rana,1,0,1,,0,0,0,0,0,False,,,,death
-1,Kolkata Knight Riders,11,5,N Rana,PP Chawla,AD Russell,1,0,1,,0,0,0,0,0,False,,,,death
-1,Kolkata Knight Riders,11,6,AD Russell,PP Chawla,N Rana,0,0,0,,0,0,0,0,0,False,,,,death
-1,Kolkata Knight Riders,12,1,N Rana,JJ Bumrah,AD Russell,1,0,1,,0,0,0,0,0,False,,,,death
-1,Kolkata Knight Riders,12,2,AD Russell,JJ Bumrah,N Rana,1,0,1,,0,0,0,0,0,False,,,,death
-1,Kolkata Knight Riders,12,3,N Rana,JJ Bumrah,AD Russell,4,0,4,,0,0,0,0,0,False,,,,death
-1,Kolkata Knight Riders,12,4,N Rana,JJ Bumrah,AD Russell,0,0,0,,0,0,0,0,0,False,,,,death
-1,Kolkata Knight Riders,12,5,N Rana,JJ Bumrah,AD Russell,4,0,4,,0,0,0,0,0,False,,,,death
-1,Kolkata Knight Riders,12,6,N Rana,JJ Bumrah,AD Russell,0,0,0,,0,0,0,0,0,True,run out,N Rana,Tilak Varma,death
-1,Kolkata Knight Riders,13,1,RK Singh,PP Chawla,AD Russell,0,0,0,,0,0,0,0,0,False,,,,death
-1,Kolkata Knight Riders,13,2,RK Singh,PP Chawla,AD Russell,6,0,6,,0,0,0,0,0,False,,,,death
-1,Kolkata Knight Riders,13,3,RK Singh,PP Chawla,AD Russell,1,0,1,,0,0,0,0,0,False,,,,death
-1,Kolkata Knight Riders,13,4,AD Russell,PP Chawla,RK Singh,1,0,1,,0,0,0,0,0,False,,,,death
-1,Kolkata Knight Riders,13,5,RK Singh,PP Chawla,AD Russell,1,0,1,,0,0,0,0,0,False,,,,death
-1,Kolkata Knight Riders,13,6,AD Russell,PP Chawla,RK Singh,0,0,0,,0,0,0,0,0,True,caught,AD Russell,A Kamboj,death
-1,Kolkata Knight Riders,14,1,RK Singh,HH Pandya,Ramandeep Singh,1,0,1,,0,0,0,0,0,False,,,,death
-1,Kolkata Knight Riders,14,2,Ramandeep Singh,HH Pandya,RK Singh,2,0,2,,0,0,0,0,0,False,,,,death
-1,Kolkata Knight Riders,14,3,Ramandeep Singh,HH Pandya,RK Singh,1,0,1,,0,0,0,0,0,False,,,,death
-1,Kolkata Knight Riders,14,4,RK Singh,HH Pandya,Ramandeep Singh,0,0,0,,0,0,0,0,0,False,,,,death
-1,Kolkata Knight Riders,14,5,RK Singh,HH Pandya,Ramandeep Singh,6,0,6,,0,0,0,0,0,False,,,,death
-1,Kolkata Knight Riders,14,6,RK Singh,HH Pandya,Ramandeep Singh,1,0,1,,0,0,0,0,0,False,,,,death
-1,Kolkata Knight Riders,15,1,RK Singh,N Thushara,Ramandeep Singh,1,0,1,,0,0,0,0,0,False,,,,death
-1,Kolkata Knight Riders,15,2,Ramandeep Singh,N Thushara,RK Singh,1,0,1,,0,0,0,0,0,False,,,,death
-1,Kolkata Knight Riders,15,3,RK Singh,N Thushara,Ramandeep Singh,1,0,1,,0,0,0,0,0,False,,,,death
-1,Kolkata Knight Riders,15,4,Ramandeep Singh,N Thushara,RK Singh,4,0,4,,0,0,0,0,0,False,,,,death
-1,Kolkata Knight Riders,15,5.wides,Ramandeep Singh,N Thushara,RK Singh,0,1,1,wides,1,0,0,0,0,False,,,,death
-1,Kolkata Knight Riders,15,5,Ramandeep Singh,N Thushara,RK Singh,1,0,1,,0,0,0,0,0,False,,,,death
-1,Kolkata Knight Riders,15,6,RK Singh,N Thushara,Ramandeep Singh,2,0,2,,0,0,0,0,0,False,,,,death
+1,Kolkata Knight Riders,11,3,AD Russell,PP Chawla,N Rana,4,0,4,,0,0,0,0,0,False,,,,middle
+1,Kolkata Knight Riders,11,4,AD Russell,PP Chawla,N Rana,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Kolkata Knight Riders,11,5,N Rana,PP Chawla,AD Russell,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Kolkata Knight Riders,11,6,AD Russell,PP Chawla,N Rana,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Kolkata Knight Riders,12,1,N Rana,JJ Bumrah,AD Russell,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Kolkata Knight Riders,12,2,AD Russell,JJ Bumrah,N Rana,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Kolkata Knight Riders,12,3,N Rana,JJ Bumrah,AD Russell,4,0,4,,0,0,0,0,0,False,,,,middle
+1,Kolkata Knight Riders,12,4,N Rana,JJ Bumrah,AD Russell,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Kolkata Knight Riders,12,5,N Rana,JJ Bumrah,AD Russell,4,0,4,,0,0,0,0,0,False,,,,middle
+1,Kolkata Knight Riders,12,6,N Rana,JJ Bumrah,AD Russell,0,0,0,,0,0,0,0,0,True,run out,N Rana,Tilak Varma,middle
+1,Kolkata Knight Riders,13,1,RK Singh,PP Chawla,AD Russell,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Kolkata Knight Riders,13,2,RK Singh,PP Chawla,AD Russell,6,0,6,,0,0,0,0,0,False,,,,middle
+1,Kolkata Knight Riders,13,3,RK Singh,PP Chawla,AD Russell,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Kolkata Knight Riders,13,4,AD Russell,PP Chawla,RK Singh,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Kolkata Knight Riders,13,5,RK Singh,PP Chawla,AD Russell,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Kolkata Knight Riders,13,6,AD Russell,PP Chawla,RK Singh,0,0,0,,0,0,0,0,0,True,caught,AD Russell,A Kamboj,middle
+1,Kolkata Knight Riders,14,1,RK Singh,HH Pandya,Ramandeep Singh,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Kolkata Knight Riders,14,2,Ramandeep Singh,HH Pandya,RK Singh,2,0,2,,0,0,0,0,0,False,,,,middle
+1,Kolkata Knight Riders,14,3,Ramandeep Singh,HH Pandya,RK Singh,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Kolkata Knight Riders,14,4,RK Singh,HH Pandya,Ramandeep Singh,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Kolkata Knight Riders,14,5,RK Singh,HH Pandya,Ramandeep Singh,6,0,6,,0,0,0,0,0,False,,,,middle
+1,Kolkata Knight Riders,14,6,RK Singh,HH Pandya,Ramandeep Singh,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Kolkata Knight Riders,15,1,RK Singh,N Thushara,Ramandeep Singh,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Kolkata Knight Riders,15,2,Ramandeep Singh,N Thushara,RK Singh,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Kolkata Knight Riders,15,3,RK Singh,N Thushara,Ramandeep Singh,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Kolkata Knight Riders,15,4,Ramandeep Singh,N Thushara,RK Singh,4,0,4,,0,0,0,0,0,False,,,,middle
+1,Kolkata Knight Riders,15,5.wides,Ramandeep Singh,N Thushara,RK Singh,0,1,1,wides,1,0,0,0,0,False,,,,middle
+1,Kolkata Knight Riders,15,5,Ramandeep Singh,N Thushara,RK Singh,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Kolkata Knight Riders,15,6,RK Singh,N Thushara,Ramandeep Singh,2,0,2,,0,0,0,0,0,False,,,,middle
 1,Kolkata Knight Riders,16,1,Ramandeep Singh,JJ Bumrah,RK Singh,1,0,1,,0,0,0,0,0,False,,,,death
 1,Kolkata Knight Riders,16,2,RK Singh,JJ Bumrah,Ramandeep Singh,0,0,0,,0,0,0,0,0,True,caught,RK Singh,Ishan Kishan,death
 1,Kolkata Knight Riders,16,3,MA Starc,JJ Bumrah,Ramandeep Singh,1,0,1,,0,0,0,0,0,False,,,,death
@@ -130,7 +130,7 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Mumbai Indians,5,3,Ishan Kishan,SP Narine,RG Sharma,0,0,0,,0,0,0,0,0,False,,,,powerplay
 2,Mumbai Indians,5,4,Ishan Kishan,SP Narine,RG Sharma,2,0,2,,0,0,0,0,0,False,,,,powerplay
 2,Mumbai Indians,5,5,Ishan Kishan,SP Narine,RG Sharma,4,0,4,,0,0,0,0,0,False,,,,powerplay
-2,Mumbai Indians,5,6,Ishan Kishan,SP Narine,RG Sharma,6,0,6,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,5,6,Ishan Kishan,SP Narine,RG Sharma,6,0,6,,0,0,0,0,0,False,,,,powerplay
 2,Mumbai Indians,6,1,RG Sharma,CV Varun,Ishan Kishan,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Mumbai Indians,6,2,Ishan Kishan,CV Varun,RG Sharma,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Mumbai Indians,6,3,Ishan Kishan,CV Varun,RG Sharma,1,0,1,,0,0,0,0,0,False,,,,middle
@@ -163,17 +163,17 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Mumbai Indians,10,6,SA Yadav,CV Varun,Tilak Varma,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Mumbai Indians,11,1,SA Yadav,AD Russell,Tilak Varma,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Mumbai Indians,11,2,Tilak Varma,AD Russell,SA Yadav,4,0,4,,0,0,0,0,0,False,,,,middle
-2,Mumbai Indians,11,3,Tilak Varma,AD Russell,SA Yadav,0,0,0,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,11,4,Tilak Varma,AD Russell,SA Yadav,0,1,1,legbyes,0,0,0,1,0,False,,,,death
-2,Mumbai Indians,11,5,SA Yadav,AD Russell,Tilak Varma,0,0,0,,0,0,0,0,0,True,caught,SA Yadav,Ramandeep Singh,death
-2,Mumbai Indians,11,6,HH Pandya,AD Russell,Tilak Varma,1,0,1,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,12,1,HH Pandya,CV Varun,Tilak Varma,0,0,0,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,12,2,HH Pandya,CV Varun,Tilak Varma,1,0,1,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,12,3.wides,Tilak Varma,CV Varun,HH Pandya,0,1,1,wides,1,0,0,0,0,False,,,,death
-2,Mumbai Indians,12,3,Tilak Varma,CV Varun,HH Pandya,1,0,1,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,12,4,HH Pandya,CV Varun,Tilak Varma,0,0,0,,0,0,0,0,0,True,caught,HH Pandya,VG Arora,death
-2,Mumbai Indians,12,5,TH David,CV Varun,Tilak Varma,0,0,0,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,12,6,TH David,CV Varun,Tilak Varma,0,1,1,legbyes,0,0,0,1,0,False,,,,death
+2,Mumbai Indians,11,3,Tilak Varma,AD Russell,SA Yadav,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,11,4,Tilak Varma,AD Russell,SA Yadav,0,1,1,legbyes,0,0,0,1,0,False,,,,middle
+2,Mumbai Indians,11,5,SA Yadav,AD Russell,Tilak Varma,0,0,0,,0,0,0,0,0,True,caught,SA Yadav,Ramandeep Singh,middle
+2,Mumbai Indians,11,6,HH Pandya,AD Russell,Tilak Varma,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,12,1,HH Pandya,CV Varun,Tilak Varma,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,12,2,HH Pandya,CV Varun,Tilak Varma,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,12,3.wides,Tilak Varma,CV Varun,HH Pandya,0,1,1,wides,1,0,0,0,0,False,,,,middle
+2,Mumbai Indians,12,3,Tilak Varma,CV Varun,HH Pandya,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,12,4,HH Pandya,CV Varun,Tilak Varma,0,0,0,,0,0,0,0,0,True,caught,HH Pandya,VG Arora,middle
+2,Mumbai Indians,12,5,TH David,CV Varun,Tilak Varma,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,12,6,TH David,CV Varun,Tilak Varma,0,1,1,legbyes,0,0,0,1,0,False,,,,middle
 2,Mumbai Indians,13,1,TH David,AD Russell,Tilak Varma,0,0,0,,0,0,0,0,0,True,caught,TH David,SS Iyer,death
 2,Mumbai Indians,13,2.wides,N Wadhera,AD Russell,Tilak Varma,0,1,1,wides,1,0,0,0,0,False,,,,death
 2,Mumbai Indians,13,2,N Wadhera,AD Russell,Tilak Varma,1,0,1,,0,0,0,0,0,False,,,,death

@@ -36,9 +36,9 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 1,Delhi Daredevils,6,1,MA Agarwal,D Wiese,JP Duminy,1,0,1,,0,0,0,0,0,False,,,,powerplay
 1,Delhi Daredevils,6,2,JP Duminy,D Wiese,MA Agarwal,0,0,0,,0,0,0,0,0,True,caught,JP Duminy,KD Karthik,powerplay
 1,Delhi Daredevils,6,3,Yuvraj Singh,D Wiese,MA Agarwal,0,0,0,,0,0,0,0,0,False,,,,powerplay
-1,Delhi Daredevils,6,4,Yuvraj Singh,D Wiese,MA Agarwal,0,0,0,,0,0,0,0,0,False,,,,middle
-1,Delhi Daredevils,6,5,Yuvraj Singh,D Wiese,MA Agarwal,0,0,0,,0,0,0,0,0,False,,,,middle
-1,Delhi Daredevils,6,6,Yuvraj Singh,D Wiese,MA Agarwal,2,0,2,,0,0,0,0,0,False,,,,middle
+1,Delhi Daredevils,6,4,Yuvraj Singh,D Wiese,MA Agarwal,0,0,0,,0,0,0,0,0,False,,,,powerplay
+1,Delhi Daredevils,6,5,Yuvraj Singh,D Wiese,MA Agarwal,0,0,0,,0,0,0,0,0,False,,,,powerplay
+1,Delhi Daredevils,6,6,Yuvraj Singh,D Wiese,MA Agarwal,2,0,2,,0,0,0,0,0,False,,,,powerplay
 1,Delhi Daredevils,7,1,MA Agarwal,VR Aaron,Yuvraj Singh,1,0,1,,0,0,0,0,0,False,,,,middle
 1,Delhi Daredevils,7,2,Yuvraj Singh,VR Aaron,MA Agarwal,0,0,0,,0,0,0,0,0,True,caught,Yuvraj Singh,KD Karthik,middle
 1,Delhi Daredevils,7,3,AD Mathews,VR Aaron,MA Agarwal,0,0,0,,0,0,0,0,0,True,caught,AD Mathews,AB de Villiers,middle
@@ -75,25 +75,25 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 1,Delhi Daredevils,12,3,MA Agarwal,D Wiese,KM Jadhav,1,0,1,,0,0,0,0,0,False,,,,middle
 1,Delhi Daredevils,12,4,KM Jadhav,D Wiese,MA Agarwal,0,0,0,,0,0,0,0,0,False,,,,middle
 1,Delhi Daredevils,12,5,KM Jadhav,D Wiese,MA Agarwal,1,0,1,,0,0,0,0,0,False,,,,middle
-1,Delhi Daredevils,12,6,MA Agarwal,D Wiese,KM Jadhav,1,0,1,,0,0,0,0,0,False,,,,death
-1,Delhi Daredevils,13,1,MA Agarwal,Iqbal Abdulla,KM Jadhav,0,0,0,,0,0,0,0,0,True,stumped,MA Agarwal,KD Karthik,death
-1,Delhi Daredevils,13,2,NM Coulter-Nile,Iqbal Abdulla,KM Jadhav,0,0,0,,0,0,0,0,0,False,,,,death
-1,Delhi Daredevils,13,3,NM Coulter-Nile,Iqbal Abdulla,KM Jadhav,0,0,0,,0,0,0,0,0,False,,,,death
-1,Delhi Daredevils,13,4,NM Coulter-Nile,Iqbal Abdulla,KM Jadhav,0,0,0,,0,0,0,0,0,False,,,,death
-1,Delhi Daredevils,13,5,NM Coulter-Nile,Iqbal Abdulla,KM Jadhav,0,0,0,,0,0,0,0,0,False,,,,death
-1,Delhi Daredevils,13,6,NM Coulter-Nile,Iqbal Abdulla,KM Jadhav,0,0,0,,0,0,0,0,0,False,,,,death
-1,Delhi Daredevils,14,1,KM Jadhav,D Wiese,NM Coulter-Nile,1,0,1,,0,0,0,0,0,False,,,,death
-1,Delhi Daredevils,14,2,NM Coulter-Nile,D Wiese,KM Jadhav,0,0,0,,0,0,0,0,0,False,,,,death
-1,Delhi Daredevils,14,3,NM Coulter-Nile,D Wiese,KM Jadhav,4,0,4,,0,0,0,0,0,False,,,,death
-1,Delhi Daredevils,14,4,NM Coulter-Nile,D Wiese,KM Jadhav,0,0,0,,0,0,0,0,0,True,lbw,NM Coulter-Nile,,death
-1,Delhi Daredevils,14,5,A Mishra,D Wiese,KM Jadhav,1,0,1,,0,0,0,0,0,False,,,,death
-1,Delhi Daredevils,14,6,KM Jadhav,D Wiese,A Mishra,2,0,2,,0,0,0,0,0,False,,,,death
-1,Delhi Daredevils,15,1,A Mishra,MA Starc,KM Jadhav,1,0,1,,0,0,0,0,0,False,,,,death
-1,Delhi Daredevils,15,2,KM Jadhav,MA Starc,A Mishra,4,0,4,,0,0,0,0,0,False,,,,death
-1,Delhi Daredevils,15,3,KM Jadhav,MA Starc,A Mishra,4,0,4,,0,0,0,0,0,False,,,,death
-1,Delhi Daredevils,15,4,KM Jadhav,MA Starc,A Mishra,1,0,1,,0,0,0,0,0,False,,,,death
-1,Delhi Daredevils,15,5,A Mishra,MA Starc,KM Jadhav,0,0,0,,0,0,0,0,0,False,,,,death
-1,Delhi Daredevils,15,6,A Mishra,MA Starc,KM Jadhav,0,0,0,,0,0,0,0,0,True,bowled,A Mishra,,death
+1,Delhi Daredevils,12,6,MA Agarwal,D Wiese,KM Jadhav,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Delhi Daredevils,13,1,MA Agarwal,Iqbal Abdulla,KM Jadhav,0,0,0,,0,0,0,0,0,True,stumped,MA Agarwal,KD Karthik,middle
+1,Delhi Daredevils,13,2,NM Coulter-Nile,Iqbal Abdulla,KM Jadhav,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Delhi Daredevils,13,3,NM Coulter-Nile,Iqbal Abdulla,KM Jadhav,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Delhi Daredevils,13,4,NM Coulter-Nile,Iqbal Abdulla,KM Jadhav,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Delhi Daredevils,13,5,NM Coulter-Nile,Iqbal Abdulla,KM Jadhav,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Delhi Daredevils,13,6,NM Coulter-Nile,Iqbal Abdulla,KM Jadhav,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Delhi Daredevils,14,1,KM Jadhav,D Wiese,NM Coulter-Nile,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Delhi Daredevils,14,2,NM Coulter-Nile,D Wiese,KM Jadhav,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Delhi Daredevils,14,3,NM Coulter-Nile,D Wiese,KM Jadhav,4,0,4,,0,0,0,0,0,False,,,,middle
+1,Delhi Daredevils,14,4,NM Coulter-Nile,D Wiese,KM Jadhav,0,0,0,,0,0,0,0,0,True,lbw,NM Coulter-Nile,,middle
+1,Delhi Daredevils,14,5,A Mishra,D Wiese,KM Jadhav,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Delhi Daredevils,14,6,KM Jadhav,D Wiese,A Mishra,2,0,2,,0,0,0,0,0,False,,,,middle
+1,Delhi Daredevils,15,1,A Mishra,MA Starc,KM Jadhav,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Delhi Daredevils,15,2,KM Jadhav,MA Starc,A Mishra,4,0,4,,0,0,0,0,0,False,,,,middle
+1,Delhi Daredevils,15,3,KM Jadhav,MA Starc,A Mishra,4,0,4,,0,0,0,0,0,False,,,,middle
+1,Delhi Daredevils,15,4,KM Jadhav,MA Starc,A Mishra,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Delhi Daredevils,15,5,A Mishra,MA Starc,KM Jadhav,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Delhi Daredevils,15,6,A Mishra,MA Starc,KM Jadhav,0,0,0,,0,0,0,0,0,True,bowled,A Mishra,,middle
 1,Delhi Daredevils,16,1.wides,KM Jadhav,Iqbal Abdulla,S Nadeem,0,1,1,wides,1,0,0,0,0,False,,,,death
 1,Delhi Daredevils,16,1,KM Jadhav,Iqbal Abdulla,S Nadeem,1,0,1,,0,0,0,0,0,False,,,,death
 1,Delhi Daredevils,16,2,S Nadeem,Iqbal Abdulla,KM Jadhav,0,0,0,,0,0,0,0,0,False,,,,death
@@ -135,48 +135,48 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Royal Challengers Bangalore,3,5,CH Gayle,NM Coulter-Nile,V Kohli,1,0,1,,0,0,0,0,0,False,,,,powerplay
 2,Royal Challengers Bangalore,3,6,V Kohli,NM Coulter-Nile,CH Gayle,0,0,0,,0,0,0,0,0,False,,,,powerplay
 2,Royal Challengers Bangalore,4,1,CH Gayle,Imran Tahir,V Kohli,0,0,0,,0,0,0,0,0,False,,,,powerplay
-2,Royal Challengers Bangalore,4,2,CH Gayle,Imran Tahir,V Kohli,4,0,4,,0,0,0,0,0,False,,,,middle
-2,Royal Challengers Bangalore,4,3,CH Gayle,Imran Tahir,V Kohli,1,0,1,,0,0,0,0,0,False,,,,middle
-2,Royal Challengers Bangalore,4,4,V Kohli,Imran Tahir,CH Gayle,1,0,1,,0,0,0,0,0,False,,,,middle
-2,Royal Challengers Bangalore,4,5,CH Gayle,Imran Tahir,V Kohli,1,0,1,,0,0,0,0,0,False,,,,middle
-2,Royal Challengers Bangalore,4,6,V Kohli,Imran Tahir,CH Gayle,1,0,1,,0,0,0,0,0,False,,,,middle
-2,Royal Challengers Bangalore,5,1,V Kohli,NM Coulter-Nile,CH Gayle,1,0,1,,0,0,0,0,0,False,,,,middle
-2,Royal Challengers Bangalore,5,2,CH Gayle,NM Coulter-Nile,V Kohli,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Royal Challengers Bangalore,5,3,CH Gayle,NM Coulter-Nile,V Kohli,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Royal Challengers Bangalore,5,4,CH Gayle,NM Coulter-Nile,V Kohli,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Royal Challengers Bangalore,5,5,CH Gayle,NM Coulter-Nile,V Kohli,4,0,4,,0,0,0,0,0,False,,,,middle
-2,Royal Challengers Bangalore,5,6,CH Gayle,NM Coulter-Nile,V Kohli,6,0,6,,0,0,0,0,0,False,,,,middle
-2,Royal Challengers Bangalore,6,1,V Kohli,JP Duminy,CH Gayle,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Royal Challengers Bangalore,6,2,V Kohli,JP Duminy,CH Gayle,1,0,1,,0,0,0,0,0,False,,,,middle
-2,Royal Challengers Bangalore,6,3,CH Gayle,JP Duminy,V Kohli,4,0,4,,0,0,0,0,0,False,,,,middle
-2,Royal Challengers Bangalore,6,4,CH Gayle,JP Duminy,V Kohli,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Royal Challengers Bangalore,6,5,CH Gayle,JP Duminy,V Kohli,1,0,1,,0,0,0,0,0,False,,,,middle
-2,Royal Challengers Bangalore,6,6,V Kohli,JP Duminy,CH Gayle,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,4,2,CH Gayle,Imran Tahir,V Kohli,4,0,4,,0,0,0,0,0,False,,,,powerplay
+2,Royal Challengers Bangalore,4,3,CH Gayle,Imran Tahir,V Kohli,1,0,1,,0,0,0,0,0,False,,,,powerplay
+2,Royal Challengers Bangalore,4,4,V Kohli,Imran Tahir,CH Gayle,1,0,1,,0,0,0,0,0,False,,,,powerplay
+2,Royal Challengers Bangalore,4,5,CH Gayle,Imran Tahir,V Kohli,1,0,1,,0,0,0,0,0,False,,,,powerplay
+2,Royal Challengers Bangalore,4,6,V Kohli,Imran Tahir,CH Gayle,1,0,1,,0,0,0,0,0,False,,,,powerplay
+2,Royal Challengers Bangalore,5,1,V Kohli,NM Coulter-Nile,CH Gayle,1,0,1,,0,0,0,0,0,False,,,,powerplay
+2,Royal Challengers Bangalore,5,2,CH Gayle,NM Coulter-Nile,V Kohli,0,0,0,,0,0,0,0,0,False,,,,powerplay
+2,Royal Challengers Bangalore,5,3,CH Gayle,NM Coulter-Nile,V Kohli,0,0,0,,0,0,0,0,0,False,,,,powerplay
+2,Royal Challengers Bangalore,5,4,CH Gayle,NM Coulter-Nile,V Kohli,0,0,0,,0,0,0,0,0,False,,,,powerplay
+2,Royal Challengers Bangalore,5,5,CH Gayle,NM Coulter-Nile,V Kohli,4,0,4,,0,0,0,0,0,False,,,,powerplay
+2,Royal Challengers Bangalore,5,6,CH Gayle,NM Coulter-Nile,V Kohli,6,0,6,,0,0,0,0,0,False,,,,powerplay
+2,Royal Challengers Bangalore,6,1,V Kohli,JP Duminy,CH Gayle,0,0,0,,0,0,0,0,0,False,,,,powerplay
+2,Royal Challengers Bangalore,6,2,V Kohli,JP Duminy,CH Gayle,1,0,1,,0,0,0,0,0,False,,,,powerplay
+2,Royal Challengers Bangalore,6,3,CH Gayle,JP Duminy,V Kohli,4,0,4,,0,0,0,0,0,False,,,,powerplay
+2,Royal Challengers Bangalore,6,4,CH Gayle,JP Duminy,V Kohli,0,0,0,,0,0,0,0,0,False,,,,powerplay
+2,Royal Challengers Bangalore,6,5,CH Gayle,JP Duminy,V Kohli,1,0,1,,0,0,0,0,0,False,,,,powerplay
+2,Royal Challengers Bangalore,6,6,V Kohli,JP Duminy,CH Gayle,1,0,1,,0,0,0,0,0,False,,,,powerplay
 2,Royal Challengers Bangalore,7,1,V Kohli,A Mishra,CH Gayle,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Royal Challengers Bangalore,7,2,V Kohli,A Mishra,CH Gayle,4,0,4,,0,0,0,0,0,False,,,,middle
 2,Royal Challengers Bangalore,7,3,V Kohli,A Mishra,CH Gayle,4,0,4,,0,0,0,0,0,False,,,,middle
 2,Royal Challengers Bangalore,7,4,V Kohli,A Mishra,CH Gayle,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Royal Challengers Bangalore,7,5,CH Gayle,A Mishra,V Kohli,1,0,1,,0,0,0,0,0,False,,,,middle
-2,Royal Challengers Bangalore,7,6,V Kohli,A Mishra,CH Gayle,1,0,1,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,8,1,V Kohli,Imran Tahir,CH Gayle,4,0,4,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,8,2,V Kohli,Imran Tahir,CH Gayle,1,0,1,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,8,3,CH Gayle,Imran Tahir,V Kohli,6,0,6,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,8,4,CH Gayle,Imran Tahir,V Kohli,0,0,0,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,8,5,CH Gayle,Imran Tahir,V Kohli,0,0,0,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,8,6,CH Gayle,Imran Tahir,V Kohli,1,0,1,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,9,1.wides,CH Gayle,A Mishra,V Kohli,0,1,1,wides,1,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,9,1,CH Gayle,A Mishra,V Kohli,6,0,6,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,9,2,CH Gayle,A Mishra,V Kohli,1,0,1,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,9,3,V Kohli,A Mishra,CH Gayle,1,0,1,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,9,4,CH Gayle,A Mishra,V Kohli,1,0,1,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,9,5,V Kohli,A Mishra,CH Gayle,4,0,4,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,9,6,V Kohli,A Mishra,CH Gayle,0,0,0,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,10,1,CH Gayle,AD Mathews,V Kohli,1,0,1,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,10,2,V Kohli,AD Mathews,CH Gayle,1,0,1,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,10,3,CH Gayle,AD Mathews,V Kohli,0,0,0,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,10,4,CH Gayle,AD Mathews,V Kohli,0,0,0,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,10,5,CH Gayle,AD Mathews,V Kohli,1,0,1,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,10,6,V Kohli,AD Mathews,CH Gayle,0,0,0,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,11,1,CH Gayle,NM Coulter-Nile,V Kohli,1,0,1,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,11,2,V Kohli,NM Coulter-Nile,CH Gayle,4,0,4,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,11,3,V Kohli,NM Coulter-Nile,CH Gayle,4,0,4,,0,0,0,0,0,False,,,,death
+2,Royal Challengers Bangalore,7,6,V Kohli,A Mishra,CH Gayle,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,8,1,V Kohli,Imran Tahir,CH Gayle,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,8,2,V Kohli,Imran Tahir,CH Gayle,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,8,3,CH Gayle,Imran Tahir,V Kohli,6,0,6,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,8,4,CH Gayle,Imran Tahir,V Kohli,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,8,5,CH Gayle,Imran Tahir,V Kohli,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,8,6,CH Gayle,Imran Tahir,V Kohli,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,9,1.wides,CH Gayle,A Mishra,V Kohli,0,1,1,wides,1,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,9,1,CH Gayle,A Mishra,V Kohli,6,0,6,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,9,2,CH Gayle,A Mishra,V Kohli,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,9,3,V Kohli,A Mishra,CH Gayle,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,9,4,CH Gayle,A Mishra,V Kohli,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,9,5,V Kohli,A Mishra,CH Gayle,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,9,6,V Kohli,A Mishra,CH Gayle,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,10,1,CH Gayle,AD Mathews,V Kohli,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,10,2,V Kohli,AD Mathews,CH Gayle,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,10,3,CH Gayle,AD Mathews,V Kohli,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,10,4,CH Gayle,AD Mathews,V Kohli,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,10,5,CH Gayle,AD Mathews,V Kohli,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,10,6,V Kohli,AD Mathews,CH Gayle,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,11,1,CH Gayle,NM Coulter-Nile,V Kohli,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,11,2,V Kohli,NM Coulter-Nile,CH Gayle,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,11,3,V Kohli,NM Coulter-Nile,CH Gayle,4,0,4,,0,0,0,0,0,False,,,,middle

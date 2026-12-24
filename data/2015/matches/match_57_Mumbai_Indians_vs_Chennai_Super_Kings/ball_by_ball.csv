@@ -164,8 +164,8 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Chennai Super Kings,6,2,SK Raina,R Vinay Kumar,F du Plessis,0,0,0,,0,0,0,0,0,False,,,,powerplay
 2,Chennai Super Kings,6,3,SK Raina,R Vinay Kumar,F du Plessis,1,0,1,,0,0,0,0,0,False,,,,powerplay
 2,Chennai Super Kings,6,4,F du Plessis,R Vinay Kumar,SK Raina,1,0,1,,0,0,0,0,0,False,,,,powerplay
-2,Chennai Super Kings,6,5,SK Raina,R Vinay Kumar,F du Plessis,6,0,6,,0,0,0,0,0,False,,,,middle
-2,Chennai Super Kings,6,6,SK Raina,R Vinay Kumar,F du Plessis,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Chennai Super Kings,6,5,SK Raina,R Vinay Kumar,F du Plessis,6,0,6,,0,0,0,0,0,False,,,,powerplay
+2,Chennai Super Kings,6,6,SK Raina,R Vinay Kumar,F du Plessis,0,0,0,,0,0,0,0,0,False,,,,powerplay
 2,Chennai Super Kings,7,1,F du Plessis,Harbhajan Singh,SK Raina,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Chennai Super Kings,7,2.wides,SK Raina,Harbhajan Singh,F du Plessis,0,2,2,wides,2,0,0,0,0,False,,,,middle
 2,Chennai Super Kings,7,2,F du Plessis,Harbhajan Singh,SK Raina,1,0,1,,0,0,0,0,0,False,,,,middle
@@ -205,22 +205,22 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Chennai Super Kings,12,6,DJ Bravo,J Suchith,F du Plessis,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Chennai Super Kings,13,1,F du Plessis,Harbhajan Singh,DJ Bravo,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Chennai Super Kings,13,2,F du Plessis,Harbhajan Singh,DJ Bravo,1,0,1,,0,0,0,0,0,False,,,,middle
-2,Chennai Super Kings,13,3,DJ Bravo,Harbhajan Singh,F du Plessis,1,0,1,,0,0,0,0,0,False,,,,death
-2,Chennai Super Kings,13,4,F du Plessis,Harbhajan Singh,DJ Bravo,1,0,1,,0,0,0,0,0,False,,,,death
-2,Chennai Super Kings,13,5,DJ Bravo,Harbhajan Singh,F du Plessis,0,0,0,,0,0,0,0,0,False,,,,death
-2,Chennai Super Kings,13,6,DJ Bravo,Harbhajan Singh,F du Plessis,1,0,1,,0,0,0,0,0,False,,,,death
-2,Chennai Super Kings,14,1,DJ Bravo,J Suchith,F du Plessis,0,0,0,,0,0,0,0,0,False,,,,death
-2,Chennai Super Kings,14,2,DJ Bravo,J Suchith,F du Plessis,6,0,6,,0,0,0,0,0,False,,,,death
-2,Chennai Super Kings,14,3,DJ Bravo,J Suchith,F du Plessis,4,0,4,,0,0,0,0,0,False,,,,death
-2,Chennai Super Kings,14,4,DJ Bravo,J Suchith,F du Plessis,1,0,1,,0,0,0,0,0,False,,,,death
-2,Chennai Super Kings,14,5,F du Plessis,J Suchith,DJ Bravo,0,0,0,,0,0,0,0,0,True,caught,F du Plessis,R Vinay Kumar,death
-2,Chennai Super Kings,14,6,DJ Bravo,J Suchith,RA Jadeja,0,0,0,,0,0,0,0,0,False,,,,death
-2,Chennai Super Kings,15,1,RA Jadeja,KA Pollard,DJ Bravo,1,0,1,,0,0,0,0,0,False,,,,death
-2,Chennai Super Kings,15,2,DJ Bravo,KA Pollard,RA Jadeja,1,0,1,,0,0,0,0,0,False,,,,death
-2,Chennai Super Kings,15,3,RA Jadeja,KA Pollard,DJ Bravo,4,0,4,,0,0,0,0,0,False,,,,death
-2,Chennai Super Kings,15,4,RA Jadeja,KA Pollard,DJ Bravo,2,0,2,,0,0,0,0,0,False,,,,death
-2,Chennai Super Kings,15,5,RA Jadeja,KA Pollard,DJ Bravo,1,0,1,,0,0,0,0,0,True,run out,DJ Bravo,"MJ McClenaghan, PA Patel",death
-2,Chennai Super Kings,15,6,RA Jadeja,KA Pollard,P Negi,2,0,2,,0,0,0,0,0,False,,,,death
+2,Chennai Super Kings,13,3,DJ Bravo,Harbhajan Singh,F du Plessis,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Chennai Super Kings,13,4,F du Plessis,Harbhajan Singh,DJ Bravo,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Chennai Super Kings,13,5,DJ Bravo,Harbhajan Singh,F du Plessis,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Chennai Super Kings,13,6,DJ Bravo,Harbhajan Singh,F du Plessis,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Chennai Super Kings,14,1,DJ Bravo,J Suchith,F du Plessis,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Chennai Super Kings,14,2,DJ Bravo,J Suchith,F du Plessis,6,0,6,,0,0,0,0,0,False,,,,middle
+2,Chennai Super Kings,14,3,DJ Bravo,J Suchith,F du Plessis,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Chennai Super Kings,14,4,DJ Bravo,J Suchith,F du Plessis,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Chennai Super Kings,14,5,F du Plessis,J Suchith,DJ Bravo,0,0,0,,0,0,0,0,0,True,caught,F du Plessis,R Vinay Kumar,middle
+2,Chennai Super Kings,14,6,DJ Bravo,J Suchith,RA Jadeja,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Chennai Super Kings,15,1,RA Jadeja,KA Pollard,DJ Bravo,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Chennai Super Kings,15,2,DJ Bravo,KA Pollard,RA Jadeja,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Chennai Super Kings,15,3,RA Jadeja,KA Pollard,DJ Bravo,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Chennai Super Kings,15,4,RA Jadeja,KA Pollard,DJ Bravo,2,0,2,,0,0,0,0,0,False,,,,middle
+2,Chennai Super Kings,15,5,RA Jadeja,KA Pollard,DJ Bravo,1,0,1,,0,0,0,0,0,True,run out,DJ Bravo,"MJ McClenaghan, PA Patel",middle
+2,Chennai Super Kings,15,6,RA Jadeja,KA Pollard,P Negi,2,0,2,,0,0,0,0,0,False,,,,middle
 2,Chennai Super Kings,16,1,P Negi,R Vinay Kumar,RA Jadeja,2,0,2,,0,0,0,0,0,False,,,,death
 2,Chennai Super Kings,16,2,P Negi,R Vinay Kumar,RA Jadeja,1,0,1,,0,0,0,0,0,False,,,,death
 2,Chennai Super Kings,16,3.wides,RA Jadeja,R Vinay Kumar,P Negi,0,2,2,wides,2,0,0,0,0,False,,,,death

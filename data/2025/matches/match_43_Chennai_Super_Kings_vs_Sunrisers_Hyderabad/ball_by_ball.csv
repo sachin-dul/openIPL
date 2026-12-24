@@ -77,19 +77,19 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 1,Chennai Super Kings,13,3,D Brevis,HV Patel,S Dube,0,0,0,,0,0,0,0,0,False,,,,middle
 1,Chennai Super Kings,13,4,D Brevis,HV Patel,S Dube,6,0,6,,0,0,0,0,0,False,,,,middle
 1,Chennai Super Kings,13,5,D Brevis,HV Patel,S Dube,0,0,0,,0,0,0,0,0,True,caught,D Brevis,PHKD Mendis,middle
-1,Chennai Super Kings,13,6,DJ Hooda,HV Patel,S Dube,1,0,1,,0,0,0,0,0,False,,,,death
-1,Chennai Super Kings,14,1,DJ Hooda,JD Unadkat,S Dube,1,0,1,,0,0,0,0,0,False,,,,death
-1,Chennai Super Kings,14,2,S Dube,JD Unadkat,DJ Hooda,0,0,0,,0,0,0,0,0,False,,,,death
-1,Chennai Super Kings,14,3,S Dube,JD Unadkat,DJ Hooda,1,0,1,,0,0,0,0,0,False,,,,death
-1,Chennai Super Kings,14,4,DJ Hooda,JD Unadkat,S Dube,1,0,1,,0,0,0,0,0,False,,,,death
-1,Chennai Super Kings,14,5,S Dube,JD Unadkat,DJ Hooda,0,0,0,,0,0,0,0,0,True,caught,S Dube,Abhishek Sharma,death
-1,Chennai Super Kings,14,6,MS Dhoni,JD Unadkat,DJ Hooda,1,0,1,,0,0,0,0,0,False,,,,death
-1,Chennai Super Kings,15,1,MS Dhoni,Zeeshan Ansari,DJ Hooda,0,0,0,,0,0,0,0,0,False,,,,death
-1,Chennai Super Kings,15,2,MS Dhoni,Zeeshan Ansari,DJ Hooda,4,0,4,,0,0,0,0,0,False,,,,death
-1,Chennai Super Kings,15,3,MS Dhoni,Zeeshan Ansari,DJ Hooda,0,0,0,,0,0,0,0,0,False,,,,death
-1,Chennai Super Kings,15,4,MS Dhoni,Zeeshan Ansari,DJ Hooda,0,1,1,legbyes,0,0,0,1,0,False,,,,death
-1,Chennai Super Kings,15,5,DJ Hooda,Zeeshan Ansari,MS Dhoni,2,0,2,,0,0,0,0,0,False,,,,death
-1,Chennai Super Kings,15,6,DJ Hooda,Zeeshan Ansari,MS Dhoni,1,0,1,,0,0,0,0,0,False,,,,death
+1,Chennai Super Kings,13,6,DJ Hooda,HV Patel,S Dube,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Chennai Super Kings,14,1,DJ Hooda,JD Unadkat,S Dube,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Chennai Super Kings,14,2,S Dube,JD Unadkat,DJ Hooda,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Chennai Super Kings,14,3,S Dube,JD Unadkat,DJ Hooda,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Chennai Super Kings,14,4,DJ Hooda,JD Unadkat,S Dube,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Chennai Super Kings,14,5,S Dube,JD Unadkat,DJ Hooda,0,0,0,,0,0,0,0,0,True,caught,S Dube,Abhishek Sharma,middle
+1,Chennai Super Kings,14,6,MS Dhoni,JD Unadkat,DJ Hooda,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Chennai Super Kings,15,1,MS Dhoni,Zeeshan Ansari,DJ Hooda,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Chennai Super Kings,15,2,MS Dhoni,Zeeshan Ansari,DJ Hooda,4,0,4,,0,0,0,0,0,False,,,,middle
+1,Chennai Super Kings,15,3,MS Dhoni,Zeeshan Ansari,DJ Hooda,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Chennai Super Kings,15,4,MS Dhoni,Zeeshan Ansari,DJ Hooda,0,1,1,legbyes,0,0,0,1,0,False,,,,middle
+1,Chennai Super Kings,15,5,DJ Hooda,Zeeshan Ansari,MS Dhoni,2,0,2,,0,0,0,0,0,False,,,,middle
+1,Chennai Super Kings,15,6,DJ Hooda,Zeeshan Ansari,MS Dhoni,1,0,1,,0,0,0,0,0,False,,,,middle
 1,Chennai Super Kings,16,1,DJ Hooda,PJ Cummins,MS Dhoni,1,0,1,,0,0,0,0,0,False,,,,death
 1,Chennai Super Kings,16,2,MS Dhoni,PJ Cummins,DJ Hooda,0,0,0,,0,0,0,0,0,False,,,,death
 1,Chennai Super Kings,16,3,MS Dhoni,PJ Cummins,DJ Hooda,1,0,1,,0,0,0,0,0,False,,,,death
@@ -157,8 +157,8 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Sunrisers Hyderabad,6,2,Ishan Kishan,A Kamboj,TM Head,1,0,1,,0,0,0,0,0,False,,,,powerplay
 2,Sunrisers Hyderabad,6,3,TM Head,A Kamboj,Ishan Kishan,0,0,0,,0,0,0,0,0,True,bowled,TM Head,,powerplay
 2,Sunrisers Hyderabad,6,4,H Klaasen,A Kamboj,Ishan Kishan,0,0,0,,0,0,0,0,0,False,,,,powerplay
-2,Sunrisers Hyderabad,6,5,H Klaasen,A Kamboj,Ishan Kishan,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Sunrisers Hyderabad,6,6,H Klaasen,A Kamboj,Ishan Kishan,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,6,5,H Klaasen,A Kamboj,Ishan Kishan,0,0,0,,0,0,0,0,0,False,,,,powerplay
+2,Sunrisers Hyderabad,6,6,H Klaasen,A Kamboj,Ishan Kishan,0,0,0,,0,0,0,0,0,False,,,,powerplay
 2,Sunrisers Hyderabad,7,1,Ishan Kishan,RA Jadeja,H Klaasen,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Sunrisers Hyderabad,7,2,Ishan Kishan,RA Jadeja,H Klaasen,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Sunrisers Hyderabad,7,3,H Klaasen,RA Jadeja,Ishan Kishan,1,0,1,,0,0,0,0,0,False,,,,middle
@@ -197,26 +197,26 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Sunrisers Hyderabad,12,6,Ishan Kishan,Noor Ahmad,Aniket Verma,0,0,0,,0,0,0,0,0,True,caught,Ishan Kishan,SM Curran,middle
 2,Sunrisers Hyderabad,13,1.wides,Aniket Verma,M Pathirana,PHKD Mendis,0,1,1,wides,1,0,0,0,0,False,,,,middle
 2,Sunrisers Hyderabad,13,1,Aniket Verma,M Pathirana,PHKD Mendis,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Sunrisers Hyderabad,13,2,Aniket Verma,M Pathirana,PHKD Mendis,0,0,0,,0,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,13,3,Aniket Verma,M Pathirana,PHKD Mendis,2,0,2,,0,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,13,4.wides,Aniket Verma,M Pathirana,PHKD Mendis,0,1,1,wides,1,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,13,4,Aniket Verma,M Pathirana,PHKD Mendis,0,0,0,,0,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,13,5,Aniket Verma,M Pathirana,PHKD Mendis,0,0,0,,0,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,13,6,Aniket Verma,M Pathirana,PHKD Mendis,0,0,0,,0,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,14,1.wides,PHKD Mendis,Noor Ahmad,Aniket Verma,0,5,5,wides,5,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,14,1,PHKD Mendis,Noor Ahmad,Aniket Verma,0,0,0,,0,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,14,2,PHKD Mendis,Noor Ahmad,Aniket Verma,2,0,2,,0,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,14,3,PHKD Mendis,Noor Ahmad,Aniket Verma,4,0,4,,0,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,14,4,PHKD Mendis,Noor Ahmad,Aniket Verma,1,0,1,,0,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,14,5,Aniket Verma,Noor Ahmad,PHKD Mendis,0,0,0,,0,0,0,0,0,True,caught,Aniket Verma,DJ Hooda,death
-2,Sunrisers Hyderabad,14,6,Nithish Kumar Reddy,Noor Ahmad,PHKD Mendis,0,0,0,,0,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,15,1,PHKD Mendis,M Pathirana,Nithish Kumar Reddy,0,0,0,,0,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,15,2,PHKD Mendis,M Pathirana,Nithish Kumar Reddy,4,0,4,,0,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,15,3,PHKD Mendis,M Pathirana,Nithish Kumar Reddy,0,0,0,,0,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,15,4,PHKD Mendis,M Pathirana,Nithish Kumar Reddy,2,0,2,,0,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,15,5.wides,PHKD Mendis,M Pathirana,Nithish Kumar Reddy,0,1,1,wides,1,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,15,5,PHKD Mendis,M Pathirana,Nithish Kumar Reddy,1,0,1,,0,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,15,6,Nithish Kumar Reddy,M Pathirana,PHKD Mendis,0,0,0,,0,0,0,0,0,False,,,,death
+2,Sunrisers Hyderabad,13,2,Aniket Verma,M Pathirana,PHKD Mendis,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,13,3,Aniket Verma,M Pathirana,PHKD Mendis,2,0,2,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,13,4.wides,Aniket Verma,M Pathirana,PHKD Mendis,0,1,1,wides,1,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,13,4,Aniket Verma,M Pathirana,PHKD Mendis,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,13,5,Aniket Verma,M Pathirana,PHKD Mendis,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,13,6,Aniket Verma,M Pathirana,PHKD Mendis,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,14,1.wides,PHKD Mendis,Noor Ahmad,Aniket Verma,0,5,5,wides,5,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,14,1,PHKD Mendis,Noor Ahmad,Aniket Verma,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,14,2,PHKD Mendis,Noor Ahmad,Aniket Verma,2,0,2,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,14,3,PHKD Mendis,Noor Ahmad,Aniket Verma,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,14,4,PHKD Mendis,Noor Ahmad,Aniket Verma,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,14,5,Aniket Verma,Noor Ahmad,PHKD Mendis,0,0,0,,0,0,0,0,0,True,caught,Aniket Verma,DJ Hooda,middle
+2,Sunrisers Hyderabad,14,6,Nithish Kumar Reddy,Noor Ahmad,PHKD Mendis,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,15,1,PHKD Mendis,M Pathirana,Nithish Kumar Reddy,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,15,2,PHKD Mendis,M Pathirana,Nithish Kumar Reddy,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,15,3,PHKD Mendis,M Pathirana,Nithish Kumar Reddy,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,15,4,PHKD Mendis,M Pathirana,Nithish Kumar Reddy,2,0,2,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,15,5.wides,PHKD Mendis,M Pathirana,Nithish Kumar Reddy,0,1,1,wides,1,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,15,5,PHKD Mendis,M Pathirana,Nithish Kumar Reddy,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,15,6,Nithish Kumar Reddy,M Pathirana,PHKD Mendis,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Sunrisers Hyderabad,16,1,PHKD Mendis,Noor Ahmad,Nithish Kumar Reddy,1,0,1,,0,0,0,0,0,False,,,,death
 2,Sunrisers Hyderabad,16,2.noballs,Nithish Kumar Reddy,Noor Ahmad,PHKD Mendis,1,1,2,noballs,0,1,0,0,0,False,,,,death
 2,Sunrisers Hyderabad,16,2,PHKD Mendis,Noor Ahmad,Nithish Kumar Reddy,0,0,0,,0,0,0,0,0,False,,,,death

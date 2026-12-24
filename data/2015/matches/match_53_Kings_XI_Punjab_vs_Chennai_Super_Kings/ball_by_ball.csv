@@ -91,7 +91,7 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 1,Kings XI Punjab,15,4,R Dhawan,SK Raina,AR Patel,1,0,1,,0,0,0,0,0,False,,,,middle
 1,Kings XI Punjab,15,5,AR Patel,SK Raina,R Dhawan,4,0,4,,0,0,0,0,0,False,,,,middle
 1,Kings XI Punjab,15,6,AR Patel,SK Raina,R Dhawan,1,0,1,,0,0,0,0,0,False,,,,middle
-1,Kings XI Punjab,16,1.wides,AR Patel,P Negi,R Dhawan,0,1,1,wides,1,0,0,0,0,False,,,,middle
+1,Kings XI Punjab,16,1.wides,AR Patel,P Negi,R Dhawan,0,1,1,wides,1,0,0,0,0,False,,,,death
 1,Kings XI Punjab,16,1,AR Patel,P Negi,R Dhawan,1,0,1,,0,0,0,0,0,False,,,,death
 1,Kings XI Punjab,16,2,R Dhawan,P Negi,AR Patel,4,0,4,,0,0,0,0,0,False,,,,death
 1,Kings XI Punjab,16,3,R Dhawan,P Negi,AR Patel,0,0,0,,0,0,0,0,0,False,,,,death
@@ -153,13 +153,13 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Chennai Super Kings,5,4,SK Raina,Gurkeerat Singh,F du Plessis,1,0,1,,0,0,0,0,0,False,,,,powerplay
 2,Chennai Super Kings,5,5,F du Plessis,Gurkeerat Singh,SK Raina,1,0,1,,0,0,0,0,0,False,,,,powerplay
 2,Chennai Super Kings,5,6,SK Raina,Gurkeerat Singh,F du Plessis,4,0,4,,0,0,0,0,0,False,,,,powerplay
-2,Chennai Super Kings,6,1,F du Plessis,R Dhawan,SK Raina,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Chennai Super Kings,6,2,F du Plessis,R Dhawan,SK Raina,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Chennai Super Kings,6,3,F du Plessis,R Dhawan,SK Raina,4,0,4,,0,0,0,0,0,False,,,,middle
-2,Chennai Super Kings,6,4,F du Plessis,R Dhawan,SK Raina,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Chennai Super Kings,6,5,F du Plessis,R Dhawan,SK Raina,1,0,1,,0,0,0,0,0,False,,,,middle
-2,Chennai Super Kings,6,6.wides,SK Raina,R Dhawan,F du Plessis,0,1,1,wides,1,0,0,0,0,False,,,,middle
-2,Chennai Super Kings,6,6,SK Raina,R Dhawan,F du Plessis,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Chennai Super Kings,6,1,F du Plessis,R Dhawan,SK Raina,0,0,0,,0,0,0,0,0,False,,,,powerplay
+2,Chennai Super Kings,6,2,F du Plessis,R Dhawan,SK Raina,0,0,0,,0,0,0,0,0,False,,,,powerplay
+2,Chennai Super Kings,6,3,F du Plessis,R Dhawan,SK Raina,4,0,4,,0,0,0,0,0,False,,,,powerplay
+2,Chennai Super Kings,6,4,F du Plessis,R Dhawan,SK Raina,0,0,0,,0,0,0,0,0,False,,,,powerplay
+2,Chennai Super Kings,6,5,F du Plessis,R Dhawan,SK Raina,1,0,1,,0,0,0,0,0,False,,,,powerplay
+2,Chennai Super Kings,6,6.wides,SK Raina,R Dhawan,F du Plessis,0,1,1,wides,1,0,0,0,0,False,,,,powerplay
+2,Chennai Super Kings,6,6,SK Raina,R Dhawan,F du Plessis,1,0,1,,0,0,0,0,0,False,,,,powerplay
 2,Chennai Super Kings,7,1.wides,SK Raina,GJ Maxwell,F du Plessis,0,2,2,wides,2,0,0,0,0,False,,,,middle
 2,Chennai Super Kings,7,1,F du Plessis,GJ Maxwell,SK Raina,4,0,4,,0,0,0,0,0,False,,,,middle
 2,Chennai Super Kings,7,2,F du Plessis,GJ Maxwell,SK Raina,1,0,1,,0,0,0,0,0,False,,,,middle
@@ -191,32 +191,32 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Chennai Super Kings,11,3,SK Raina,Gurkeerat Singh,F du Plessis,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Chennai Super Kings,11,4,F du Plessis,Gurkeerat Singh,SK Raina,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Chennai Super Kings,11,5,SK Raina,Gurkeerat Singh,F du Plessis,2,0,2,,0,0,0,0,0,False,,,,middle
-2,Chennai Super Kings,11,6,SK Raina,Gurkeerat Singh,F du Plessis,0,0,0,,0,0,0,0,0,False,,,,death
-2,Chennai Super Kings,12,1,F du Plessis,AR Patel,SK Raina,0,0,0,,0,0,0,0,0,False,,,,death
-2,Chennai Super Kings,12,2,F du Plessis,AR Patel,SK Raina,6,0,6,,0,0,0,0,0,False,,,,death
-2,Chennai Super Kings,12,3,F du Plessis,AR Patel,SK Raina,0,0,0,,0,0,0,0,0,False,,,,death
-2,Chennai Super Kings,12,4,F du Plessis,AR Patel,SK Raina,0,0,0,,0,0,0,0,0,False,,,,death
-2,Chennai Super Kings,12,5,F du Plessis,AR Patel,SK Raina,4,0,4,,0,0,0,0,0,False,,,,death
-2,Chennai Super Kings,12,6,F du Plessis,AR Patel,SK Raina,1,0,1,,0,0,0,0,0,False,,,,death
-2,Chennai Super Kings,13,1,F du Plessis,Gurkeerat Singh,SK Raina,0,0,0,,0,0,0,0,0,False,,,,death
-2,Chennai Super Kings,13,2,F du Plessis,Gurkeerat Singh,SK Raina,1,0,1,,0,0,0,0,0,False,,,,death
-2,Chennai Super Kings,13,3,SK Raina,Gurkeerat Singh,F du Plessis,2,0,2,,0,0,0,0,0,False,,,,death
-2,Chennai Super Kings,13,4,SK Raina,Gurkeerat Singh,F du Plessis,1,0,1,,0,0,0,0,0,False,,,,death
-2,Chennai Super Kings,13,5,F du Plessis,Gurkeerat Singh,SK Raina,0,0,0,,0,0,0,0,0,False,,,,death
-2,Chennai Super Kings,13,6,F du Plessis,Gurkeerat Singh,SK Raina,1,0,1,,0,0,0,0,0,False,,,,death
-2,Chennai Super Kings,14,1,F du Plessis,R Dhawan,SK Raina,2,0,2,,0,0,0,0,0,False,,,,death
-2,Chennai Super Kings,14,2.wides,F du Plessis,R Dhawan,SK Raina,0,1,1,wides,1,0,0,0,0,False,,,,death
-2,Chennai Super Kings,14,2,F du Plessis,R Dhawan,SK Raina,2,0,2,,0,0,0,0,0,False,,,,death
-2,Chennai Super Kings,14,3,F du Plessis,R Dhawan,SK Raina,0,0,0,,0,0,0,0,0,True,bowled,F du Plessis,,death
-2,Chennai Super Kings,14,4,MS Dhoni,R Dhawan,SK Raina,0,0,0,,0,0,0,0,0,False,,,,death
-2,Chennai Super Kings,14,5,MS Dhoni,R Dhawan,SK Raina,0,0,0,,0,0,0,0,0,False,,,,death
-2,Chennai Super Kings,14,6,MS Dhoni,R Dhawan,SK Raina,0,0,0,,0,0,0,0,0,False,,,,death
-2,Chennai Super Kings,15,1,SK Raina,Anureet Singh,MS Dhoni,1,0,1,,0,0,0,0,0,False,,,,death
-2,Chennai Super Kings,15,2,MS Dhoni,Anureet Singh,SK Raina,1,0,1,,0,0,0,0,0,False,,,,death
-2,Chennai Super Kings,15,3,SK Raina,Anureet Singh,MS Dhoni,1,0,1,,0,0,0,0,0,False,,,,death
-2,Chennai Super Kings,15,4,MS Dhoni,Anureet Singh,SK Raina,4,0,4,,0,0,0,0,0,False,,,,death
-2,Chennai Super Kings,15,5,MS Dhoni,Anureet Singh,SK Raina,2,0,2,,0,0,0,0,0,False,,,,death
-2,Chennai Super Kings,15,6,MS Dhoni,Anureet Singh,SK Raina,0,0,0,,0,0,0,0,0,False,,,,death
+2,Chennai Super Kings,11,6,SK Raina,Gurkeerat Singh,F du Plessis,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Chennai Super Kings,12,1,F du Plessis,AR Patel,SK Raina,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Chennai Super Kings,12,2,F du Plessis,AR Patel,SK Raina,6,0,6,,0,0,0,0,0,False,,,,middle
+2,Chennai Super Kings,12,3,F du Plessis,AR Patel,SK Raina,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Chennai Super Kings,12,4,F du Plessis,AR Patel,SK Raina,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Chennai Super Kings,12,5,F du Plessis,AR Patel,SK Raina,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Chennai Super Kings,12,6,F du Plessis,AR Patel,SK Raina,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Chennai Super Kings,13,1,F du Plessis,Gurkeerat Singh,SK Raina,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Chennai Super Kings,13,2,F du Plessis,Gurkeerat Singh,SK Raina,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Chennai Super Kings,13,3,SK Raina,Gurkeerat Singh,F du Plessis,2,0,2,,0,0,0,0,0,False,,,,middle
+2,Chennai Super Kings,13,4,SK Raina,Gurkeerat Singh,F du Plessis,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Chennai Super Kings,13,5,F du Plessis,Gurkeerat Singh,SK Raina,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Chennai Super Kings,13,6,F du Plessis,Gurkeerat Singh,SK Raina,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Chennai Super Kings,14,1,F du Plessis,R Dhawan,SK Raina,2,0,2,,0,0,0,0,0,False,,,,middle
+2,Chennai Super Kings,14,2.wides,F du Plessis,R Dhawan,SK Raina,0,1,1,wides,1,0,0,0,0,False,,,,middle
+2,Chennai Super Kings,14,2,F du Plessis,R Dhawan,SK Raina,2,0,2,,0,0,0,0,0,False,,,,middle
+2,Chennai Super Kings,14,3,F du Plessis,R Dhawan,SK Raina,0,0,0,,0,0,0,0,0,True,bowled,F du Plessis,,middle
+2,Chennai Super Kings,14,4,MS Dhoni,R Dhawan,SK Raina,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Chennai Super Kings,14,5,MS Dhoni,R Dhawan,SK Raina,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Chennai Super Kings,14,6,MS Dhoni,R Dhawan,SK Raina,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Chennai Super Kings,15,1,SK Raina,Anureet Singh,MS Dhoni,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Chennai Super Kings,15,2,MS Dhoni,Anureet Singh,SK Raina,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Chennai Super Kings,15,3,SK Raina,Anureet Singh,MS Dhoni,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Chennai Super Kings,15,4,MS Dhoni,Anureet Singh,SK Raina,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Chennai Super Kings,15,5,MS Dhoni,Anureet Singh,SK Raina,2,0,2,,0,0,0,0,0,False,,,,middle
+2,Chennai Super Kings,15,6,MS Dhoni,Anureet Singh,SK Raina,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Chennai Super Kings,16,1,SK Raina,BE Hendricks,MS Dhoni,1,0,1,,0,0,0,0,0,False,,,,death
 2,Chennai Super Kings,16,2,MS Dhoni,BE Hendricks,SK Raina,0,0,0,,0,0,0,0,0,False,,,,death
 2,Chennai Super Kings,16,3,MS Dhoni,BE Hendricks,SK Raina,0,0,0,,0,0,0,0,0,False,,,,death

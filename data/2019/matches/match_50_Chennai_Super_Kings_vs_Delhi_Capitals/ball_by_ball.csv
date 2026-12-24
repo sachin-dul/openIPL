@@ -153,13 +153,13 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Delhi Capitals,5,3,S Dhawan,DL Chahar,SS Iyer,2,0,2,,0,0,0,0,0,False,,,,powerplay
 2,Delhi Capitals,5,4,S Dhawan,DL Chahar,SS Iyer,1,0,1,,0,0,0,0,0,False,,,,powerplay
 2,Delhi Capitals,5,5,SS Iyer,DL Chahar,S Dhawan,4,0,4,,0,0,0,0,0,False,,,,powerplay
-2,Delhi Capitals,5,6,SS Iyer,DL Chahar,S Dhawan,1,0,1,,0,0,0,0,0,False,,,,middle
-2,Delhi Capitals,6,1,SS Iyer,Harbhajan Singh,S Dhawan,2,0,2,,0,0,0,0,0,False,,,,middle
-2,Delhi Capitals,6,2,SS Iyer,Harbhajan Singh,S Dhawan,1,0,1,,0,0,0,0,0,False,,,,middle
-2,Delhi Capitals,6,3,S Dhawan,Harbhajan Singh,SS Iyer,0,0,0,,0,0,0,0,0,True,bowled,S Dhawan,,middle
-2,Delhi Capitals,6,4,RR Pant,Harbhajan Singh,SS Iyer,1,0,1,,0,0,0,0,0,False,,,,middle
-2,Delhi Capitals,6,5,SS Iyer,Harbhajan Singh,RR Pant,4,0,4,,0,0,0,0,0,False,,,,middle
-2,Delhi Capitals,6,6,SS Iyer,Harbhajan Singh,RR Pant,2,0,2,,0,0,0,0,0,False,,,,middle
+2,Delhi Capitals,5,6,SS Iyer,DL Chahar,S Dhawan,1,0,1,,0,0,0,0,0,False,,,,powerplay
+2,Delhi Capitals,6,1,SS Iyer,Harbhajan Singh,S Dhawan,2,0,2,,0,0,0,0,0,False,,,,powerplay
+2,Delhi Capitals,6,2,SS Iyer,Harbhajan Singh,S Dhawan,1,0,1,,0,0,0,0,0,False,,,,powerplay
+2,Delhi Capitals,6,3,S Dhawan,Harbhajan Singh,SS Iyer,0,0,0,,0,0,0,0,0,True,bowled,S Dhawan,,powerplay
+2,Delhi Capitals,6,4,RR Pant,Harbhajan Singh,SS Iyer,1,0,1,,0,0,0,0,0,False,,,,powerplay
+2,Delhi Capitals,6,5,SS Iyer,Harbhajan Singh,RR Pant,4,0,4,,0,0,0,0,0,False,,,,powerplay
+2,Delhi Capitals,6,6,SS Iyer,Harbhajan Singh,RR Pant,2,0,2,,0,0,0,0,0,False,,,,powerplay
 2,Delhi Capitals,7,1,RR Pant,Imran Tahir,SS Iyer,4,0,4,,0,0,0,0,0,False,,,,middle
 2,Delhi Capitals,7,2,RR Pant,Imran Tahir,SS Iyer,0,0,0,,0,0,0,0,0,True,caught,RR Pant,DJ Bravo,middle
 2,Delhi Capitals,7,3,CA Ingram,Imran Tahir,SS Iyer,0,0,0,,0,0,0,0,0,False,,,,middle
@@ -187,33 +187,33 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Delhi Capitals,11,1,SS Iyer,Imran Tahir,AR Patel,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Delhi Capitals,11,2,AR Patel,Imran Tahir,SS Iyer,0,0,0,,0,0,0,0,0,True,caught,AR Patel,SR Watson,middle
 2,Delhi Capitals,11,3,SE Rutherford,Imran Tahir,SS Iyer,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Delhi Capitals,11,4,SE Rutherford,Imran Tahir,SS Iyer,2,0,2,,0,0,0,0,0,False,,,,death
-2,Delhi Capitals,11,5,SE Rutherford,Imran Tahir,SS Iyer,0,0,0,,0,0,0,0,0,False,,,,death
-2,Delhi Capitals,11,6,SE Rutherford,Imran Tahir,SS Iyer,0,0,0,,0,0,0,0,0,True,caught,SE Rutherford,DL Chahar,death
-2,Delhi Capitals,12,1,SS Iyer,RA Jadeja,CH Morris,0,0,0,,0,0,0,0,0,False,,,,death
-2,Delhi Capitals,12,2,SS Iyer,RA Jadeja,CH Morris,0,0,0,,0,0,0,0,0,False,,,,death
-2,Delhi Capitals,12,3,SS Iyer,RA Jadeja,CH Morris,1,0,1,,0,0,0,0,0,False,,,,death
-2,Delhi Capitals,12,4,CH Morris,RA Jadeja,SS Iyer,0,0,0,,0,0,0,0,0,True,stumped,CH Morris,MS Dhoni,death
-2,Delhi Capitals,12,5,J Suchith,RA Jadeja,SS Iyer,1,0,1,,0,0,0,0,0,False,,,,death
-2,Delhi Capitals,12,6,SS Iyer,RA Jadeja,J Suchith,0,0,0,,0,0,0,0,0,True,stumped,SS Iyer,MS Dhoni,death
-2,Delhi Capitals,13,1,J Suchith,Harbhajan Singh,A Mishra,0,0,0,,0,0,0,0,0,False,,,,death
-2,Delhi Capitals,13,2,J Suchith,Harbhajan Singh,A Mishra,0,0,0,,0,0,0,0,0,False,,,,death
-2,Delhi Capitals,13,3,J Suchith,Harbhajan Singh,A Mishra,0,0,0,,0,0,0,0,0,False,,,,death
-2,Delhi Capitals,13,4,J Suchith,Harbhajan Singh,A Mishra,1,0,1,,0,0,0,0,0,False,,,,death
-2,Delhi Capitals,13,5,A Mishra,Harbhajan Singh,J Suchith,0,0,0,,0,0,0,0,0,False,,,,death
-2,Delhi Capitals,13,6,A Mishra,Harbhajan Singh,J Suchith,0,0,0,,0,0,0,0,0,False,,,,death
-2,Delhi Capitals,14,1,J Suchith,DJ Bravo,A Mishra,1,0,1,,0,0,0,0,0,False,,,,death
-2,Delhi Capitals,14,2,A Mishra,DJ Bravo,J Suchith,1,0,1,,0,0,0,0,0,False,,,,death
-2,Delhi Capitals,14,3,J Suchith,DJ Bravo,A Mishra,0,0,0,,0,0,0,0,0,False,,,,death
-2,Delhi Capitals,14,4,J Suchith,DJ Bravo,A Mishra,1,0,1,,0,0,0,0,0,False,,,,death
-2,Delhi Capitals,14,5,A Mishra,DJ Bravo,J Suchith,0,0,0,,0,0,0,0,0,False,,,,death
-2,Delhi Capitals,14,6,A Mishra,DJ Bravo,J Suchith,0,0,0,,0,0,0,0,0,False,,,,death
-2,Delhi Capitals,15,1,J Suchith,Imran Tahir,A Mishra,1,0,1,,0,0,0,0,0,False,,,,death
-2,Delhi Capitals,15,2,A Mishra,Imran Tahir,J Suchith,1,0,1,,0,0,0,0,0,False,,,,death
-2,Delhi Capitals,15,3,J Suchith,Imran Tahir,A Mishra,0,0,0,,0,0,0,0,0,False,,,,death
-2,Delhi Capitals,15,4,J Suchith,Imran Tahir,A Mishra,0,0,0,,0,0,0,0,0,False,,,,death
-2,Delhi Capitals,15,5,J Suchith,Imran Tahir,A Mishra,0,0,0,,0,0,0,0,0,False,,,,death
-2,Delhi Capitals,15,6,J Suchith,Imran Tahir,A Mishra,1,0,1,,0,0,0,0,0,False,,,,death
+2,Delhi Capitals,11,4,SE Rutherford,Imran Tahir,SS Iyer,2,0,2,,0,0,0,0,0,False,,,,middle
+2,Delhi Capitals,11,5,SE Rutherford,Imran Tahir,SS Iyer,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Delhi Capitals,11,6,SE Rutherford,Imran Tahir,SS Iyer,0,0,0,,0,0,0,0,0,True,caught,SE Rutherford,DL Chahar,middle
+2,Delhi Capitals,12,1,SS Iyer,RA Jadeja,CH Morris,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Delhi Capitals,12,2,SS Iyer,RA Jadeja,CH Morris,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Delhi Capitals,12,3,SS Iyer,RA Jadeja,CH Morris,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Delhi Capitals,12,4,CH Morris,RA Jadeja,SS Iyer,0,0,0,,0,0,0,0,0,True,stumped,CH Morris,MS Dhoni,middle
+2,Delhi Capitals,12,5,J Suchith,RA Jadeja,SS Iyer,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Delhi Capitals,12,6,SS Iyer,RA Jadeja,J Suchith,0,0,0,,0,0,0,0,0,True,stumped,SS Iyer,MS Dhoni,middle
+2,Delhi Capitals,13,1,J Suchith,Harbhajan Singh,A Mishra,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Delhi Capitals,13,2,J Suchith,Harbhajan Singh,A Mishra,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Delhi Capitals,13,3,J Suchith,Harbhajan Singh,A Mishra,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Delhi Capitals,13,4,J Suchith,Harbhajan Singh,A Mishra,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Delhi Capitals,13,5,A Mishra,Harbhajan Singh,J Suchith,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Delhi Capitals,13,6,A Mishra,Harbhajan Singh,J Suchith,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Delhi Capitals,14,1,J Suchith,DJ Bravo,A Mishra,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Delhi Capitals,14,2,A Mishra,DJ Bravo,J Suchith,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Delhi Capitals,14,3,J Suchith,DJ Bravo,A Mishra,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Delhi Capitals,14,4,J Suchith,DJ Bravo,A Mishra,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Delhi Capitals,14,5,A Mishra,DJ Bravo,J Suchith,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Delhi Capitals,14,6,A Mishra,DJ Bravo,J Suchith,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Delhi Capitals,15,1,J Suchith,Imran Tahir,A Mishra,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Delhi Capitals,15,2,A Mishra,Imran Tahir,J Suchith,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Delhi Capitals,15,3,J Suchith,Imran Tahir,A Mishra,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Delhi Capitals,15,4,J Suchith,Imran Tahir,A Mishra,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Delhi Capitals,15,5,J Suchith,Imran Tahir,A Mishra,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Delhi Capitals,15,6,J Suchith,Imran Tahir,A Mishra,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Delhi Capitals,16,1,J Suchith,DJ Bravo,A Mishra,0,0,0,,0,0,0,0,0,False,,,,death
 2,Delhi Capitals,16,2,J Suchith,DJ Bravo,A Mishra,0,0,0,,0,0,0,0,0,True,run out,J Suchith,,death
 2,Delhi Capitals,16,3,A Mishra,DJ Bravo,TA Boult,4,0,4,,0,0,0,0,0,False,,,,death

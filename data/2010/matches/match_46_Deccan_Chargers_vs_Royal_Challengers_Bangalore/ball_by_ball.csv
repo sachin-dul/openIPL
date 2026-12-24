@@ -160,7 +160,7 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Royal Challengers Bangalore,6,4,R Dravid,RP Singh,JH Kallis,1,0,1,,0,0,0,0,0,False,,,,powerplay
 2,Royal Challengers Bangalore,6,5,JH Kallis,RP Singh,R Dravid,1,0,1,,0,0,0,0,0,False,,,,powerplay
 2,Royal Challengers Bangalore,6,6.wides,R Dravid,RP Singh,JH Kallis,0,3,3,wides,3,0,0,0,0,False,,,,powerplay
-2,Royal Challengers Bangalore,6,6,R Dravid,RP Singh,JH Kallis,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,6,6,R Dravid,RP Singh,JH Kallis,1,0,1,,0,0,0,0,0,False,,,,powerplay
 2,Royal Challengers Bangalore,7,1,R Dravid,PP Ojha,JH Kallis,4,0,4,,0,0,0,0,0,False,,,,middle
 2,Royal Challengers Bangalore,7,2,R Dravid,PP Ojha,JH Kallis,2,0,2,,0,0,0,0,0,False,,,,middle
 2,Royal Challengers Bangalore,7,3,R Dravid,PP Ojha,JH Kallis,0,0,0,,0,0,0,0,0,False,,,,middle
@@ -203,20 +203,20 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Royal Challengers Bangalore,13,2,RV Uthappa,A Symonds,JH Kallis,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Royal Challengers Bangalore,13,3,JH Kallis,A Symonds,RV Uthappa,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Royal Challengers Bangalore,13,4,RV Uthappa,A Symonds,JH Kallis,6,0,6,,0,0,0,0,0,False,,,,middle
-2,Royal Challengers Bangalore,13,5,RV Uthappa,A Symonds,JH Kallis,1,0,1,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,13,6,JH Kallis,A Symonds,RV Uthappa,1,0,1,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,14,1,JH Kallis,PP Ojha,RV Uthappa,1,0,1,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,14,2,RV Uthappa,PP Ojha,JH Kallis,1,0,1,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,14,3,JH Kallis,PP Ojha,RV Uthappa,0,0,0,,0,0,0,0,0,True,caught,JH Kallis,B Sumanth,death
-2,Royal Challengers Bangalore,14,4,RV Uthappa,PP Ojha,LRPL Taylor,1,0,1,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,14,5,LRPL Taylor,PP Ojha,RV Uthappa,0,0,0,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,14,6,LRPL Taylor,PP Ojha,RV Uthappa,0,0,0,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,15,1,RV Uthappa,RP Singh,LRPL Taylor,1,0,1,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,15,2,LRPL Taylor,RP Singh,RV Uthappa,1,0,1,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,15,3,RV Uthappa,RP Singh,LRPL Taylor,1,0,1,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,15,4,LRPL Taylor,RP Singh,RV Uthappa,0,2,2,legbyes,0,0,0,2,0,False,,,,death
-2,Royal Challengers Bangalore,15,5,LRPL Taylor,RP Singh,RV Uthappa,0,0,0,,0,0,0,0,0,True,bowled,LRPL Taylor,,death
-2,Royal Challengers Bangalore,15,6,V Kohli,RP Singh,RV Uthappa,1,0,1,,0,0,0,0,0,False,,,,death
+2,Royal Challengers Bangalore,13,5,RV Uthappa,A Symonds,JH Kallis,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,13,6,JH Kallis,A Symonds,RV Uthappa,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,14,1,JH Kallis,PP Ojha,RV Uthappa,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,14,2,RV Uthappa,PP Ojha,JH Kallis,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,14,3,JH Kallis,PP Ojha,RV Uthappa,0,0,0,,0,0,0,0,0,True,caught,JH Kallis,B Sumanth,middle
+2,Royal Challengers Bangalore,14,4,RV Uthappa,PP Ojha,LRPL Taylor,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,14,5,LRPL Taylor,PP Ojha,RV Uthappa,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,14,6,LRPL Taylor,PP Ojha,RV Uthappa,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,15,1,RV Uthappa,RP Singh,LRPL Taylor,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,15,2,LRPL Taylor,RP Singh,RV Uthappa,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,15,3,RV Uthappa,RP Singh,LRPL Taylor,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,15,4,LRPL Taylor,RP Singh,RV Uthappa,0,2,2,legbyes,0,0,0,2,0,False,,,,middle
+2,Royal Challengers Bangalore,15,5,LRPL Taylor,RP Singh,RV Uthappa,0,0,0,,0,0,0,0,0,True,bowled,LRPL Taylor,,middle
+2,Royal Challengers Bangalore,15,6,V Kohli,RP Singh,RV Uthappa,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Royal Challengers Bangalore,16,1,V Kohli,PP Ojha,RV Uthappa,2,0,2,,0,0,0,0,0,False,,,,death
 2,Royal Challengers Bangalore,16,2,V Kohli,PP Ojha,RV Uthappa,0,0,0,,0,0,0,0,0,False,,,,death
 2,Royal Challengers Bangalore,16,3,V Kohli,PP Ojha,RV Uthappa,0,0,0,,0,0,0,0,0,True,caught,V Kohli,B Sumanth,death

@@ -157,7 +157,7 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Rajasthan Royals,6,3,NV Ojha,WPUJC Vaas,SA Asnodkar,1,0,1,,0,0,0,0,0,False,,,,powerplay
 2,Rajasthan Royals,6,4,SA Asnodkar,WPUJC Vaas,NV Ojha,0,0,0,,0,0,0,0,0,False,,,,powerplay
 2,Rajasthan Royals,6,5,SA Asnodkar,WPUJC Vaas,NV Ojha,0,0,0,,0,0,0,0,0,False,,,,powerplay
-2,Rajasthan Royals,6,6,SA Asnodkar,WPUJC Vaas,NV Ojha,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Rajasthan Royals,6,6,SA Asnodkar,WPUJC Vaas,NV Ojha,0,0,0,,0,0,0,0,0,False,,,,powerplay
 2,Rajasthan Royals,7,1,NV Ojha,A Symonds,SA Asnodkar,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Rajasthan Royals,7,2,SA Asnodkar,A Symonds,NV Ojha,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Rajasthan Royals,7,3,SA Asnodkar,A Symonds,NV Ojha,2,0,2,,0,0,0,0,0,False,,,,middle
@@ -198,21 +198,21 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Rajasthan Royals,13,2,SA Asnodkar,DR Smith,RA Jadeja,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Rajasthan Royals,13,3,RA Jadeja,DR Smith,SA Asnodkar,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Rajasthan Royals,13,4,SA Asnodkar,DR Smith,RA Jadeja,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Rajasthan Royals,13,5,SA Asnodkar,DR Smith,RA Jadeja,1,0,1,,0,0,0,0,0,False,,,,death
-2,Rajasthan Royals,13,6,RA Jadeja,DR Smith,SA Asnodkar,0,0,0,,0,0,0,0,0,False,,,,death
-2,Rajasthan Royals,14,1,SA Asnodkar,RG Sharma,RA Jadeja,1,0,1,,0,0,0,0,0,True,run out,SA Asnodkar,"AC Gilchrist, Y Venugopal Rao",death
-2,Rajasthan Royals,14,2,AS Raut,RG Sharma,RA Jadeja,1,0,1,,0,0,0,0,0,False,,,,death
-2,Rajasthan Royals,14,3,RA Jadeja,RG Sharma,AS Raut,1,0,1,,0,0,0,0,0,False,,,,death
-2,Rajasthan Royals,14,4,AS Raut,RG Sharma,RA Jadeja,0,0,0,,0,0,0,0,0,True,bowled,AS Raut,,death
-2,Rajasthan Royals,14,5,M Morkel,RG Sharma,RA Jadeja,0,0,0,,0,0,0,0,0,False,,,,death
-2,Rajasthan Royals,14,6,M Morkel,RG Sharma,RA Jadeja,1,0,1,,0,0,0,0,0,False,,,,death
-2,Rajasthan Royals,15,1,M Morkel,RP Singh,RA Jadeja,1,0,1,,0,0,0,0,0,False,,,,death
-2,Rajasthan Royals,15,2,RA Jadeja,RP Singh,M Morkel,1,0,1,,0,0,0,0,0,False,,,,death
-2,Rajasthan Royals,15,3,M Morkel,RP Singh,RA Jadeja,2,0,2,,0,0,0,0,0,False,,,,death
-2,Rajasthan Royals,15,4,M Morkel,RP Singh,RA Jadeja,0,0,0,,0,0,0,0,0,False,,,,death
-2,Rajasthan Royals,15,5,M Morkel,RP Singh,RA Jadeja,0,0,0,,0,0,0,0,0,False,,,,death
-2,Rajasthan Royals,15,6.wides,M Morkel,RP Singh,RA Jadeja,0,1,1,wides,1,0,0,0,0,False,,,,death
-2,Rajasthan Royals,15,6,M Morkel,RP Singh,RA Jadeja,4,0,4,,0,0,0,0,0,False,,,,death
+2,Rajasthan Royals,13,5,SA Asnodkar,DR Smith,RA Jadeja,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Rajasthan Royals,13,6,RA Jadeja,DR Smith,SA Asnodkar,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Rajasthan Royals,14,1,SA Asnodkar,RG Sharma,RA Jadeja,1,0,1,,0,0,0,0,0,True,run out,SA Asnodkar,"AC Gilchrist, Y Venugopal Rao",middle
+2,Rajasthan Royals,14,2,AS Raut,RG Sharma,RA Jadeja,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Rajasthan Royals,14,3,RA Jadeja,RG Sharma,AS Raut,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Rajasthan Royals,14,4,AS Raut,RG Sharma,RA Jadeja,0,0,0,,0,0,0,0,0,True,bowled,AS Raut,,middle
+2,Rajasthan Royals,14,5,M Morkel,RG Sharma,RA Jadeja,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Rajasthan Royals,14,6,M Morkel,RG Sharma,RA Jadeja,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Rajasthan Royals,15,1,M Morkel,RP Singh,RA Jadeja,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Rajasthan Royals,15,2,RA Jadeja,RP Singh,M Morkel,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Rajasthan Royals,15,3,M Morkel,RP Singh,RA Jadeja,2,0,2,,0,0,0,0,0,False,,,,middle
+2,Rajasthan Royals,15,4,M Morkel,RP Singh,RA Jadeja,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Rajasthan Royals,15,5,M Morkel,RP Singh,RA Jadeja,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Rajasthan Royals,15,6.wides,M Morkel,RP Singh,RA Jadeja,0,1,1,wides,1,0,0,0,0,False,,,,middle
+2,Rajasthan Royals,15,6,M Morkel,RP Singh,RA Jadeja,4,0,4,,0,0,0,0,0,False,,,,middle
 2,Rajasthan Royals,16,1,RA Jadeja,RG Sharma,M Morkel,1,0,1,,0,0,0,0,0,False,,,,death
 2,Rajasthan Royals,16,2,M Morkel,RG Sharma,RA Jadeja,0,0,0,,0,0,0,0,0,True,caught,M Morkel,DB Ravi Teja,death
 2,Rajasthan Royals,16,3,RA Jadeja,RG Sharma,SK Warne,1,0,1,,0,0,0,0,0,False,,,,death

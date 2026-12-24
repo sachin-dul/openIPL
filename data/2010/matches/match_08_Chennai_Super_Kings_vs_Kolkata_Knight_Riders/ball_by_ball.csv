@@ -156,7 +156,7 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Kolkata Knight Riders,6,3,OA Shah,MS Gony,SC Ganguly,1,0,1,,0,0,0,0,0,False,,,,powerplay
 2,Kolkata Knight Riders,6,4,SC Ganguly,MS Gony,OA Shah,4,0,4,,0,0,0,0,0,False,,,,powerplay
 2,Kolkata Knight Riders,6,5,SC Ganguly,MS Gony,OA Shah,1,0,1,,0,0,0,0,0,False,,,,powerplay
-2,Kolkata Knight Riders,6,6,OA Shah,MS Gony,SC Ganguly,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,6,6,OA Shah,MS Gony,SC Ganguly,4,0,4,,0,0,0,0,0,False,,,,powerplay
 2,Kolkata Knight Riders,7,1,SC Ganguly,L Balaji,OA Shah,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Kolkata Knight Riders,7,2,OA Shah,L Balaji,SC Ganguly,0,0,0,,0,0,0,0,0,True,caught,OA Shah,MS Dhoni,middle
 2,Kolkata Knight Riders,7,3,AD Mathews,L Balaji,SC Ganguly,0,0,0,,0,0,0,0,0,False,,,,middle
@@ -198,21 +198,21 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Kolkata Knight Riders,13,1,LR Shukla,JM Kemp,RS Gavaskar,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Kolkata Knight Riders,13,2,RS Gavaskar,JM Kemp,LR Shukla,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Kolkata Knight Riders,13,3,RS Gavaskar,JM Kemp,LR Shukla,0,0,0,,0,0,0,0,0,True,caught,RS Gavaskar,M Vijay,middle
-2,Kolkata Knight Riders,13,4,LR Shukla,JM Kemp,SE Bond,0,1,1,legbyes,0,0,0,1,0,False,,,,death
-2,Kolkata Knight Riders,13,5,SE Bond,JM Kemp,LR Shukla,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,13,6,LR Shukla,JM Kemp,SE Bond,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,14,1,LR Shukla,M Muralitharan,SE Bond,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,14,2,LR Shukla,M Muralitharan,SE Bond,0,0,0,,0,0,0,0,0,True,caught,LR Shukla,JA Morkel,death
-2,Kolkata Knight Riders,14,3,M Kartik,M Muralitharan,SE Bond,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,14,4,M Kartik,M Muralitharan,SE Bond,2,0,2,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,14,5,M Kartik,M Muralitharan,SE Bond,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,14,6,M Kartik,M Muralitharan,SE Bond,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,15,1,SE Bond,R Ashwin,M Kartik,0,0,0,,0,0,0,0,0,True,bowled,SE Bond,,death
-2,Kolkata Knight Riders,15,2,I Sharma,R Ashwin,M Kartik,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,15,3,M Kartik,R Ashwin,I Sharma,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,15,4,M Kartik,R Ashwin,I Sharma,4,0,4,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,15,5,M Kartik,R Ashwin,I Sharma,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,15,6,I Sharma,R Ashwin,M Kartik,0,0,0,,0,0,0,0,0,False,,,,death
+2,Kolkata Knight Riders,13,4,LR Shukla,JM Kemp,SE Bond,0,1,1,legbyes,0,0,0,1,0,False,,,,middle
+2,Kolkata Knight Riders,13,5,SE Bond,JM Kemp,LR Shukla,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,13,6,LR Shukla,JM Kemp,SE Bond,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,14,1,LR Shukla,M Muralitharan,SE Bond,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,14,2,LR Shukla,M Muralitharan,SE Bond,0,0,0,,0,0,0,0,0,True,caught,LR Shukla,JA Morkel,middle
+2,Kolkata Knight Riders,14,3,M Kartik,M Muralitharan,SE Bond,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,14,4,M Kartik,M Muralitharan,SE Bond,2,0,2,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,14,5,M Kartik,M Muralitharan,SE Bond,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,14,6,M Kartik,M Muralitharan,SE Bond,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,15,1,SE Bond,R Ashwin,M Kartik,0,0,0,,0,0,0,0,0,True,bowled,SE Bond,,middle
+2,Kolkata Knight Riders,15,2,I Sharma,R Ashwin,M Kartik,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,15,3,M Kartik,R Ashwin,I Sharma,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,15,4,M Kartik,R Ashwin,I Sharma,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,15,5,M Kartik,R Ashwin,I Sharma,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,15,6,I Sharma,R Ashwin,M Kartik,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Kolkata Knight Riders,16,1,M Kartik,M Muralitharan,I Sharma,4,0,4,,0,0,0,0,0,False,,,,death
 2,Kolkata Knight Riders,16,2,M Kartik,M Muralitharan,I Sharma,0,0,0,,0,0,0,0,0,False,,,,death
 2,Kolkata Knight Riders,16,3,M Kartik,M Muralitharan,I Sharma,0,0,0,,0,0,0,0,0,False,,,,death

@@ -158,7 +158,7 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Royal Challengers Bangalore,6,3,PA Patel,JD Unadkat,AB de Villiers,4,0,4,,0,0,0,0,0,False,,,,powerplay
 2,Royal Challengers Bangalore,6,4,PA Patel,JD Unadkat,AB de Villiers,0,0,0,,0,0,0,0,0,False,,,,powerplay
 2,Royal Challengers Bangalore,6,5,PA Patel,JD Unadkat,AB de Villiers,4,0,4,,0,0,0,0,0,False,,,,powerplay
-2,Royal Challengers Bangalore,6,6,PA Patel,JD Unadkat,AB de Villiers,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,6,6,PA Patel,JD Unadkat,AB de Villiers,1,0,1,,0,0,0,0,0,False,,,,powerplay
 2,Royal Challengers Bangalore,7,1,PA Patel,S Gopal,AB de Villiers,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Royal Challengers Bangalore,7,2,AB de Villiers,S Gopal,PA Patel,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Royal Challengers Bangalore,7,3,PA Patel,S Gopal,AB de Villiers,1,0,1,,0,0,0,0,0,False,,,,middle
@@ -198,21 +198,21 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Royal Challengers Bangalore,13,1,AB de Villiers,S Gopal,SN Khan,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Royal Challengers Bangalore,13,2,SN Khan,S Gopal,AB de Villiers,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Royal Challengers Bangalore,13,3,SN Khan,S Gopal,AB de Villiers,1,0,1,,0,0,0,0,0,False,,,,middle
-2,Royal Challengers Bangalore,13,4,AB de Villiers,S Gopal,SN Khan,0,0,0,,0,0,0,0,0,True,stumped,AB de Villiers,H Klaasen,death
-2,Royal Challengers Bangalore,13,5,TG Southee,S Gopal,SN Khan,0,0,0,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,13,6,TG Southee,S Gopal,SN Khan,0,0,0,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,14,1,SN Khan,IS Sodhi,TG Southee,1,0,1,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,14,2,TG Southee,IS Sodhi,SN Khan,0,0,0,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,14,3,TG Southee,IS Sodhi,SN Khan,2,0,2,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,14,4,TG Southee,IS Sodhi,SN Khan,0,0,0,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,14,5,TG Southee,IS Sodhi,SN Khan,1,0,1,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,14,6,SN Khan,IS Sodhi,TG Southee,0,0,0,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,15,1,TG Southee,JD Unadkat,SN Khan,1,0,1,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,15,2,SN Khan,JD Unadkat,TG Southee,4,0,4,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,15,3,SN Khan,JD Unadkat,TG Southee,0,0,0,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,15,4,SN Khan,JD Unadkat,TG Southee,1,0,1,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,15,5,TG Southee,JD Unadkat,SN Khan,0,0,0,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,15,6,TG Southee,JD Unadkat,SN Khan,0,0,0,,0,0,0,0,0,False,,,,death
+2,Royal Challengers Bangalore,13,4,AB de Villiers,S Gopal,SN Khan,0,0,0,,0,0,0,0,0,True,stumped,AB de Villiers,H Klaasen,middle
+2,Royal Challengers Bangalore,13,5,TG Southee,S Gopal,SN Khan,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,13,6,TG Southee,S Gopal,SN Khan,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,14,1,SN Khan,IS Sodhi,TG Southee,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,14,2,TG Southee,IS Sodhi,SN Khan,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,14,3,TG Southee,IS Sodhi,SN Khan,2,0,2,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,14,4,TG Southee,IS Sodhi,SN Khan,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,14,5,TG Southee,IS Sodhi,SN Khan,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,14,6,SN Khan,IS Sodhi,TG Southee,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,15,1,TG Southee,JD Unadkat,SN Khan,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,15,2,SN Khan,JD Unadkat,TG Southee,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,15,3,SN Khan,JD Unadkat,TG Southee,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,15,4,SN Khan,JD Unadkat,TG Southee,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,15,5,TG Southee,JD Unadkat,SN Khan,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,15,6,TG Southee,JD Unadkat,SN Khan,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Royal Challengers Bangalore,16,1,SN Khan,B Laughlin,TG Southee,0,0,0,,0,0,0,0,0,True,caught,SN Khan,H Klaasen,death
 2,Royal Challengers Bangalore,16,2,UT Yadav,B Laughlin,TG Southee,0,0,0,,0,0,0,0,0,True,bowled,UT Yadav,,death
 2,Royal Challengers Bangalore,16,3,Mohammed Siraj,B Laughlin,TG Southee,0,0,0,,0,0,0,0,0,False,,,,death

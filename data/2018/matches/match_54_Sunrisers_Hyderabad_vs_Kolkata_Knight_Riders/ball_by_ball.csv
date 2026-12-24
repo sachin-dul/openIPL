@@ -163,7 +163,7 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Kolkata Knight Riders,6,3,CA Lynn,S Kaul,RV Uthappa,0,0,0,,0,0,0,0,0,False,,,,powerplay
 2,Kolkata Knight Riders,6,4,CA Lynn,S Kaul,RV Uthappa,1,0,1,,0,0,0,0,0,False,,,,powerplay
 2,Kolkata Knight Riders,6,5,RV Uthappa,S Kaul,CA Lynn,4,0,4,,0,0,0,0,0,False,,,,powerplay
-2,Kolkata Knight Riders,6,6,RV Uthappa,S Kaul,CA Lynn,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,6,6,RV Uthappa,S Kaul,CA Lynn,0,0,0,,0,0,0,0,0,False,,,,powerplay
 2,Kolkata Knight Riders,7,1,CA Lynn,Rashid Khan,RV Uthappa,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Kolkata Knight Riders,7,2,CA Lynn,Rashid Khan,RV Uthappa,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Kolkata Knight Riders,7,3,RV Uthappa,Rashid Khan,CA Lynn,1,0,1,,0,0,0,0,0,False,,,,middle
@@ -204,20 +204,20 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Kolkata Knight Riders,13,2,RV Uthappa,Rashid Khan,CA Lynn,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Kolkata Knight Riders,13,3,CA Lynn,Rashid Khan,RV Uthappa,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Kolkata Knight Riders,13,4,RV Uthappa,Rashid Khan,CA Lynn,1,0,1,,0,0,0,0,0,False,,,,middle
-2,Kolkata Knight Riders,13,5,CA Lynn,Rashid Khan,RV Uthappa,2,0,2,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,13,6,CA Lynn,Rashid Khan,RV Uthappa,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,14,1,CA Lynn,S Kaul,RV Uthappa,0,0,0,,0,0,0,0,0,True,caught,CA Lynn,MK Pandey,death
-2,Kolkata Knight Riders,14,2,KD Karthik,S Kaul,RV Uthappa,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,14,3,KD Karthik,S Kaul,RV Uthappa,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,14,4,KD Karthik,S Kaul,RV Uthappa,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,14,5,RV Uthappa,S Kaul,KD Karthik,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,14,6,KD Karthik,S Kaul,RV Uthappa,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,15,1,RV Uthappa,B Kumar,KD Karthik,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,15,2,KD Karthik,B Kumar,RV Uthappa,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,15,3,KD Karthik,B Kumar,RV Uthappa,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,15,4,KD Karthik,B Kumar,RV Uthappa,6,0,6,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,15,5,KD Karthik,B Kumar,RV Uthappa,2,0,2,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,15,6,KD Karthik,B Kumar,RV Uthappa,2,0,2,,0,0,0,0,0,False,,,,death
+2,Kolkata Knight Riders,13,5,CA Lynn,Rashid Khan,RV Uthappa,2,0,2,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,13,6,CA Lynn,Rashid Khan,RV Uthappa,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,14,1,CA Lynn,S Kaul,RV Uthappa,0,0,0,,0,0,0,0,0,True,caught,CA Lynn,MK Pandey,middle
+2,Kolkata Knight Riders,14,2,KD Karthik,S Kaul,RV Uthappa,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,14,3,KD Karthik,S Kaul,RV Uthappa,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,14,4,KD Karthik,S Kaul,RV Uthappa,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,14,5,RV Uthappa,S Kaul,KD Karthik,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,14,6,KD Karthik,S Kaul,RV Uthappa,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,15,1,RV Uthappa,B Kumar,KD Karthik,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,15,2,KD Karthik,B Kumar,RV Uthappa,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,15,3,KD Karthik,B Kumar,RV Uthappa,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,15,4,KD Karthik,B Kumar,RV Uthappa,6,0,6,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,15,5,KD Karthik,B Kumar,RV Uthappa,2,0,2,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,15,6,KD Karthik,B Kumar,RV Uthappa,2,0,2,,0,0,0,0,0,False,,,,middle
 2,Kolkata Knight Riders,16,1,RV Uthappa,Rashid Khan,KD Karthik,1,0,1,,0,0,0,0,0,False,,,,death
 2,Kolkata Knight Riders,16,2,KD Karthik,Rashid Khan,RV Uthappa,2,0,2,,0,0,0,0,0,False,,,,death
 2,Kolkata Knight Riders,16,3,KD Karthik,Rashid Khan,RV Uthappa,1,0,1,,0,0,0,0,0,False,,,,death

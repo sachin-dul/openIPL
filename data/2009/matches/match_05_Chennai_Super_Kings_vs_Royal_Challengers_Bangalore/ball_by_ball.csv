@@ -154,14 +154,14 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Royal Challengers Bangalore,5,3,RV Uthappa,MS Gony,JH Kallis,4,0,4,,0,0,0,0,0,False,,,,powerplay
 2,Royal Challengers Bangalore,5,4,RV Uthappa,MS Gony,JH Kallis,0,0,0,,0,0,0,0,0,False,,,,powerplay
 2,Royal Challengers Bangalore,5,5.wides,RV Uthappa,MS Gony,JH Kallis,0,1,1,wides,1,0,0,0,0,False,,,,powerplay
-2,Royal Challengers Bangalore,5,5,RV Uthappa,MS Gony,JH Kallis,1,0,1,,0,0,0,0,0,False,,,,middle
-2,Royal Challengers Bangalore,5,6,JH Kallis,MS Gony,RV Uthappa,1,0,1,,0,0,0,0,0,False,,,,middle
-2,Royal Challengers Bangalore,6,1,JH Kallis,JA Morkel,RV Uthappa,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Royal Challengers Bangalore,6,2,JH Kallis,JA Morkel,RV Uthappa,0,0,0,,0,0,0,0,0,True,lbw,JH Kallis,,middle
-2,Royal Challengers Bangalore,6,3,LRPL Taylor,JA Morkel,RV Uthappa,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Royal Challengers Bangalore,6,4,LRPL Taylor,JA Morkel,RV Uthappa,1,0,1,,0,0,0,0,0,False,,,,middle
-2,Royal Challengers Bangalore,6,5,RV Uthappa,JA Morkel,LRPL Taylor,2,0,2,,0,0,0,0,0,False,,,,middle
-2,Royal Challengers Bangalore,6,6,RV Uthappa,JA Morkel,LRPL Taylor,3,0,3,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,5,5,RV Uthappa,MS Gony,JH Kallis,1,0,1,,0,0,0,0,0,False,,,,powerplay
+2,Royal Challengers Bangalore,5,6,JH Kallis,MS Gony,RV Uthappa,1,0,1,,0,0,0,0,0,False,,,,powerplay
+2,Royal Challengers Bangalore,6,1,JH Kallis,JA Morkel,RV Uthappa,0,0,0,,0,0,0,0,0,False,,,,powerplay
+2,Royal Challengers Bangalore,6,2,JH Kallis,JA Morkel,RV Uthappa,0,0,0,,0,0,0,0,0,True,lbw,JH Kallis,,powerplay
+2,Royal Challengers Bangalore,6,3,LRPL Taylor,JA Morkel,RV Uthappa,0,0,0,,0,0,0,0,0,False,,,,powerplay
+2,Royal Challengers Bangalore,6,4,LRPL Taylor,JA Morkel,RV Uthappa,1,0,1,,0,0,0,0,0,False,,,,powerplay
+2,Royal Challengers Bangalore,6,5,RV Uthappa,JA Morkel,LRPL Taylor,2,0,2,,0,0,0,0,0,False,,,,powerplay
+2,Royal Challengers Bangalore,6,6,RV Uthappa,JA Morkel,LRPL Taylor,3,0,3,,0,0,0,0,0,False,,,,powerplay
 2,Royal Challengers Bangalore,7,1,RV Uthappa,A Flintoff,LRPL Taylor,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Royal Challengers Bangalore,7,2,RV Uthappa,A Flintoff,LRPL Taylor,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Royal Challengers Bangalore,7,3,RV Uthappa,A Flintoff,LRPL Taylor,1,0,1,,0,0,0,0,0,False,,,,middle
@@ -186,36 +186,36 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Royal Challengers Bangalore,10,4,V Kohli,M Muralitharan,R Dravid,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Royal Challengers Bangalore,10,5,V Kohli,M Muralitharan,R Dravid,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Royal Challengers Bangalore,10,6,V Kohli,M Muralitharan,R Dravid,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Royal Challengers Bangalore,11,1,R Dravid,Joginder Sharma,V Kohli,1,0,1,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,11,2,V Kohli,Joginder Sharma,R Dravid,1,0,1,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,11,3,R Dravid,Joginder Sharma,V Kohli,1,0,1,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,11,4.wides,V Kohli,Joginder Sharma,R Dravid,0,1,1,wides,1,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,11,4,V Kohli,Joginder Sharma,R Dravid,6,0,6,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,11,5,V Kohli,Joginder Sharma,R Dravid,0,0,0,,0,0,0,0,0,True,caught,V Kohli,S Badrinath,death
-2,Royal Challengers Bangalore,11,6,R Dravid,Joginder Sharma,R Bishnoi,0,0,0,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,12,1,R Bishnoi,M Muralitharan,R Dravid,0,0,0,,0,0,0,0,0,True,caught,R Bishnoi,L Balaji,death
-2,Royal Challengers Bangalore,12,2,R Dravid,M Muralitharan,R Vinay Kumar,1,0,1,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,12,3,R Vinay Kumar,M Muralitharan,R Dravid,2,0,2,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,12,4,R Vinay Kumar,M Muralitharan,R Dravid,0,0,0,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,12,5,R Vinay Kumar,M Muralitharan,R Dravid,0,0,0,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,12,6,R Vinay Kumar,M Muralitharan,R Dravid,2,0,2,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,13,1,R Dravid,L Balaji,R Vinay Kumar,1,0,1,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,13,2,R Vinay Kumar,L Balaji,R Dravid,1,0,1,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,13,3,R Dravid,L Balaji,R Vinay Kumar,1,0,1,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,13,4,R Vinay Kumar,L Balaji,R Dravid,0,0,0,,0,0,0,0,0,True,caught,R Vinay Kumar,ML Hayden,death
-2,Royal Challengers Bangalore,13,5,R Dravid,L Balaji,DW Steyn,4,0,4,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,13,6,R Dravid,L Balaji,DW Steyn,0,0,0,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,14,1,DW Steyn,M Muralitharan,R Dravid,0,0,0,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,14,2,DW Steyn,M Muralitharan,R Dravid,0,0,0,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,14,3,DW Steyn,M Muralitharan,R Dravid,0,0,0,,0,0,0,0,0,True,run out,DW Steyn,"SK Raina, MS Dhoni",death
-2,Royal Challengers Bangalore,14,4,A Kumble,M Muralitharan,R Dravid,0,0,0,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,14,5,A Kumble,M Muralitharan,R Dravid,0,0,0,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,14,6,A Kumble,M Muralitharan,R Dravid,0,0,0,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,15,1,R Dravid,A Flintoff,A Kumble,4,0,4,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,15,2,R Dravid,A Flintoff,A Kumble,0,0,0,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,15,3,R Dravid,A Flintoff,A Kumble,1,0,1,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,15,4,A Kumble,A Flintoff,R Dravid,0,0,0,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,15,5,A Kumble,A Flintoff,R Dravid,1,0,1,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,15,6,R Dravid,A Flintoff,A Kumble,1,0,1,,0,0,0,0,0,False,,,,death
+2,Royal Challengers Bangalore,11,1,R Dravid,Joginder Sharma,V Kohli,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,11,2,V Kohli,Joginder Sharma,R Dravid,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,11,3,R Dravid,Joginder Sharma,V Kohli,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,11,4.wides,V Kohli,Joginder Sharma,R Dravid,0,1,1,wides,1,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,11,4,V Kohli,Joginder Sharma,R Dravid,6,0,6,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,11,5,V Kohli,Joginder Sharma,R Dravid,0,0,0,,0,0,0,0,0,True,caught,V Kohli,S Badrinath,middle
+2,Royal Challengers Bangalore,11,6,R Dravid,Joginder Sharma,R Bishnoi,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,12,1,R Bishnoi,M Muralitharan,R Dravid,0,0,0,,0,0,0,0,0,True,caught,R Bishnoi,L Balaji,middle
+2,Royal Challengers Bangalore,12,2,R Dravid,M Muralitharan,R Vinay Kumar,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,12,3,R Vinay Kumar,M Muralitharan,R Dravid,2,0,2,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,12,4,R Vinay Kumar,M Muralitharan,R Dravid,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,12,5,R Vinay Kumar,M Muralitharan,R Dravid,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,12,6,R Vinay Kumar,M Muralitharan,R Dravid,2,0,2,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,13,1,R Dravid,L Balaji,R Vinay Kumar,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,13,2,R Vinay Kumar,L Balaji,R Dravid,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,13,3,R Dravid,L Balaji,R Vinay Kumar,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,13,4,R Vinay Kumar,L Balaji,R Dravid,0,0,0,,0,0,0,0,0,True,caught,R Vinay Kumar,ML Hayden,middle
+2,Royal Challengers Bangalore,13,5,R Dravid,L Balaji,DW Steyn,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,13,6,R Dravid,L Balaji,DW Steyn,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,14,1,DW Steyn,M Muralitharan,R Dravid,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,14,2,DW Steyn,M Muralitharan,R Dravid,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,14,3,DW Steyn,M Muralitharan,R Dravid,0,0,0,,0,0,0,0,0,True,run out,DW Steyn,"SK Raina, MS Dhoni",middle
+2,Royal Challengers Bangalore,14,4,A Kumble,M Muralitharan,R Dravid,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,14,5,A Kumble,M Muralitharan,R Dravid,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,14,6,A Kumble,M Muralitharan,R Dravid,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,15,1,R Dravid,A Flintoff,A Kumble,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,15,2,R Dravid,A Flintoff,A Kumble,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,15,3,R Dravid,A Flintoff,A Kumble,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,15,4,A Kumble,A Flintoff,R Dravid,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,15,5,A Kumble,A Flintoff,R Dravid,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,15,6,R Dravid,A Flintoff,A Kumble,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Royal Challengers Bangalore,16,1,R Dravid,L Balaji,A Kumble,2,0,2,,0,0,0,0,0,False,,,,death
 2,Royal Challengers Bangalore,16,2,R Dravid,L Balaji,A Kumble,0,0,0,,0,0,0,0,0,True,caught,R Dravid,A Flintoff,death

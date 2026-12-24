@@ -155,14 +155,14 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Rising Pune Supergiant,5,3,MA Agarwal,Z Khan,F du Plessis,0,0,0,,0,0,0,0,0,False,,,,powerplay
 2,Rising Pune Supergiant,5,4,MA Agarwal,Z Khan,F du Plessis,0,0,0,,0,0,0,0,0,False,,,,powerplay
 2,Rising Pune Supergiant,5,5,MA Agarwal,Z Khan,F du Plessis,0,0,0,,0,0,0,0,0,True,caught,MA Agarwal,CH Morris,powerplay
-2,Rising Pune Supergiant,5,6,F du Plessis,Z Khan,RA Tripathi,4,0,4,,0,0,0,0,0,False,,,,middle
-2,Rising Pune Supergiant,6,1,RA Tripathi,CH Morris,F du Plessis,4,0,4,,0,0,0,0,0,False,,,,middle
-2,Rising Pune Supergiant,6,2.wides,RA Tripathi,CH Morris,F du Plessis,0,1,1,wides,1,0,0,0,0,False,,,,middle
-2,Rising Pune Supergiant,6,2,RA Tripathi,CH Morris,F du Plessis,4,0,4,,0,0,0,0,0,False,,,,middle
-2,Rising Pune Supergiant,6,3,RA Tripathi,CH Morris,F du Plessis,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Rising Pune Supergiant,6,4,RA Tripathi,CH Morris,F du Plessis,2,0,2,,0,0,0,0,0,False,,,,middle
-2,Rising Pune Supergiant,6,5,RA Tripathi,CH Morris,F du Plessis,0,0,0,,0,0,0,0,0,True,caught,RA Tripathi,S Nadeem,middle
-2,Rising Pune Supergiant,6,6,F du Plessis,CH Morris,BA Stokes,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Rising Pune Supergiant,5,6,F du Plessis,Z Khan,RA Tripathi,4,0,4,,0,0,0,0,0,False,,,,powerplay
+2,Rising Pune Supergiant,6,1,RA Tripathi,CH Morris,F du Plessis,4,0,4,,0,0,0,0,0,False,,,,powerplay
+2,Rising Pune Supergiant,6,2.wides,RA Tripathi,CH Morris,F du Plessis,0,1,1,wides,1,0,0,0,0,False,,,,powerplay
+2,Rising Pune Supergiant,6,2,RA Tripathi,CH Morris,F du Plessis,4,0,4,,0,0,0,0,0,False,,,,powerplay
+2,Rising Pune Supergiant,6,3,RA Tripathi,CH Morris,F du Plessis,0,0,0,,0,0,0,0,0,False,,,,powerplay
+2,Rising Pune Supergiant,6,4,RA Tripathi,CH Morris,F du Plessis,2,0,2,,0,0,0,0,0,False,,,,powerplay
+2,Rising Pune Supergiant,6,5,RA Tripathi,CH Morris,F du Plessis,0,0,0,,0,0,0,0,0,True,caught,RA Tripathi,S Nadeem,powerplay
+2,Rising Pune Supergiant,6,6,F du Plessis,CH Morris,BA Stokes,1,0,1,,0,0,0,0,0,False,,,,powerplay
 2,Rising Pune Supergiant,7,1,F du Plessis,S Nadeem,BA Stokes,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Rising Pune Supergiant,7,2,F du Plessis,S Nadeem,BA Stokes,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Rising Pune Supergiant,7,3,BA Stokes,S Nadeem,F du Plessis,1,0,1,,0,0,0,0,0,False,,,,middle
@@ -190,34 +190,34 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Rising Pune Supergiant,11,1,MS Dhoni,S Nadeem,R Bhatia,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Rising Pune Supergiant,11,2,R Bhatia,S Nadeem,MS Dhoni,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Rising Pune Supergiant,11,3,R Bhatia,S Nadeem,MS Dhoni,1,0,1,,0,0,0,0,0,False,,,,middle
-2,Rising Pune Supergiant,11,4,MS Dhoni,S Nadeem,R Bhatia,6,0,6,,0,0,0,0,0,False,,,,death
-2,Rising Pune Supergiant,11,5,MS Dhoni,S Nadeem,R Bhatia,0,0,0,,0,0,0,0,0,False,,,,death
-2,Rising Pune Supergiant,11,6,MS Dhoni,S Nadeem,R Bhatia,0,0,0,,0,0,0,0,0,False,,,,death
-2,Rising Pune Supergiant,12,1,R Bhatia,A Mishra,MS Dhoni,1,0,1,,0,0,0,0,0,False,,,,death
-2,Rising Pune Supergiant,12,2,MS Dhoni,A Mishra,R Bhatia,0,0,0,,0,0,0,0,0,False,,,,death
-2,Rising Pune Supergiant,12,3,MS Dhoni,A Mishra,R Bhatia,1,0,1,,0,0,0,0,0,False,,,,death
-2,Rising Pune Supergiant,12,4,R Bhatia,A Mishra,MS Dhoni,0,0,0,,0,0,0,0,0,False,,,,death
-2,Rising Pune Supergiant,12,5,R Bhatia,A Mishra,MS Dhoni,1,0,1,,0,0,0,0,0,False,,,,death
-2,Rising Pune Supergiant,12,6,MS Dhoni,A Mishra,R Bhatia,0,0,0,,0,0,0,0,0,True,caught,MS Dhoni,KK Nair,death
-2,Rising Pune Supergiant,13,1,R Bhatia,PJ Cummins,DL Chahar,0,1,1,legbyes,0,0,0,1,0,False,,,,death
-2,Rising Pune Supergiant,13,2,DL Chahar,PJ Cummins,R Bhatia,0,0,0,,0,0,0,0,0,False,,,,death
-2,Rising Pune Supergiant,13,3,DL Chahar,PJ Cummins,R Bhatia,1,0,1,,0,0,0,0,0,False,,,,death
-2,Rising Pune Supergiant,13,4,R Bhatia,PJ Cummins,DL Chahar,1,0,1,,0,0,0,0,0,False,,,,death
-2,Rising Pune Supergiant,13,5,DL Chahar,PJ Cummins,R Bhatia,6,0,6,,0,0,0,0,0,False,,,,death
-2,Rising Pune Supergiant,13,6,DL Chahar,PJ Cummins,R Bhatia,6,0,6,,0,0,0,0,0,False,,,,death
-2,Rising Pune Supergiant,14,1,R Bhatia,A Mishra,DL Chahar,0,0,0,,0,0,0,0,0,True,caught,R Bhatia,CH Morris,death
-2,Rising Pune Supergiant,14,2,A Zampa,A Mishra,DL Chahar,0,0,0,,0,0,0,0,0,False,,,,death
-2,Rising Pune Supergiant,14,3,A Zampa,A Mishra,DL Chahar,1,0,1,,0,0,0,0,0,False,,,,death
-2,Rising Pune Supergiant,14,4,DL Chahar,A Mishra,A Zampa,1,0,1,,0,0,0,0,0,False,,,,death
-2,Rising Pune Supergiant,14,5,A Zampa,A Mishra,DL Chahar,4,0,4,,0,0,0,0,0,False,,,,death
-2,Rising Pune Supergiant,14,6,A Zampa,A Mishra,DL Chahar,0,0,0,,0,0,0,0,0,False,,,,death
-2,Rising Pune Supergiant,15,1,DL Chahar,Z Khan,A Zampa,0,0,0,,0,0,0,0,0,True,caught,DL Chahar,RR Pant,death
-2,Rising Pune Supergiant,15,2,AB Dinda,Z Khan,A Zampa,0,0,0,,0,0,0,0,0,False,,,,death
-2,Rising Pune Supergiant,15,3,AB Dinda,Z Khan,A Zampa,4,0,4,,0,0,0,0,0,False,,,,death
-2,Rising Pune Supergiant,15,4,AB Dinda,Z Khan,A Zampa,0,0,0,,0,0,0,0,0,False,,,,death
-2,Rising Pune Supergiant,15,5.wides,AB Dinda,Z Khan,A Zampa,0,1,1,wides,1,0,0,0,0,False,,,,death
-2,Rising Pune Supergiant,15,5,AB Dinda,Z Khan,A Zampa,1,0,1,,0,0,0,0,0,False,,,,death
-2,Rising Pune Supergiant,15,6,A Zampa,Z Khan,AB Dinda,0,0,0,,0,0,0,0,0,False,,,,death
+2,Rising Pune Supergiant,11,4,MS Dhoni,S Nadeem,R Bhatia,6,0,6,,0,0,0,0,0,False,,,,middle
+2,Rising Pune Supergiant,11,5,MS Dhoni,S Nadeem,R Bhatia,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Rising Pune Supergiant,11,6,MS Dhoni,S Nadeem,R Bhatia,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Rising Pune Supergiant,12,1,R Bhatia,A Mishra,MS Dhoni,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Rising Pune Supergiant,12,2,MS Dhoni,A Mishra,R Bhatia,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Rising Pune Supergiant,12,3,MS Dhoni,A Mishra,R Bhatia,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Rising Pune Supergiant,12,4,R Bhatia,A Mishra,MS Dhoni,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Rising Pune Supergiant,12,5,R Bhatia,A Mishra,MS Dhoni,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Rising Pune Supergiant,12,6,MS Dhoni,A Mishra,R Bhatia,0,0,0,,0,0,0,0,0,True,caught,MS Dhoni,KK Nair,middle
+2,Rising Pune Supergiant,13,1,R Bhatia,PJ Cummins,DL Chahar,0,1,1,legbyes,0,0,0,1,0,False,,,,middle
+2,Rising Pune Supergiant,13,2,DL Chahar,PJ Cummins,R Bhatia,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Rising Pune Supergiant,13,3,DL Chahar,PJ Cummins,R Bhatia,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Rising Pune Supergiant,13,4,R Bhatia,PJ Cummins,DL Chahar,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Rising Pune Supergiant,13,5,DL Chahar,PJ Cummins,R Bhatia,6,0,6,,0,0,0,0,0,False,,,,middle
+2,Rising Pune Supergiant,13,6,DL Chahar,PJ Cummins,R Bhatia,6,0,6,,0,0,0,0,0,False,,,,middle
+2,Rising Pune Supergiant,14,1,R Bhatia,A Mishra,DL Chahar,0,0,0,,0,0,0,0,0,True,caught,R Bhatia,CH Morris,middle
+2,Rising Pune Supergiant,14,2,A Zampa,A Mishra,DL Chahar,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Rising Pune Supergiant,14,3,A Zampa,A Mishra,DL Chahar,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Rising Pune Supergiant,14,4,DL Chahar,A Mishra,A Zampa,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Rising Pune Supergiant,14,5,A Zampa,A Mishra,DL Chahar,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Rising Pune Supergiant,14,6,A Zampa,A Mishra,DL Chahar,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Rising Pune Supergiant,15,1,DL Chahar,Z Khan,A Zampa,0,0,0,,0,0,0,0,0,True,caught,DL Chahar,RR Pant,middle
+2,Rising Pune Supergiant,15,2,AB Dinda,Z Khan,A Zampa,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Rising Pune Supergiant,15,3,AB Dinda,Z Khan,A Zampa,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Rising Pune Supergiant,15,4,AB Dinda,Z Khan,A Zampa,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Rising Pune Supergiant,15,5.wides,AB Dinda,Z Khan,A Zampa,0,1,1,wides,1,0,0,0,0,False,,,,middle
+2,Rising Pune Supergiant,15,5,AB Dinda,Z Khan,A Zampa,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Rising Pune Supergiant,15,6,A Zampa,Z Khan,AB Dinda,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Rising Pune Supergiant,16,1,AB Dinda,A Mishra,A Zampa,1,0,1,,0,0,0,0,0,False,,,,death
 2,Rising Pune Supergiant,16,2,A Zampa,A Mishra,AB Dinda,0,0,0,,0,0,0,0,0,False,,,,death
 2,Rising Pune Supergiant,16,3,A Zampa,A Mishra,AB Dinda,0,0,0,,0,0,0,0,0,True,caught,A Zampa,SV Samson,death

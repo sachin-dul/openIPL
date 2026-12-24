@@ -40,7 +40,7 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 1,Kolkata Knight Riders,6,4,MK Pandey,JD Unadkat,RV Uthappa,0,0,0,,0,0,0,0,0,False,,,,powerplay
 1,Kolkata Knight Riders,6,5,MK Pandey,JD Unadkat,RV Uthappa,0,0,0,,0,0,0,0,0,False,,,,powerplay
 1,Kolkata Knight Riders,6,6,MK Pandey,JD Unadkat,RV Uthappa,1,0,1,,0,0,0,0,0,False,,,,powerplay
-1,Kolkata Knight Riders,7,1.wides,MK Pandey,JDS Neesham,RV Uthappa,0,1,1,wides,1,0,0,0,0,False,,,,powerplay
+1,Kolkata Knight Riders,7,1.wides,MK Pandey,JDS Neesham,RV Uthappa,0,1,1,wides,1,0,0,0,0,False,,,,middle
 1,Kolkata Knight Riders,7,1,MK Pandey,JDS Neesham,RV Uthappa,4,0,4,,0,0,0,0,0,False,,,,middle
 1,Kolkata Knight Riders,7,2,MK Pandey,JDS Neesham,RV Uthappa,0,0,0,,0,0,0,0,0,False,,,,middle
 1,Kolkata Knight Riders,7,3,MK Pandey,JDS Neesham,RV Uthappa,1,0,1,,0,0,0,0,0,False,,,,middle
@@ -164,7 +164,7 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Delhi Daredevils,6,3,LRPL Taylor,Shakib Al Hasan,KD Karthik,4,0,4,,0,0,0,0,0,False,,,,powerplay
 2,Delhi Daredevils,6,4,LRPL Taylor,Shakib Al Hasan,KD Karthik,0,0,0,,0,0,0,0,0,False,,,,powerplay
 2,Delhi Daredevils,6,5,LRPL Taylor,Shakib Al Hasan,KD Karthik,0,0,0,,0,0,0,0,0,False,,,,powerplay
-2,Delhi Daredevils,6,6,LRPL Taylor,Shakib Al Hasan,KD Karthik,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Delhi Daredevils,6,6,LRPL Taylor,Shakib Al Hasan,KD Karthik,0,0,0,,0,0,0,0,0,False,,,,powerplay
 2,Delhi Daredevils,7,1,KD Karthik,JH Kallis,LRPL Taylor,4,0,4,,0,0,0,0,0,False,,,,middle
 2,Delhi Daredevils,7,2,KD Karthik,JH Kallis,LRPL Taylor,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Delhi Daredevils,7,3,KD Karthik,JH Kallis,LRPL Taylor,0,0,0,,0,0,0,0,0,False,,,,middle
@@ -206,20 +206,20 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Delhi Daredevils,13,2,JP Duminy,SP Narine,KD Karthik,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Delhi Daredevils,13,3,KD Karthik,SP Narine,JP Duminy,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Delhi Daredevils,13,4,JP Duminy,SP Narine,KD Karthik,2,0,2,,0,0,0,0,0,False,,,,middle
-2,Delhi Daredevils,13,5,JP Duminy,SP Narine,KD Karthik,1,0,1,,0,0,0,0,0,False,,,,death
-2,Delhi Daredevils,13,6,KD Karthik,SP Narine,JP Duminy,2,0,2,,0,0,0,0,0,False,,,,death
-2,Delhi Daredevils,14,1,JP Duminy,Shakib Al Hasan,KD Karthik,1,0,1,,0,0,0,0,0,False,,,,death
-2,Delhi Daredevils,14,2,KD Karthik,Shakib Al Hasan,JP Duminy,4,0,4,,0,0,0,0,0,False,,,,death
-2,Delhi Daredevils,14,3,KD Karthik,Shakib Al Hasan,JP Duminy,2,0,2,,0,0,0,0,0,False,,,,death
-2,Delhi Daredevils,14,4,KD Karthik,Shakib Al Hasan,JP Duminy,1,0,1,,0,0,0,0,0,False,,,,death
-2,Delhi Daredevils,14,5,JP Duminy,Shakib Al Hasan,KD Karthik,4,0,4,,0,0,0,0,0,False,,,,death
-2,Delhi Daredevils,14,6,JP Duminy,Shakib Al Hasan,KD Karthik,1,0,1,,0,0,0,0,0,False,,,,death
-2,Delhi Daredevils,15,1,JP Duminy,SP Narine,KD Karthik,1,0,1,,0,0,0,0,0,False,,,,death
-2,Delhi Daredevils,15,2,KD Karthik,SP Narine,JP Duminy,0,0,0,,0,0,0,0,0,False,,,,death
-2,Delhi Daredevils,15,3,KD Karthik,SP Narine,JP Duminy,0,0,0,,0,0,0,0,0,True,lbw,KD Karthik,,death
-2,Delhi Daredevils,15,4,MK Tiwary,SP Narine,JP Duminy,4,0,4,,0,0,0,0,0,False,,,,death
-2,Delhi Daredevils,15,5,MK Tiwary,SP Narine,JP Duminy,1,0,1,,0,0,0,0,0,False,,,,death
-2,Delhi Daredevils,15,6,JP Duminy,SP Narine,MK Tiwary,0,0,0,,0,0,0,0,0,False,,,,death
+2,Delhi Daredevils,13,5,JP Duminy,SP Narine,KD Karthik,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Delhi Daredevils,13,6,KD Karthik,SP Narine,JP Duminy,2,0,2,,0,0,0,0,0,False,,,,middle
+2,Delhi Daredevils,14,1,JP Duminy,Shakib Al Hasan,KD Karthik,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Delhi Daredevils,14,2,KD Karthik,Shakib Al Hasan,JP Duminy,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Delhi Daredevils,14,3,KD Karthik,Shakib Al Hasan,JP Duminy,2,0,2,,0,0,0,0,0,False,,,,middle
+2,Delhi Daredevils,14,4,KD Karthik,Shakib Al Hasan,JP Duminy,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Delhi Daredevils,14,5,JP Duminy,Shakib Al Hasan,KD Karthik,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Delhi Daredevils,14,6,JP Duminy,Shakib Al Hasan,KD Karthik,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Delhi Daredevils,15,1,JP Duminy,SP Narine,KD Karthik,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Delhi Daredevils,15,2,KD Karthik,SP Narine,JP Duminy,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Delhi Daredevils,15,3,KD Karthik,SP Narine,JP Duminy,0,0,0,,0,0,0,0,0,True,lbw,KD Karthik,,middle
+2,Delhi Daredevils,15,4,MK Tiwary,SP Narine,JP Duminy,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Delhi Daredevils,15,5,MK Tiwary,SP Narine,JP Duminy,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Delhi Daredevils,15,6,JP Duminy,SP Narine,MK Tiwary,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Delhi Daredevils,16,1,MK Tiwary,M Morkel,JP Duminy,0,0,0,,0,0,0,0,0,False,,,,death
 2,Delhi Daredevils,16,2,MK Tiwary,M Morkel,JP Duminy,2,0,2,,0,0,0,0,0,False,,,,death
 2,Delhi Daredevils,16,3,MK Tiwary,M Morkel,JP Duminy,1,0,1,,0,0,0,0,0,False,,,,death

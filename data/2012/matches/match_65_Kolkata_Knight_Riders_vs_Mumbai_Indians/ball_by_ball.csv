@@ -36,7 +36,7 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 1,Kolkata Knight Riders,6,4,G Gambhir,MM Patel,MK Tiwary,1,0,1,,0,0,0,0,0,False,,,,powerplay
 1,Kolkata Knight Riders,6,5,MK Tiwary,MM Patel,G Gambhir,0,0,0,,0,0,0,0,0,False,,,,powerplay
 1,Kolkata Knight Riders,6,6,MK Tiwary,MM Patel,G Gambhir,1,0,1,,0,0,0,0,0,False,,,,powerplay
-1,Kolkata Knight Riders,7,1.wides,MK Tiwary,KA Pollard,G Gambhir,0,1,1,wides,1,0,0,0,0,False,,,,powerplay
+1,Kolkata Knight Riders,7,1.wides,MK Tiwary,KA Pollard,G Gambhir,0,1,1,wides,1,0,0,0,0,False,,,,middle
 1,Kolkata Knight Riders,7,1,MK Tiwary,KA Pollard,G Gambhir,1,0,1,,0,0,0,0,0,False,,,,middle
 1,Kolkata Knight Riders,7,2,G Gambhir,KA Pollard,MK Tiwary,1,0,1,,0,0,0,0,0,False,,,,middle
 1,Kolkata Knight Riders,7,3,MK Tiwary,KA Pollard,G Gambhir,0,0,0,,0,0,0,0,0,False,,,,middle
@@ -162,8 +162,8 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Mumbai Indians,6,2,SR Tendulkar,Iqbal Abdulla,HH Gibbs,4,0,4,,0,0,0,0,0,False,,,,powerplay
 2,Mumbai Indians,6,3,SR Tendulkar,Iqbal Abdulla,HH Gibbs,0,0,0,,0,0,0,0,0,False,,,,powerplay
 2,Mumbai Indians,6,4,SR Tendulkar,Iqbal Abdulla,HH Gibbs,0,0,0,,0,0,0,0,0,False,,,,powerplay
-2,Mumbai Indians,6,5,SR Tendulkar,Iqbal Abdulla,HH Gibbs,1,0,1,,0,0,0,0,0,False,,,,middle
-2,Mumbai Indians,6,6,HH Gibbs,Iqbal Abdulla,SR Tendulkar,0,0,0,,0,0,0,0,0,True,lbw,HH Gibbs,,middle
+2,Mumbai Indians,6,5,SR Tendulkar,Iqbal Abdulla,HH Gibbs,1,0,1,,0,0,0,0,0,False,,,,powerplay
+2,Mumbai Indians,6,6,HH Gibbs,Iqbal Abdulla,SR Tendulkar,0,0,0,,0,0,0,0,0,True,lbw,HH Gibbs,,powerplay
 2,Mumbai Indians,7,1,SR Tendulkar,JH Kallis,KD Karthik,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Mumbai Indians,7,2,SR Tendulkar,JH Kallis,KD Karthik,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Mumbai Indians,7,3,KD Karthik,JH Kallis,SR Tendulkar,4,0,4,,0,0,0,0,0,False,,,,middle
@@ -203,22 +203,22 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Mumbai Indians,13,1,KD Karthik,L Balaji,RG Sharma,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Mumbai Indians,13,2.wides,KD Karthik,L Balaji,RG Sharma,0,1,1,wides,1,0,0,0,0,False,,,,middle
 2,Mumbai Indians,13,2,KD Karthik,L Balaji,RG Sharma,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Mumbai Indians,13,3,KD Karthik,L Balaji,RG Sharma,1,0,1,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,13,4,RG Sharma,L Balaji,KD Karthik,0,1,1,legbyes,0,0,0,1,0,False,,,,death
-2,Mumbai Indians,13,5,KD Karthik,L Balaji,RG Sharma,0,0,0,,0,0,0,0,0,True,caught,KD Karthik,YK Pathan,death
-2,Mumbai Indians,13,6,AT Rayudu,L Balaji,RG Sharma,1,0,1,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,14,1,AT Rayudu,Iqbal Abdulla,RG Sharma,1,0,1,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,14,2,RG Sharma,Iqbal Abdulla,AT Rayudu,1,0,1,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,14,3,AT Rayudu,Iqbal Abdulla,RG Sharma,6,0,6,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,14,4,AT Rayudu,Iqbal Abdulla,RG Sharma,1,0,1,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,14,5,RG Sharma,Iqbal Abdulla,AT Rayudu,1,0,1,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,14,6,AT Rayudu,Iqbal Abdulla,RG Sharma,0,0,0,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,15,1,RG Sharma,JH Kallis,AT Rayudu,0,0,0,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,15,2,RG Sharma,JH Kallis,AT Rayudu,0,0,0,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,15,3,RG Sharma,JH Kallis,AT Rayudu,0,0,0,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,15,4,RG Sharma,JH Kallis,AT Rayudu,1,0,1,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,15,5,AT Rayudu,JH Kallis,RG Sharma,2,0,2,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,15,6,AT Rayudu,JH Kallis,RG Sharma,0,0,0,,0,0,0,0,0,False,,,,death
+2,Mumbai Indians,13,3,KD Karthik,L Balaji,RG Sharma,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,13,4,RG Sharma,L Balaji,KD Karthik,0,1,1,legbyes,0,0,0,1,0,False,,,,middle
+2,Mumbai Indians,13,5,KD Karthik,L Balaji,RG Sharma,0,0,0,,0,0,0,0,0,True,caught,KD Karthik,YK Pathan,middle
+2,Mumbai Indians,13,6,AT Rayudu,L Balaji,RG Sharma,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,14,1,AT Rayudu,Iqbal Abdulla,RG Sharma,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,14,2,RG Sharma,Iqbal Abdulla,AT Rayudu,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,14,3,AT Rayudu,Iqbal Abdulla,RG Sharma,6,0,6,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,14,4,AT Rayudu,Iqbal Abdulla,RG Sharma,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,14,5,RG Sharma,Iqbal Abdulla,AT Rayudu,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,14,6,AT Rayudu,Iqbal Abdulla,RG Sharma,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,15,1,RG Sharma,JH Kallis,AT Rayudu,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,15,2,RG Sharma,JH Kallis,AT Rayudu,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,15,3,RG Sharma,JH Kallis,AT Rayudu,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,15,4,RG Sharma,JH Kallis,AT Rayudu,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,15,5,AT Rayudu,JH Kallis,RG Sharma,2,0,2,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,15,6,AT Rayudu,JH Kallis,RG Sharma,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Mumbai Indians,16,1,RG Sharma,Shakib Al Hasan,AT Rayudu,2,0,2,,0,0,0,0,0,False,,,,death
 2,Mumbai Indians,16,2,RG Sharma,Shakib Al Hasan,AT Rayudu,1,0,1,,0,0,0,0,0,False,,,,death
 2,Mumbai Indians,16,3,AT Rayudu,Shakib Al Hasan,RG Sharma,0,0,0,,0,0,0,0,0,True,stumped,AT Rayudu,BB McCullum,death

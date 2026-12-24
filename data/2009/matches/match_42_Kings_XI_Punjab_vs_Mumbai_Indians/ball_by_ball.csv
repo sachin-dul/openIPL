@@ -40,7 +40,7 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 1,Kings XI Punjab,6,4,KC Sangakkara,DJ Bravo,Yuvraj Singh,0,0,0,,0,0,0,0,0,False,,,,powerplay
 1,Kings XI Punjab,6,5,KC Sangakkara,DJ Bravo,Yuvraj Singh,1,0,1,,0,0,0,0,0,False,,,,powerplay
 1,Kings XI Punjab,6,6,Yuvraj Singh,DJ Bravo,KC Sangakkara,0,0,0,,0,0,0,0,0,False,,,,powerplay
-1,Kings XI Punjab,7,1.wides,KC Sangakkara,RR Raje,Yuvraj Singh,0,5,5,wides,5,0,0,0,0,False,,,,powerplay
+1,Kings XI Punjab,7,1.wides,KC Sangakkara,RR Raje,Yuvraj Singh,0,5,5,wides,5,0,0,0,0,False,,,,middle
 1,Kings XI Punjab,7,1,KC Sangakkara,RR Raje,Yuvraj Singh,1,0,1,,0,0,0,0,0,False,,,,middle
 1,Kings XI Punjab,7,2,Yuvraj Singh,RR Raje,KC Sangakkara,0,0,0,,0,0,0,0,0,False,,,,middle
 1,Kings XI Punjab,7,3,Yuvraj Singh,RR Raje,KC Sangakkara,0,0,0,,0,0,0,0,0,False,,,,middle
@@ -160,13 +160,13 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Mumbai Indians,5,3,DJ Bravo,S Sreesanth,AM Rahane,6,0,6,,0,0,0,0,0,False,,,,powerplay
 2,Mumbai Indians,5,4,DJ Bravo,S Sreesanth,AM Rahane,6,0,6,,0,0,0,0,0,False,,,,powerplay
 2,Mumbai Indians,5,5,DJ Bravo,S Sreesanth,AM Rahane,4,0,4,,0,0,0,0,0,False,,,,powerplay
-2,Mumbai Indians,5,6,DJ Bravo,S Sreesanth,AM Rahane,1,0,1,,0,0,0,0,0,False,,,,middle
-2,Mumbai Indians,6,1,DJ Bravo,PP Chawla,AM Rahane,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Mumbai Indians,6,2,DJ Bravo,PP Chawla,AM Rahane,4,0,4,,0,0,0,0,0,False,,,,middle
-2,Mumbai Indians,6,3,DJ Bravo,PP Chawla,AM Rahane,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Mumbai Indians,6,4,DJ Bravo,PP Chawla,AM Rahane,1,0,1,,0,0,0,0,0,False,,,,middle
-2,Mumbai Indians,6,5,AM Rahane,PP Chawla,DJ Bravo,0,0,0,,0,0,0,0,0,True,lbw,AM Rahane,,middle
-2,Mumbai Indians,6,6,SR Tendulkar,PP Chawla,DJ Bravo,2,0,2,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,5,6,DJ Bravo,S Sreesanth,AM Rahane,1,0,1,,0,0,0,0,0,False,,,,powerplay
+2,Mumbai Indians,6,1,DJ Bravo,PP Chawla,AM Rahane,0,0,0,,0,0,0,0,0,False,,,,powerplay
+2,Mumbai Indians,6,2,DJ Bravo,PP Chawla,AM Rahane,4,0,4,,0,0,0,0,0,False,,,,powerplay
+2,Mumbai Indians,6,3,DJ Bravo,PP Chawla,AM Rahane,0,0,0,,0,0,0,0,0,False,,,,powerplay
+2,Mumbai Indians,6,4,DJ Bravo,PP Chawla,AM Rahane,1,0,1,,0,0,0,0,0,False,,,,powerplay
+2,Mumbai Indians,6,5,AM Rahane,PP Chawla,DJ Bravo,0,0,0,,0,0,0,0,0,True,lbw,AM Rahane,,powerplay
+2,Mumbai Indians,6,6,SR Tendulkar,PP Chawla,DJ Bravo,2,0,2,,0,0,0,0,0,False,,,,powerplay
 2,Mumbai Indians,7,1,DJ Bravo,Yuvraj Singh,SR Tendulkar,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Mumbai Indians,7,2,DJ Bravo,Yuvraj Singh,SR Tendulkar,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Mumbai Indians,7,3,DJ Bravo,Yuvraj Singh,SR Tendulkar,1,0,1,,0,0,0,0,0,False,,,,middle
@@ -195,34 +195,34 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Mumbai Indians,11,1,DJ Bravo,B Lee,SR Tendulkar,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Mumbai Indians,11,2,DJ Bravo,B Lee,SR Tendulkar,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Mumbai Indians,11,3,SR Tendulkar,B Lee,DJ Bravo,4,0,4,,0,0,0,0,0,False,,,,middle
-2,Mumbai Indians,11,4,SR Tendulkar,B Lee,DJ Bravo,1,0,1,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,11,5.wides,DJ Bravo,B Lee,SR Tendulkar,0,1,1,wides,1,0,0,0,0,False,,,,death
-2,Mumbai Indians,11,5,DJ Bravo,B Lee,SR Tendulkar,4,0,4,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,11,6,DJ Bravo,B Lee,SR Tendulkar,0,0,0,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,12,1,SR Tendulkar,K Goel,DJ Bravo,1,0,1,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,12,2,DJ Bravo,K Goel,SR Tendulkar,2,0,2,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,12,3,DJ Bravo,K Goel,SR Tendulkar,0,0,0,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,12,4,DJ Bravo,K Goel,SR Tendulkar,1,0,1,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,12,5,SR Tendulkar,K Goel,DJ Bravo,3,0,3,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,12,6,DJ Bravo,K Goel,SR Tendulkar,0,0,0,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,13,1,SR Tendulkar,PP Chawla,DJ Bravo,6,0,6,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,13,2,SR Tendulkar,PP Chawla,DJ Bravo,1,0,1,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,13,3,DJ Bravo,PP Chawla,SR Tendulkar,0,0,0,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,13,4,DJ Bravo,PP Chawla,SR Tendulkar,0,0,0,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,13,5,DJ Bravo,PP Chawla,SR Tendulkar,0,0,0,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,13,6,DJ Bravo,PP Chawla,SR Tendulkar,0,0,0,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,14,1,SR Tendulkar,K Goel,DJ Bravo,0,0,0,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,14,2,SR Tendulkar,K Goel,DJ Bravo,0,0,0,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,14,3,SR Tendulkar,K Goel,DJ Bravo,4,0,4,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,14,4,SR Tendulkar,K Goel,DJ Bravo,4,0,4,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,14,5,SR Tendulkar,K Goel,DJ Bravo,1,0,1,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,14,6,DJ Bravo,K Goel,SR Tendulkar,0,0,0,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,15,1,SR Tendulkar,IK Pathan,DJ Bravo,0,0,0,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,15,2,SR Tendulkar,IK Pathan,DJ Bravo,1,0,1,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,15,3,DJ Bravo,IK Pathan,SR Tendulkar,1,0,1,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,15,4,SR Tendulkar,IK Pathan,DJ Bravo,0,0,0,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,15,5,SR Tendulkar,IK Pathan,DJ Bravo,1,0,1,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,15,6,DJ Bravo,IK Pathan,SR Tendulkar,1,0,1,,0,0,0,0,0,False,,,,death
+2,Mumbai Indians,11,4,SR Tendulkar,B Lee,DJ Bravo,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,11,5.wides,DJ Bravo,B Lee,SR Tendulkar,0,1,1,wides,1,0,0,0,0,False,,,,middle
+2,Mumbai Indians,11,5,DJ Bravo,B Lee,SR Tendulkar,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,11,6,DJ Bravo,B Lee,SR Tendulkar,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,12,1,SR Tendulkar,K Goel,DJ Bravo,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,12,2,DJ Bravo,K Goel,SR Tendulkar,2,0,2,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,12,3,DJ Bravo,K Goel,SR Tendulkar,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,12,4,DJ Bravo,K Goel,SR Tendulkar,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,12,5,SR Tendulkar,K Goel,DJ Bravo,3,0,3,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,12,6,DJ Bravo,K Goel,SR Tendulkar,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,13,1,SR Tendulkar,PP Chawla,DJ Bravo,6,0,6,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,13,2,SR Tendulkar,PP Chawla,DJ Bravo,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,13,3,DJ Bravo,PP Chawla,SR Tendulkar,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,13,4,DJ Bravo,PP Chawla,SR Tendulkar,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,13,5,DJ Bravo,PP Chawla,SR Tendulkar,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,13,6,DJ Bravo,PP Chawla,SR Tendulkar,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,14,1,SR Tendulkar,K Goel,DJ Bravo,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,14,2,SR Tendulkar,K Goel,DJ Bravo,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,14,3,SR Tendulkar,K Goel,DJ Bravo,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,14,4,SR Tendulkar,K Goel,DJ Bravo,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,14,5,SR Tendulkar,K Goel,DJ Bravo,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,14,6,DJ Bravo,K Goel,SR Tendulkar,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,15,1,SR Tendulkar,IK Pathan,DJ Bravo,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,15,2,SR Tendulkar,IK Pathan,DJ Bravo,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,15,3,DJ Bravo,IK Pathan,SR Tendulkar,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,15,4,SR Tendulkar,IK Pathan,DJ Bravo,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,15,5,SR Tendulkar,IK Pathan,DJ Bravo,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,15,6,DJ Bravo,IK Pathan,SR Tendulkar,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Mumbai Indians,16,1,DJ Bravo,B Lee,SR Tendulkar,0,0,0,,0,0,0,0,0,False,,,,death
 2,Mumbai Indians,16,2,DJ Bravo,B Lee,SR Tendulkar,0,0,0,,0,0,0,0,0,False,,,,death
 2,Mumbai Indians,16,3.wides,DJ Bravo,B Lee,SR Tendulkar,0,1,1,wides,1,0,0,0,0,False,,,,death

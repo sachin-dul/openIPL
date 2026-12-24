@@ -164,8 +164,8 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Kolkata Knight Riders,6,2,RA Tripathi,L Ngidi,KD Karthik,0,0,0,,0,0,0,0,0,True,caught,RA Tripathi,MS Dhoni,powerplay
 2,Kolkata Knight Riders,6,3,AD Russell,L Ngidi,KD Karthik,4,0,4,,0,0,0,0,0,False,,,,powerplay
 2,Kolkata Knight Riders,6,4,AD Russell,L Ngidi,KD Karthik,4,0,4,,0,0,0,0,0,False,,,,powerplay
-2,Kolkata Knight Riders,6,5,AD Russell,L Ngidi,KD Karthik,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Kolkata Knight Riders,6,6,AD Russell,L Ngidi,KD Karthik,6,0,6,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,6,5,AD Russell,L Ngidi,KD Karthik,0,0,0,,0,0,0,0,0,False,,,,powerplay
+2,Kolkata Knight Riders,6,6,AD Russell,L Ngidi,KD Karthik,6,0,6,,0,0,0,0,0,False,,,,powerplay
 2,Kolkata Knight Riders,7,1,KD Karthik,RA Jadeja,AD Russell,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Kolkata Knight Riders,7,2,AD Russell,RA Jadeja,KD Karthik,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Kolkata Knight Riders,7,3,KD Karthik,RA Jadeja,AD Russell,4,0,4,,0,0,0,0,0,False,,,,middle
@@ -207,22 +207,22 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Kolkata Knight Riders,12,6,KD Karthik,SM Curran,PJ Cummins,4,0,4,,0,0,0,0,0,False,,,,middle
 2,Kolkata Knight Riders,13,1,PJ Cummins,RA Jadeja,KD Karthik,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Kolkata Knight Riders,13,2,PJ Cummins,RA Jadeja,KD Karthik,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Kolkata Knight Riders,13,3,PJ Cummins,RA Jadeja,KD Karthik,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,13,4,KD Karthik,RA Jadeja,PJ Cummins,2,0,2,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,13,5,KD Karthik,RA Jadeja,PJ Cummins,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,13,6,PJ Cummins,RA Jadeja,KD Karthik,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,14,1,KD Karthik,SN Thakur,PJ Cummins,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,14,2,PJ Cummins,SN Thakur,KD Karthik,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,14,3,KD Karthik,SN Thakur,PJ Cummins,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,14,4,PJ Cummins,SN Thakur,KD Karthik,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,14,5,PJ Cummins,SN Thakur,KD Karthik,4,0,4,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,14,6,PJ Cummins,SN Thakur,KD Karthik,4,0,4,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,15,1,KD Karthik,L Ngidi,PJ Cummins,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,15,2,PJ Cummins,L Ngidi,KD Karthik,6,0,6,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,15,3,PJ Cummins,L Ngidi,KD Karthik,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,15,4,PJ Cummins,L Ngidi,KD Karthik,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,15,5,PJ Cummins,L Ngidi,KD Karthik,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,15,6,KD Karthik,L Ngidi,PJ Cummins,0,0,0,,0,0,0,0,0,True,lbw,KD Karthik,,death
+2,Kolkata Knight Riders,13,3,PJ Cummins,RA Jadeja,KD Karthik,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,13,4,KD Karthik,RA Jadeja,PJ Cummins,2,0,2,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,13,5,KD Karthik,RA Jadeja,PJ Cummins,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,13,6,PJ Cummins,RA Jadeja,KD Karthik,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,14,1,KD Karthik,SN Thakur,PJ Cummins,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,14,2,PJ Cummins,SN Thakur,KD Karthik,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,14,3,KD Karthik,SN Thakur,PJ Cummins,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,14,4,PJ Cummins,SN Thakur,KD Karthik,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,14,5,PJ Cummins,SN Thakur,KD Karthik,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,14,6,PJ Cummins,SN Thakur,KD Karthik,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,15,1,KD Karthik,L Ngidi,PJ Cummins,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,15,2,PJ Cummins,L Ngidi,KD Karthik,6,0,6,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,15,3,PJ Cummins,L Ngidi,KD Karthik,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,15,4,PJ Cummins,L Ngidi,KD Karthik,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,15,5,PJ Cummins,L Ngidi,KD Karthik,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,15,6,KD Karthik,L Ngidi,PJ Cummins,0,0,0,,0,0,0,0,0,True,lbw,KD Karthik,,middle
 2,Kolkata Knight Riders,16,1,PJ Cummins,SM Curran,KL Nagarkoti,2,0,2,,0,0,0,0,0,False,,,,death
 2,Kolkata Knight Riders,16,2,PJ Cummins,SM Curran,KL Nagarkoti,6,0,6,,0,0,0,0,0,False,,,,death
 2,Kolkata Knight Riders,16,3,PJ Cummins,SM Curran,KL Nagarkoti,6,0,6,,0,0,0,0,0,False,,,,death

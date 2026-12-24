@@ -160,8 +160,8 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Kings XI Punjab,6,2,K Goel,R Vinay Kumar,RS Bopara,1,0,1,,0,0,0,0,0,False,,,,powerplay
 2,Kings XI Punjab,6,3,RS Bopara,R Vinay Kumar,K Goel,1,0,1,,0,0,0,0,0,False,,,,powerplay
 2,Kings XI Punjab,6,4,K Goel,R Vinay Kumar,RS Bopara,1,0,1,,0,0,0,0,0,False,,,,powerplay
-2,Kings XI Punjab,6,5,RS Bopara,R Vinay Kumar,K Goel,0,1,1,legbyes,0,0,0,1,0,False,,,,middle
-2,Kings XI Punjab,6,6,K Goel,R Vinay Kumar,RS Bopara,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,6,5,RS Bopara,R Vinay Kumar,K Goel,0,1,1,legbyes,0,0,0,1,0,False,,,,powerplay
+2,Kings XI Punjab,6,6,K Goel,R Vinay Kumar,RS Bopara,0,0,0,,0,0,0,0,0,False,,,,powerplay
 2,Kings XI Punjab,7,1,RS Bopara,JH Kallis,K Goel,6,0,6,,0,0,0,0,0,False,,,,middle
 2,Kings XI Punjab,7,2,RS Bopara,JH Kallis,K Goel,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Kings XI Punjab,7,3,RS Bopara,JH Kallis,K Goel,1,0,1,,0,0,0,0,0,False,,,,middle
@@ -200,22 +200,22 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Kings XI Punjab,12,6,KC Sangakkara,JD Ryder,RS Bopara,4,0,4,,0,0,0,0,0,False,,,,middle
 2,Kings XI Punjab,13,1,RS Bopara,A Kumble,KC Sangakkara,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Kings XI Punjab,13,2,RS Bopara,A Kumble,KC Sangakkara,1,0,1,,0,0,0,0,0,False,,,,middle
-2,Kings XI Punjab,13,3,KC Sangakkara,A Kumble,RS Bopara,0,0,0,,0,0,0,0,0,True,caught,KC Sangakkara,Pankaj Singh,death
-2,Kings XI Punjab,13,4,RS Bopara,A Kumble,Yuvraj Singh,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,13,5,Yuvraj Singh,A Kumble,RS Bopara,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,13,6,Yuvraj Singh,A Kumble,RS Bopara,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,14,1,Yuvraj Singh,P Kumar,RS Bopara,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,14,2,RS Bopara,P Kumar,Yuvraj Singh,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,14,3,Yuvraj Singh,P Kumar,RS Bopara,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,14,4,RS Bopara,P Kumar,Yuvraj Singh,4,0,4,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,14,5,RS Bopara,P Kumar,Yuvraj Singh,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,14,6,Yuvraj Singh,P Kumar,RS Bopara,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,15,1,Yuvraj Singh,A Kumble,RS Bopara,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,15,2,RS Bopara,A Kumble,Yuvraj Singh,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,15,3,Yuvraj Singh,A Kumble,RS Bopara,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,15,4,RS Bopara,A Kumble,Yuvraj Singh,2,0,2,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,15,5,RS Bopara,A Kumble,Yuvraj Singh,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,15,6,Yuvraj Singh,A Kumble,RS Bopara,0,0,0,,0,0,0,0,0,False,,,,death
+2,Kings XI Punjab,13,3,KC Sangakkara,A Kumble,RS Bopara,0,0,0,,0,0,0,0,0,True,caught,KC Sangakkara,Pankaj Singh,middle
+2,Kings XI Punjab,13,4,RS Bopara,A Kumble,Yuvraj Singh,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,13,5,Yuvraj Singh,A Kumble,RS Bopara,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,13,6,Yuvraj Singh,A Kumble,RS Bopara,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,14,1,Yuvraj Singh,P Kumar,RS Bopara,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,14,2,RS Bopara,P Kumar,Yuvraj Singh,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,14,3,Yuvraj Singh,P Kumar,RS Bopara,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,14,4,RS Bopara,P Kumar,Yuvraj Singh,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,14,5,RS Bopara,P Kumar,Yuvraj Singh,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,14,6,Yuvraj Singh,P Kumar,RS Bopara,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,15,1,Yuvraj Singh,A Kumble,RS Bopara,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,15,2,RS Bopara,A Kumble,Yuvraj Singh,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,15,3,Yuvraj Singh,A Kumble,RS Bopara,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,15,4,RS Bopara,A Kumble,Yuvraj Singh,2,0,2,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,15,5,RS Bopara,A Kumble,Yuvraj Singh,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,15,6,Yuvraj Singh,A Kumble,RS Bopara,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Kings XI Punjab,16,1,RS Bopara,P Kumar,Yuvraj Singh,6,0,6,,0,0,0,0,0,False,,,,death
 2,Kings XI Punjab,16,2,RS Bopara,P Kumar,Yuvraj Singh,4,0,4,,0,0,0,0,0,False,,,,death
 2,Kings XI Punjab,16,3,RS Bopara,P Kumar,Yuvraj Singh,0,0,0,,0,0,0,0,0,False,,,,death

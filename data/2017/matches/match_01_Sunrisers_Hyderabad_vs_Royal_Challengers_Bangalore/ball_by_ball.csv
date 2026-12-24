@@ -161,7 +161,7 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Royal Challengers Bangalore,6,3,Mandeep Singh,Rashid Khan,CH Gayle,0,0,0,,0,0,0,0,0,False,,,,powerplay
 2,Royal Challengers Bangalore,6,4,Mandeep Singh,Rashid Khan,CH Gayle,0,0,0,,0,0,0,0,0,True,bowled,Mandeep Singh,,powerplay
 2,Royal Challengers Bangalore,6,5,TM Head,Rashid Khan,CH Gayle,2,0,2,,0,0,0,0,0,False,,,,powerplay
-2,Royal Challengers Bangalore,6,6,TM Head,Rashid Khan,CH Gayle,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,6,6,TM Head,Rashid Khan,CH Gayle,0,0,0,,0,0,0,0,0,False,,,,powerplay
 2,Royal Challengers Bangalore,7,1,CH Gayle,DJ Hooda,TM Head,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Royal Challengers Bangalore,7,2,CH Gayle,DJ Hooda,TM Head,6,0,6,,0,0,0,0,0,False,,,,middle
 2,Royal Challengers Bangalore,7,3,CH Gayle,DJ Hooda,TM Head,0,0,0,,0,0,0,0,0,True,caught,CH Gayle,DA Warner,middle
@@ -205,20 +205,20 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Royal Challengers Bangalore,13,2,SR Watson,Rashid Khan,TM Head,2,0,2,,0,0,0,0,0,False,,,,middle
 2,Royal Challengers Bangalore,13,3,SR Watson,Rashid Khan,TM Head,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Royal Challengers Bangalore,13,4,TM Head,Rashid Khan,SR Watson,4,0,4,,0,0,0,0,0,False,,,,middle
-2,Royal Challengers Bangalore,13,5,TM Head,Rashid Khan,SR Watson,0,0,0,,0,0,0,0,0,True,caught,TM Head,Yuvraj Singh,death
-2,Royal Challengers Bangalore,13,6,SR Watson,Rashid Khan,Sachin Baby,0,0,0,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,14,1,Sachin Baby,Bipul Sharma,SR Watson,0,0,0,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,14,2,Sachin Baby,Bipul Sharma,SR Watson,1,0,1,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,14,3,SR Watson,Bipul Sharma,Sachin Baby,1,0,1,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,14,4,Sachin Baby,Bipul Sharma,SR Watson,0,0,0,,0,0,0,0,0,True,caught,Sachin Baby,MC Henriques,death
-2,Royal Challengers Bangalore,14,5,SR Watson,Bipul Sharma,STR Binny,1,0,1,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,14,6,STR Binny,Bipul Sharma,SR Watson,1,0,1,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,15,1,STR Binny,Rashid Khan,SR Watson,1,0,1,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,15,2,SR Watson,Rashid Khan,STR Binny,1,0,1,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,15,3,STR Binny,Rashid Khan,SR Watson,0,0,0,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,15,4,STR Binny,Rashid Khan,SR Watson,0,0,0,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,15,5,STR Binny,Rashid Khan,SR Watson,1,0,1,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,15,6,SR Watson,Rashid Khan,STR Binny,6,0,6,,0,0,0,0,0,False,,,,death
+2,Royal Challengers Bangalore,13,5,TM Head,Rashid Khan,SR Watson,0,0,0,,0,0,0,0,0,True,caught,TM Head,Yuvraj Singh,middle
+2,Royal Challengers Bangalore,13,6,SR Watson,Rashid Khan,Sachin Baby,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,14,1,Sachin Baby,Bipul Sharma,SR Watson,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,14,2,Sachin Baby,Bipul Sharma,SR Watson,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,14,3,SR Watson,Bipul Sharma,Sachin Baby,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,14,4,Sachin Baby,Bipul Sharma,SR Watson,0,0,0,,0,0,0,0,0,True,caught,Sachin Baby,MC Henriques,middle
+2,Royal Challengers Bangalore,14,5,SR Watson,Bipul Sharma,STR Binny,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,14,6,STR Binny,Bipul Sharma,SR Watson,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,15,1,STR Binny,Rashid Khan,SR Watson,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,15,2,SR Watson,Rashid Khan,STR Binny,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,15,3,STR Binny,Rashid Khan,SR Watson,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,15,4,STR Binny,Rashid Khan,SR Watson,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,15,5,STR Binny,Rashid Khan,SR Watson,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,15,6,SR Watson,Rashid Khan,STR Binny,6,0,6,,0,0,0,0,0,False,,,,middle
 2,Royal Challengers Bangalore,16,1,STR Binny,BCJ Cutting,SR Watson,0,0,0,,0,0,0,0,0,False,,,,death
 2,Royal Challengers Bangalore,16,2,STR Binny,BCJ Cutting,SR Watson,6,0,6,,0,0,0,0,0,False,,,,death
 2,Royal Challengers Bangalore,16,3,STR Binny,BCJ Cutting,SR Watson,1,0,1,,0,0,0,0,0,False,,,,death

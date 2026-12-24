@@ -157,7 +157,7 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Rajasthan Royals,6,3,SPD Smith,SP Narine,SV Samson,1,0,1,,0,0,0,0,0,False,,,,powerplay
 2,Rajasthan Royals,6,4,SV Samson,SP Narine,SPD Smith,1,0,1,,0,0,0,0,0,False,,,,powerplay
 2,Rajasthan Royals,6,5,SPD Smith,SP Narine,SV Samson,0,0,0,,0,0,0,0,0,False,,,,powerplay
-2,Rajasthan Royals,6,6,SPD Smith,SP Narine,SV Samson,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Rajasthan Royals,6,6,SPD Smith,SP Narine,SV Samson,0,0,0,,0,0,0,0,0,False,,,,powerplay
 2,Rajasthan Royals,7,1,SV Samson,PP Chawla,SPD Smith,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Rajasthan Royals,7,2,SV Samson,PP Chawla,SPD Smith,2,0,2,,0,0,0,0,0,False,,,,middle
 2,Rajasthan Royals,7,3,SV Samson,PP Chawla,SPD Smith,0,0,0,,0,0,0,0,0,True,bowled,SV Samson,,middle
@@ -201,21 +201,21 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Rajasthan Royals,13,1,STR Binny,PP Chawla,R Parag,2,0,2,,0,0,0,0,0,False,,,,middle
 2,Rajasthan Royals,13,2,STR Binny,PP Chawla,R Parag,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Rajasthan Royals,13,3,STR Binny,PP Chawla,R Parag,0,0,0,,0,0,0,0,0,True,caught,STR Binny,RK Singh,middle
-2,Rajasthan Royals,13,4,S Gopal,PP Chawla,R Parag,1,0,1,,0,0,0,0,0,False,,,,death
-2,Rajasthan Royals,13,5,R Parag,PP Chawla,S Gopal,0,0,0,,0,0,0,0,0,False,,,,death
-2,Rajasthan Royals,13,6,R Parag,PP Chawla,S Gopal,0,0,0,,0,0,0,0,0,False,,,,death
-2,Rajasthan Royals,14,1,S Gopal,AD Russell,R Parag,0,0,0,,0,0,0,0,0,False,,,,death
-2,Rajasthan Royals,14,2,S Gopal,AD Russell,R Parag,1,0,1,,0,0,0,0,0,False,,,,death
-2,Rajasthan Royals,14,3,R Parag,AD Russell,S Gopal,4,0,4,,0,0,0,0,0,False,,,,death
-2,Rajasthan Royals,14,4,R Parag,AD Russell,S Gopal,0,0,0,,0,0,0,0,0,False,,,,death
-2,Rajasthan Royals,14,5,R Parag,AD Russell,S Gopal,1,0,1,,0,0,0,0,0,False,,,,death
-2,Rajasthan Royals,14,6,S Gopal,AD Russell,R Parag,4,0,4,,0,0,0,0,0,False,,,,death
-2,Rajasthan Royals,15,1,R Parag,N Rana,S Gopal,0,0,0,,0,0,0,0,0,False,,,,death
-2,Rajasthan Royals,15,2,R Parag,N Rana,S Gopal,1,0,1,,0,0,0,0,0,False,,,,death
-2,Rajasthan Royals,15,3,S Gopal,N Rana,R Parag,0,0,0,,0,0,0,0,0,False,,,,death
-2,Rajasthan Royals,15,4,S Gopal,N Rana,R Parag,4,0,4,,0,0,0,0,0,False,,,,death
-2,Rajasthan Royals,15,5,S Gopal,N Rana,R Parag,4,0,4,,0,0,0,0,0,False,,,,death
-2,Rajasthan Royals,15,6,S Gopal,N Rana,R Parag,4,0,4,,0,0,0,0,0,False,,,,death
+2,Rajasthan Royals,13,4,S Gopal,PP Chawla,R Parag,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Rajasthan Royals,13,5,R Parag,PP Chawla,S Gopal,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Rajasthan Royals,13,6,R Parag,PP Chawla,S Gopal,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Rajasthan Royals,14,1,S Gopal,AD Russell,R Parag,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Rajasthan Royals,14,2,S Gopal,AD Russell,R Parag,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Rajasthan Royals,14,3,R Parag,AD Russell,S Gopal,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Rajasthan Royals,14,4,R Parag,AD Russell,S Gopal,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Rajasthan Royals,14,5,R Parag,AD Russell,S Gopal,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Rajasthan Royals,14,6,S Gopal,AD Russell,R Parag,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Rajasthan Royals,15,1,R Parag,N Rana,S Gopal,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Rajasthan Royals,15,2,R Parag,N Rana,S Gopal,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Rajasthan Royals,15,3,S Gopal,N Rana,R Parag,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Rajasthan Royals,15,4,S Gopal,N Rana,R Parag,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Rajasthan Royals,15,5,S Gopal,N Rana,R Parag,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Rajasthan Royals,15,6,S Gopal,N Rana,R Parag,4,0,4,,0,0,0,0,0,False,,,,middle
 2,Rajasthan Royals,16,1,R Parag,M Prasidh Krishna,S Gopal,1,0,1,,0,0,0,0,0,False,,,,death
 2,Rajasthan Royals,16,2,S Gopal,M Prasidh Krishna,R Parag,0,0,0,,0,0,0,0,0,True,caught,S Gopal,Shubman Gill,death
 2,Rajasthan Royals,16,3,R Parag,M Prasidh Krishna,JC Archer,1,0,1,,0,0,0,0,0,False,,,,death

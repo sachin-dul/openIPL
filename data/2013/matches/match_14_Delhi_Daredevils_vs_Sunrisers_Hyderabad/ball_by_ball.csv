@@ -160,7 +160,7 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Sunrisers Hyderabad,6,3,KC Sangakkara,UT Yadav,PA Patel,1,0,1,,0,0,0,0,0,False,,,,powerplay
 2,Sunrisers Hyderabad,6,4,PA Patel,UT Yadav,KC Sangakkara,0,0,0,,0,0,0,0,0,False,,,,powerplay
 2,Sunrisers Hyderabad,6,5,PA Patel,UT Yadav,KC Sangakkara,4,0,4,,0,0,0,0,0,False,,,,powerplay
-2,Sunrisers Hyderabad,6,6,PA Patel,UT Yadav,KC Sangakkara,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,6,6,PA Patel,UT Yadav,KC Sangakkara,4,0,4,,0,0,0,0,0,False,,,,powerplay
 2,Sunrisers Hyderabad,7,1,KC Sangakkara,J Botha,PA Patel,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Sunrisers Hyderabad,7,2,KC Sangakkara,J Botha,PA Patel,4,0,4,,0,0,0,0,0,False,,,,middle
 2,Sunrisers Hyderabad,7,3,KC Sangakkara,J Botha,PA Patel,0,0,0,,0,0,0,0,0,False,,,,middle
@@ -200,21 +200,21 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Sunrisers Hyderabad,13,1,GH Vihari,M Morkel,CL White,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Sunrisers Hyderabad,13,2,GH Vihari,M Morkel,CL White,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Sunrisers Hyderabad,13,3,GH Vihari,M Morkel,CL White,1,0,1,,0,0,0,0,0,False,,,,middle
-2,Sunrisers Hyderabad,13,4,CL White,M Morkel,GH Vihari,0,0,0,,0,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,13,5,CL White,M Morkel,GH Vihari,1,0,1,,0,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,13,6,GH Vihari,M Morkel,CL White,0,0,0,,0,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,14,1,CL White,S Nadeem,GH Vihari,1,0,1,,0,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,14,2,GH Vihari,S Nadeem,CL White,1,0,1,,0,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,14,3,CL White,S Nadeem,GH Vihari,1,0,1,,0,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,14,4,GH Vihari,S Nadeem,CL White,1,0,1,,0,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,14,5,CL White,S Nadeem,GH Vihari,0,0,0,,0,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,14,6,CL White,S Nadeem,GH Vihari,0,0,0,,0,0,0,0,0,True,stumped,CL White,KM Jadhav,death
-2,Sunrisers Hyderabad,15,1,GH Vihari,M Morkel,NLTC Perera,2,0,2,,0,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,15,2,GH Vihari,M Morkel,NLTC Perera,0,0,0,,0,0,0,0,0,True,caught,GH Vihari,J Botha,death
-2,Sunrisers Hyderabad,15,3,A Ashish Reddy,M Morkel,NLTC Perera,1,0,1,,0,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,15,4,NLTC Perera,M Morkel,A Ashish Reddy,1,0,1,,0,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,15,5,A Ashish Reddy,M Morkel,NLTC Perera,2,0,2,,0,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,15,6,A Ashish Reddy,M Morkel,NLTC Perera,1,0,1,,0,0,0,0,0,False,,,,death
+2,Sunrisers Hyderabad,13,4,CL White,M Morkel,GH Vihari,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,13,5,CL White,M Morkel,GH Vihari,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,13,6,GH Vihari,M Morkel,CL White,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,14,1,CL White,S Nadeem,GH Vihari,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,14,2,GH Vihari,S Nadeem,CL White,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,14,3,CL White,S Nadeem,GH Vihari,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,14,4,GH Vihari,S Nadeem,CL White,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,14,5,CL White,S Nadeem,GH Vihari,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,14,6,CL White,S Nadeem,GH Vihari,0,0,0,,0,0,0,0,0,True,stumped,CL White,KM Jadhav,middle
+2,Sunrisers Hyderabad,15,1,GH Vihari,M Morkel,NLTC Perera,2,0,2,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,15,2,GH Vihari,M Morkel,NLTC Perera,0,0,0,,0,0,0,0,0,True,caught,GH Vihari,J Botha,middle
+2,Sunrisers Hyderabad,15,3,A Ashish Reddy,M Morkel,NLTC Perera,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,15,4,NLTC Perera,M Morkel,A Ashish Reddy,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,15,5,A Ashish Reddy,M Morkel,NLTC Perera,2,0,2,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,15,6,A Ashish Reddy,M Morkel,NLTC Perera,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Sunrisers Hyderabad,16,1,A Ashish Reddy,UT Yadav,NLTC Perera,2,0,2,,0,0,0,0,0,False,,,,death
 2,Sunrisers Hyderabad,16,2,A Ashish Reddy,UT Yadav,NLTC Perera,1,0,1,,0,0,0,0,0,False,,,,death
 2,Sunrisers Hyderabad,16,3,NLTC Perera,UT Yadav,A Ashish Reddy,1,0,1,,0,0,0,0,0,False,,,,death

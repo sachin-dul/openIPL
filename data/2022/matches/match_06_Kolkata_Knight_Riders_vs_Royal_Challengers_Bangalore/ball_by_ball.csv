@@ -34,8 +34,8 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 1,Kolkata Knight Riders,6,3.noballs,N Rana,Akash Deep,SS Iyer,0,1,1,noballs,0,1,0,0,0,False,,,,powerplay
 1,Kolkata Knight Riders,6,3,N Rana,Akash Deep,SS Iyer,4,0,4,,0,0,0,0,0,False,,,,powerplay
 1,Kolkata Knight Riders,6,4,N Rana,Akash Deep,SS Iyer,0,0,0,,0,0,0,0,0,False,,,,powerplay
-1,Kolkata Knight Riders,6,5,N Rana,Akash Deep,SS Iyer,0,0,0,,0,0,0,0,0,True,caught,N Rana,DJ Willey,middle
-1,Kolkata Knight Riders,6,6,SP Narine,Akash Deep,SS Iyer,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Kolkata Knight Riders,6,5,N Rana,Akash Deep,SS Iyer,0,0,0,,0,0,0,0,0,True,caught,N Rana,DJ Willey,powerplay
+1,Kolkata Knight Riders,6,6,SP Narine,Akash Deep,SS Iyer,0,0,0,,0,0,0,0,0,False,,,,powerplay
 1,Kolkata Knight Riders,7,1,SS Iyer,PWH de Silva,SP Narine,0,0,0,,0,0,0,0,0,False,,,,middle
 1,Kolkata Knight Riders,7,2,SS Iyer,PWH de Silva,SP Narine,1,0,1,,0,0,0,0,0,False,,,,middle
 1,Kolkata Knight Riders,7,3,SP Narine,PWH de Silva,SS Iyer,1,0,1,,0,0,0,0,0,False,,,,middle
@@ -73,24 +73,24 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 1,Kolkata Knight Riders,12,5,TG Southee,HV Patel,AD Russell,0,0,0,,0,0,0,0,0,False,,,,middle
 1,Kolkata Knight Riders,12,6,TG Southee,HV Patel,AD Russell,0,0,0,,0,0,0,0,0,False,,,,middle
 1,Kolkata Knight Riders,13,1,AD Russell,Shahbaz Ahmed,TG Southee,0,0,0,,0,0,0,0,0,False,,,,middle
-1,Kolkata Knight Riders,13,2,AD Russell,Shahbaz Ahmed,TG Southee,6,0,6,,0,0,0,0,0,False,,,,death
-1,Kolkata Knight Riders,13,3.wides,AD Russell,Shahbaz Ahmed,TG Southee,0,1,1,wides,1,0,0,0,0,False,,,,death
-1,Kolkata Knight Riders,13,3,AD Russell,Shahbaz Ahmed,TG Southee,2,0,2,,0,0,0,0,0,False,,,,death
-1,Kolkata Knight Riders,13,4,AD Russell,Shahbaz Ahmed,TG Southee,6,0,6,,0,0,0,0,0,False,,,,death
-1,Kolkata Knight Riders,13,5,AD Russell,Shahbaz Ahmed,TG Southee,1,0,1,,0,0,0,0,0,False,,,,death
-1,Kolkata Knight Riders,13,6,TG Southee,Shahbaz Ahmed,AD Russell,0,0,0,,0,0,0,0,0,False,,,,death
-1,Kolkata Knight Riders,14,1,AD Russell,HV Patel,TG Southee,0,0,0,,0,0,0,0,0,False,,,,death
-1,Kolkata Knight Riders,14,2,AD Russell,HV Patel,TG Southee,0,0,0,,0,0,0,0,0,False,,,,death
-1,Kolkata Knight Riders,14,3,AD Russell,HV Patel,TG Southee,0,0,0,,0,0,0,0,0,False,,,,death
-1,Kolkata Knight Riders,14,4,AD Russell,HV Patel,TG Southee,0,0,0,,0,0,0,0,0,False,,,,death
-1,Kolkata Knight Riders,14,5,AD Russell,HV Patel,TG Southee,0,0,0,,0,0,0,0,0,True,caught,AD Russell,KD Karthik,death
-1,Kolkata Knight Riders,14,6,UT Yadav,HV Patel,TG Southee,0,0,0,,0,0,0,0,0,False,,,,death
-1,Kolkata Knight Riders,15,1,TG Southee,PWH de Silva,UT Yadav,1,0,1,,0,0,0,0,0,False,,,,death
-1,Kolkata Knight Riders,15,2,UT Yadav,PWH de Silva,TG Southee,1,0,1,,0,0,0,0,0,False,,,,death
-1,Kolkata Knight Riders,15,3,TG Southee,PWH de Silva,UT Yadav,0,0,0,,0,0,0,0,0,True,caught,TG Southee,F du Plessis,death
-1,Kolkata Knight Riders,15,4,CV Varun,PWH de Silva,UT Yadav,0,0,0,,0,0,0,0,0,False,,,,death
-1,Kolkata Knight Riders,15,5,CV Varun,PWH de Silva,UT Yadav,0,0,0,,0,0,0,0,0,False,,,,death
-1,Kolkata Knight Riders,15,6,CV Varun,PWH de Silva,UT Yadav,0,0,0,,0,0,0,0,0,False,,,,death
+1,Kolkata Knight Riders,13,2,AD Russell,Shahbaz Ahmed,TG Southee,6,0,6,,0,0,0,0,0,False,,,,middle
+1,Kolkata Knight Riders,13,3.wides,AD Russell,Shahbaz Ahmed,TG Southee,0,1,1,wides,1,0,0,0,0,False,,,,middle
+1,Kolkata Knight Riders,13,3,AD Russell,Shahbaz Ahmed,TG Southee,2,0,2,,0,0,0,0,0,False,,,,middle
+1,Kolkata Knight Riders,13,4,AD Russell,Shahbaz Ahmed,TG Southee,6,0,6,,0,0,0,0,0,False,,,,middle
+1,Kolkata Knight Riders,13,5,AD Russell,Shahbaz Ahmed,TG Southee,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Kolkata Knight Riders,13,6,TG Southee,Shahbaz Ahmed,AD Russell,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Kolkata Knight Riders,14,1,AD Russell,HV Patel,TG Southee,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Kolkata Knight Riders,14,2,AD Russell,HV Patel,TG Southee,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Kolkata Knight Riders,14,3,AD Russell,HV Patel,TG Southee,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Kolkata Knight Riders,14,4,AD Russell,HV Patel,TG Southee,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Kolkata Knight Riders,14,5,AD Russell,HV Patel,TG Southee,0,0,0,,0,0,0,0,0,True,caught,AD Russell,KD Karthik,middle
+1,Kolkata Knight Riders,14,6,UT Yadav,HV Patel,TG Southee,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Kolkata Knight Riders,15,1,TG Southee,PWH de Silva,UT Yadav,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Kolkata Knight Riders,15,2,UT Yadav,PWH de Silva,TG Southee,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Kolkata Knight Riders,15,3,TG Southee,PWH de Silva,UT Yadav,0,0,0,,0,0,0,0,0,True,caught,TG Southee,F du Plessis,middle
+1,Kolkata Knight Riders,15,4,CV Varun,PWH de Silva,UT Yadav,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Kolkata Knight Riders,15,5,CV Varun,PWH de Silva,UT Yadav,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Kolkata Knight Riders,15,6,CV Varun,PWH de Silva,UT Yadav,0,0,0,,0,0,0,0,0,False,,,,middle
 1,Kolkata Knight Riders,16,1,UT Yadav,HV Patel,CV Varun,1,0,1,,0,0,0,0,0,False,,,,death
 1,Kolkata Knight Riders,16,2,CV Varun,HV Patel,UT Yadav,1,0,1,,0,0,0,0,0,False,,,,death
 1,Kolkata Knight Riders,16,3,UT Yadav,HV Patel,CV Varun,1,0,1,,0,0,0,0,0,False,,,,death
@@ -150,7 +150,7 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Royal Challengers Bangalore,6,4.wides,DJ Willey,AD Russell,SE Rutherford,0,5,5,wides,5,0,0,0,0,False,,,,powerplay
 2,Royal Challengers Bangalore,6,4,DJ Willey,AD Russell,SE Rutherford,0,0,0,,0,0,0,0,0,False,,,,powerplay
 2,Royal Challengers Bangalore,6,5,DJ Willey,AD Russell,SE Rutherford,4,0,4,,0,0,0,0,0,False,,,,powerplay
-2,Royal Challengers Bangalore,6,6,DJ Willey,AD Russell,SE Rutherford,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,6,6,DJ Willey,AD Russell,SE Rutherford,0,0,0,,0,0,0,0,0,False,,,,powerplay
 2,Royal Challengers Bangalore,7,1,SE Rutherford,SP Narine,DJ Willey,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Royal Challengers Bangalore,7,2,SE Rutherford,SP Narine,DJ Willey,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Royal Challengers Bangalore,7,3,DJ Willey,SP Narine,SE Rutherford,0,0,0,,0,0,0,0,0,False,,,,middle
@@ -192,22 +192,22 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Royal Challengers Bangalore,13,2.noballs,Shahbaz Ahmed,AD Russell,SE Rutherford,1,1,2,noballs,0,1,0,0,0,False,,,,middle
 2,Royal Challengers Bangalore,13,2,SE Rutherford,AD Russell,Shahbaz Ahmed,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Royal Challengers Bangalore,13,3,Shahbaz Ahmed,AD Russell,SE Rutherford,6,0,6,,0,0,0,0,0,False,,,,middle
-2,Royal Challengers Bangalore,13,4,Shahbaz Ahmed,AD Russell,SE Rutherford,0,0,0,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,13,5,Shahbaz Ahmed,AD Russell,SE Rutherford,6,0,6,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,13,6,Shahbaz Ahmed,AD Russell,SE Rutherford,0,0,0,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,14,1,SE Rutherford,UT Yadav,Shahbaz Ahmed,1,0,1,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,14,2,Shahbaz Ahmed,UT Yadav,SE Rutherford,1,0,1,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,14,3,SE Rutherford,UT Yadav,Shahbaz Ahmed,1,0,1,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,14,4,Shahbaz Ahmed,UT Yadav,SE Rutherford,0,0,0,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,14,5,Shahbaz Ahmed,UT Yadav,SE Rutherford,0,0,0,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,14,6,Shahbaz Ahmed,UT Yadav,SE Rutherford,1,0,1,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,15,1.wides,Shahbaz Ahmed,TG Southee,SE Rutherford,0,1,1,wides,1,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,15,1,Shahbaz Ahmed,TG Southee,SE Rutherford,0,0,0,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,15,2,Shahbaz Ahmed,TG Southee,SE Rutherford,0,0,0,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,15,3,Shahbaz Ahmed,TG Southee,SE Rutherford,2,0,2,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,15,4,Shahbaz Ahmed,TG Southee,SE Rutherford,1,0,1,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,15,5,SE Rutherford,TG Southee,Shahbaz Ahmed,0,0,0,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,15,6,SE Rutherford,TG Southee,Shahbaz Ahmed,0,0,0,,0,0,0,0,0,False,,,,death
+2,Royal Challengers Bangalore,13,4,Shahbaz Ahmed,AD Russell,SE Rutherford,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,13,5,Shahbaz Ahmed,AD Russell,SE Rutherford,6,0,6,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,13,6,Shahbaz Ahmed,AD Russell,SE Rutherford,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,14,1,SE Rutherford,UT Yadav,Shahbaz Ahmed,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,14,2,Shahbaz Ahmed,UT Yadav,SE Rutherford,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,14,3,SE Rutherford,UT Yadav,Shahbaz Ahmed,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,14,4,Shahbaz Ahmed,UT Yadav,SE Rutherford,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,14,5,Shahbaz Ahmed,UT Yadav,SE Rutherford,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,14,6,Shahbaz Ahmed,UT Yadav,SE Rutherford,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,15,1.wides,Shahbaz Ahmed,TG Southee,SE Rutherford,0,1,1,wides,1,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,15,1,Shahbaz Ahmed,TG Southee,SE Rutherford,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,15,2,Shahbaz Ahmed,TG Southee,SE Rutherford,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,15,3,Shahbaz Ahmed,TG Southee,SE Rutherford,2,0,2,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,15,4,Shahbaz Ahmed,TG Southee,SE Rutherford,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,15,5,SE Rutherford,TG Southee,Shahbaz Ahmed,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,15,6,SE Rutherford,TG Southee,Shahbaz Ahmed,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Royal Challengers Bangalore,16,1,Shahbaz Ahmed,CV Varun,SE Rutherford,1,0,1,,0,0,0,0,0,False,,,,death
 2,Royal Challengers Bangalore,16,2,SE Rutherford,CV Varun,Shahbaz Ahmed,0,0,0,,0,0,0,0,0,False,,,,death
 2,Royal Challengers Bangalore,16,3,SE Rutherford,CV Varun,Shahbaz Ahmed,0,0,0,,0,0,0,0,0,False,,,,death

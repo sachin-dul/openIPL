@@ -160,7 +160,7 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Sunrisers Hyderabad,6,3,DA Warner,JJ Bumrah,JM Bairstow,0,0,0,,0,0,0,0,0,False,,,,powerplay
 2,Sunrisers Hyderabad,6,4,DA Warner,JJ Bumrah,JM Bairstow,1,0,1,,0,0,0,0,0,False,,,,powerplay
 2,Sunrisers Hyderabad,6,5,JM Bairstow,JJ Bumrah,DA Warner,0,0,0,,0,0,0,0,0,False,,,,powerplay
-2,Sunrisers Hyderabad,6,6,JM Bairstow,JJ Bumrah,DA Warner,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,6,6,JM Bairstow,JJ Bumrah,DA Warner,0,0,0,,0,0,0,0,0,False,,,,powerplay
 2,Sunrisers Hyderabad,7,1,DA Warner,AF Milne,JM Bairstow,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Sunrisers Hyderabad,7,2,DA Warner,AF Milne,JM Bairstow,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Sunrisers Hyderabad,7,3,JM Bairstow,AF Milne,DA Warner,1,0,1,,0,0,0,0,0,False,,,,middle
@@ -202,20 +202,20 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Sunrisers Hyderabad,13,2,V Shankar,RD Chahar,Virat Singh,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Sunrisers Hyderabad,13,3,V Shankar,RD Chahar,Virat Singh,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Sunrisers Hyderabad,13,4,Virat Singh,RD Chahar,V Shankar,1,0,1,,0,0,0,0,0,False,,,,middle
-2,Sunrisers Hyderabad,13,5,V Shankar,RD Chahar,Virat Singh,0,0,0,,0,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,13,6,V Shankar,RD Chahar,Virat Singh,1,0,1,,0,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,14,1,V Shankar,AF Milne,Virat Singh,0,0,0,,0,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,14,2,V Shankar,AF Milne,Virat Singh,1,0,1,,0,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,14,3,Virat Singh,AF Milne,V Shankar,1,0,1,,0,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,14,4,V Shankar,AF Milne,Virat Singh,0,2,2,legbyes,0,0,0,2,0,False,,,,death
-2,Sunrisers Hyderabad,14,5,V Shankar,AF Milne,Virat Singh,1,0,1,,0,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,14,6,Virat Singh,AF Milne,V Shankar,1,0,1,,0,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,15,1,Virat Singh,RD Chahar,V Shankar,0,0,0,,0,0,0,0,0,True,caught,Virat Singh,SA Yadav,death
-2,Sunrisers Hyderabad,15,2,Abhishek Sharma,RD Chahar,V Shankar,0,0,0,,0,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,15,3,Abhishek Sharma,RD Chahar,V Shankar,0,0,0,,0,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,15,4,Abhishek Sharma,RD Chahar,V Shankar,2,0,2,,0,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,15,5,Abhishek Sharma,RD Chahar,V Shankar,0,0,0,,0,0,0,0,0,True,caught,Abhishek Sharma,AF Milne,death
-2,Sunrisers Hyderabad,15,6,Abdul Samad,RD Chahar,V Shankar,0,0,0,,0,0,0,0,0,False,,,,death
+2,Sunrisers Hyderabad,13,5,V Shankar,RD Chahar,Virat Singh,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,13,6,V Shankar,RD Chahar,Virat Singh,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,14,1,V Shankar,AF Milne,Virat Singh,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,14,2,V Shankar,AF Milne,Virat Singh,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,14,3,Virat Singh,AF Milne,V Shankar,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,14,4,V Shankar,AF Milne,Virat Singh,0,2,2,legbyes,0,0,0,2,0,False,,,,middle
+2,Sunrisers Hyderabad,14,5,V Shankar,AF Milne,Virat Singh,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,14,6,Virat Singh,AF Milne,V Shankar,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,15,1,Virat Singh,RD Chahar,V Shankar,0,0,0,,0,0,0,0,0,True,caught,Virat Singh,SA Yadav,middle
+2,Sunrisers Hyderabad,15,2,Abhishek Sharma,RD Chahar,V Shankar,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,15,3,Abhishek Sharma,RD Chahar,V Shankar,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,15,4,Abhishek Sharma,RD Chahar,V Shankar,2,0,2,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,15,5,Abhishek Sharma,RD Chahar,V Shankar,0,0,0,,0,0,0,0,0,True,caught,Abhishek Sharma,AF Milne,middle
+2,Sunrisers Hyderabad,15,6,Abdul Samad,RD Chahar,V Shankar,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Sunrisers Hyderabad,16,1,V Shankar,KH Pandya,Abdul Samad,0,0,0,,0,0,0,0,0,False,,,,death
 2,Sunrisers Hyderabad,16,2,V Shankar,KH Pandya,Abdul Samad,2,0,2,,0,0,0,0,0,False,,,,death
 2,Sunrisers Hyderabad,16,3,V Shankar,KH Pandya,Abdul Samad,6,0,6,,0,0,0,0,0,False,,,,death

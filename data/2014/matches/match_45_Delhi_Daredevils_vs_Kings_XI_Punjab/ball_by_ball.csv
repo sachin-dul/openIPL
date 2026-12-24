@@ -164,7 +164,7 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Kings XI Punjab,6,3,M Vohra,Mohammed Shami,V Sehwag,1,0,1,,0,0,0,0,0,False,,,,powerplay
 2,Kings XI Punjab,6,4,V Sehwag,Mohammed Shami,M Vohra,0,0,0,,0,0,0,0,0,False,,,,powerplay
 2,Kings XI Punjab,6,5,V Sehwag,Mohammed Shami,M Vohra,0,0,0,,0,0,0,0,0,False,,,,powerplay
-2,Kings XI Punjab,6,6,V Sehwag,Mohammed Shami,M Vohra,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,6,6,V Sehwag,Mohammed Shami,M Vohra,1,0,1,,0,0,0,0,0,False,,,,powerplay
 2,Kings XI Punjab,7,1,V Sehwag,Imran Tahir,M Vohra,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Kings XI Punjab,7,2,M Vohra,Imran Tahir,V Sehwag,0,0,0,,0,0,0,0,0,True,caught,M Vohra,M Vijay,middle
 2,Kings XI Punjab,7,3.wides,GJ Maxwell,Imran Tahir,V Sehwag,0,1,1,wides,1,0,0,0,0,False,,,,middle
@@ -208,22 +208,22 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Kings XI Punjab,13,2,AR Patel,JD Unadkat,WP Saha,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Kings XI Punjab,13,3,AR Patel,JD Unadkat,WP Saha,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Kings XI Punjab,13,4,WP Saha,JD Unadkat,AR Patel,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Kings XI Punjab,13,5,WP Saha,JD Unadkat,AR Patel,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,13,6,AR Patel,JD Unadkat,WP Saha,2,0,2,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,14,1,WP Saha,JP Duminy,AR Patel,4,0,4,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,14,2,WP Saha,JP Duminy,AR Patel,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,14,3,AR Patel,JP Duminy,WP Saha,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,14,4,WP Saha,JP Duminy,AR Patel,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,14,5,WP Saha,JP Duminy,AR Patel,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,14,6.wides,WP Saha,JP Duminy,AR Patel,0,1,1,wides,1,0,0,0,0,False,,,,death
-2,Kings XI Punjab,14,6,WP Saha,JP Duminy,AR Patel,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,15,1,AR Patel,Mohammed Shami,WP Saha,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,15,2,AR Patel,Mohammed Shami,WP Saha,4,0,4,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,15,3,AR Patel,Mohammed Shami,WP Saha,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,15,4,AR Patel,Mohammed Shami,WP Saha,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,15,5,AR Patel,Mohammed Shami,WP Saha,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,15,6.wides,WP Saha,Mohammed Shami,AR Patel,0,1,1,wides,1,0,0,0,0,False,,,,death
-2,Kings XI Punjab,15,6,WP Saha,Mohammed Shami,AR Patel,0,0,0,,0,0,0,0,0,True,caught,WP Saha,WD Parnell,death
+2,Kings XI Punjab,13,5,WP Saha,JD Unadkat,AR Patel,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,13,6,AR Patel,JD Unadkat,WP Saha,2,0,2,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,14,1,WP Saha,JP Duminy,AR Patel,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,14,2,WP Saha,JP Duminy,AR Patel,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,14,3,AR Patel,JP Duminy,WP Saha,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,14,4,WP Saha,JP Duminy,AR Patel,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,14,5,WP Saha,JP Duminy,AR Patel,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,14,6.wides,WP Saha,JP Duminy,AR Patel,0,1,1,wides,1,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,14,6,WP Saha,JP Duminy,AR Patel,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,15,1,AR Patel,Mohammed Shami,WP Saha,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,15,2,AR Patel,Mohammed Shami,WP Saha,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,15,3,AR Patel,Mohammed Shami,WP Saha,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,15,4,AR Patel,Mohammed Shami,WP Saha,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,15,5,AR Patel,Mohammed Shami,WP Saha,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,15,6.wides,WP Saha,Mohammed Shami,AR Patel,0,1,1,wides,1,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,15,6,WP Saha,Mohammed Shami,AR Patel,0,0,0,,0,0,0,0,0,True,caught,WP Saha,WD Parnell,middle
 2,Kings XI Punjab,16,1,AR Patel,WD Parnell,GJ Bailey,4,0,4,,0,0,0,0,0,False,,,,death
 2,Kings XI Punjab,16,2,AR Patel,WD Parnell,GJ Bailey,4,0,4,,0,0,0,0,0,False,,,,death
 2,Kings XI Punjab,16,3,AR Patel,WD Parnell,GJ Bailey,0,0,0,,0,0,0,0,0,False,,,,death

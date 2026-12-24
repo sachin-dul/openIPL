@@ -91,7 +91,7 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 1,Royal Challengers Bangalore,15,5,V Kohli,NT Ellis,F du Plessis,6,0,6,,0,0,0,0,0,False,,,,middle
 1,Royal Challengers Bangalore,15,6.wides,V Kohli,NT Ellis,F du Plessis,0,2,2,wides,2,0,0,0,0,False,,,,middle
 1,Royal Challengers Bangalore,15,6,F du Plessis,NT Ellis,V Kohli,1,0,1,,0,0,0,0,0,False,,,,middle
-1,Royal Challengers Bangalore,16,1.noballs,F du Plessis,SM Curran,V Kohli,0,1,1,noballs,0,1,0,0,0,False,,,,middle
+1,Royal Challengers Bangalore,16,1.noballs,F du Plessis,SM Curran,V Kohli,0,1,1,noballs,0,1,0,0,0,False,,,,death
 1,Royal Challengers Bangalore,16,1,F du Plessis,SM Curran,V Kohli,1,0,1,,0,0,0,0,0,False,,,,death
 1,Royal Challengers Bangalore,16,2,V Kohli,SM Curran,F du Plessis,1,0,1,,0,0,0,0,0,False,,,,death
 1,Royal Challengers Bangalore,16,3,F du Plessis,SM Curran,V Kohli,1,0,1,,0,0,0,0,0,False,,,,death
@@ -156,9 +156,9 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Punjab Kings,6,2,Harpreet Singh,Vijaykumar Vyshak,P Simran Singh,1,0,1,,0,0,0,0,0,False,,,,powerplay
 2,Punjab Kings,6,3.wides,P Simran Singh,Vijaykumar Vyshak,Harpreet Singh,0,1,1,wides,1,0,0,0,0,False,,,,powerplay
 2,Punjab Kings,6,3,P Simran Singh,Vijaykumar Vyshak,Harpreet Singh,0,0,0,,0,0,0,0,0,True,run out,Harpreet Singh,Mohammed Siraj,powerplay
-2,Punjab Kings,6,4,P Simran Singh,Vijaykumar Vyshak,SM Curran,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Punjab Kings,6,5,P Simran Singh,Vijaykumar Vyshak,SM Curran,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Punjab Kings,6,6,P Simran Singh,Vijaykumar Vyshak,SM Curran,6,0,6,,0,0,0,0,0,False,,,,middle
+2,Punjab Kings,6,4,P Simran Singh,Vijaykumar Vyshak,SM Curran,0,0,0,,0,0,0,0,0,False,,,,powerplay
+2,Punjab Kings,6,5,P Simran Singh,Vijaykumar Vyshak,SM Curran,0,0,0,,0,0,0,0,0,False,,,,powerplay
+2,Punjab Kings,6,6,P Simran Singh,Vijaykumar Vyshak,SM Curran,6,0,6,,0,0,0,0,0,False,,,,powerplay
 2,Punjab Kings,7,1,SM Curran,GJ Maxwell,P Simran Singh,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Punjab Kings,7,2,P Simran Singh,GJ Maxwell,SM Curran,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Punjab Kings,7,3,P Simran Singh,GJ Maxwell,SM Curran,1,0,1,,0,0,0,0,0,False,,,,middle
@@ -195,25 +195,25 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Punjab Kings,12,3,P Simran Singh,WD Parnell,JM Sharma,0,0,0,,0,0,0,0,0,True,bowled,P Simran Singh,,middle
 2,Punjab Kings,12,4,M Shahrukh Khan,WD Parnell,JM Sharma,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Punjab Kings,12,5,M Shahrukh Khan,WD Parnell,JM Sharma,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Punjab Kings,12,6,M Shahrukh Khan,WD Parnell,JM Sharma,6,0,6,,0,0,0,0,0,False,,,,death
-2,Punjab Kings,13,1,JM Sharma,PWH de Silva,M Shahrukh Khan,0,0,0,,0,0,0,0,0,False,,,,death
-2,Punjab Kings,13,2,JM Sharma,PWH de Silva,M Shahrukh Khan,1,0,1,,0,0,0,0,0,False,,,,death
-2,Punjab Kings,13,3,M Shahrukh Khan,PWH de Silva,JM Sharma,1,0,1,,0,0,0,0,0,False,,,,death
-2,Punjab Kings,13,4,JM Sharma,PWH de Silva,M Shahrukh Khan,1,0,1,,0,0,0,0,0,False,,,,death
-2,Punjab Kings,13,5,M Shahrukh Khan,PWH de Silva,JM Sharma,0,0,0,,0,0,0,0,0,True,stumped,M Shahrukh Khan,KD Karthik,death
-2,Punjab Kings,13,6,Harpreet Brar,PWH de Silva,JM Sharma,4,0,4,,0,0,0,0,0,False,,,,death
-2,Punjab Kings,14,1,JM Sharma,Mohammed Siraj,Harpreet Brar,2,0,2,,0,0,0,0,0,False,,,,death
-2,Punjab Kings,14,2,JM Sharma,Mohammed Siraj,Harpreet Brar,1,0,1,,0,0,0,0,0,False,,,,death
-2,Punjab Kings,14,3,Harpreet Brar,Mohammed Siraj,JM Sharma,0,0,0,,0,0,0,0,0,False,,,,death
-2,Punjab Kings,14,4,Harpreet Brar,Mohammed Siraj,JM Sharma,0,0,0,,0,0,0,0,0,False,,,,death
-2,Punjab Kings,14,5,Harpreet Brar,Mohammed Siraj,JM Sharma,1,0,1,,0,0,0,0,0,False,,,,death
-2,Punjab Kings,14,6,JM Sharma,Mohammed Siraj,Harpreet Brar,0,0,0,,0,0,0,0,0,False,,,,death
-2,Punjab Kings,15,1,Harpreet Brar,PWH de Silva,JM Sharma,1,0,1,,0,0,0,0,0,False,,,,death
-2,Punjab Kings,15,2,JM Sharma,PWH de Silva,Harpreet Brar,6,0,6,,0,0,0,0,0,False,,,,death
-2,Punjab Kings,15,3,JM Sharma,PWH de Silva,Harpreet Brar,1,0,1,,0,0,0,0,0,False,,,,death
-2,Punjab Kings,15,4,Harpreet Brar,PWH de Silva,JM Sharma,1,0,1,,0,0,0,0,0,False,,,,death
-2,Punjab Kings,15,5,JM Sharma,PWH de Silva,Harpreet Brar,0,0,0,,0,0,0,0,0,False,,,,death
-2,Punjab Kings,15,6,JM Sharma,PWH de Silva,Harpreet Brar,2,0,2,,0,0,0,0,0,False,,,,death
+2,Punjab Kings,12,6,M Shahrukh Khan,WD Parnell,JM Sharma,6,0,6,,0,0,0,0,0,False,,,,middle
+2,Punjab Kings,13,1,JM Sharma,PWH de Silva,M Shahrukh Khan,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Punjab Kings,13,2,JM Sharma,PWH de Silva,M Shahrukh Khan,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Punjab Kings,13,3,M Shahrukh Khan,PWH de Silva,JM Sharma,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Punjab Kings,13,4,JM Sharma,PWH de Silva,M Shahrukh Khan,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Punjab Kings,13,5,M Shahrukh Khan,PWH de Silva,JM Sharma,0,0,0,,0,0,0,0,0,True,stumped,M Shahrukh Khan,KD Karthik,middle
+2,Punjab Kings,13,6,Harpreet Brar,PWH de Silva,JM Sharma,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Punjab Kings,14,1,JM Sharma,Mohammed Siraj,Harpreet Brar,2,0,2,,0,0,0,0,0,False,,,,middle
+2,Punjab Kings,14,2,JM Sharma,Mohammed Siraj,Harpreet Brar,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Punjab Kings,14,3,Harpreet Brar,Mohammed Siraj,JM Sharma,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Punjab Kings,14,4,Harpreet Brar,Mohammed Siraj,JM Sharma,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Punjab Kings,14,5,Harpreet Brar,Mohammed Siraj,JM Sharma,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Punjab Kings,14,6,JM Sharma,Mohammed Siraj,Harpreet Brar,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Punjab Kings,15,1,Harpreet Brar,PWH de Silva,JM Sharma,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Punjab Kings,15,2,JM Sharma,PWH de Silva,Harpreet Brar,6,0,6,,0,0,0,0,0,False,,,,middle
+2,Punjab Kings,15,3,JM Sharma,PWH de Silva,Harpreet Brar,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Punjab Kings,15,4,Harpreet Brar,PWH de Silva,JM Sharma,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Punjab Kings,15,5,JM Sharma,PWH de Silva,Harpreet Brar,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Punjab Kings,15,6,JM Sharma,PWH de Silva,Harpreet Brar,2,0,2,,0,0,0,0,0,False,,,,middle
 2,Punjab Kings,16,1,Harpreet Brar,Vijaykumar Vyshak,JM Sharma,1,0,1,,0,0,0,0,0,False,,,,death
 2,Punjab Kings,16,2,JM Sharma,Vijaykumar Vyshak,Harpreet Brar,4,0,4,,0,0,0,0,0,False,,,,death
 2,Punjab Kings,16,3,JM Sharma,Vijaykumar Vyshak,Harpreet Brar,6,0,6,,0,0,0,0,0,False,,,,death

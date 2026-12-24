@@ -159,8 +159,8 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Kolkata Knight Riders,6,2,G Gambhir,KK Cooper,MK Tiwary,1,0,1,,0,0,0,0,0,False,,,,powerplay
 2,Kolkata Knight Riders,6,3,MK Tiwary,KK Cooper,G Gambhir,0,0,0,,0,0,0,0,0,False,,,,powerplay
 2,Kolkata Knight Riders,6,4,MK Tiwary,KK Cooper,G Gambhir,1,0,1,,0,0,0,0,0,False,,,,powerplay
-2,Kolkata Knight Riders,6,5,G Gambhir,KK Cooper,MK Tiwary,1,0,1,,0,0,0,0,0,False,,,,middle
-2,Kolkata Knight Riders,6,6,MK Tiwary,KK Cooper,G Gambhir,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,6,5,G Gambhir,KK Cooper,MK Tiwary,1,0,1,,0,0,0,0,0,False,,,,powerplay
+2,Kolkata Knight Riders,6,6,MK Tiwary,KK Cooper,G Gambhir,1,0,1,,0,0,0,0,0,False,,,,powerplay
 2,Kolkata Knight Riders,7,1,MK Tiwary,SK Trivedi,G Gambhir,0,0,0,,0,0,0,0,0,True,lbw,MK Tiwary,,middle
 2,Kolkata Knight Riders,7,2,EJG Morgan,SK Trivedi,G Gambhir,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Kolkata Knight Riders,7,3,G Gambhir,SK Trivedi,EJG Morgan,0,0,0,,0,0,0,0,0,False,,,,middle
@@ -200,23 +200,23 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Kolkata Knight Riders,12,6,EJG Morgan,S Sreesanth,R Bhatia,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Kolkata Knight Riders,13,1,EJG Morgan,SK Trivedi,R Bhatia,6,0,6,,0,0,0,0,0,False,,,,middle
 2,Kolkata Knight Riders,13,2,EJG Morgan,SK Trivedi,R Bhatia,1,0,1,,0,0,0,0,0,False,,,,middle
-2,Kolkata Knight Riders,13,3,R Bhatia,SK Trivedi,EJG Morgan,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,13,4,EJG Morgan,SK Trivedi,R Bhatia,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,13,5,R Bhatia,SK Trivedi,EJG Morgan,4,0,4,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,13,6,R Bhatia,SK Trivedi,EJG Morgan,2,0,2,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,14,1,EJG Morgan,R Shukla,R Bhatia,4,0,4,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,14,2,EJG Morgan,R Shukla,R Bhatia,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,14,3,EJG Morgan,R Shukla,R Bhatia,2,0,2,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,14,4,EJG Morgan,R Shukla,R Bhatia,6,0,6,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,14,5.wides,EJG Morgan,R Shukla,R Bhatia,0,1,1,wides,1,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,14,5,EJG Morgan,R Shukla,R Bhatia,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,14,6,EJG Morgan,R Shukla,R Bhatia,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,15,1,R Bhatia,SW Tait,EJG Morgan,0,0,0,,0,0,0,0,0,True,caught,R Bhatia,STR Binny,death
-2,Kolkata Knight Riders,15,2,B Lee,SW Tait,EJG Morgan,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,15,3,B Lee,SW Tait,EJG Morgan,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,15,4,B Lee,SW Tait,EJG Morgan,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,15,5,EJG Morgan,SW Tait,B Lee,4,0,4,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,15,6,EJG Morgan,SW Tait,B Lee,4,0,4,,0,0,0,0,0,False,,,,death
+2,Kolkata Knight Riders,13,3,R Bhatia,SK Trivedi,EJG Morgan,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,13,4,EJG Morgan,SK Trivedi,R Bhatia,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,13,5,R Bhatia,SK Trivedi,EJG Morgan,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,13,6,R Bhatia,SK Trivedi,EJG Morgan,2,0,2,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,14,1,EJG Morgan,R Shukla,R Bhatia,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,14,2,EJG Morgan,R Shukla,R Bhatia,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,14,3,EJG Morgan,R Shukla,R Bhatia,2,0,2,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,14,4,EJG Morgan,R Shukla,R Bhatia,6,0,6,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,14,5.wides,EJG Morgan,R Shukla,R Bhatia,0,1,1,wides,1,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,14,5,EJG Morgan,R Shukla,R Bhatia,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,14,6,EJG Morgan,R Shukla,R Bhatia,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,15,1,R Bhatia,SW Tait,EJG Morgan,0,0,0,,0,0,0,0,0,True,caught,R Bhatia,STR Binny,middle
+2,Kolkata Knight Riders,15,2,B Lee,SW Tait,EJG Morgan,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,15,3,B Lee,SW Tait,EJG Morgan,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,15,4,B Lee,SW Tait,EJG Morgan,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,15,5,EJG Morgan,SW Tait,B Lee,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,15,6,EJG Morgan,SW Tait,B Lee,4,0,4,,0,0,0,0,0,False,,,,middle
 2,Kolkata Knight Riders,16,1,B Lee,S Sreesanth,EJG Morgan,0,0,0,,0,0,0,0,0,False,,,,death
 2,Kolkata Knight Riders,16,2,B Lee,S Sreesanth,EJG Morgan,4,0,4,,0,0,0,0,0,False,,,,death
 2,Kolkata Knight Riders,16,3,B Lee,S Sreesanth,EJG Morgan,0,0,0,,0,0,0,0,0,True,caught,B Lee,R Shukla,death

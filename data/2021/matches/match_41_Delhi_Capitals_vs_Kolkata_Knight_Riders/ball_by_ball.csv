@@ -157,9 +157,9 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Kolkata Knight Riders,6,1,Shubman Gill,Avesh Khan,RA Tripathi,4,0,4,,0,0,0,0,0,False,,,,powerplay
 2,Kolkata Knight Riders,6,2,Shubman Gill,Avesh Khan,RA Tripathi,1,0,1,,0,0,0,0,0,False,,,,powerplay
 2,Kolkata Knight Riders,6,3,RA Tripathi,Avesh Khan,Shubman Gill,1,0,1,,0,0,0,0,0,False,,,,powerplay
-2,Kolkata Knight Riders,6,4,Shubman Gill,Avesh Khan,RA Tripathi,1,0,1,,0,0,0,0,0,False,,,,middle
-2,Kolkata Knight Riders,6,5,RA Tripathi,Avesh Khan,Shubman Gill,0,0,0,,0,0,0,0,0,True,caught,RA Tripathi,SPD Smith,middle
-2,Kolkata Knight Riders,6,6,N Rana,Avesh Khan,Shubman Gill,0,1,1,legbyes,0,0,0,1,0,False,,,,middle
+2,Kolkata Knight Riders,6,4,Shubman Gill,Avesh Khan,RA Tripathi,1,0,1,,0,0,0,0,0,False,,,,powerplay
+2,Kolkata Knight Riders,6,5,RA Tripathi,Avesh Khan,Shubman Gill,0,0,0,,0,0,0,0,0,True,caught,RA Tripathi,SPD Smith,powerplay
+2,Kolkata Knight Riders,6,6,N Rana,Avesh Khan,Shubman Gill,0,1,1,legbyes,0,0,0,1,0,False,,,,powerplay
 2,Kolkata Knight Riders,7,1,N Rana,R Ashwin,Shubman Gill,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Kolkata Knight Riders,7,2,Shubman Gill,R Ashwin,N Rana,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Kolkata Knight Riders,7,3,Shubman Gill,R Ashwin,N Rana,0,0,0,,0,0,0,0,0,False,,,,middle
@@ -195,25 +195,25 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Kolkata Knight Riders,12,3,KD Karthik,R Ashwin,N Rana,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Kolkata Knight Riders,12,4,N Rana,R Ashwin,KD Karthik,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Kolkata Knight Riders,12,5,KD Karthik,R Ashwin,N Rana,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Kolkata Knight Riders,12,6,KD Karthik,R Ashwin,N Rana,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,13,1,N Rana,K Rabada,KD Karthik,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,13,2,KD Karthik,K Rabada,N Rana,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,13,3,KD Karthik,K Rabada,N Rana,2,0,2,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,13,4,KD Karthik,K Rabada,N Rana,4,0,4,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,13,5,KD Karthik,K Rabada,N Rana,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,13,6,KD Karthik,K Rabada,N Rana,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,14,1,N Rana,Lalit Yadav,KD Karthik,2,0,2,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,14,2,N Rana,Lalit Yadav,KD Karthik,6,0,6,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,14,3,N Rana,Lalit Yadav,KD Karthik,6,0,6,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,14,4,N Rana,Lalit Yadav,KD Karthik,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,14,5,KD Karthik,Lalit Yadav,N Rana,4,0,4,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,14,6,KD Karthik,Lalit Yadav,N Rana,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,15,1,KD Karthik,Avesh Khan,N Rana,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,15,2,KD Karthik,Avesh Khan,N Rana,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,15,3,KD Karthik,Avesh Khan,N Rana,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,15,4,KD Karthik,Avesh Khan,N Rana,0,0,0,,0,0,0,0,0,True,bowled,KD Karthik,,death
-2,Kolkata Knight Riders,15,5,SP Narine,Avesh Khan,N Rana,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,15,6,N Rana,Avesh Khan,SP Narine,1,0,1,,0,0,0,0,0,False,,,,death
+2,Kolkata Knight Riders,12,6,KD Karthik,R Ashwin,N Rana,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,13,1,N Rana,K Rabada,KD Karthik,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,13,2,KD Karthik,K Rabada,N Rana,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,13,3,KD Karthik,K Rabada,N Rana,2,0,2,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,13,4,KD Karthik,K Rabada,N Rana,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,13,5,KD Karthik,K Rabada,N Rana,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,13,6,KD Karthik,K Rabada,N Rana,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,14,1,N Rana,Lalit Yadav,KD Karthik,2,0,2,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,14,2,N Rana,Lalit Yadav,KD Karthik,6,0,6,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,14,3,N Rana,Lalit Yadav,KD Karthik,6,0,6,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,14,4,N Rana,Lalit Yadav,KD Karthik,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,14,5,KD Karthik,Lalit Yadav,N Rana,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,14,6,KD Karthik,Lalit Yadav,N Rana,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,15,1,KD Karthik,Avesh Khan,N Rana,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,15,2,KD Karthik,Avesh Khan,N Rana,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,15,3,KD Karthik,Avesh Khan,N Rana,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,15,4,KD Karthik,Avesh Khan,N Rana,0,0,0,,0,0,0,0,0,True,bowled,KD Karthik,,middle
+2,Kolkata Knight Riders,15,5,SP Narine,Avesh Khan,N Rana,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,15,6,N Rana,Avesh Khan,SP Narine,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Kolkata Knight Riders,16,1,N Rana,K Rabada,SP Narine,0,0,0,,0,0,0,0,0,False,,,,death
 2,Kolkata Knight Riders,16,2.noballs,N Rana,K Rabada,SP Narine,1,1,2,noballs,0,1,0,0,0,False,,,,death
 2,Kolkata Knight Riders,16,2,SP Narine,K Rabada,N Rana,2,0,2,,0,0,0,0,0,False,,,,death

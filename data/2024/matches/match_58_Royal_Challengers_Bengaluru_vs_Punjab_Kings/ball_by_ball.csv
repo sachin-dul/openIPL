@@ -158,11 +158,11 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Punjab Kings,5,5,JM Bairstow,Yash Dayal,RR Rossouw,1,0,1,,0,0,0,0,0,False,,,,powerplay
 2,Punjab Kings,5,6,RR Rossouw,Yash Dayal,JM Bairstow,4,0,4,,0,0,0,0,0,False,,,,powerplay
 2,Punjab Kings,6,1,JM Bairstow,LH Ferguson,RR Rossouw,1,0,1,,0,0,0,0,0,False,,,,powerplay
-2,Punjab Kings,6,2,RR Rossouw,LH Ferguson,JM Bairstow,1,0,1,,0,0,0,0,0,False,,,,middle
-2,Punjab Kings,6,3,JM Bairstow,LH Ferguson,RR Rossouw,4,0,4,,0,0,0,0,0,False,,,,middle
-2,Punjab Kings,6,4,JM Bairstow,LH Ferguson,RR Rossouw,4,0,4,,0,0,0,0,0,False,,,,middle
-2,Punjab Kings,6,5,JM Bairstow,LH Ferguson,RR Rossouw,0,0,0,,0,0,0,0,0,True,caught,JM Bairstow,F du Plessis,middle
-2,Punjab Kings,6,6,Shashank Singh,LH Ferguson,RR Rossouw,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Punjab Kings,6,2,RR Rossouw,LH Ferguson,JM Bairstow,1,0,1,,0,0,0,0,0,False,,,,powerplay
+2,Punjab Kings,6,3,JM Bairstow,LH Ferguson,RR Rossouw,4,0,4,,0,0,0,0,0,False,,,,powerplay
+2,Punjab Kings,6,4,JM Bairstow,LH Ferguson,RR Rossouw,4,0,4,,0,0,0,0,0,False,,,,powerplay
+2,Punjab Kings,6,5,JM Bairstow,LH Ferguson,RR Rossouw,0,0,0,,0,0,0,0,0,True,caught,JM Bairstow,F du Plessis,powerplay
+2,Punjab Kings,6,6,Shashank Singh,LH Ferguson,RR Rossouw,4,0,4,,0,0,0,0,0,False,,,,powerplay
 2,Punjab Kings,7,1,RR Rossouw,WG Jacks,Shashank Singh,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Punjab Kings,7,2,Shashank Singh,WG Jacks,RR Rossouw,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Punjab Kings,7,3,RR Rossouw,WG Jacks,Shashank Singh,1,0,1,,0,0,0,0,0,False,,,,middle
@@ -193,31 +193,31 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Punjab Kings,11,4,JM Sharma,KV Sharma,Shashank Singh,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Punjab Kings,11,5,JM Sharma,KV Sharma,Shashank Singh,0,0,0,,0,0,0,0,0,True,bowled,JM Sharma,,middle
 2,Punjab Kings,11,6,LS Livingstone,KV Sharma,Shashank Singh,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Punjab Kings,12,1,Shashank Singh,Swapnil Singh,LS Livingstone,1,0,1,,0,0,0,0,0,False,,,,death
-2,Punjab Kings,12,2,LS Livingstone,Swapnil Singh,Shashank Singh,0,0,0,,0,0,0,0,0,True,caught,LS Livingstone,KV Sharma,death
-2,Punjab Kings,12,3,SM Curran,Swapnil Singh,Shashank Singh,2,0,2,,0,0,0,0,0,False,,,,death
-2,Punjab Kings,12,4,SM Curran,Swapnil Singh,Shashank Singh,4,0,4,,0,0,0,0,0,False,,,,death
-2,Punjab Kings,12,5,SM Curran,Swapnil Singh,Shashank Singh,0,0,0,,0,0,0,0,0,False,,,,death
-2,Punjab Kings,12,6,SM Curran,Swapnil Singh,Shashank Singh,0,0,0,,0,0,0,0,0,False,,,,death
-2,Punjab Kings,13,1,Shashank Singh,KV Sharma,SM Curran,6,0,6,,0,0,0,0,0,False,,,,death
-2,Punjab Kings,13,2,Shashank Singh,KV Sharma,SM Curran,1,0,1,,0,0,0,0,0,False,,,,death
-2,Punjab Kings,13,3,SM Curran,KV Sharma,Shashank Singh,2,0,2,,0,0,0,0,0,False,,,,death
-2,Punjab Kings,13,4,SM Curran,KV Sharma,Shashank Singh,0,0,0,,0,0,0,0,0,False,,,,death
-2,Punjab Kings,13,5,SM Curran,KV Sharma,Shashank Singh,1,0,1,,0,0,0,0,0,False,,,,death
-2,Punjab Kings,13,6,Shashank Singh,KV Sharma,SM Curran,4,0,4,,0,0,0,0,0,False,,,,death
-2,Punjab Kings,14,1,SM Curran,LH Ferguson,Shashank Singh,1,0,1,,0,0,0,0,0,False,,,,death
-2,Punjab Kings,14,2,Shashank Singh,LH Ferguson,SM Curran,0,1,1,legbyes,0,0,0,1,0,False,,,,death
-2,Punjab Kings,14,3,SM Curran,LH Ferguson,Shashank Singh,2,0,2,,0,0,0,0,0,False,,,,death
-2,Punjab Kings,14,4,SM Curran,LH Ferguson,Shashank Singh,1,0,1,,0,0,0,0,0,True,run out,Shashank Singh,V Kohli,death
-2,Punjab Kings,14,5,SM Curran,LH Ferguson,Ashutosh Sharma,1,0,1,,0,0,0,0,0,False,,,,death
-2,Punjab Kings,14,6,Ashutosh Sharma,LH Ferguson,SM Curran,0,1,1,legbyes,0,0,0,1,0,False,,,,death
-2,Punjab Kings,15,1,Ashutosh Sharma,Mohammed Siraj,SM Curran,1,0,1,,0,0,0,0,0,False,,,,death
-2,Punjab Kings,15,2,SM Curran,Mohammed Siraj,Ashutosh Sharma,1,0,1,,0,0,0,0,0,False,,,,death
-2,Punjab Kings,15,3,Ashutosh Sharma,Mohammed Siraj,SM Curran,6,0,6,,0,0,0,0,0,False,,,,death
-2,Punjab Kings,15,4,Ashutosh Sharma,Mohammed Siraj,SM Curran,1,0,1,,0,0,0,0,0,False,,,,death
-2,Punjab Kings,15,5.wides,SM Curran,Mohammed Siraj,Ashutosh Sharma,0,1,1,wides,1,0,0,0,0,False,,,,death
-2,Punjab Kings,15,5,SM Curran,Mohammed Siraj,Ashutosh Sharma,1,0,1,,0,0,0,0,0,False,,,,death
-2,Punjab Kings,15,6,Ashutosh Sharma,Mohammed Siraj,SM Curran,0,0,0,,0,0,0,0,0,True,lbw,Ashutosh Sharma,,death
+2,Punjab Kings,12,1,Shashank Singh,Swapnil Singh,LS Livingstone,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Punjab Kings,12,2,LS Livingstone,Swapnil Singh,Shashank Singh,0,0,0,,0,0,0,0,0,True,caught,LS Livingstone,KV Sharma,middle
+2,Punjab Kings,12,3,SM Curran,Swapnil Singh,Shashank Singh,2,0,2,,0,0,0,0,0,False,,,,middle
+2,Punjab Kings,12,4,SM Curran,Swapnil Singh,Shashank Singh,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Punjab Kings,12,5,SM Curran,Swapnil Singh,Shashank Singh,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Punjab Kings,12,6,SM Curran,Swapnil Singh,Shashank Singh,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Punjab Kings,13,1,Shashank Singh,KV Sharma,SM Curran,6,0,6,,0,0,0,0,0,False,,,,middle
+2,Punjab Kings,13,2,Shashank Singh,KV Sharma,SM Curran,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Punjab Kings,13,3,SM Curran,KV Sharma,Shashank Singh,2,0,2,,0,0,0,0,0,False,,,,middle
+2,Punjab Kings,13,4,SM Curran,KV Sharma,Shashank Singh,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Punjab Kings,13,5,SM Curran,KV Sharma,Shashank Singh,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Punjab Kings,13,6,Shashank Singh,KV Sharma,SM Curran,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Punjab Kings,14,1,SM Curran,LH Ferguson,Shashank Singh,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Punjab Kings,14,2,Shashank Singh,LH Ferguson,SM Curran,0,1,1,legbyes,0,0,0,1,0,False,,,,middle
+2,Punjab Kings,14,3,SM Curran,LH Ferguson,Shashank Singh,2,0,2,,0,0,0,0,0,False,,,,middle
+2,Punjab Kings,14,4,SM Curran,LH Ferguson,Shashank Singh,1,0,1,,0,0,0,0,0,True,run out,Shashank Singh,V Kohli,middle
+2,Punjab Kings,14,5,SM Curran,LH Ferguson,Ashutosh Sharma,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Punjab Kings,14,6,Ashutosh Sharma,LH Ferguson,SM Curran,0,1,1,legbyes,0,0,0,1,0,False,,,,middle
+2,Punjab Kings,15,1,Ashutosh Sharma,Mohammed Siraj,SM Curran,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Punjab Kings,15,2,SM Curran,Mohammed Siraj,Ashutosh Sharma,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Punjab Kings,15,3,Ashutosh Sharma,Mohammed Siraj,SM Curran,6,0,6,,0,0,0,0,0,False,,,,middle
+2,Punjab Kings,15,4,Ashutosh Sharma,Mohammed Siraj,SM Curran,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Punjab Kings,15,5.wides,SM Curran,Mohammed Siraj,Ashutosh Sharma,0,1,1,wides,1,0,0,0,0,False,,,,middle
+2,Punjab Kings,15,5,SM Curran,Mohammed Siraj,Ashutosh Sharma,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Punjab Kings,15,6,Ashutosh Sharma,Mohammed Siraj,SM Curran,0,0,0,,0,0,0,0,0,True,lbw,Ashutosh Sharma,,middle
 2,Punjab Kings,16,1,SM Curran,LH Ferguson,HV Patel,2,0,2,,0,0,0,0,0,False,,,,death
 2,Punjab Kings,16,2,SM Curran,LH Ferguson,HV Patel,4,0,4,,0,0,0,0,0,False,,,,death
 2,Punjab Kings,16,3,SM Curran,LH Ferguson,HV Patel,0,0,0,,0,0,0,0,0,True,bowled,SM Curran,,death

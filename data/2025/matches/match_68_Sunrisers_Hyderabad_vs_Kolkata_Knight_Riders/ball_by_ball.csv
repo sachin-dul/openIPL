@@ -165,8 +165,8 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Kolkata Knight Riders,6,2,AM Rahane,JD Unadkat,Q de Kock,4,0,4,,0,0,0,0,0,False,,,,powerplay
 2,Kolkata Knight Riders,6,3,AM Rahane,JD Unadkat,Q de Kock,0,0,0,,0,0,0,0,0,True,caught,AM Rahane,Abhishek Sharma,powerplay
 2,Kolkata Knight Riders,6,4,A Raghuvanshi,JD Unadkat,Q de Kock,4,0,4,,0,0,0,0,0,False,,,,powerplay
-2,Kolkata Knight Riders,6,5,A Raghuvanshi,JD Unadkat,Q de Kock,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Kolkata Knight Riders,6,6,A Raghuvanshi,JD Unadkat,Q de Kock,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,6,5,A Raghuvanshi,JD Unadkat,Q de Kock,0,0,0,,0,0,0,0,0,False,,,,powerplay
+2,Kolkata Knight Riders,6,6,A Raghuvanshi,JD Unadkat,Q de Kock,0,0,0,,0,0,0,0,0,False,,,,powerplay
 2,Kolkata Knight Riders,7,1,Q de Kock,E Malinga,A Raghuvanshi,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Kolkata Knight Riders,7,2,Q de Kock,E Malinga,A Raghuvanshi,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Kolkata Knight Riders,7,3,A Raghuvanshi,E Malinga,Q de Kock,1,0,1,,0,0,0,0,0,False,,,,middle
@@ -205,23 +205,23 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Kolkata Knight Riders,12,5,MK Pandey,Harsh Dubey,A Raghuvanshi,4,0,4,,0,0,0,0,0,False,,,,middle
 2,Kolkata Knight Riders,12,6,MK Pandey,Harsh Dubey,A Raghuvanshi,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Kolkata Knight Riders,13,1,A Raghuvanshi,E Malinga,MK Pandey,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Kolkata Knight Riders,13,2,A Raghuvanshi,E Malinga,MK Pandey,0,0,0,,0,0,0,0,0,True,caught,A Raghuvanshi,Nithish Kumar Reddy,death
-2,Kolkata Knight Riders,13,3,Ramandeep Singh,E Malinga,MK Pandey,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,13,4,MK Pandey,E Malinga,Ramandeep Singh,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,13,5,MK Pandey,E Malinga,Ramandeep Singh,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,13,6,Ramandeep Singh,E Malinga,MK Pandey,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,14,1,MK Pandey,Harsh Dubey,Ramandeep Singh,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,14,2,MK Pandey,Harsh Dubey,Ramandeep Singh,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,14,3,Ramandeep Singh,Harsh Dubey,MK Pandey,6,0,6,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,14,4,Ramandeep Singh,Harsh Dubey,MK Pandey,6,0,6,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,14,5,Ramandeep Singh,Harsh Dubey,MK Pandey,0,0,0,,0,0,0,0,0,True,bowled,Ramandeep Singh,,death
-2,Kolkata Knight Riders,14,6,Harshit Rana,Harsh Dubey,MK Pandey,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,15,1,Harshit Rana,Abhishek Sharma,MK Pandey,4,0,4,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,15,2,Harshit Rana,Abhishek Sharma,MK Pandey,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,15,3,Harshit Rana,Abhishek Sharma,MK Pandey,6,0,6,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,15,4,Harshit Rana,Abhishek Sharma,MK Pandey,6,0,6,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,15,5,Harshit Rana,Abhishek Sharma,MK Pandey,2,0,2,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,15,6,Harshit Rana,Abhishek Sharma,MK Pandey,1,0,1,,0,0,0,0,0,False,,,,death
+2,Kolkata Knight Riders,13,2,A Raghuvanshi,E Malinga,MK Pandey,0,0,0,,0,0,0,0,0,True,caught,A Raghuvanshi,Nithish Kumar Reddy,middle
+2,Kolkata Knight Riders,13,3,Ramandeep Singh,E Malinga,MK Pandey,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,13,4,MK Pandey,E Malinga,Ramandeep Singh,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,13,5,MK Pandey,E Malinga,Ramandeep Singh,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,13,6,Ramandeep Singh,E Malinga,MK Pandey,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,14,1,MK Pandey,Harsh Dubey,Ramandeep Singh,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,14,2,MK Pandey,Harsh Dubey,Ramandeep Singh,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,14,3,Ramandeep Singh,Harsh Dubey,MK Pandey,6,0,6,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,14,4,Ramandeep Singh,Harsh Dubey,MK Pandey,6,0,6,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,14,5,Ramandeep Singh,Harsh Dubey,MK Pandey,0,0,0,,0,0,0,0,0,True,bowled,Ramandeep Singh,,middle
+2,Kolkata Knight Riders,14,6,Harshit Rana,Harsh Dubey,MK Pandey,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,15,1,Harshit Rana,Abhishek Sharma,MK Pandey,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,15,2,Harshit Rana,Abhishek Sharma,MK Pandey,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,15,3,Harshit Rana,Abhishek Sharma,MK Pandey,6,0,6,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,15,4,Harshit Rana,Abhishek Sharma,MK Pandey,6,0,6,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,15,5,Harshit Rana,Abhishek Sharma,MK Pandey,2,0,2,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,15,6,Harshit Rana,Abhishek Sharma,MK Pandey,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Kolkata Knight Riders,16,1,Harshit Rana,E Malinga,MK Pandey,1,0,1,,0,0,0,0,0,False,,,,death
 2,Kolkata Knight Riders,16,2,MK Pandey,E Malinga,Harshit Rana,6,0,6,,0,0,0,0,0,False,,,,death
 2,Kolkata Knight Riders,16,3,MK Pandey,E Malinga,Harshit Rana,1,0,1,,0,0,0,0,0,False,,,,death

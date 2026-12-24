@@ -37,7 +37,7 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 1,Punjab Kings,6,4,P Simran Singh,Avesh Khan,JM Bairstow,0,0,0,,0,0,0,0,0,False,,,,powerplay
 1,Punjab Kings,6,5,P Simran Singh,Avesh Khan,JM Bairstow,4,0,4,,0,0,0,0,0,False,,,,powerplay
 1,Punjab Kings,6,6,P Simran Singh,Avesh Khan,JM Bairstow,1,0,1,,0,0,0,0,0,False,,,,powerplay
-1,Punjab Kings,7,1.wides,P Simran Singh,YS Chahal,JM Bairstow,0,1,1,wides,1,0,0,0,0,False,,,,powerplay
+1,Punjab Kings,7,1.wides,P Simran Singh,YS Chahal,JM Bairstow,0,1,1,wides,1,0,0,0,0,False,,,,middle
 1,Punjab Kings,7,1,P Simran Singh,YS Chahal,JM Bairstow,1,0,1,,0,0,0,0,0,False,,,,middle
 1,Punjab Kings,7,2,JM Bairstow,YS Chahal,P Simran Singh,1,0,1,,0,0,0,0,0,False,,,,middle
 1,Punjab Kings,7,3,P Simran Singh,YS Chahal,JM Bairstow,0,0,0,,0,0,0,0,0,True,caught,P Simran Singh,Dhruv Jurel,middle
@@ -204,19 +204,19 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Rajasthan Royals,13,3,SV Samson,Harpreet Brar,R Parag,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Rajasthan Royals,13,4,R Parag,Harpreet Brar,SV Samson,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Rajasthan Royals,13,5,SV Samson,Harpreet Brar,R Parag,1,0,1,,0,0,0,0,0,False,,,,middle
-2,Rajasthan Royals,13,6,R Parag,Harpreet Brar,SV Samson,1,0,1,,0,0,0,0,0,False,,,,death
-2,Rajasthan Royals,14,1,R Parag,K Rabada,SV Samson,1,0,1,,0,0,0,0,0,False,,,,death
-2,Rajasthan Royals,14,2,SV Samson,K Rabada,R Parag,0,0,0,,0,0,0,0,0,True,lbw,SV Samson,,death
-2,Rajasthan Royals,14,3,Dhruv Jurel,K Rabada,R Parag,0,0,0,,0,0,0,0,0,False,,,,death
-2,Rajasthan Royals,14,4,Dhruv Jurel,K Rabada,R Parag,0,0,0,,0,0,0,0,0,False,,,,death
-2,Rajasthan Royals,14,5,Dhruv Jurel,K Rabada,R Parag,1,0,1,,0,0,0,0,0,False,,,,death
-2,Rajasthan Royals,14,6,R Parag,K Rabada,Dhruv Jurel,0,0,0,,0,0,0,0,0,False,,,,death
-2,Rajasthan Royals,15,1,Dhruv Jurel,Harpreet Brar,R Parag,0,0,0,,0,0,0,0,0,False,,,,death
-2,Rajasthan Royals,15,2,Dhruv Jurel,Harpreet Brar,R Parag,1,0,1,,0,0,0,0,0,False,,,,death
-2,Rajasthan Royals,15,3,R Parag,Harpreet Brar,Dhruv Jurel,4,0,4,,0,0,0,0,0,False,,,,death
-2,Rajasthan Royals,15,4,R Parag,Harpreet Brar,Dhruv Jurel,1,0,1,,0,0,0,0,0,False,,,,death
-2,Rajasthan Royals,15,5,Dhruv Jurel,Harpreet Brar,R Parag,1,0,1,,0,0,0,0,0,False,,,,death
-2,Rajasthan Royals,15,6,R Parag,Harpreet Brar,Dhruv Jurel,2,0,2,,0,0,0,0,0,False,,,,death
+2,Rajasthan Royals,13,6,R Parag,Harpreet Brar,SV Samson,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Rajasthan Royals,14,1,R Parag,K Rabada,SV Samson,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Rajasthan Royals,14,2,SV Samson,K Rabada,R Parag,0,0,0,,0,0,0,0,0,True,lbw,SV Samson,,middle
+2,Rajasthan Royals,14,3,Dhruv Jurel,K Rabada,R Parag,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Rajasthan Royals,14,4,Dhruv Jurel,K Rabada,R Parag,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Rajasthan Royals,14,5,Dhruv Jurel,K Rabada,R Parag,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Rajasthan Royals,14,6,R Parag,K Rabada,Dhruv Jurel,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Rajasthan Royals,15,1,Dhruv Jurel,Harpreet Brar,R Parag,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Rajasthan Royals,15,2,Dhruv Jurel,Harpreet Brar,R Parag,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Rajasthan Royals,15,3,R Parag,Harpreet Brar,Dhruv Jurel,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Rajasthan Royals,15,4,R Parag,Harpreet Brar,Dhruv Jurel,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Rajasthan Royals,15,5,Dhruv Jurel,Harpreet Brar,R Parag,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Rajasthan Royals,15,6,R Parag,Harpreet Brar,Dhruv Jurel,2,0,2,,0,0,0,0,0,False,,,,middle
 2,Rajasthan Royals,16,1,Dhruv Jurel,SM Curran,R Parag,1,0,1,,0,0,0,0,0,False,,,,death
 2,Rajasthan Royals,16,2,R Parag,SM Curran,Dhruv Jurel,1,0,1,,0,0,0,0,0,False,,,,death
 2,Rajasthan Royals,16,3,Dhruv Jurel,SM Curran,R Parag,1,0,1,,0,0,0,0,0,False,,,,death

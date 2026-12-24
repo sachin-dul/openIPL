@@ -154,9 +154,9 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Gujarat Lions,6,1,BB McCullum,Shakib Al Hasan,SK Raina,1,0,1,,0,0,0,0,0,False,,,,powerplay
 2,Gujarat Lions,6,2,SK Raina,Shakib Al Hasan,BB McCullum,0,2,2,legbyes,0,0,0,2,0,False,,,,powerplay
 2,Gujarat Lions,6,3,SK Raina,Shakib Al Hasan,BB McCullum,1,0,1,,0,0,0,0,0,False,,,,powerplay
-2,Gujarat Lions,6,4,BB McCullum,Shakib Al Hasan,SK Raina,4,0,4,,0,0,0,0,0,False,,,,middle
-2,Gujarat Lions,6,5,BB McCullum,Shakib Al Hasan,SK Raina,1,0,1,,0,0,0,0,0,False,,,,middle
-2,Gujarat Lions,6,6,SK Raina,Shakib Al Hasan,BB McCullum,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Gujarat Lions,6,4,BB McCullum,Shakib Al Hasan,SK Raina,4,0,4,,0,0,0,0,0,False,,,,powerplay
+2,Gujarat Lions,6,5,BB McCullum,Shakib Al Hasan,SK Raina,1,0,1,,0,0,0,0,0,False,,,,powerplay
+2,Gujarat Lions,6,6,SK Raina,Shakib Al Hasan,BB McCullum,1,0,1,,0,0,0,0,0,False,,,,powerplay
 2,Gujarat Lions,7,1,SK Raina,CR Woakes,BB McCullum,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Gujarat Lions,7,2,BB McCullum,CR Woakes,SK Raina,0,0,0,,0,0,0,0,0,True,caught,BB McCullum,MK Pandey,middle
 2,Gujarat Lions,7,3,SK Raina,CR Woakes,KD Karthik,1,0,1,,0,0,0,0,0,False,,,,middle
@@ -192,25 +192,25 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Gujarat Lions,12,3,Ishan Kishan,Kuldeep Yadav,SK Raina,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Gujarat Lions,12,4,Ishan Kishan,Kuldeep Yadav,SK Raina,0,0,0,,0,0,0,0,0,True,caught,Ishan Kishan,UT Yadav,middle
 2,Gujarat Lions,12,5,DR Smith,Kuldeep Yadav,SK Raina,4,0,4,,0,0,0,0,0,False,,,,middle
-2,Gujarat Lions,12,6,DR Smith,Kuldeep Yadav,SK Raina,0,0,0,,0,0,0,0,0,False,,,,death
-2,Gujarat Lions,13,1,SK Raina,UT Yadav,DR Smith,1,0,1,,0,0,0,0,0,False,,,,death
-2,Gujarat Lions,13,2,DR Smith,UT Yadav,SK Raina,1,0,1,,0,0,0,0,0,False,,,,death
-2,Gujarat Lions,13,3,SK Raina,UT Yadav,DR Smith,1,0,1,,0,0,0,0,0,False,,,,death
-2,Gujarat Lions,13,4,DR Smith,UT Yadav,SK Raina,0,0,0,,0,0,0,0,0,True,bowled,DR Smith,,death
-2,Gujarat Lions,13,5,RA Jadeja,UT Yadav,SK Raina,1,0,1,,0,0,0,0,0,False,,,,death
-2,Gujarat Lions,13,6,SK Raina,UT Yadav,RA Jadeja,1,0,1,,0,0,0,0,0,False,,,,death
-2,Gujarat Lions,14,1,SK Raina,Kuldeep Yadav,RA Jadeja,1,0,1,,0,0,0,0,0,False,,,,death
-2,Gujarat Lions,14,2,RA Jadeja,Kuldeep Yadav,SK Raina,1,0,1,,0,0,0,0,0,False,,,,death
-2,Gujarat Lions,14,3,SK Raina,Kuldeep Yadav,RA Jadeja,1,0,1,,0,0,0,0,0,False,,,,death
-2,Gujarat Lions,14,4,RA Jadeja,Kuldeep Yadav,SK Raina,1,0,1,,0,0,0,0,0,False,,,,death
-2,Gujarat Lions,14,5,SK Raina,Kuldeep Yadav,RA Jadeja,4,0,4,,0,0,0,0,0,False,,,,death
-2,Gujarat Lions,14,6,SK Raina,Kuldeep Yadav,RA Jadeja,1,0,1,,0,0,0,0,0,False,,,,death
-2,Gujarat Lions,15,1,SK Raina,UT Yadav,RA Jadeja,6,0,6,,0,0,0,0,0,False,,,,death
-2,Gujarat Lions,15,2,SK Raina,UT Yadav,RA Jadeja,0,1,1,legbyes,0,0,0,1,0,False,,,,death
-2,Gujarat Lions,15,3,RA Jadeja,UT Yadav,SK Raina,1,0,1,,0,0,0,0,0,False,,,,death
-2,Gujarat Lions,15,4,SK Raina,UT Yadav,RA Jadeja,0,0,0,,0,0,0,0,0,False,,,,death
-2,Gujarat Lions,15,5,SK Raina,UT Yadav,RA Jadeja,4,0,4,,0,0,0,0,0,False,,,,death
-2,Gujarat Lions,15,6,SK Raina,UT Yadav,RA Jadeja,1,0,1,,0,0,0,0,0,False,,,,death
+2,Gujarat Lions,12,6,DR Smith,Kuldeep Yadav,SK Raina,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Gujarat Lions,13,1,SK Raina,UT Yadav,DR Smith,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Gujarat Lions,13,2,DR Smith,UT Yadav,SK Raina,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Gujarat Lions,13,3,SK Raina,UT Yadav,DR Smith,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Gujarat Lions,13,4,DR Smith,UT Yadav,SK Raina,0,0,0,,0,0,0,0,0,True,bowled,DR Smith,,middle
+2,Gujarat Lions,13,5,RA Jadeja,UT Yadav,SK Raina,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Gujarat Lions,13,6,SK Raina,UT Yadav,RA Jadeja,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Gujarat Lions,14,1,SK Raina,Kuldeep Yadav,RA Jadeja,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Gujarat Lions,14,2,RA Jadeja,Kuldeep Yadav,SK Raina,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Gujarat Lions,14,3,SK Raina,Kuldeep Yadav,RA Jadeja,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Gujarat Lions,14,4,RA Jadeja,Kuldeep Yadav,SK Raina,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Gujarat Lions,14,5,SK Raina,Kuldeep Yadav,RA Jadeja,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Gujarat Lions,14,6,SK Raina,Kuldeep Yadav,RA Jadeja,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Gujarat Lions,15,1,SK Raina,UT Yadav,RA Jadeja,6,0,6,,0,0,0,0,0,False,,,,middle
+2,Gujarat Lions,15,2,SK Raina,UT Yadav,RA Jadeja,0,1,1,legbyes,0,0,0,1,0,False,,,,middle
+2,Gujarat Lions,15,3,RA Jadeja,UT Yadav,SK Raina,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Gujarat Lions,15,4,SK Raina,UT Yadav,RA Jadeja,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Gujarat Lions,15,5,SK Raina,UT Yadav,RA Jadeja,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Gujarat Lions,15,6,SK Raina,UT Yadav,RA Jadeja,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Gujarat Lions,16,1,SK Raina,SP Narine,RA Jadeja,1,0,1,,0,0,0,0,0,False,,,,death
 2,Gujarat Lions,16,2,RA Jadeja,SP Narine,SK Raina,0,0,0,,0,0,0,0,0,False,,,,death
 2,Gujarat Lions,16,3,RA Jadeja,SP Narine,SK Raina,0,0,0,,0,0,0,0,0,False,,,,death

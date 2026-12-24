@@ -159,7 +159,7 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Kolkata Knight Riders,6,3,SS Iyer,Mustafizur Rahman,N Rana,0,0,0,,0,0,0,0,0,False,,,,powerplay
 2,Kolkata Knight Riders,6,4,SS Iyer,Mustafizur Rahman,N Rana,1,0,1,,0,0,0,0,0,False,,,,powerplay
 2,Kolkata Knight Riders,6,5,N Rana,Mustafizur Rahman,SS Iyer,0,0,0,,0,0,0,0,0,False,,,,powerplay
-2,Kolkata Knight Riders,6,6,N Rana,Mustafizur Rahman,SS Iyer,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,6,6,N Rana,Mustafizur Rahman,SS Iyer,0,0,0,,0,0,0,0,0,False,,,,powerplay
 2,Kolkata Knight Riders,7,1,SS Iyer,AR Patel,N Rana,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Kolkata Knight Riders,7,2,N Rana,AR Patel,SS Iyer,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Kolkata Knight Riders,7,3,SS Iyer,AR Patel,N Rana,0,0,0,,0,0,0,0,0,False,,,,middle
@@ -202,20 +202,20 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Kolkata Knight Riders,13,2,AD Russell,Kuldeep Yadav,SS Iyer,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Kolkata Knight Riders,13,3,SS Iyer,Kuldeep Yadav,AD Russell,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Kolkata Knight Riders,13,4,SS Iyer,Kuldeep Yadav,AD Russell,6,0,6,,0,0,0,0,0,False,,,,middle
-2,Kolkata Knight Riders,13,5,SS Iyer,Kuldeep Yadav,AD Russell,0,0,0,,0,0,0,0,0,True,stumped,SS Iyer,RR Pant,death
-2,Kolkata Knight Riders,13,6,SW Billings,Kuldeep Yadav,AD Russell,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,14,1,SW Billings,AR Patel,AD Russell,4,0,4,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,14,2,SW Billings,AR Patel,AD Russell,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,14,3,SW Billings,AR Patel,AD Russell,2,0,2,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,14,4,SW Billings,AR Patel,AD Russell,6,0,6,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,14,5,SW Billings,AR Patel,AD Russell,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,14,6,AD Russell,AR Patel,SW Billings,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,15,1,SW Billings,KK Ahmed,AD Russell,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,15,2,AD Russell,KK Ahmed,SW Billings,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,15,3,SW Billings,KK Ahmed,AD Russell,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,15,4,SW Billings,KK Ahmed,AD Russell,0,0,0,,0,0,0,0,0,True,caught,SW Billings,Lalit Yadav,death
-2,Kolkata Knight Riders,15,5,PJ Cummins,KK Ahmed,AD Russell,4,0,4,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,15,6,PJ Cummins,KK Ahmed,AD Russell,0,0,0,,0,0,0,0,0,False,,,,death
+2,Kolkata Knight Riders,13,5,SS Iyer,Kuldeep Yadav,AD Russell,0,0,0,,0,0,0,0,0,True,stumped,SS Iyer,RR Pant,middle
+2,Kolkata Knight Riders,13,6,SW Billings,Kuldeep Yadav,AD Russell,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,14,1,SW Billings,AR Patel,AD Russell,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,14,2,SW Billings,AR Patel,AD Russell,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,14,3,SW Billings,AR Patel,AD Russell,2,0,2,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,14,4,SW Billings,AR Patel,AD Russell,6,0,6,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,14,5,SW Billings,AR Patel,AD Russell,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,14,6,AD Russell,AR Patel,SW Billings,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,15,1,SW Billings,KK Ahmed,AD Russell,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,15,2,AD Russell,KK Ahmed,SW Billings,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,15,3,SW Billings,KK Ahmed,AD Russell,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,15,4,SW Billings,KK Ahmed,AD Russell,0,0,0,,0,0,0,0,0,True,caught,SW Billings,Lalit Yadav,middle
+2,Kolkata Knight Riders,15,5,PJ Cummins,KK Ahmed,AD Russell,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,15,6,PJ Cummins,KK Ahmed,AD Russell,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Kolkata Knight Riders,16,1,AD Russell,Kuldeep Yadav,PJ Cummins,0,0,0,,0,0,0,0,0,False,,,,death
 2,Kolkata Knight Riders,16,2.wides,AD Russell,Kuldeep Yadav,PJ Cummins,0,1,1,wides,1,0,0,0,0,False,,,,death
 2,Kolkata Knight Riders,16,2,AD Russell,Kuldeep Yadav,PJ Cummins,1,0,1,,0,0,0,0,0,False,,,,death

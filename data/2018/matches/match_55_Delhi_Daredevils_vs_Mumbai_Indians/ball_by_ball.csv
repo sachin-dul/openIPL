@@ -161,7 +161,7 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Mumbai Indians,6,3,Ishan Kishan,LE Plunkett,E Lewis,0,0,0,,0,0,0,0,0,False,,,,powerplay
 2,Mumbai Indians,6,4,Ishan Kishan,LE Plunkett,E Lewis,1,0,1,,0,0,0,0,0,False,,,,powerplay
 2,Mumbai Indians,6,5,E Lewis,LE Plunkett,Ishan Kishan,1,0,1,,0,0,0,0,0,False,,,,powerplay
-2,Mumbai Indians,6,6,Ishan Kishan,LE Plunkett,E Lewis,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,6,6,Ishan Kishan,LE Plunkett,E Lewis,1,0,1,,0,0,0,0,0,False,,,,powerplay
 2,Mumbai Indians,7,1,Ishan Kishan,A Mishra,E Lewis,0,0,0,,0,0,0,0,0,True,caught,Ishan Kishan,V Shankar,middle
 2,Mumbai Indians,7,2,KA Pollard,A Mishra,E Lewis,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Mumbai Indians,7,3,KA Pollard,A Mishra,E Lewis,0,0,0,,0,0,0,0,0,False,,,,middle
@@ -203,21 +203,21 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Mumbai Indians,13,2,RG Sharma,TA Boult,HH Pandya,4,0,4,,0,0,0,0,0,False,,,,middle
 2,Mumbai Indians,13,3,RG Sharma,TA Boult,HH Pandya,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Mumbai Indians,13,4,HH Pandya,TA Boult,RG Sharma,5,0,5,,0,0,0,0,0,False,,,,middle
-2,Mumbai Indians,13,5,RG Sharma,TA Boult,HH Pandya,1,0,1,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,13,6,HH Pandya,TA Boult,RG Sharma,4,0,4,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,14,1,RG Sharma,HV Patel,HH Pandya,2,0,2,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,14,2,RG Sharma,HV Patel,HH Pandya,1,0,1,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,14,3,HH Pandya,HV Patel,RG Sharma,0,0,0,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,14,4.wides,HH Pandya,HV Patel,RG Sharma,0,2,2,wides,2,0,0,0,0,False,,,,death
-2,Mumbai Indians,14,4,RG Sharma,HV Patel,HH Pandya,0,0,0,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,14,5,RG Sharma,HV Patel,HH Pandya,0,0,0,,0,0,0,0,0,True,caught,RG Sharma,TA Boult,death
-2,Mumbai Indians,14,6,HH Pandya,HV Patel,BCJ Cutting,0,0,0,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,15,1,BCJ Cutting,A Mishra,HH Pandya,0,0,0,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,15,2,BCJ Cutting,A Mishra,HH Pandya,0,0,0,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,15,3,BCJ Cutting,A Mishra,HH Pandya,1,0,1,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,15,4,HH Pandya,A Mishra,BCJ Cutting,0,0,0,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,15,5,HH Pandya,A Mishra,BCJ Cutting,0,0,0,,0,0,0,0,0,True,caught,HH Pandya,R Tewatia,death
-2,Mumbai Indians,15,6,M Markande,A Mishra,BCJ Cutting,0,0,0,,0,0,0,0,0,False,,,,death
+2,Mumbai Indians,13,5,RG Sharma,TA Boult,HH Pandya,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,13,6,HH Pandya,TA Boult,RG Sharma,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,14,1,RG Sharma,HV Patel,HH Pandya,2,0,2,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,14,2,RG Sharma,HV Patel,HH Pandya,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,14,3,HH Pandya,HV Patel,RG Sharma,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,14,4.wides,HH Pandya,HV Patel,RG Sharma,0,2,2,wides,2,0,0,0,0,False,,,,middle
+2,Mumbai Indians,14,4,RG Sharma,HV Patel,HH Pandya,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,14,5,RG Sharma,HV Patel,HH Pandya,0,0,0,,0,0,0,0,0,True,caught,RG Sharma,TA Boult,middle
+2,Mumbai Indians,14,6,HH Pandya,HV Patel,BCJ Cutting,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,15,1,BCJ Cutting,A Mishra,HH Pandya,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,15,2,BCJ Cutting,A Mishra,HH Pandya,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,15,3,BCJ Cutting,A Mishra,HH Pandya,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,15,4,HH Pandya,A Mishra,BCJ Cutting,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,15,5,HH Pandya,A Mishra,BCJ Cutting,0,0,0,,0,0,0,0,0,True,caught,HH Pandya,R Tewatia,middle
+2,Mumbai Indians,15,6,M Markande,A Mishra,BCJ Cutting,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Mumbai Indians,16,1,BCJ Cutting,S Lamichhane,M Markande,0,0,0,,0,0,0,0,0,False,,,,death
 2,Mumbai Indians,16,2,BCJ Cutting,S Lamichhane,M Markande,1,0,1,,0,0,0,0,0,False,,,,death
 2,Mumbai Indians,16,3.wides,M Markande,S Lamichhane,BCJ Cutting,0,1,1,wides,1,0,0,0,0,False,,,,death

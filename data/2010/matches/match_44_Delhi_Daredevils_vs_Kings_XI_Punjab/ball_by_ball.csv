@@ -37,7 +37,7 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 1,Delhi Daredevils,6,3,KD Karthik,PP Chawla,PD Collingwood,0,0,0,,0,0,0,0,0,False,,,,powerplay
 1,Delhi Daredevils,6,4,KD Karthik,PP Chawla,PD Collingwood,1,0,1,,0,0,0,0,0,False,,,,powerplay
 1,Delhi Daredevils,6,5,PD Collingwood,PP Chawla,KD Karthik,0,0,0,,0,0,0,0,0,False,,,,powerplay
-1,Delhi Daredevils,6,6,PD Collingwood,PP Chawla,KD Karthik,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Delhi Daredevils,6,6,PD Collingwood,PP Chawla,KD Karthik,0,0,0,,0,0,0,0,0,False,,,,powerplay
 1,Delhi Daredevils,7,1.wides,KD Karthik,RR Powar,PD Collingwood,0,1,1,wides,1,0,0,0,0,False,,,,middle
 1,Delhi Daredevils,7,1,KD Karthik,RR Powar,PD Collingwood,0,0,0,,0,0,0,0,0,False,,,,middle
 1,Delhi Daredevils,7,2,KD Karthik,RR Powar,PD Collingwood,0,0,0,,0,0,0,0,0,False,,,,middle
@@ -80,20 +80,20 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 1,Delhi Daredevils,13,2,M Manhas,Yuvraj Singh,KD Karthik,1,0,1,,0,0,0,0,0,False,,,,middle
 1,Delhi Daredevils,13,3,KD Karthik,Yuvraj Singh,M Manhas,1,0,1,,0,0,0,0,0,False,,,,middle
 1,Delhi Daredevils,13,4,M Manhas,Yuvraj Singh,KD Karthik,1,0,1,,0,0,0,0,0,False,,,,middle
-1,Delhi Daredevils,13,5,KD Karthik,Yuvraj Singh,M Manhas,1,0,1,,0,0,0,0,0,False,,,,death
-1,Delhi Daredevils,13,6,M Manhas,Yuvraj Singh,KD Karthik,1,0,1,,0,0,0,0,0,False,,,,death
-1,Delhi Daredevils,14,1,M Manhas,IK Pathan,KD Karthik,1,0,1,,0,0,0,0,0,False,,,,death
-1,Delhi Daredevils,14,2,KD Karthik,IK Pathan,M Manhas,0,0,0,,0,0,0,0,0,True,caught,KD Karthik,DPMD Jayawardene,death
-1,Delhi Daredevils,14,3,R Bhatia,IK Pathan,M Manhas,0,0,0,,0,0,0,0,0,False,,,,death
-1,Delhi Daredevils,14,4,R Bhatia,IK Pathan,M Manhas,0,0,0,,0,0,0,0,0,False,,,,death
-1,Delhi Daredevils,14,5,R Bhatia,IK Pathan,M Manhas,0,1,1,legbyes,0,0,0,1,0,False,,,,death
-1,Delhi Daredevils,14,6,M Manhas,IK Pathan,R Bhatia,2,0,2,,0,0,0,0,0,False,,,,death
-1,Delhi Daredevils,15,1,R Bhatia,Yuvraj Singh,M Manhas,1,0,1,,0,0,0,0,0,False,,,,death
-1,Delhi Daredevils,15,2,M Manhas,Yuvraj Singh,R Bhatia,0,0,0,,0,0,0,0,0,False,,,,death
-1,Delhi Daredevils,15,3,M Manhas,Yuvraj Singh,R Bhatia,0,0,0,,0,0,0,0,0,False,,,,death
-1,Delhi Daredevils,15,4,M Manhas,Yuvraj Singh,R Bhatia,0,0,0,,0,0,0,0,0,False,,,,death
-1,Delhi Daredevils,15,5,M Manhas,Yuvraj Singh,R Bhatia,1,0,1,,0,0,0,0,0,False,,,,death
-1,Delhi Daredevils,15,6,R Bhatia,Yuvraj Singh,M Manhas,0,0,0,,0,0,0,0,0,True,caught,R Bhatia,RS Sodhi,death
+1,Delhi Daredevils,13,5,KD Karthik,Yuvraj Singh,M Manhas,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Delhi Daredevils,13,6,M Manhas,Yuvraj Singh,KD Karthik,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Delhi Daredevils,14,1,M Manhas,IK Pathan,KD Karthik,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Delhi Daredevils,14,2,KD Karthik,IK Pathan,M Manhas,0,0,0,,0,0,0,0,0,True,caught,KD Karthik,DPMD Jayawardene,middle
+1,Delhi Daredevils,14,3,R Bhatia,IK Pathan,M Manhas,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Delhi Daredevils,14,4,R Bhatia,IK Pathan,M Manhas,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Delhi Daredevils,14,5,R Bhatia,IK Pathan,M Manhas,0,1,1,legbyes,0,0,0,1,0,False,,,,middle
+1,Delhi Daredevils,14,6,M Manhas,IK Pathan,R Bhatia,2,0,2,,0,0,0,0,0,False,,,,middle
+1,Delhi Daredevils,15,1,R Bhatia,Yuvraj Singh,M Manhas,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Delhi Daredevils,15,2,M Manhas,Yuvraj Singh,R Bhatia,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Delhi Daredevils,15,3,M Manhas,Yuvraj Singh,R Bhatia,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Delhi Daredevils,15,4,M Manhas,Yuvraj Singh,R Bhatia,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Delhi Daredevils,15,5,M Manhas,Yuvraj Singh,R Bhatia,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Delhi Daredevils,15,6,R Bhatia,Yuvraj Singh,M Manhas,0,0,0,,0,0,0,0,0,True,caught,R Bhatia,RS Sodhi,middle
 1,Delhi Daredevils,16,1.wides,MF Maharoof,L Ablish,M Manhas,0,1,1,wides,1,0,0,0,0,False,,,,death
 1,Delhi Daredevils,16,1,MF Maharoof,L Ablish,M Manhas,0,0,0,,0,0,0,0,0,True,bowled,MF Maharoof,,death
 1,Delhi Daredevils,16,2,A Mishra,L Ablish,M Manhas,1,0,1,,0,0,0,0,0,False,,,,death
@@ -159,8 +159,8 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Kings XI Punjab,6,2,DPMD Jayawardene,R Bhatia,IK Pathan,4,0,4,,0,0,0,0,0,False,,,,powerplay
 2,Kings XI Punjab,6,3,DPMD Jayawardene,R Bhatia,IK Pathan,0,0,0,,0,0,0,0,0,False,,,,powerplay
 2,Kings XI Punjab,6,4,DPMD Jayawardene,R Bhatia,IK Pathan,0,0,0,,0,0,0,0,0,False,,,,powerplay
-2,Kings XI Punjab,6,5,DPMD Jayawardene,R Bhatia,IK Pathan,1,0,1,,0,0,0,0,0,False,,,,middle
-2,Kings XI Punjab,6,6,IK Pathan,R Bhatia,DPMD Jayawardene,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,6,5,DPMD Jayawardene,R Bhatia,IK Pathan,1,0,1,,0,0,0,0,0,False,,,,powerplay
+2,Kings XI Punjab,6,6,IK Pathan,R Bhatia,DPMD Jayawardene,1,0,1,,0,0,0,0,0,False,,,,powerplay
 2,Kings XI Punjab,7,1,IK Pathan,A Mishra,DPMD Jayawardene,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Kings XI Punjab,7,2,DPMD Jayawardene,A Mishra,IK Pathan,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Kings XI Punjab,7,3,DPMD Jayawardene,A Mishra,IK Pathan,1,0,1,,0,0,0,0,0,False,,,,middle
@@ -199,23 +199,23 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Kings XI Punjab,12,5,Yuvraj Singh,V Sehwag,KC Sangakkara,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Kings XI Punjab,12,6,Yuvraj Singh,V Sehwag,KC Sangakkara,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Kings XI Punjab,13,1,Yuvraj Singh,PD Collingwood,KC Sangakkara,1,0,1,,0,0,0,0,0,False,,,,middle
-2,Kings XI Punjab,13,2,KC Sangakkara,PD Collingwood,Yuvraj Singh,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,13,3,Yuvraj Singh,PD Collingwood,KC Sangakkara,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,13,4,Yuvraj Singh,PD Collingwood,KC Sangakkara,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,13,5,Yuvraj Singh,PD Collingwood,KC Sangakkara,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,13,6,KC Sangakkara,PD Collingwood,Yuvraj Singh,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,14,1,Yuvraj Singh,R Bhatia,KC Sangakkara,4,0,4,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,14,2,Yuvraj Singh,R Bhatia,KC Sangakkara,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,14,3,Yuvraj Singh,R Bhatia,KC Sangakkara,0,2,2,legbyes,0,0,0,2,0,False,,,,death
-2,Kings XI Punjab,14,4,Yuvraj Singh,R Bhatia,KC Sangakkara,6,0,6,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,14,5,Yuvraj Singh,R Bhatia,KC Sangakkara,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,14,6,KC Sangakkara,R Bhatia,Yuvraj Singh,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,15,1,KC Sangakkara,A Mishra,Yuvraj Singh,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,15,2,Yuvraj Singh,A Mishra,KC Sangakkara,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,15,3,Yuvraj Singh,A Mishra,KC Sangakkara,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,15,4,Yuvraj Singh,A Mishra,KC Sangakkara,0,1,1,legbyes,0,0,0,1,0,False,,,,death
-2,Kings XI Punjab,15,5,KC Sangakkara,A Mishra,Yuvraj Singh,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,15,6,Yuvraj Singh,A Mishra,KC Sangakkara,0,0,0,,0,0,0,0,0,False,,,,death
+2,Kings XI Punjab,13,2,KC Sangakkara,PD Collingwood,Yuvraj Singh,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,13,3,Yuvraj Singh,PD Collingwood,KC Sangakkara,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,13,4,Yuvraj Singh,PD Collingwood,KC Sangakkara,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,13,5,Yuvraj Singh,PD Collingwood,KC Sangakkara,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,13,6,KC Sangakkara,PD Collingwood,Yuvraj Singh,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,14,1,Yuvraj Singh,R Bhatia,KC Sangakkara,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,14,2,Yuvraj Singh,R Bhatia,KC Sangakkara,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,14,3,Yuvraj Singh,R Bhatia,KC Sangakkara,0,2,2,legbyes,0,0,0,2,0,False,,,,middle
+2,Kings XI Punjab,14,4,Yuvraj Singh,R Bhatia,KC Sangakkara,6,0,6,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,14,5,Yuvraj Singh,R Bhatia,KC Sangakkara,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,14,6,KC Sangakkara,R Bhatia,Yuvraj Singh,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,15,1,KC Sangakkara,A Mishra,Yuvraj Singh,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,15,2,Yuvraj Singh,A Mishra,KC Sangakkara,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,15,3,Yuvraj Singh,A Mishra,KC Sangakkara,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,15,4,Yuvraj Singh,A Mishra,KC Sangakkara,0,1,1,legbyes,0,0,0,1,0,False,,,,middle
+2,Kings XI Punjab,15,5,KC Sangakkara,A Mishra,Yuvraj Singh,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,15,6,Yuvraj Singh,A Mishra,KC Sangakkara,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Kings XI Punjab,16,1,KC Sangakkara,PD Collingwood,Yuvraj Singh,0,0,0,,0,0,0,0,0,False,,,,death
 2,Kings XI Punjab,16,2,KC Sangakkara,PD Collingwood,Yuvraj Singh,1,0,1,,0,0,0,0,0,False,,,,death
 2,Kings XI Punjab,16,3,Yuvraj Singh,PD Collingwood,KC Sangakkara,1,0,1,,0,0,0,0,0,False,,,,death

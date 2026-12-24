@@ -163,8 +163,8 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Kolkata Knight Riders,6,2,SS Iyer,M Prasidh Krishna,B Indrajith,1,0,1,,0,0,0,0,0,False,,,,powerplay
 2,Kolkata Knight Riders,6,3,B Indrajith,M Prasidh Krishna,SS Iyer,4,0,4,,0,0,0,0,0,False,,,,powerplay
 2,Kolkata Knight Riders,6,4,B Indrajith,M Prasidh Krishna,SS Iyer,0,0,0,,0,0,0,0,0,True,caught,B Indrajith,R Ashwin,powerplay
-2,Kolkata Knight Riders,6,5,N Rana,M Prasidh Krishna,SS Iyer,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Kolkata Knight Riders,6,6,N Rana,M Prasidh Krishna,SS Iyer,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,6,5,N Rana,M Prasidh Krishna,SS Iyer,0,0,0,,0,0,0,0,0,False,,,,powerplay
+2,Kolkata Knight Riders,6,6,N Rana,M Prasidh Krishna,SS Iyer,0,0,0,,0,0,0,0,0,False,,,,powerplay
 2,Kolkata Knight Riders,7,1,SS Iyer,R Ashwin,N Rana,4,0,4,,0,0,0,0,0,False,,,,middle
 2,Kolkata Knight Riders,7,2,SS Iyer,R Ashwin,N Rana,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Kolkata Knight Riders,7,3,N Rana,R Ashwin,SS Iyer,1,0,1,,0,0,0,0,0,False,,,,middle
@@ -205,22 +205,22 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Kolkata Knight Riders,12,6,N Rana,YS Chahal,SS Iyer,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Kolkata Knight Riders,13,1,N Rana,TA Boult,SS Iyer,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Kolkata Knight Riders,13,2,SS Iyer,TA Boult,N Rana,1,0,1,,0,0,0,0,0,False,,,,middle
-2,Kolkata Knight Riders,13,3,N Rana,TA Boult,SS Iyer,4,0,4,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,13,4,N Rana,TA Boult,SS Iyer,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,13,5,SS Iyer,TA Boult,N Rana,0,0,0,,0,0,0,0,0,True,caught,SS Iyer,SV Samson,death
-2,Kolkata Knight Riders,13,6,RK Singh,TA Boult,N Rana,4,0,4,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,14,1,N Rana,YS Chahal,RK Singh,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,14,2,RK Singh,YS Chahal,N Rana,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,14,3,N Rana,YS Chahal,RK Singh,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,14,4,RK Singh,YS Chahal,N Rana,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,14,5,N Rana,YS Chahal,RK Singh,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,14,6,RK Singh,YS Chahal,N Rana,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,15,1,N Rana,R Ashwin,RK Singh,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,15,2,N Rana,R Ashwin,RK Singh,2,0,2,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,15,3,N Rana,R Ashwin,RK Singh,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,15,4,RK Singh,R Ashwin,N Rana,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,15,5,N Rana,R Ashwin,RK Singh,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,15,6,RK Singh,R Ashwin,N Rana,1,0,1,,0,0,0,0,0,False,,,,death
+2,Kolkata Knight Riders,13,3,N Rana,TA Boult,SS Iyer,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,13,4,N Rana,TA Boult,SS Iyer,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,13,5,SS Iyer,TA Boult,N Rana,0,0,0,,0,0,0,0,0,True,caught,SS Iyer,SV Samson,middle
+2,Kolkata Knight Riders,13,6,RK Singh,TA Boult,N Rana,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,14,1,N Rana,YS Chahal,RK Singh,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,14,2,RK Singh,YS Chahal,N Rana,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,14,3,N Rana,YS Chahal,RK Singh,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,14,4,RK Singh,YS Chahal,N Rana,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,14,5,N Rana,YS Chahal,RK Singh,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,14,6,RK Singh,YS Chahal,N Rana,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,15,1,N Rana,R Ashwin,RK Singh,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,15,2,N Rana,R Ashwin,RK Singh,2,0,2,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,15,3,N Rana,R Ashwin,RK Singh,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,15,4,RK Singh,R Ashwin,N Rana,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,15,5,N Rana,R Ashwin,RK Singh,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,15,6,RK Singh,R Ashwin,N Rana,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Kolkata Knight Riders,16,1,RK Singh,KR Sen,N Rana,0,0,0,,0,0,0,0,0,False,,,,death
 2,Kolkata Knight Riders,16,2,RK Singh,KR Sen,N Rana,6,0,6,,0,0,0,0,0,False,,,,death
 2,Kolkata Knight Riders,16,3,RK Singh,KR Sen,N Rana,0,0,0,,0,0,0,0,0,False,,,,death

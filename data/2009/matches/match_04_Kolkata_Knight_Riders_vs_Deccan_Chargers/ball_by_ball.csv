@@ -35,7 +35,7 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 1,Kolkata Knight Riders,6,4,A Chopra,Harmeet Singh,BJ Hodge,0,0,0,,0,0,0,0,0,False,,,,powerplay
 1,Kolkata Knight Riders,6,5.wides,A Chopra,Harmeet Singh,BJ Hodge,0,1,1,wides,1,0,0,0,0,False,,,,powerplay
 1,Kolkata Knight Riders,6,5,A Chopra,Harmeet Singh,BJ Hodge,0,0,0,,0,0,0,0,0,False,,,,powerplay
-1,Kolkata Knight Riders,6,6,A Chopra,Harmeet Singh,BJ Hodge,4,0,4,,0,0,0,0,0,False,,,,middle
+1,Kolkata Knight Riders,6,6,A Chopra,Harmeet Singh,BJ Hodge,4,0,4,,0,0,0,0,0,False,,,,powerplay
 1,Kolkata Knight Riders,7,1,BJ Hodge,PP Ojha,A Chopra,1,0,1,,0,0,0,0,0,False,,,,middle
 1,Kolkata Knight Riders,7,2,A Chopra,PP Ojha,BJ Hodge,0,0,0,,0,0,0,0,0,False,,,,middle
 1,Kolkata Knight Riders,7,3,A Chopra,PP Ojha,BJ Hodge,0,0,0,,0,0,0,0,0,False,,,,middle
@@ -76,20 +76,20 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 1,Kolkata Knight Riders,13,2,LR Shukla,PP Ojha,BJ Hodge,0,0,0,,0,0,0,0,0,True,stumped,LR Shukla,AC Gilchrist,middle
 1,Kolkata Knight Riders,13,3,MC Henriques,PP Ojha,BJ Hodge,0,0,0,,0,0,0,0,0,False,,,,middle
 1,Kolkata Knight Riders,13,4,MC Henriques,PP Ojha,BJ Hodge,3,0,3,,0,0,0,0,0,False,,,,middle
-1,Kolkata Knight Riders,13,5,BJ Hodge,PP Ojha,MC Henriques,1,0,1,,0,0,0,0,0,False,,,,death
-1,Kolkata Knight Riders,13,6,MC Henriques,PP Ojha,BJ Hodge,0,0,0,,0,0,0,0,0,False,,,,death
-1,Kolkata Knight Riders,14,1,BJ Hodge,SB Styris,MC Henriques,1,0,1,,0,0,0,0,0,False,,,,death
-1,Kolkata Knight Riders,14,2,MC Henriques,SB Styris,BJ Hodge,1,0,1,,0,0,0,0,0,False,,,,death
-1,Kolkata Knight Riders,14,3,BJ Hodge,SB Styris,MC Henriques,4,0,4,,0,0,0,0,0,False,,,,death
-1,Kolkata Knight Riders,14,4,BJ Hodge,SB Styris,MC Henriques,0,0,0,,0,0,0,0,0,False,,,,death
-1,Kolkata Knight Riders,14,5,BJ Hodge,SB Styris,MC Henriques,1,0,1,,0,0,0,0,0,False,,,,death
-1,Kolkata Knight Riders,14,6,MC Henriques,SB Styris,BJ Hodge,0,0,0,,0,0,0,0,0,False,,,,death
-1,Kolkata Knight Riders,15,1,BJ Hodge,Harmeet Singh,MC Henriques,1,0,1,,0,0,0,0,0,False,,,,death
-1,Kolkata Knight Riders,15,2,MC Henriques,Harmeet Singh,BJ Hodge,1,0,1,,0,0,0,0,0,False,,,,death
-1,Kolkata Knight Riders,15,3,BJ Hodge,Harmeet Singh,MC Henriques,1,0,1,,0,0,0,0,0,False,,,,death
-1,Kolkata Knight Riders,15,4,MC Henriques,Harmeet Singh,BJ Hodge,1,0,1,,0,0,0,0,0,False,,,,death
-1,Kolkata Knight Riders,15,5,BJ Hodge,Harmeet Singh,MC Henriques,0,0,0,,0,0,0,0,0,False,,,,death
-1,Kolkata Knight Riders,15,6,BJ Hodge,Harmeet Singh,MC Henriques,1,0,1,,0,0,0,0,0,False,,,,death
+1,Kolkata Knight Riders,13,5,BJ Hodge,PP Ojha,MC Henriques,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Kolkata Knight Riders,13,6,MC Henriques,PP Ojha,BJ Hodge,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Kolkata Knight Riders,14,1,BJ Hodge,SB Styris,MC Henriques,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Kolkata Knight Riders,14,2,MC Henriques,SB Styris,BJ Hodge,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Kolkata Knight Riders,14,3,BJ Hodge,SB Styris,MC Henriques,4,0,4,,0,0,0,0,0,False,,,,middle
+1,Kolkata Knight Riders,14,4,BJ Hodge,SB Styris,MC Henriques,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Kolkata Knight Riders,14,5,BJ Hodge,SB Styris,MC Henriques,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Kolkata Knight Riders,14,6,MC Henriques,SB Styris,BJ Hodge,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Kolkata Knight Riders,15,1,BJ Hodge,Harmeet Singh,MC Henriques,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Kolkata Knight Riders,15,2,MC Henriques,Harmeet Singh,BJ Hodge,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Kolkata Knight Riders,15,3,BJ Hodge,Harmeet Singh,MC Henriques,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Kolkata Knight Riders,15,4,MC Henriques,Harmeet Singh,BJ Hodge,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Kolkata Knight Riders,15,5,BJ Hodge,Harmeet Singh,MC Henriques,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Kolkata Knight Riders,15,6,BJ Hodge,Harmeet Singh,MC Henriques,1,0,1,,0,0,0,0,0,False,,,,middle
 1,Kolkata Knight Riders,16,1,BJ Hodge,SB Styris,MC Henriques,4,0,4,,0,0,0,0,0,False,,,,death
 1,Kolkata Knight Riders,16,2,BJ Hodge,SB Styris,MC Henriques,4,0,4,,0,0,0,0,0,False,,,,death
 1,Kolkata Knight Riders,16,3,BJ Hodge,SB Styris,MC Henriques,0,0,0,,0,0,0,0,0,True,caught,BJ Hodge,HH Gibbs,death
@@ -142,18 +142,18 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Deccan Chargers,4,4,VVS Laxman,I Sharma,HH Gibbs,0,0,0,,0,0,0,0,0,False,,,,powerplay
 2,Deccan Chargers,4,5,VVS Laxman,I Sharma,HH Gibbs,0,0,0,,0,0,0,0,0,False,,,,powerplay
 2,Deccan Chargers,4,6,VVS Laxman,I Sharma,HH Gibbs,0,0,0,,0,0,0,0,0,False,,,,powerplay
-2,Deccan Chargers,5,1,HH Gibbs,AB Dinda,VVS Laxman,1,0,1,,0,0,0,0,0,False,,,,middle
-2,Deccan Chargers,5,2,VVS Laxman,AB Dinda,HH Gibbs,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Deccan Chargers,5,3,VVS Laxman,AB Dinda,HH Gibbs,4,0,4,,0,0,0,0,0,False,,,,middle
-2,Deccan Chargers,5,4,VVS Laxman,AB Dinda,HH Gibbs,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Deccan Chargers,5,5,VVS Laxman,AB Dinda,HH Gibbs,0,0,0,,0,0,0,0,0,True,run out,VVS Laxman,"LR Shukla, BB McCullum",middle
-2,Deccan Chargers,5,6,RG Sharma,AB Dinda,HH Gibbs,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Deccan Chargers,6,1,HH Gibbs,I Sharma,RG Sharma,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Deccan Chargers,6,2,HH Gibbs,I Sharma,RG Sharma,1,0,1,,0,0,0,0,0,False,,,,middle
-2,Deccan Chargers,6,3,RG Sharma,I Sharma,HH Gibbs,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Deccan Chargers,6,4,RG Sharma,I Sharma,HH Gibbs,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Deccan Chargers,6,5,RG Sharma,I Sharma,HH Gibbs,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Deccan Chargers,6,6,RG Sharma,I Sharma,HH Gibbs,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Deccan Chargers,5,1,HH Gibbs,AB Dinda,VVS Laxman,1,0,1,,0,0,0,0,0,False,,,,powerplay
+2,Deccan Chargers,5,2,VVS Laxman,AB Dinda,HH Gibbs,0,0,0,,0,0,0,0,0,False,,,,powerplay
+2,Deccan Chargers,5,3,VVS Laxman,AB Dinda,HH Gibbs,4,0,4,,0,0,0,0,0,False,,,,powerplay
+2,Deccan Chargers,5,4,VVS Laxman,AB Dinda,HH Gibbs,0,0,0,,0,0,0,0,0,False,,,,powerplay
+2,Deccan Chargers,5,5,VVS Laxman,AB Dinda,HH Gibbs,0,0,0,,0,0,0,0,0,True,run out,VVS Laxman,"LR Shukla, BB McCullum",powerplay
+2,Deccan Chargers,5,6,RG Sharma,AB Dinda,HH Gibbs,0,0,0,,0,0,0,0,0,False,,,,powerplay
+2,Deccan Chargers,6,1,HH Gibbs,I Sharma,RG Sharma,0,0,0,,0,0,0,0,0,False,,,,powerplay
+2,Deccan Chargers,6,2,HH Gibbs,I Sharma,RG Sharma,1,0,1,,0,0,0,0,0,False,,,,powerplay
+2,Deccan Chargers,6,3,RG Sharma,I Sharma,HH Gibbs,0,0,0,,0,0,0,0,0,False,,,,powerplay
+2,Deccan Chargers,6,4,RG Sharma,I Sharma,HH Gibbs,0,0,0,,0,0,0,0,0,False,,,,powerplay
+2,Deccan Chargers,6,5,RG Sharma,I Sharma,HH Gibbs,0,0,0,,0,0,0,0,0,False,,,,powerplay
+2,Deccan Chargers,6,6,RG Sharma,I Sharma,HH Gibbs,1,0,1,,0,0,0,0,0,False,,,,powerplay
 2,Deccan Chargers,7,1,RG Sharma,M Kartik,HH Gibbs,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Deccan Chargers,7,2,RG Sharma,M Kartik,HH Gibbs,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Deccan Chargers,7,3,RG Sharma,M Kartik,HH Gibbs,0,0,0,,0,0,0,0,0,False,,,,middle
@@ -169,32 +169,32 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Deccan Chargers,9,1,HH Gibbs,M Kartik,RG Sharma,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Deccan Chargers,9,2,RG Sharma,M Kartik,HH Gibbs,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Deccan Chargers,9,3,RG Sharma,M Kartik,HH Gibbs,1,0,1,,0,0,0,0,0,False,,,,middle
-2,Deccan Chargers,9,4,HH Gibbs,M Kartik,RG Sharma,1,0,1,,0,0,0,0,0,False,,,,death
-2,Deccan Chargers,9,5,RG Sharma,M Kartik,HH Gibbs,2,0,2,,0,0,0,0,0,False,,,,death
-2,Deccan Chargers,9,6,RG Sharma,M Kartik,HH Gibbs,1,0,1,,0,0,0,0,0,False,,,,death
-2,Deccan Chargers,10,1,RG Sharma,AB Agarkar,HH Gibbs,6,0,6,,0,0,0,0,0,False,,,,death
-2,Deccan Chargers,10,2,RG Sharma,AB Agarkar,HH Gibbs,4,0,4,,0,0,0,0,0,False,,,,death
-2,Deccan Chargers,10,3,RG Sharma,AB Agarkar,HH Gibbs,1,0,1,,0,0,0,0,0,False,,,,death
-2,Deccan Chargers,10,4.wides,HH Gibbs,AB Agarkar,RG Sharma,0,1,1,wides,1,0,0,0,0,False,,,,death
-2,Deccan Chargers,10,4,HH Gibbs,AB Agarkar,RG Sharma,1,0,1,,0,0,0,0,0,False,,,,death
-2,Deccan Chargers,10,5,RG Sharma,AB Agarkar,HH Gibbs,0,0,0,,0,0,0,0,0,False,,,,death
-2,Deccan Chargers,10,6,RG Sharma,AB Agarkar,HH Gibbs,4,0,4,,0,0,0,0,0,False,,,,death
-2,Deccan Chargers,11,1,HH Gibbs,M Kartik,RG Sharma,2,0,2,,0,0,0,0,0,False,,,,death
-2,Deccan Chargers,11,2,HH Gibbs,M Kartik,RG Sharma,1,0,1,,0,0,0,0,0,False,,,,death
-2,Deccan Chargers,11,3,RG Sharma,M Kartik,HH Gibbs,0,0,0,,0,0,0,0,0,False,,,,death
-2,Deccan Chargers,11,4,RG Sharma,M Kartik,HH Gibbs,4,0,4,,0,0,0,0,0,False,,,,death
-2,Deccan Chargers,11,5,RG Sharma,M Kartik,HH Gibbs,0,0,0,,0,0,0,0,0,False,,,,death
-2,Deccan Chargers,11,6,RG Sharma,M Kartik,HH Gibbs,1,0,1,,0,0,0,0,0,False,,,,death
-2,Deccan Chargers,12,1,RG Sharma,CH Gayle,HH Gibbs,1,0,1,,0,0,0,0,0,False,,,,death
-2,Deccan Chargers,12,2,HH Gibbs,CH Gayle,RG Sharma,4,0,4,,0,0,0,0,0,False,,,,death
-2,Deccan Chargers,12,3,HH Gibbs,CH Gayle,RG Sharma,0,0,0,,0,0,0,0,0,False,,,,death
-2,Deccan Chargers,12,4,HH Gibbs,CH Gayle,RG Sharma,6,0,6,,0,0,0,0,0,False,,,,death
-2,Deccan Chargers,12,5,HH Gibbs,CH Gayle,RG Sharma,3,0,3,,0,0,0,0,0,False,,,,death
-2,Deccan Chargers,12,6,RG Sharma,CH Gayle,HH Gibbs,0,0,0,,0,0,0,0,0,False,,,,death
-2,Deccan Chargers,13,1,HH Gibbs,M Kartik,RG Sharma,0,1,1,byes,0,0,1,0,0,False,,,,death
-2,Deccan Chargers,13,2,RG Sharma,M Kartik,HH Gibbs,6,0,6,,0,0,0,0,0,False,,,,death
-2,Deccan Chargers,13,3,RG Sharma,M Kartik,HH Gibbs,1,0,1,,0,0,0,0,0,False,,,,death
-2,Deccan Chargers,13,4,HH Gibbs,M Kartik,RG Sharma,1,0,1,,0,0,0,0,0,False,,,,death
-2,Deccan Chargers,13,5,RG Sharma,M Kartik,HH Gibbs,0,0,0,,0,0,0,0,0,False,,,,death
-2,Deccan Chargers,13,6,RG Sharma,M Kartik,HH Gibbs,0,0,0,,0,0,0,0,0,False,,,,death
-2,Deccan Chargers,14,1,HH Gibbs,MC Henriques,RG Sharma,4,0,4,,0,0,0,0,0,False,,,,death
+2,Deccan Chargers,9,4,HH Gibbs,M Kartik,RG Sharma,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Deccan Chargers,9,5,RG Sharma,M Kartik,HH Gibbs,2,0,2,,0,0,0,0,0,False,,,,middle
+2,Deccan Chargers,9,6,RG Sharma,M Kartik,HH Gibbs,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Deccan Chargers,10,1,RG Sharma,AB Agarkar,HH Gibbs,6,0,6,,0,0,0,0,0,False,,,,middle
+2,Deccan Chargers,10,2,RG Sharma,AB Agarkar,HH Gibbs,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Deccan Chargers,10,3,RG Sharma,AB Agarkar,HH Gibbs,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Deccan Chargers,10,4.wides,HH Gibbs,AB Agarkar,RG Sharma,0,1,1,wides,1,0,0,0,0,False,,,,middle
+2,Deccan Chargers,10,4,HH Gibbs,AB Agarkar,RG Sharma,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Deccan Chargers,10,5,RG Sharma,AB Agarkar,HH Gibbs,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Deccan Chargers,10,6,RG Sharma,AB Agarkar,HH Gibbs,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Deccan Chargers,11,1,HH Gibbs,M Kartik,RG Sharma,2,0,2,,0,0,0,0,0,False,,,,middle
+2,Deccan Chargers,11,2,HH Gibbs,M Kartik,RG Sharma,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Deccan Chargers,11,3,RG Sharma,M Kartik,HH Gibbs,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Deccan Chargers,11,4,RG Sharma,M Kartik,HH Gibbs,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Deccan Chargers,11,5,RG Sharma,M Kartik,HH Gibbs,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Deccan Chargers,11,6,RG Sharma,M Kartik,HH Gibbs,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Deccan Chargers,12,1,RG Sharma,CH Gayle,HH Gibbs,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Deccan Chargers,12,2,HH Gibbs,CH Gayle,RG Sharma,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Deccan Chargers,12,3,HH Gibbs,CH Gayle,RG Sharma,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Deccan Chargers,12,4,HH Gibbs,CH Gayle,RG Sharma,6,0,6,,0,0,0,0,0,False,,,,middle
+2,Deccan Chargers,12,5,HH Gibbs,CH Gayle,RG Sharma,3,0,3,,0,0,0,0,0,False,,,,middle
+2,Deccan Chargers,12,6,RG Sharma,CH Gayle,HH Gibbs,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Deccan Chargers,13,1,HH Gibbs,M Kartik,RG Sharma,0,1,1,byes,0,0,1,0,0,False,,,,middle
+2,Deccan Chargers,13,2,RG Sharma,M Kartik,HH Gibbs,6,0,6,,0,0,0,0,0,False,,,,middle
+2,Deccan Chargers,13,3,RG Sharma,M Kartik,HH Gibbs,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Deccan Chargers,13,4,HH Gibbs,M Kartik,RG Sharma,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Deccan Chargers,13,5,RG Sharma,M Kartik,HH Gibbs,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Deccan Chargers,13,6,RG Sharma,M Kartik,HH Gibbs,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Deccan Chargers,14,1,HH Gibbs,MC Henriques,RG Sharma,4,0,4,,0,0,0,0,0,False,,,,middle

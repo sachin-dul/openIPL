@@ -35,7 +35,7 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 1,Chennai Super Kings,6,3,SK Raina,JH Kallis,ML Hayden,0,0,0,,0,0,0,0,0,False,,,,powerplay
 1,Chennai Super Kings,6,4,SK Raina,JH Kallis,ML Hayden,0,0,0,,0,0,0,0,0,True,caught,SK Raina,RE van der Merwe,powerplay
 1,Chennai Super Kings,6,5,MS Dhoni,JH Kallis,ML Hayden,0,0,0,,0,0,0,0,0,False,,,,powerplay
-1,Chennai Super Kings,6,6,MS Dhoni,JH Kallis,ML Hayden,4,0,4,,0,0,0,0,0,False,,,,middle
+1,Chennai Super Kings,6,6,MS Dhoni,JH Kallis,ML Hayden,4,0,4,,0,0,0,0,0,False,,,,powerplay
 1,Chennai Super Kings,7,1,ML Hayden,A Kumble,MS Dhoni,1,0,1,,0,0,0,0,0,False,,,,middle
 1,Chennai Super Kings,7,2,MS Dhoni,A Kumble,ML Hayden,0,0,0,,0,0,0,0,0,False,,,,middle
 1,Chennai Super Kings,7,3,MS Dhoni,A Kumble,ML Hayden,0,0,0,,0,0,0,0,0,False,,,,middle
@@ -76,20 +76,20 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 1,Chennai Super Kings,13,2,JDP Oram,RE van der Merwe,ML Hayden,1,0,1,,0,0,0,0,0,False,,,,middle
 1,Chennai Super Kings,13,3,ML Hayden,RE van der Merwe,JDP Oram,6,0,6,,0,0,0,0,0,False,,,,middle
 1,Chennai Super Kings,13,4,ML Hayden,RE van der Merwe,JDP Oram,1,0,1,,0,0,0,0,0,False,,,,middle
-1,Chennai Super Kings,13,5,JDP Oram,RE van der Merwe,ML Hayden,0,0,0,,0,0,0,0,0,False,,,,death
-1,Chennai Super Kings,13,6,JDP Oram,RE van der Merwe,ML Hayden,0,0,0,,0,0,0,0,0,False,,,,death
-1,Chennai Super Kings,14,1,ML Hayden,A Kumble,JDP Oram,0,0,0,,0,0,0,0,0,False,,,,death
-1,Chennai Super Kings,14,2,ML Hayden,A Kumble,JDP Oram,0,0,0,,0,0,0,0,0,True,caught,ML Hayden,R Vinay Kumar,death
-1,Chennai Super Kings,14,3,JDP Oram,A Kumble,S Badrinath,1,0,1,,0,0,0,0,0,False,,,,death
-1,Chennai Super Kings,14,4,S Badrinath,A Kumble,JDP Oram,0,0,0,,0,0,0,0,0,False,,,,death
-1,Chennai Super Kings,14,5,S Badrinath,A Kumble,JDP Oram,0,0,0,,0,0,0,0,0,False,,,,death
-1,Chennai Super Kings,14,6,S Badrinath,A Kumble,JDP Oram,0,0,0,,0,0,0,0,0,False,,,,death
-1,Chennai Super Kings,15,1,JDP Oram,RE van der Merwe,S Badrinath,1,0,1,,0,0,0,0,0,False,,,,death
-1,Chennai Super Kings,15,2,S Badrinath,RE van der Merwe,JDP Oram,0,0,0,,0,0,0,0,0,False,,,,death
-1,Chennai Super Kings,15,3,S Badrinath,RE van der Merwe,JDP Oram,1,0,1,,0,0,0,0,0,False,,,,death
-1,Chennai Super Kings,15,4,JDP Oram,RE van der Merwe,S Badrinath,0,0,0,,0,0,0,0,0,False,,,,death
-1,Chennai Super Kings,15,5,JDP Oram,RE van der Merwe,S Badrinath,0,0,0,,0,0,0,0,0,False,,,,death
-1,Chennai Super Kings,15,6,JDP Oram,RE van der Merwe,S Badrinath,1,0,1,,0,0,0,0,0,False,,,,death
+1,Chennai Super Kings,13,5,JDP Oram,RE van der Merwe,ML Hayden,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Chennai Super Kings,13,6,JDP Oram,RE van der Merwe,ML Hayden,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Chennai Super Kings,14,1,ML Hayden,A Kumble,JDP Oram,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Chennai Super Kings,14,2,ML Hayden,A Kumble,JDP Oram,0,0,0,,0,0,0,0,0,True,caught,ML Hayden,R Vinay Kumar,middle
+1,Chennai Super Kings,14,3,JDP Oram,A Kumble,S Badrinath,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Chennai Super Kings,14,4,S Badrinath,A Kumble,JDP Oram,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Chennai Super Kings,14,5,S Badrinath,A Kumble,JDP Oram,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Chennai Super Kings,14,6,S Badrinath,A Kumble,JDP Oram,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Chennai Super Kings,15,1,JDP Oram,RE van der Merwe,S Badrinath,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Chennai Super Kings,15,2,S Badrinath,RE van der Merwe,JDP Oram,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Chennai Super Kings,15,3,S Badrinath,RE van der Merwe,JDP Oram,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Chennai Super Kings,15,4,JDP Oram,RE van der Merwe,S Badrinath,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Chennai Super Kings,15,5,JDP Oram,RE van der Merwe,S Badrinath,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Chennai Super Kings,15,6,JDP Oram,RE van der Merwe,S Badrinath,1,0,1,,0,0,0,0,0,False,,,,middle
 1,Chennai Super Kings,16,1,JDP Oram,B Akhil,S Badrinath,1,0,1,,0,0,0,0,0,False,,,,death
 1,Chennai Super Kings,16,2,S Badrinath,B Akhil,JDP Oram,0,0,0,,0,0,0,0,0,False,,,,death
 1,Chennai Super Kings,16,3,S Badrinath,B Akhil,JDP Oram,0,0,0,,0,0,0,0,0,False,,,,death
@@ -155,7 +155,7 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Royal Challengers Bangalore,6,3,V Kohli,L Balaji,LRPL Taylor,1,0,1,,0,0,0,0,0,False,,,,powerplay
 2,Royal Challengers Bangalore,6,4,LRPL Taylor,L Balaji,V Kohli,0,0,0,,0,0,0,0,0,False,,,,powerplay
 2,Royal Challengers Bangalore,6,5,LRPL Taylor,L Balaji,V Kohli,1,0,1,,0,0,0,0,0,False,,,,powerplay
-2,Royal Challengers Bangalore,6,6,V Kohli,L Balaji,LRPL Taylor,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,6,6,V Kohli,L Balaji,LRPL Taylor,0,0,0,,0,0,0,0,0,False,,,,powerplay
 2,Royal Challengers Bangalore,7,1,LRPL Taylor,JA Morkel,V Kohli,2,0,2,,0,0,0,0,0,False,,,,middle
 2,Royal Challengers Bangalore,7,2,LRPL Taylor,JA Morkel,V Kohli,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Royal Challengers Bangalore,7,3,V Kohli,JA Morkel,LRPL Taylor,0,0,0,,0,0,0,0,0,False,,,,middle
@@ -196,20 +196,20 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Royal Challengers Bangalore,13,2,V Kohli,M Muralitharan,LRPL Taylor,4,0,4,,0,0,0,0,0,False,,,,middle
 2,Royal Challengers Bangalore,13,3,V Kohli,M Muralitharan,LRPL Taylor,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Royal Challengers Bangalore,13,4,V Kohli,M Muralitharan,LRPL Taylor,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Royal Challengers Bangalore,13,5,V Kohli,M Muralitharan,LRPL Taylor,0,0,0,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,13,6,V Kohli,M Muralitharan,LRPL Taylor,6,0,6,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,14,1,LRPL Taylor,SB Jakati,V Kohli,0,0,0,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,14,2,LRPL Taylor,SB Jakati,V Kohli,1,0,1,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,14,3,V Kohli,SB Jakati,LRPL Taylor,0,0,0,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,14,4,V Kohli,SB Jakati,LRPL Taylor,6,0,6,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,14,5,V Kohli,SB Jakati,LRPL Taylor,1,0,1,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,14,6,LRPL Taylor,SB Jakati,V Kohli,1,0,1,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,15,1,LRPL Taylor,L Balaji,V Kohli,1,0,1,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,15,2,V Kohli,L Balaji,LRPL Taylor,0,0,0,,0,0,0,0,0,True,caught,V Kohli,JDP Oram,death
-2,Royal Challengers Bangalore,15,3,MV Boucher,L Balaji,LRPL Taylor,0,0,0,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,15,4,MV Boucher,L Balaji,LRPL Taylor,0,0,0,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,15,5,MV Boucher,L Balaji,LRPL Taylor,4,0,4,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,15,6,MV Boucher,L Balaji,LRPL Taylor,1,0,1,,0,0,0,0,0,False,,,,death
+2,Royal Challengers Bangalore,13,5,V Kohli,M Muralitharan,LRPL Taylor,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,13,6,V Kohli,M Muralitharan,LRPL Taylor,6,0,6,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,14,1,LRPL Taylor,SB Jakati,V Kohli,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,14,2,LRPL Taylor,SB Jakati,V Kohli,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,14,3,V Kohli,SB Jakati,LRPL Taylor,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,14,4,V Kohli,SB Jakati,LRPL Taylor,6,0,6,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,14,5,V Kohli,SB Jakati,LRPL Taylor,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,14,6,LRPL Taylor,SB Jakati,V Kohli,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,15,1,LRPL Taylor,L Balaji,V Kohli,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,15,2,V Kohli,L Balaji,LRPL Taylor,0,0,0,,0,0,0,0,0,True,caught,V Kohli,JDP Oram,middle
+2,Royal Challengers Bangalore,15,3,MV Boucher,L Balaji,LRPL Taylor,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,15,4,MV Boucher,L Balaji,LRPL Taylor,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,15,5,MV Boucher,L Balaji,LRPL Taylor,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,15,6,MV Boucher,L Balaji,LRPL Taylor,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Royal Challengers Bangalore,16,1,MV Boucher,M Muralitharan,LRPL Taylor,0,0,0,,0,0,0,0,0,True,caught,MV Boucher,ML Hayden,death
 2,Royal Challengers Bangalore,16,2,RE van der Merwe,M Muralitharan,LRPL Taylor,0,0,0,,0,0,0,0,0,False,,,,death
 2,Royal Challengers Bangalore,16,3,RE van der Merwe,M Muralitharan,LRPL Taylor,1,0,1,,0,0,0,0,0,False,,,,death

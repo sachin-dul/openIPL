@@ -162,8 +162,8 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Kings XI Punjab,6,3,MS Bisla,SK Warne,RS Bopara,0,0,0,,0,0,0,0,0,False,,,,powerplay
 2,Kings XI Punjab,6,4.wides,MS Bisla,SK Warne,RS Bopara,0,1,1,wides,1,0,0,0,0,False,,,,powerplay
 2,Kings XI Punjab,6,4,MS Bisla,SK Warne,RS Bopara,4,0,4,,0,0,0,0,0,False,,,,powerplay
-2,Kings XI Punjab,6,5,MS Bisla,SK Warne,RS Bopara,6,0,6,,0,0,0,0,0,False,,,,middle
-2,Kings XI Punjab,6,6,MS Bisla,SK Warne,RS Bopara,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,6,5,MS Bisla,SK Warne,RS Bopara,6,0,6,,0,0,0,0,0,False,,,,powerplay
+2,Kings XI Punjab,6,6,MS Bisla,SK Warne,RS Bopara,1,0,1,,0,0,0,0,0,False,,,,powerplay
 2,Kings XI Punjab,7,1,MS Bisla,SK Trivedi,RS Bopara,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Kings XI Punjab,7,2,MS Bisla,SK Trivedi,RS Bopara,2,0,2,,0,0,0,0,0,False,,,,middle
 2,Kings XI Punjab,7,3,MS Bisla,SK Trivedi,RS Bopara,0,1,1,legbyes,0,0,0,1,0,False,,,,middle
@@ -203,22 +203,22 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Kings XI Punjab,12,6,RS Bopara,AC Voges,DPMD Jayawardene,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Kings XI Punjab,13,1,DPMD Jayawardene,MM Patel,RS Bopara,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Kings XI Punjab,13,2,DPMD Jayawardene,MM Patel,RS Bopara,1,0,1,,0,0,0,0,0,False,,,,middle
-2,Kings XI Punjab,13,3,RS Bopara,MM Patel,DPMD Jayawardene,0,0,0,,0,0,0,0,0,True,caught,RS Bopara,SK Trivedi,death
-2,Kings XI Punjab,13,4,DPMD Jayawardene,MM Patel,IK Pathan,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,13,5,IK Pathan,MM Patel,DPMD Jayawardene,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,13,6,DPMD Jayawardene,MM Patel,IK Pathan,0,0,0,,0,0,0,0,0,True,run out,IK Pathan,AA Jhunjhunwala,death
-2,Kings XI Punjab,14,1,M Kaif,AC Voges,DPMD Jayawardene,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,14,2,M Kaif,AC Voges,DPMD Jayawardene,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,14,3,M Kaif,AC Voges,DPMD Jayawardene,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,14,4,DPMD Jayawardene,AC Voges,M Kaif,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,14,5,M Kaif,AC Voges,DPMD Jayawardene,4,0,4,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,14,6,M Kaif,AC Voges,DPMD Jayawardene,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,15,1,M Kaif,YK Pathan,DPMD Jayawardene,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,15,2,DPMD Jayawardene,YK Pathan,M Kaif,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,15,3,M Kaif,YK Pathan,DPMD Jayawardene,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,15,4,DPMD Jayawardene,YK Pathan,M Kaif,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,15,5,M Kaif,YK Pathan,DPMD Jayawardene,0,0,0,,0,0,0,0,0,True,lbw,M Kaif,,death
-2,Kings XI Punjab,15,6,PP Chawla,YK Pathan,DPMD Jayawardene,1,0,1,,0,0,0,0,0,False,,,,death
+2,Kings XI Punjab,13,3,RS Bopara,MM Patel,DPMD Jayawardene,0,0,0,,0,0,0,0,0,True,caught,RS Bopara,SK Trivedi,middle
+2,Kings XI Punjab,13,4,DPMD Jayawardene,MM Patel,IK Pathan,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,13,5,IK Pathan,MM Patel,DPMD Jayawardene,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,13,6,DPMD Jayawardene,MM Patel,IK Pathan,0,0,0,,0,0,0,0,0,True,run out,IK Pathan,AA Jhunjhunwala,middle
+2,Kings XI Punjab,14,1,M Kaif,AC Voges,DPMD Jayawardene,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,14,2,M Kaif,AC Voges,DPMD Jayawardene,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,14,3,M Kaif,AC Voges,DPMD Jayawardene,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,14,4,DPMD Jayawardene,AC Voges,M Kaif,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,14,5,M Kaif,AC Voges,DPMD Jayawardene,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,14,6,M Kaif,AC Voges,DPMD Jayawardene,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,15,1,M Kaif,YK Pathan,DPMD Jayawardene,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,15,2,DPMD Jayawardene,YK Pathan,M Kaif,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,15,3,M Kaif,YK Pathan,DPMD Jayawardene,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,15,4,DPMD Jayawardene,YK Pathan,M Kaif,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,15,5,M Kaif,YK Pathan,DPMD Jayawardene,0,0,0,,0,0,0,0,0,True,lbw,M Kaif,,middle
+2,Kings XI Punjab,15,6,PP Chawla,YK Pathan,DPMD Jayawardene,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Kings XI Punjab,16,1,PP Chawla,SK Warne,DPMD Jayawardene,0,0,0,,0,0,0,0,0,False,,,,death
 2,Kings XI Punjab,16,2,PP Chawla,SK Warne,DPMD Jayawardene,0,0,0,,0,0,0,0,0,False,,,,death
 2,Kings XI Punjab,16,3,PP Chawla,SK Warne,DPMD Jayawardene,1,0,1,,0,0,0,0,0,False,,,,death

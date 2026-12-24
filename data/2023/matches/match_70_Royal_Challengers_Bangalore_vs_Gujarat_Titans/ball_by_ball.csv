@@ -93,7 +93,7 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 1,Royal Challengers Bangalore,15,4,Anuj Rawat,Yash Dayal,V Kohli,0,0,0,,0,0,0,0,0,False,,,,middle
 1,Royal Challengers Bangalore,15,5,Anuj Rawat,Yash Dayal,V Kohli,1,0,1,,0,0,0,0,0,False,,,,middle
 1,Royal Challengers Bangalore,15,6,V Kohli,Yash Dayal,Anuj Rawat,2,0,2,,0,0,0,0,0,False,,,,middle
-1,Royal Challengers Bangalore,16,1.wides,Anuj Rawat,MM Sharma,V Kohli,0,1,1,wides,1,0,0,0,0,False,,,,middle
+1,Royal Challengers Bangalore,16,1.wides,Anuj Rawat,MM Sharma,V Kohli,0,1,1,wides,1,0,0,0,0,False,,,,death
 1,Royal Challengers Bangalore,16,1,Anuj Rawat,MM Sharma,V Kohli,1,0,1,,0,0,0,0,0,False,,,,death
 1,Royal Challengers Bangalore,16,2,V Kohli,MM Sharma,Anuj Rawat,4,0,4,,0,0,0,0,0,False,,,,death
 1,Royal Challengers Bangalore,16,3,V Kohli,MM Sharma,Anuj Rawat,1,0,1,,0,0,0,0,0,False,,,,death
@@ -159,8 +159,8 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Gujarat Titans,6,2,Shubman Gill,WD Parnell,V Shankar,1,0,1,,0,0,0,0,0,False,,,,powerplay
 2,Gujarat Titans,6,3,V Shankar,WD Parnell,Shubman Gill,6,0,6,,0,0,0,0,0,False,,,,powerplay
 2,Gujarat Titans,6,4,V Shankar,WD Parnell,Shubman Gill,4,0,4,,0,0,0,0,0,False,,,,powerplay
-2,Gujarat Titans,6,5,V Shankar,WD Parnell,Shubman Gill,1,0,1,,0,0,0,0,0,False,,,,middle
-2,Gujarat Titans,6,6,Shubman Gill,WD Parnell,V Shankar,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Gujarat Titans,6,5,V Shankar,WD Parnell,Shubman Gill,1,0,1,,0,0,0,0,0,False,,,,powerplay
+2,Gujarat Titans,6,6,Shubman Gill,WD Parnell,V Shankar,0,0,0,,0,0,0,0,0,False,,,,powerplay
 2,Gujarat Titans,7,1,V Shankar,H Sharma,Shubman Gill,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Gujarat Titans,7,2,Shubman Gill,H Sharma,V Shankar,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Gujarat Titans,7,3,V Shankar,H Sharma,Shubman Gill,0,4,4,byes,0,0,4,0,0,False,,,,middle
@@ -200,22 +200,22 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Gujarat Titans,12,6,Shubman Gill,HV Patel,V Shankar,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Gujarat Titans,13,1,Shubman Gill,MG Bracewell,V Shankar,2,0,2,,0,0,0,0,0,False,,,,middle
 2,Gujarat Titans,13,2,Shubman Gill,MG Bracewell,V Shankar,2,0,2,,0,0,0,0,0,False,,,,middle
-2,Gujarat Titans,13,3,Shubman Gill,MG Bracewell,V Shankar,0,0,0,,0,0,0,0,0,False,,,,death
-2,Gujarat Titans,13,4,Shubman Gill,MG Bracewell,V Shankar,6,0,6,,0,0,0,0,0,False,,,,death
-2,Gujarat Titans,13,5,Shubman Gill,MG Bracewell,V Shankar,0,0,0,,0,0,0,0,0,False,,,,death
-2,Gujarat Titans,13,6,Shubman Gill,MG Bracewell,V Shankar,6,0,6,,0,0,0,0,0,False,,,,death
-2,Gujarat Titans,14,1,V Shankar,Mohammed Siraj,Shubman Gill,1,0,1,,0,0,0,0,0,False,,,,death
-2,Gujarat Titans,14,2,Shubman Gill,Mohammed Siraj,V Shankar,1,0,1,,0,0,0,0,0,False,,,,death
-2,Gujarat Titans,14,3,V Shankar,Mohammed Siraj,Shubman Gill,1,0,1,,0,0,0,0,0,False,,,,death
-2,Gujarat Titans,14,4,Shubman Gill,Mohammed Siraj,V Shankar,1,0,1,,0,0,0,0,0,False,,,,death
-2,Gujarat Titans,14,5,V Shankar,Mohammed Siraj,Shubman Gill,4,0,4,,0,0,0,0,0,False,,,,death
-2,Gujarat Titans,14,6,V Shankar,Mohammed Siraj,Shubman Gill,1,0,1,,0,0,0,0,0,False,,,,death
-2,Gujarat Titans,15,1,V Shankar,Vijaykumar Vyshak,Shubman Gill,0,0,0,,0,0,0,0,0,False,,,,death
-2,Gujarat Titans,15,2,V Shankar,Vijaykumar Vyshak,Shubman Gill,4,0,4,,0,0,0,0,0,False,,,,death
-2,Gujarat Titans,15,3,V Shankar,Vijaykumar Vyshak,Shubman Gill,4,0,4,,0,0,0,0,0,False,,,,death
-2,Gujarat Titans,15,4,V Shankar,Vijaykumar Vyshak,Shubman Gill,6,0,6,,0,0,0,0,0,False,,,,death
-2,Gujarat Titans,15,5,V Shankar,Vijaykumar Vyshak,Shubman Gill,0,0,0,,0,0,0,0,0,True,caught,V Shankar,V Kohli,death
-2,Gujarat Titans,15,6,MD Shanaka,Vijaykumar Vyshak,Shubman Gill,0,0,0,,0,0,0,0,0,False,,,,death
+2,Gujarat Titans,13,3,Shubman Gill,MG Bracewell,V Shankar,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Gujarat Titans,13,4,Shubman Gill,MG Bracewell,V Shankar,6,0,6,,0,0,0,0,0,False,,,,middle
+2,Gujarat Titans,13,5,Shubman Gill,MG Bracewell,V Shankar,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Gujarat Titans,13,6,Shubman Gill,MG Bracewell,V Shankar,6,0,6,,0,0,0,0,0,False,,,,middle
+2,Gujarat Titans,14,1,V Shankar,Mohammed Siraj,Shubman Gill,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Gujarat Titans,14,2,Shubman Gill,Mohammed Siraj,V Shankar,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Gujarat Titans,14,3,V Shankar,Mohammed Siraj,Shubman Gill,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Gujarat Titans,14,4,Shubman Gill,Mohammed Siraj,V Shankar,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Gujarat Titans,14,5,V Shankar,Mohammed Siraj,Shubman Gill,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Gujarat Titans,14,6,V Shankar,Mohammed Siraj,Shubman Gill,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Gujarat Titans,15,1,V Shankar,Vijaykumar Vyshak,Shubman Gill,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Gujarat Titans,15,2,V Shankar,Vijaykumar Vyshak,Shubman Gill,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Gujarat Titans,15,3,V Shankar,Vijaykumar Vyshak,Shubman Gill,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Gujarat Titans,15,4,V Shankar,Vijaykumar Vyshak,Shubman Gill,6,0,6,,0,0,0,0,0,False,,,,middle
+2,Gujarat Titans,15,5,V Shankar,Vijaykumar Vyshak,Shubman Gill,0,0,0,,0,0,0,0,0,True,caught,V Shankar,V Kohli,middle
+2,Gujarat Titans,15,6,MD Shanaka,Vijaykumar Vyshak,Shubman Gill,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Gujarat Titans,16,1.wides,Shubman Gill,HV Patel,MD Shanaka,0,1,1,wides,1,0,0,0,0,False,,,,death
 2,Gujarat Titans,16,1,Shubman Gill,HV Patel,MD Shanaka,1,0,1,,0,0,0,0,0,False,,,,death
 2,Gujarat Titans,16,2,MD Shanaka,HV Patel,Shubman Gill,0,0,0,,0,0,0,0,0,False,,,,death

@@ -160,7 +160,7 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Chennai Super Kings,6,3,MEK Hussey,A Mishra,M Vijay,1,0,1,,0,0,0,0,0,False,,,,powerplay
 2,Chennai Super Kings,6,4,M Vijay,A Mishra,MEK Hussey,1,0,1,,0,0,0,0,0,False,,,,powerplay
 2,Chennai Super Kings,6,5,MEK Hussey,A Mishra,M Vijay,4,0,4,,0,0,0,0,0,False,,,,powerplay
-2,Chennai Super Kings,6,6,MEK Hussey,A Mishra,M Vijay,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Chennai Super Kings,6,6,MEK Hussey,A Mishra,M Vijay,0,0,0,,0,0,0,0,0,False,,,,powerplay
 2,Chennai Super Kings,7,1,M Vijay,KV Sharma,MEK Hussey,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Chennai Super Kings,7,2,M Vijay,KV Sharma,MEK Hussey,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Chennai Super Kings,7,3,M Vijay,KV Sharma,MEK Hussey,1,0,1,,0,0,0,0,0,False,,,,middle
@@ -201,21 +201,21 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Chennai Super Kings,13,2,MS Dhoni,DJG Sammy,SK Raina,4,0,4,,0,0,0,0,0,False,,,,middle
 2,Chennai Super Kings,13,3,MS Dhoni,DJG Sammy,SK Raina,2,0,2,,0,0,0,0,0,False,,,,middle
 2,Chennai Super Kings,13,4,MS Dhoni,DJG Sammy,SK Raina,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Chennai Super Kings,13,5,MS Dhoni,DJG Sammy,SK Raina,4,0,4,,0,0,0,0,0,False,,,,death
-2,Chennai Super Kings,13,6,MS Dhoni,DJG Sammy,SK Raina,1,0,1,,0,0,0,0,0,False,,,,death
-2,Chennai Super Kings,14,1,MS Dhoni,A Mishra,SK Raina,1,0,1,,0,0,0,0,0,False,,,,death
-2,Chennai Super Kings,14,2,SK Raina,A Mishra,MS Dhoni,0,0,0,,0,0,0,0,0,True,caught,SK Raina,DJG Sammy,death
-2,Chennai Super Kings,14,3,DJ Bravo,A Mishra,MS Dhoni,0,0,0,,0,0,0,0,0,False,,,,death
-2,Chennai Super Kings,14,4,DJ Bravo,A Mishra,MS Dhoni,2,0,2,,0,0,0,0,0,False,,,,death
-2,Chennai Super Kings,14,5,DJ Bravo,A Mishra,MS Dhoni,1,0,1,,0,0,0,0,0,False,,,,death
-2,Chennai Super Kings,14,6,MS Dhoni,A Mishra,DJ Bravo,1,0,1,,0,0,0,0,0,False,,,,death
-2,Chennai Super Kings,15,1.noballs,MS Dhoni,I Sharma,DJ Bravo,0,1,1,noballs,0,1,0,0,0,False,,,,death
-2,Chennai Super Kings,15,1,MS Dhoni,I Sharma,DJ Bravo,0,0,0,,0,0,0,0,0,False,,,,death
-2,Chennai Super Kings,15,2,MS Dhoni,I Sharma,DJ Bravo,4,0,4,,0,0,0,0,0,False,,,,death
-2,Chennai Super Kings,15,3,MS Dhoni,I Sharma,DJ Bravo,4,0,4,,0,0,0,0,0,False,,,,death
-2,Chennai Super Kings,15,4,MS Dhoni,I Sharma,DJ Bravo,1,0,1,,0,0,0,0,0,False,,,,death
-2,Chennai Super Kings,15,5,DJ Bravo,I Sharma,MS Dhoni,0,0,0,,0,0,0,0,0,False,,,,death
-2,Chennai Super Kings,15,6,DJ Bravo,I Sharma,MS Dhoni,1,0,1,,0,0,0,0,0,False,,,,death
+2,Chennai Super Kings,13,5,MS Dhoni,DJG Sammy,SK Raina,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Chennai Super Kings,13,6,MS Dhoni,DJG Sammy,SK Raina,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Chennai Super Kings,14,1,MS Dhoni,A Mishra,SK Raina,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Chennai Super Kings,14,2,SK Raina,A Mishra,MS Dhoni,0,0,0,,0,0,0,0,0,True,caught,SK Raina,DJG Sammy,middle
+2,Chennai Super Kings,14,3,DJ Bravo,A Mishra,MS Dhoni,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Chennai Super Kings,14,4,DJ Bravo,A Mishra,MS Dhoni,2,0,2,,0,0,0,0,0,False,,,,middle
+2,Chennai Super Kings,14,5,DJ Bravo,A Mishra,MS Dhoni,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Chennai Super Kings,14,6,MS Dhoni,A Mishra,DJ Bravo,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Chennai Super Kings,15,1.noballs,MS Dhoni,I Sharma,DJ Bravo,0,1,1,noballs,0,1,0,0,0,False,,,,middle
+2,Chennai Super Kings,15,1,MS Dhoni,I Sharma,DJ Bravo,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Chennai Super Kings,15,2,MS Dhoni,I Sharma,DJ Bravo,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Chennai Super Kings,15,3,MS Dhoni,I Sharma,DJ Bravo,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Chennai Super Kings,15,4,MS Dhoni,I Sharma,DJ Bravo,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Chennai Super Kings,15,5,DJ Bravo,I Sharma,MS Dhoni,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Chennai Super Kings,15,6,DJ Bravo,I Sharma,MS Dhoni,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Chennai Super Kings,16,1,DJ Bravo,KV Sharma,MS Dhoni,0,0,0,,0,0,0,0,0,False,,,,death
 2,Chennai Super Kings,16,2,DJ Bravo,KV Sharma,MS Dhoni,0,0,0,,0,0,0,0,0,False,,,,death
 2,Chennai Super Kings,16,3,DJ Bravo,KV Sharma,MS Dhoni,0,0,0,,0,0,0,0,0,False,,,,death

@@ -36,7 +36,7 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 1,Kings XI Punjab,6,4,SD Chitnis,UT Yadav,DJ Hussey,1,0,1,,0,0,0,0,0,False,,,,powerplay
 1,Kings XI Punjab,6,5,DJ Hussey,UT Yadav,SD Chitnis,0,0,0,,0,0,0,0,0,True,caught,DJ Hussey,IK Pathan,powerplay
 1,Kings XI Punjab,6,6,Azhar Mahmood,UT Yadav,SD Chitnis,0,0,0,,0,0,0,0,0,False,,,,powerplay
-1,Kings XI Punjab,7,1.wides,SD Chitnis,VR Aaron,Azhar Mahmood,0,1,1,wides,1,0,0,0,0,False,,,,powerplay
+1,Kings XI Punjab,7,1.wides,SD Chitnis,VR Aaron,Azhar Mahmood,0,1,1,wides,1,0,0,0,0,False,,,,middle
 1,Kings XI Punjab,7,1,SD Chitnis,VR Aaron,Azhar Mahmood,0,0,0,,0,0,0,0,0,False,,,,middle
 1,Kings XI Punjab,7,2,SD Chitnis,VR Aaron,Azhar Mahmood,0,0,0,,0,0,0,0,0,False,,,,middle
 1,Kings XI Punjab,7,3,SD Chitnis,VR Aaron,Azhar Mahmood,0,0,0,,0,0,0,0,0,False,,,,middle
@@ -156,9 +156,9 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Delhi Daredevils,6,2,DA Warner,P Kumar,UBT Chand,0,0,0,,0,0,0,0,0,False,,,,powerplay
 2,Delhi Daredevils,6,3,DA Warner,P Kumar,UBT Chand,0,0,0,,0,0,0,0,0,False,,,,powerplay
 2,Delhi Daredevils,6,4.wides,DA Warner,P Kumar,UBT Chand,0,5,5,wides,5,0,0,0,0,False,,,,powerplay
-2,Delhi Daredevils,6,4,DA Warner,P Kumar,UBT Chand,1,0,1,,0,0,0,0,0,False,,,,middle
-2,Delhi Daredevils,6,5,UBT Chand,P Kumar,DA Warner,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Delhi Daredevils,6,6,UBT Chand,P Kumar,DA Warner,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Delhi Daredevils,6,4,DA Warner,P Kumar,UBT Chand,1,0,1,,0,0,0,0,0,False,,,,powerplay
+2,Delhi Daredevils,6,5,UBT Chand,P Kumar,DA Warner,0,0,0,,0,0,0,0,0,False,,,,powerplay
+2,Delhi Daredevils,6,6,UBT Chand,P Kumar,DA Warner,0,0,0,,0,0,0,0,0,False,,,,powerplay
 2,Delhi Daredevils,7,1,DA Warner,P Awana,UBT Chand,6,0,6,,0,0,0,0,0,False,,,,middle
 2,Delhi Daredevils,7,2,DA Warner,P Awana,UBT Chand,4,0,4,,0,0,0,0,0,False,,,,middle
 2,Delhi Daredevils,7,3,DA Warner,P Awana,UBT Chand,0,0,0,,0,0,0,0,0,False,,,,middle
@@ -196,25 +196,25 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Delhi Daredevils,12,3,DA Warner,PP Chawla,Y Venugopal Rao,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Delhi Daredevils,12,4,DA Warner,PP Chawla,Y Venugopal Rao,4,0,4,,0,0,0,0,0,False,,,,middle
 2,Delhi Daredevils,12,5,DA Warner,PP Chawla,Y Venugopal Rao,2,0,2,,0,0,0,0,0,False,,,,middle
-2,Delhi Daredevils,12,6,DA Warner,PP Chawla,Y Venugopal Rao,0,0,0,,0,0,0,0,0,False,,,,death
-2,Delhi Daredevils,13,1,Y Venugopal Rao,RJ Harris,DA Warner,1,0,1,,0,0,0,0,0,False,,,,death
-2,Delhi Daredevils,13,2,DA Warner,RJ Harris,Y Venugopal Rao,0,0,0,,0,0,0,0,0,False,,,,death
-2,Delhi Daredevils,13,3,DA Warner,RJ Harris,Y Venugopal Rao,1,0,1,,0,0,0,0,0,False,,,,death
-2,Delhi Daredevils,13,4,Y Venugopal Rao,RJ Harris,DA Warner,1,0,1,,0,0,0,0,0,False,,,,death
-2,Delhi Daredevils,13,5,DA Warner,RJ Harris,Y Venugopal Rao,0,0,0,,0,0,0,0,0,True,caught,DA Warner,Mandeep Singh,death
-2,Delhi Daredevils,13,6,IK Pathan,RJ Harris,Y Venugopal Rao,4,0,4,,0,0,0,0,0,False,,,,death
-2,Delhi Daredevils,14,1,Y Venugopal Rao,PP Chawla,IK Pathan,1,0,1,,0,0,0,0,0,False,,,,death
-2,Delhi Daredevils,14,2,IK Pathan,PP Chawla,Y Venugopal Rao,0,0,0,,0,0,0,0,0,False,,,,death
-2,Delhi Daredevils,14,3,IK Pathan,PP Chawla,Y Venugopal Rao,0,2,2,legbyes,0,0,0,2,0,False,,,,death
-2,Delhi Daredevils,14,4,IK Pathan,PP Chawla,Y Venugopal Rao,0,0,0,,0,0,0,0,0,False,,,,death
-2,Delhi Daredevils,14,5,IK Pathan,PP Chawla,Y Venugopal Rao,1,0,1,,0,0,0,0,0,False,,,,death
-2,Delhi Daredevils,14,6,Y Venugopal Rao,PP Chawla,IK Pathan,0,0,0,,0,0,0,0,0,False,,,,death
-2,Delhi Daredevils,15,1,IK Pathan,RJ Harris,Y Venugopal Rao,0,0,0,,0,0,0,0,0,False,,,,death
-2,Delhi Daredevils,15,2,IK Pathan,RJ Harris,Y Venugopal Rao,0,0,0,,0,0,0,0,0,True,caught,IK Pathan,Azhar Mahmood,death
-2,Delhi Daredevils,15,3,DPMD Jayawardene,RJ Harris,Y Venugopal Rao,1,0,1,,0,0,0,0,0,False,,,,death
-2,Delhi Daredevils,15,4,Y Venugopal Rao,RJ Harris,DPMD Jayawardene,0,0,0,,0,0,0,0,0,False,,,,death
-2,Delhi Daredevils,15,5,Y Venugopal Rao,RJ Harris,DPMD Jayawardene,0,0,0,,0,0,0,0,0,False,,,,death
-2,Delhi Daredevils,15,6,Y Venugopal Rao,RJ Harris,DPMD Jayawardene,0,0,0,,0,0,0,0,0,False,,,,death
+2,Delhi Daredevils,12,6,DA Warner,PP Chawla,Y Venugopal Rao,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Delhi Daredevils,13,1,Y Venugopal Rao,RJ Harris,DA Warner,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Delhi Daredevils,13,2,DA Warner,RJ Harris,Y Venugopal Rao,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Delhi Daredevils,13,3,DA Warner,RJ Harris,Y Venugopal Rao,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Delhi Daredevils,13,4,Y Venugopal Rao,RJ Harris,DA Warner,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Delhi Daredevils,13,5,DA Warner,RJ Harris,Y Venugopal Rao,0,0,0,,0,0,0,0,0,True,caught,DA Warner,Mandeep Singh,middle
+2,Delhi Daredevils,13,6,IK Pathan,RJ Harris,Y Venugopal Rao,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Delhi Daredevils,14,1,Y Venugopal Rao,PP Chawla,IK Pathan,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Delhi Daredevils,14,2,IK Pathan,PP Chawla,Y Venugopal Rao,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Delhi Daredevils,14,3,IK Pathan,PP Chawla,Y Venugopal Rao,0,2,2,legbyes,0,0,0,2,0,False,,,,middle
+2,Delhi Daredevils,14,4,IK Pathan,PP Chawla,Y Venugopal Rao,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Delhi Daredevils,14,5,IK Pathan,PP Chawla,Y Venugopal Rao,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Delhi Daredevils,14,6,Y Venugopal Rao,PP Chawla,IK Pathan,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Delhi Daredevils,15,1,IK Pathan,RJ Harris,Y Venugopal Rao,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Delhi Daredevils,15,2,IK Pathan,RJ Harris,Y Venugopal Rao,0,0,0,,0,0,0,0,0,True,caught,IK Pathan,Azhar Mahmood,middle
+2,Delhi Daredevils,15,3,DPMD Jayawardene,RJ Harris,Y Venugopal Rao,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Delhi Daredevils,15,4,Y Venugopal Rao,RJ Harris,DPMD Jayawardene,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Delhi Daredevils,15,5,Y Venugopal Rao,RJ Harris,DPMD Jayawardene,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Delhi Daredevils,15,6,Y Venugopal Rao,RJ Harris,DPMD Jayawardene,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Delhi Daredevils,16,1,DPMD Jayawardene,P Awana,Y Venugopal Rao,0,0,0,,0,0,0,0,0,False,,,,death
 2,Delhi Daredevils,16,2,DPMD Jayawardene,P Awana,Y Venugopal Rao,0,0,0,,0,0,0,0,0,False,,,,death
 2,Delhi Daredevils,16,3,DPMD Jayawardene,P Awana,Y Venugopal Rao,0,0,0,,0,0,0,0,0,False,,,,death

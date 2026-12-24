@@ -31,11 +31,11 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 1,Delhi Daredevils,5,5,KK Nair,Sandeep Sharma,SS Iyer,1,0,1,,0,0,0,0,0,False,,,,powerplay
 1,Delhi Daredevils,5,6,SS Iyer,Sandeep Sharma,KK Nair,0,0,0,,0,0,0,0,0,True,caught and bowled,SS Iyer,,powerplay
 1,Delhi Daredevils,6,1,KK Nair,MM Sharma,RR Pant,0,0,0,,0,0,0,0,0,False,,,,powerplay
-1,Delhi Daredevils,6,2,KK Nair,MM Sharma,RR Pant,1,0,1,,0,0,0,0,0,False,,,,middle
-1,Delhi Daredevils,6,3,RR Pant,MM Sharma,KK Nair,0,0,0,,0,0,0,0,0,False,,,,middle
-1,Delhi Daredevils,6,4,RR Pant,MM Sharma,KK Nair,2,0,2,,0,0,0,0,0,False,,,,middle
-1,Delhi Daredevils,6,5,RR Pant,MM Sharma,KK Nair,0,0,0,,0,0,0,0,0,False,,,,middle
-1,Delhi Daredevils,6,6,RR Pant,MM Sharma,KK Nair,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Delhi Daredevils,6,2,KK Nair,MM Sharma,RR Pant,1,0,1,,0,0,0,0,0,False,,,,powerplay
+1,Delhi Daredevils,6,3,RR Pant,MM Sharma,KK Nair,0,0,0,,0,0,0,0,0,False,,,,powerplay
+1,Delhi Daredevils,6,4,RR Pant,MM Sharma,KK Nair,2,0,2,,0,0,0,0,0,False,,,,powerplay
+1,Delhi Daredevils,6,5,RR Pant,MM Sharma,KK Nair,0,0,0,,0,0,0,0,0,False,,,,powerplay
+1,Delhi Daredevils,6,6,RR Pant,MM Sharma,KK Nair,0,0,0,,0,0,0,0,0,False,,,,powerplay
 1,Delhi Daredevils,7,1,KK Nair,AR Patel,RR Pant,0,0,0,,0,0,0,0,0,True,bowled,KK Nair,,middle
 1,Delhi Daredevils,7,2,CJ Anderson,AR Patel,RR Pant,0,0,0,,0,0,0,0,0,False,,,,middle
 1,Delhi Daredevils,7,3,CJ Anderson,AR Patel,RR Pant,1,0,1,,0,0,0,0,0,False,,,,middle
@@ -68,30 +68,30 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 1,Delhi Daredevils,11,5,CJ Anderson,AR Patel,K Rabada,0,0,0,,0,0,0,0,0,False,,,,middle
 1,Delhi Daredevils,11,6,CJ Anderson,AR Patel,K Rabada,6,0,6,,0,0,0,0,0,False,,,,middle
 1,Delhi Daredevils,12,1,K Rabada,GJ Maxwell,CJ Anderson,0,0,0,,0,0,0,0,0,False,,,,middle
-1,Delhi Daredevils,12,2,K Rabada,GJ Maxwell,CJ Anderson,0,0,0,,0,0,0,0,0,False,,,,death
-1,Delhi Daredevils,12,3,K Rabada,GJ Maxwell,CJ Anderson,2,0,2,,0,0,0,0,0,False,,,,death
-1,Delhi Daredevils,12,4,K Rabada,GJ Maxwell,CJ Anderson,1,0,1,,0,0,0,0,0,False,,,,death
-1,Delhi Daredevils,12,5,CJ Anderson,GJ Maxwell,K Rabada,2,0,2,,0,0,0,0,0,False,,,,death
-1,Delhi Daredevils,12,6,CJ Anderson,GJ Maxwell,K Rabada,0,0,0,,0,0,0,0,0,False,,,,death
-1,Delhi Daredevils,13,1.wides,K Rabada,AR Patel,CJ Anderson,0,1,1,wides,1,0,0,0,0,False,,,,death
-1,Delhi Daredevils,13,1,K Rabada,AR Patel,CJ Anderson,0,0,0,,0,0,0,0,0,False,,,,death
-1,Delhi Daredevils,13,2,K Rabada,AR Patel,CJ Anderson,0,0,0,,0,0,0,0,0,False,,,,death
-1,Delhi Daredevils,13,3,K Rabada,AR Patel,CJ Anderson,1,0,1,,0,0,0,0,0,False,,,,death
-1,Delhi Daredevils,13,4,CJ Anderson,AR Patel,K Rabada,1,0,1,,0,0,0,0,0,False,,,,death
-1,Delhi Daredevils,13,5,K Rabada,AR Patel,CJ Anderson,0,0,0,,0,0,0,0,0,False,,,,death
-1,Delhi Daredevils,13,6,K Rabada,AR Patel,CJ Anderson,4,0,4,,0,0,0,0,0,False,,,,death
-1,Delhi Daredevils,14,1,CJ Anderson,GJ Maxwell,K Rabada,0,0,0,,0,0,0,0,0,False,,,,death
-1,Delhi Daredevils,14,2,CJ Anderson,GJ Maxwell,K Rabada,0,0,0,,0,0,0,0,0,False,,,,death
-1,Delhi Daredevils,14,3,CJ Anderson,GJ Maxwell,K Rabada,0,0,0,,0,0,0,0,0,False,,,,death
-1,Delhi Daredevils,14,4,CJ Anderson,GJ Maxwell,K Rabada,0,0,0,,0,0,0,0,0,False,,,,death
-1,Delhi Daredevils,14,5,CJ Anderson,GJ Maxwell,K Rabada,1,0,1,,0,0,0,0,0,False,,,,death
-1,Delhi Daredevils,14,6,K Rabada,GJ Maxwell,CJ Anderson,0,0,0,,0,0,0,0,0,False,,,,death
-1,Delhi Daredevils,15,1,CJ Anderson,VR Aaron,K Rabada,0,0,0,,0,0,0,0,0,True,bowled,CJ Anderson,,death
-1,Delhi Daredevils,15,2,A Mishra,VR Aaron,K Rabada,0,0,0,,0,0,0,0,0,False,,,,death
-1,Delhi Daredevils,15,3,A Mishra,VR Aaron,K Rabada,0,0,0,,0,0,0,0,0,False,,,,death
-1,Delhi Daredevils,15,4,A Mishra,VR Aaron,K Rabada,1,0,1,,0,0,0,0,0,False,,,,death
-1,Delhi Daredevils,15,5,K Rabada,VR Aaron,A Mishra,0,0,0,,0,0,0,0,0,False,,,,death
-1,Delhi Daredevils,15,6,K Rabada,VR Aaron,A Mishra,0,0,0,,0,0,0,0,0,False,,,,death
+1,Delhi Daredevils,12,2,K Rabada,GJ Maxwell,CJ Anderson,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Delhi Daredevils,12,3,K Rabada,GJ Maxwell,CJ Anderson,2,0,2,,0,0,0,0,0,False,,,,middle
+1,Delhi Daredevils,12,4,K Rabada,GJ Maxwell,CJ Anderson,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Delhi Daredevils,12,5,CJ Anderson,GJ Maxwell,K Rabada,2,0,2,,0,0,0,0,0,False,,,,middle
+1,Delhi Daredevils,12,6,CJ Anderson,GJ Maxwell,K Rabada,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Delhi Daredevils,13,1.wides,K Rabada,AR Patel,CJ Anderson,0,1,1,wides,1,0,0,0,0,False,,,,middle
+1,Delhi Daredevils,13,1,K Rabada,AR Patel,CJ Anderson,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Delhi Daredevils,13,2,K Rabada,AR Patel,CJ Anderson,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Delhi Daredevils,13,3,K Rabada,AR Patel,CJ Anderson,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Delhi Daredevils,13,4,CJ Anderson,AR Patel,K Rabada,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Delhi Daredevils,13,5,K Rabada,AR Patel,CJ Anderson,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Delhi Daredevils,13,6,K Rabada,AR Patel,CJ Anderson,4,0,4,,0,0,0,0,0,False,,,,middle
+1,Delhi Daredevils,14,1,CJ Anderson,GJ Maxwell,K Rabada,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Delhi Daredevils,14,2,CJ Anderson,GJ Maxwell,K Rabada,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Delhi Daredevils,14,3,CJ Anderson,GJ Maxwell,K Rabada,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Delhi Daredevils,14,4,CJ Anderson,GJ Maxwell,K Rabada,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Delhi Daredevils,14,5,CJ Anderson,GJ Maxwell,K Rabada,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Delhi Daredevils,14,6,K Rabada,GJ Maxwell,CJ Anderson,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Delhi Daredevils,15,1,CJ Anderson,VR Aaron,K Rabada,0,0,0,,0,0,0,0,0,True,bowled,CJ Anderson,,middle
+1,Delhi Daredevils,15,2,A Mishra,VR Aaron,K Rabada,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Delhi Daredevils,15,3,A Mishra,VR Aaron,K Rabada,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Delhi Daredevils,15,4,A Mishra,VR Aaron,K Rabada,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Delhi Daredevils,15,5,K Rabada,VR Aaron,A Mishra,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Delhi Daredevils,15,6,K Rabada,VR Aaron,A Mishra,0,0,0,,0,0,0,0,0,False,,,,middle
 1,Delhi Daredevils,16,1.wides,A Mishra,Sandeep Sharma,K Rabada,0,1,1,wides,1,0,0,0,0,False,,,,death
 1,Delhi Daredevils,16,1,A Mishra,Sandeep Sharma,K Rabada,1,0,1,,0,0,0,0,0,False,,,,death
 1,Delhi Daredevils,16,2,K Rabada,Sandeep Sharma,A Mishra,0,0,0,,0,0,0,0,0,False,,,,death
@@ -122,37 +122,37 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Kings XI Punjab,2,6,HM Amla,K Rabada,MJ Guptill,4,0,4,,0,0,0,0,0,False,,,,powerplay
 2,Kings XI Punjab,3,1,MJ Guptill,CH Morris,HM Amla,1,0,1,,0,0,0,0,0,False,,,,powerplay
 2,Kings XI Punjab,3,2,HM Amla,CH Morris,MJ Guptill,0,0,0,,0,0,0,0,0,False,,,,powerplay
-2,Kings XI Punjab,3,3,HM Amla,CH Morris,MJ Guptill,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Kings XI Punjab,3,4,HM Amla,CH Morris,MJ Guptill,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Kings XI Punjab,3,5,HM Amla,CH Morris,MJ Guptill,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Kings XI Punjab,3,6,HM Amla,CH Morris,MJ Guptill,1,0,1,,0,0,0,0,0,False,,,,middle
-2,Kings XI Punjab,4,1,HM Amla,K Rabada,MJ Guptill,2,0,2,,0,0,0,0,0,False,,,,middle
-2,Kings XI Punjab,4,2,HM Amla,K Rabada,MJ Guptill,1,0,1,,0,0,0,0,0,False,,,,middle
-2,Kings XI Punjab,4,3,MJ Guptill,K Rabada,HM Amla,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Kings XI Punjab,4,4,MJ Guptill,K Rabada,HM Amla,4,0,4,,0,0,0,0,0,False,,,,middle
-2,Kings XI Punjab,4,5,MJ Guptill,K Rabada,HM Amla,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Kings XI Punjab,4,6,MJ Guptill,K Rabada,HM Amla,4,0,4,,0,0,0,0,0,False,,,,middle
-2,Kings XI Punjab,5,1,HM Amla,CH Morris,MJ Guptill,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Kings XI Punjab,5,2,HM Amla,CH Morris,MJ Guptill,3,0,3,,0,0,0,0,0,False,,,,middle
-2,Kings XI Punjab,5,3,MJ Guptill,CH Morris,HM Amla,6,0,6,,0,0,0,0,0,False,,,,middle
-2,Kings XI Punjab,5,4,MJ Guptill,CH Morris,HM Amla,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Kings XI Punjab,5,5,MJ Guptill,CH Morris,HM Amla,1,0,1,,0,0,0,0,0,False,,,,middle
-2,Kings XI Punjab,5,6,HM Amla,CH Morris,MJ Guptill,1,0,1,,0,0,0,0,0,False,,,,middle
-2,Kings XI Punjab,6,1,HM Amla,Mohammed Shami,MJ Guptill,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,6,2.wides,HM Amla,Mohammed Shami,MJ Guptill,0,1,1,wides,1,0,0,0,0,False,,,,death
-2,Kings XI Punjab,6,2,HM Amla,Mohammed Shami,MJ Guptill,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,6,3,HM Amla,Mohammed Shami,MJ Guptill,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,6,4,MJ Guptill,Mohammed Shami,HM Amla,4,0,4,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,6,5,MJ Guptill,Mohammed Shami,HM Amla,4,0,4,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,6,6,MJ Guptill,Mohammed Shami,HM Amla,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,7,1,MJ Guptill,A Mishra,HM Amla,6,0,6,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,7,2,MJ Guptill,A Mishra,HM Amla,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,7,3,HM Amla,A Mishra,MJ Guptill,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,7,4,MJ Guptill,A Mishra,HM Amla,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,7,5,MJ Guptill,A Mishra,HM Amla,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,7,6,MJ Guptill,A Mishra,HM Amla,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,8,1,MJ Guptill,S Nadeem,HM Amla,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,8,2,HM Amla,S Nadeem,MJ Guptill,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,8,3,MJ Guptill,S Nadeem,HM Amla,6,0,6,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,8,4,MJ Guptill,S Nadeem,HM Amla,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,8,5,MJ Guptill,S Nadeem,HM Amla,1,0,1,,0,0,0,0,0,False,,,,death
+2,Kings XI Punjab,3,3,HM Amla,CH Morris,MJ Guptill,0,0,0,,0,0,0,0,0,False,,,,powerplay
+2,Kings XI Punjab,3,4,HM Amla,CH Morris,MJ Guptill,0,0,0,,0,0,0,0,0,False,,,,powerplay
+2,Kings XI Punjab,3,5,HM Amla,CH Morris,MJ Guptill,0,0,0,,0,0,0,0,0,False,,,,powerplay
+2,Kings XI Punjab,3,6,HM Amla,CH Morris,MJ Guptill,1,0,1,,0,0,0,0,0,False,,,,powerplay
+2,Kings XI Punjab,4,1,HM Amla,K Rabada,MJ Guptill,2,0,2,,0,0,0,0,0,False,,,,powerplay
+2,Kings XI Punjab,4,2,HM Amla,K Rabada,MJ Guptill,1,0,1,,0,0,0,0,0,False,,,,powerplay
+2,Kings XI Punjab,4,3,MJ Guptill,K Rabada,HM Amla,0,0,0,,0,0,0,0,0,False,,,,powerplay
+2,Kings XI Punjab,4,4,MJ Guptill,K Rabada,HM Amla,4,0,4,,0,0,0,0,0,False,,,,powerplay
+2,Kings XI Punjab,4,5,MJ Guptill,K Rabada,HM Amla,0,0,0,,0,0,0,0,0,False,,,,powerplay
+2,Kings XI Punjab,4,6,MJ Guptill,K Rabada,HM Amla,4,0,4,,0,0,0,0,0,False,,,,powerplay
+2,Kings XI Punjab,5,1,HM Amla,CH Morris,MJ Guptill,0,0,0,,0,0,0,0,0,False,,,,powerplay
+2,Kings XI Punjab,5,2,HM Amla,CH Morris,MJ Guptill,3,0,3,,0,0,0,0,0,False,,,,powerplay
+2,Kings XI Punjab,5,3,MJ Guptill,CH Morris,HM Amla,6,0,6,,0,0,0,0,0,False,,,,powerplay
+2,Kings XI Punjab,5,4,MJ Guptill,CH Morris,HM Amla,0,0,0,,0,0,0,0,0,False,,,,powerplay
+2,Kings XI Punjab,5,5,MJ Guptill,CH Morris,HM Amla,1,0,1,,0,0,0,0,0,False,,,,powerplay
+2,Kings XI Punjab,5,6,HM Amla,CH Morris,MJ Guptill,1,0,1,,0,0,0,0,0,False,,,,powerplay
+2,Kings XI Punjab,6,1,HM Amla,Mohammed Shami,MJ Guptill,0,0,0,,0,0,0,0,0,False,,,,powerplay
+2,Kings XI Punjab,6,2.wides,HM Amla,Mohammed Shami,MJ Guptill,0,1,1,wides,1,0,0,0,0,False,,,,powerplay
+2,Kings XI Punjab,6,2,HM Amla,Mohammed Shami,MJ Guptill,0,0,0,,0,0,0,0,0,False,,,,powerplay
+2,Kings XI Punjab,6,3,HM Amla,Mohammed Shami,MJ Guptill,1,0,1,,0,0,0,0,0,False,,,,powerplay
+2,Kings XI Punjab,6,4,MJ Guptill,Mohammed Shami,HM Amla,4,0,4,,0,0,0,0,0,False,,,,powerplay
+2,Kings XI Punjab,6,5,MJ Guptill,Mohammed Shami,HM Amla,4,0,4,,0,0,0,0,0,False,,,,powerplay
+2,Kings XI Punjab,6,6,MJ Guptill,Mohammed Shami,HM Amla,1,0,1,,0,0,0,0,0,False,,,,powerplay
+2,Kings XI Punjab,7,1,MJ Guptill,A Mishra,HM Amla,6,0,6,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,7,2,MJ Guptill,A Mishra,HM Amla,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,7,3,HM Amla,A Mishra,MJ Guptill,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,7,4,MJ Guptill,A Mishra,HM Amla,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,7,5,MJ Guptill,A Mishra,HM Amla,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,7,6,MJ Guptill,A Mishra,HM Amla,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,8,1,MJ Guptill,S Nadeem,HM Amla,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,8,2,HM Amla,S Nadeem,MJ Guptill,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,8,3,MJ Guptill,S Nadeem,HM Amla,6,0,6,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,8,4,MJ Guptill,S Nadeem,HM Amla,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,8,5,MJ Guptill,S Nadeem,HM Amla,1,0,1,,0,0,0,0,0,False,,,,middle

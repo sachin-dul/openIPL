@@ -79,19 +79,19 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 1,Kings XI Punjab,13,3,M Vijay,JP Faulkner,DA Miller,0,0,0,,0,0,0,0,0,False,,,,middle
 1,Kings XI Punjab,13,4,M Vijay,JP Faulkner,DA Miller,1,0,1,,0,0,0,0,0,False,,,,middle
 1,Kings XI Punjab,13,5,DA Miller,JP Faulkner,M Vijay,1,0,1,,0,0,0,0,0,False,,,,middle
-1,Kings XI Punjab,13,6,M Vijay,JP Faulkner,DA Miller,1,0,1,,0,0,0,0,0,False,,,,death
-1,Kings XI Punjab,14,1,M Vijay,S Kaushik,DA Miller,0,0,0,,0,0,0,0,0,True,caught,M Vijay,DJ Bravo,death
-1,Kings XI Punjab,14,2,WP Saha,S Kaushik,DA Miller,1,0,1,,0,0,0,0,0,False,,,,death
-1,Kings XI Punjab,14,3,DA Miller,S Kaushik,WP Saha,2,0,2,,0,0,0,0,0,False,,,,death
-1,Kings XI Punjab,14,4,DA Miller,S Kaushik,WP Saha,0,0,0,,0,0,0,0,0,False,,,,death
-1,Kings XI Punjab,14,5,DA Miller,S Kaushik,WP Saha,0,0,0,,0,0,0,0,0,False,,,,death
-1,Kings XI Punjab,14,6,DA Miller,S Kaushik,WP Saha,2,0,2,,0,0,0,0,0,False,,,,death
-1,Kings XI Punjab,15,1,WP Saha,DJ Bravo,DA Miller,1,0,1,,0,0,0,0,0,False,,,,death
-1,Kings XI Punjab,15,2,DA Miller,DJ Bravo,WP Saha,1,0,1,,0,0,0,0,0,False,,,,death
-1,Kings XI Punjab,15,3,WP Saha,DJ Bravo,DA Miller,0,0,0,,0,0,0,0,0,False,,,,death
-1,Kings XI Punjab,15,4,WP Saha,DJ Bravo,DA Miller,1,0,1,,0,0,0,0,0,False,,,,death
-1,Kings XI Punjab,15,5,DA Miller,DJ Bravo,WP Saha,1,0,1,,0,0,0,0,0,False,,,,death
-1,Kings XI Punjab,15,6,WP Saha,DJ Bravo,DA Miller,1,0,1,,0,0,0,0,0,False,,,,death
+1,Kings XI Punjab,13,6,M Vijay,JP Faulkner,DA Miller,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Kings XI Punjab,14,1,M Vijay,S Kaushik,DA Miller,0,0,0,,0,0,0,0,0,True,caught,M Vijay,DJ Bravo,middle
+1,Kings XI Punjab,14,2,WP Saha,S Kaushik,DA Miller,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Kings XI Punjab,14,3,DA Miller,S Kaushik,WP Saha,2,0,2,,0,0,0,0,0,False,,,,middle
+1,Kings XI Punjab,14,4,DA Miller,S Kaushik,WP Saha,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Kings XI Punjab,14,5,DA Miller,S Kaushik,WP Saha,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Kings XI Punjab,14,6,DA Miller,S Kaushik,WP Saha,2,0,2,,0,0,0,0,0,False,,,,middle
+1,Kings XI Punjab,15,1,WP Saha,DJ Bravo,DA Miller,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Kings XI Punjab,15,2,DA Miller,DJ Bravo,WP Saha,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Kings XI Punjab,15,3,WP Saha,DJ Bravo,DA Miller,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Kings XI Punjab,15,4,WP Saha,DJ Bravo,DA Miller,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Kings XI Punjab,15,5,DA Miller,DJ Bravo,WP Saha,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Kings XI Punjab,15,6,WP Saha,DJ Bravo,DA Miller,1,0,1,,0,0,0,0,0,False,,,,middle
 1,Kings XI Punjab,16,1,WP Saha,JP Faulkner,DA Miller,1,0,1,,0,0,0,0,0,False,,,,death
 1,Kings XI Punjab,16,2,DA Miller,JP Faulkner,WP Saha,4,0,4,,0,0,0,0,0,False,,,,death
 1,Kings XI Punjab,16,3,DA Miller,JP Faulkner,WP Saha,1,0,1,,0,0,0,0,0,False,,,,death
@@ -158,7 +158,7 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Gujarat Lions,6,4,KD Karthik,KC Cariappa,DR Smith,0,0,0,,0,0,0,0,0,False,,,,powerplay
 2,Gujarat Lions,6,5,KD Karthik,KC Cariappa,DR Smith,1,0,1,,0,0,0,0,0,False,,,,powerplay
 2,Gujarat Lions,6,6,DR Smith,KC Cariappa,KD Karthik,0,0,0,,0,0,0,0,0,False,,,,powerplay
-2,Gujarat Lions,7,1.wides,KD Karthik,AR Patel,DR Smith,0,1,1,wides,1,0,0,0,0,False,,,,powerplay
+2,Gujarat Lions,7,1.wides,KD Karthik,AR Patel,DR Smith,0,1,1,wides,1,0,0,0,0,False,,,,middle
 2,Gujarat Lions,7,1,KD Karthik,AR Patel,DR Smith,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Gujarat Lions,7,2,DR Smith,AR Patel,KD Karthik,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Gujarat Lions,7,3,DR Smith,AR Patel,KD Karthik,0,0,0,,0,0,0,0,0,True,caught,DR Smith,Gurkeerat Singh,middle

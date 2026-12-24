@@ -98,7 +98,7 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 1,Royal Challengers Bangalore,15,4,TM Dilshan,DR Smith,MA Agarwal,1,0,1,,0,0,0,0,0,False,,,,middle
 1,Royal Challengers Bangalore,15,5,MA Agarwal,DR Smith,TM Dilshan,1,0,1,,0,0,0,0,0,False,,,,middle
 1,Royal Challengers Bangalore,15,6,TM Dilshan,DR Smith,MA Agarwal,1,0,1,,0,0,0,0,0,False,,,,middle
-1,Royal Challengers Bangalore,16,1.wides,TM Dilshan,RP Singh,MA Agarwal,0,1,1,wides,1,0,0,0,0,False,,,,middle
+1,Royal Challengers Bangalore,16,1.wides,TM Dilshan,RP Singh,MA Agarwal,0,1,1,wides,1,0,0,0,0,False,,,,death
 1,Royal Challengers Bangalore,16,1,TM Dilshan,RP Singh,MA Agarwal,1,0,1,,0,0,0,0,0,False,,,,death
 1,Royal Challengers Bangalore,16,2,MA Agarwal,RP Singh,TM Dilshan,4,0,4,,0,0,0,0,0,False,,,,death
 1,Royal Challengers Bangalore,16,3,MA Agarwal,RP Singh,TM Dilshan,1,0,1,,0,0,0,0,0,False,,,,death
@@ -169,7 +169,7 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Mumbai Indians,6,3,KD Karthik,R Vinay Kumar,AT Rayudu,0,0,0,,0,0,0,0,0,False,,,,powerplay
 2,Mumbai Indians,6,4,KD Karthik,R Vinay Kumar,AT Rayudu,1,0,1,,0,0,0,0,0,False,,,,powerplay
 2,Mumbai Indians,6,5,AT Rayudu,R Vinay Kumar,KD Karthik,0,0,0,,0,0,0,0,0,False,,,,powerplay
-2,Mumbai Indians,6,6,AT Rayudu,R Vinay Kumar,KD Karthik,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,6,6,AT Rayudu,R Vinay Kumar,KD Karthik,1,0,1,,0,0,0,0,0,False,,,,powerplay
 2,Mumbai Indians,7,1,AT Rayudu,HV Patel,KD Karthik,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Mumbai Indians,7,2,AT Rayudu,HV Patel,KD Karthik,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Mumbai Indians,7,3,AT Rayudu,HV Patel,KD Karthik,0,0,0,,0,0,0,0,0,False,,,,middle
@@ -212,20 +212,20 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Mumbai Indians,13,2,KA Pollard,CH Gayle,AT Rayudu,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Mumbai Indians,13,3,AT Rayudu,CH Gayle,KA Pollard,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Mumbai Indians,13,4,AT Rayudu,CH Gayle,KA Pollard,4,0,4,,0,0,0,0,0,False,,,,middle
-2,Mumbai Indians,13,5,AT Rayudu,CH Gayle,KA Pollard,6,0,6,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,13,6,AT Rayudu,CH Gayle,KA Pollard,1,0,1,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,14,1,AT Rayudu,M Muralitharan,KA Pollard,1,0,1,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,14,2,KA Pollard,M Muralitharan,AT Rayudu,1,0,1,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,14,3,AT Rayudu,M Muralitharan,KA Pollard,0,0,0,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,14,4,AT Rayudu,M Muralitharan,KA Pollard,1,0,1,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,14,5,KA Pollard,M Muralitharan,AT Rayudu,0,0,0,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,14,6,KA Pollard,M Muralitharan,AT Rayudu,1,0,1,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,15,1,KA Pollard,CH Gayle,AT Rayudu,1,0,1,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,15,2,AT Rayudu,CH Gayle,KA Pollard,4,0,4,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,15,3,AT Rayudu,CH Gayle,KA Pollard,1,0,1,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,15,4,KA Pollard,CH Gayle,AT Rayudu,1,0,1,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,15,5,AT Rayudu,CH Gayle,KA Pollard,4,0,4,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,15,6,AT Rayudu,CH Gayle,KA Pollard,0,0,0,,0,0,0,0,0,False,,,,death
+2,Mumbai Indians,13,5,AT Rayudu,CH Gayle,KA Pollard,6,0,6,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,13,6,AT Rayudu,CH Gayle,KA Pollard,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,14,1,AT Rayudu,M Muralitharan,KA Pollard,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,14,2,KA Pollard,M Muralitharan,AT Rayudu,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,14,3,AT Rayudu,M Muralitharan,KA Pollard,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,14,4,AT Rayudu,M Muralitharan,KA Pollard,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,14,5,KA Pollard,M Muralitharan,AT Rayudu,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,14,6,KA Pollard,M Muralitharan,AT Rayudu,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,15,1,KA Pollard,CH Gayle,AT Rayudu,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,15,2,AT Rayudu,CH Gayle,KA Pollard,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,15,3,AT Rayudu,CH Gayle,KA Pollard,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,15,4,KA Pollard,CH Gayle,AT Rayudu,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,15,5,AT Rayudu,CH Gayle,KA Pollard,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,15,6,AT Rayudu,CH Gayle,KA Pollard,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Mumbai Indians,16,1,KA Pollard,HV Patel,AT Rayudu,0,0,0,,0,0,0,0,0,False,,,,death
 2,Mumbai Indians,16,2,KA Pollard,HV Patel,AT Rayudu,0,1,1,legbyes,0,0,0,1,0,False,,,,death
 2,Mumbai Indians,16,3,AT Rayudu,HV Patel,KA Pollard,1,0,1,,0,0,0,0,0,False,,,,death

@@ -35,8 +35,8 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 1,Pune Warriors,6,2,RV Uthappa,AD Mascarenhas,MN Samuels,0,0,0,,0,0,0,0,0,False,,,,powerplay
 1,Pune Warriors,6,3,RV Uthappa,AD Mascarenhas,MN Samuels,1,0,1,,0,0,0,0,0,False,,,,powerplay
 1,Pune Warriors,6,4,MN Samuels,AD Mascarenhas,RV Uthappa,0,0,0,,0,0,0,0,0,True,bowled,MN Samuels,,powerplay
-1,Pune Warriors,6,5,AD Mathews,AD Mascarenhas,RV Uthappa,0,0,0,,0,0,0,0,0,False,,,,middle
-1,Pune Warriors,6,6,AD Mathews,AD Mascarenhas,RV Uthappa,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Pune Warriors,6,5,AD Mathews,AD Mascarenhas,RV Uthappa,0,0,0,,0,0,0,0,0,False,,,,powerplay
+1,Pune Warriors,6,6,AD Mathews,AD Mascarenhas,RV Uthappa,0,0,0,,0,0,0,0,0,False,,,,powerplay
 1,Pune Warriors,7,1,RV Uthappa,P Kumar,AD Mathews,0,0,0,,0,0,0,0,0,False,,,,middle
 1,Pune Warriors,7,2,RV Uthappa,P Kumar,AD Mathews,0,0,0,,0,0,0,0,0,False,,,,middle
 1,Pune Warriors,7,3,RV Uthappa,P Kumar,AD Mathews,1,0,1,,0,0,0,0,0,False,,,,middle
@@ -77,22 +77,22 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 1,Pune Warriors,12,6,M Manhas,PP Chawla,RV Uthappa,0,0,0,,0,0,0,0,0,False,,,,middle
 1,Pune Warriors,13,1,RV Uthappa,AD Mascarenhas,M Manhas,0,0,0,,0,0,0,0,0,True,caught,RV Uthappa,Bipul Sharma,middle
 1,Pune Warriors,13,2,M Manhas,AD Mascarenhas,SPD Smith,1,0,1,,0,0,0,0,0,False,,,,middle
-1,Pune Warriors,13,3,SPD Smith,AD Mascarenhas,M Manhas,0,0,0,,0,0,0,0,0,False,,,,death
-1,Pune Warriors,13,4,SPD Smith,AD Mascarenhas,M Manhas,1,0,1,,0,0,0,0,0,False,,,,death
-1,Pune Warriors,13,5,M Manhas,AD Mascarenhas,SPD Smith,0,0,0,,0,0,0,0,0,False,,,,death
-1,Pune Warriors,13,6,M Manhas,AD Mascarenhas,SPD Smith,0,4,4,byes,0,0,4,0,0,False,,,,death
-1,Pune Warriors,14,1,SPD Smith,PP Chawla,M Manhas,2,0,2,,0,0,0,0,0,False,,,,death
-1,Pune Warriors,14,2,SPD Smith,PP Chawla,M Manhas,1,0,1,,0,0,0,0,0,False,,,,death
-1,Pune Warriors,14,3,M Manhas,PP Chawla,SPD Smith,1,0,1,,0,0,0,0,0,False,,,,death
-1,Pune Warriors,14,4,SPD Smith,PP Chawla,M Manhas,1,0,1,,0,0,0,0,0,False,,,,death
-1,Pune Warriors,14,5,M Manhas,PP Chawla,SPD Smith,1,0,1,,0,0,0,0,0,False,,,,death
-1,Pune Warriors,14,6,SPD Smith,PP Chawla,M Manhas,1,0,1,,0,0,0,0,0,False,,,,death
-1,Pune Warriors,15,1,SPD Smith,P Awana,M Manhas,0,0,0,,0,0,0,0,0,False,,,,death
-1,Pune Warriors,15,2,SPD Smith,P Awana,M Manhas,1,0,1,,0,0,0,0,0,False,,,,death
-1,Pune Warriors,15,3,M Manhas,P Awana,SPD Smith,0,0,0,,0,0,0,0,0,False,,,,death
-1,Pune Warriors,15,4,M Manhas,P Awana,SPD Smith,1,0,1,,0,0,0,0,0,False,,,,death
-1,Pune Warriors,15,5,SPD Smith,P Awana,M Manhas,0,0,0,,0,0,0,0,0,False,,,,death
-1,Pune Warriors,15,6,SPD Smith,P Awana,M Manhas,4,0,4,,0,0,0,0,0,False,,,,death
+1,Pune Warriors,13,3,SPD Smith,AD Mascarenhas,M Manhas,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Pune Warriors,13,4,SPD Smith,AD Mascarenhas,M Manhas,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Pune Warriors,13,5,M Manhas,AD Mascarenhas,SPD Smith,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Pune Warriors,13,6,M Manhas,AD Mascarenhas,SPD Smith,0,4,4,byes,0,0,4,0,0,False,,,,middle
+1,Pune Warriors,14,1,SPD Smith,PP Chawla,M Manhas,2,0,2,,0,0,0,0,0,False,,,,middle
+1,Pune Warriors,14,2,SPD Smith,PP Chawla,M Manhas,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Pune Warriors,14,3,M Manhas,PP Chawla,SPD Smith,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Pune Warriors,14,4,SPD Smith,PP Chawla,M Manhas,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Pune Warriors,14,5,M Manhas,PP Chawla,SPD Smith,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Pune Warriors,14,6,SPD Smith,PP Chawla,M Manhas,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Pune Warriors,15,1,SPD Smith,P Awana,M Manhas,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Pune Warriors,15,2,SPD Smith,P Awana,M Manhas,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Pune Warriors,15,3,M Manhas,P Awana,SPD Smith,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Pune Warriors,15,4,M Manhas,P Awana,SPD Smith,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Pune Warriors,15,5,SPD Smith,P Awana,M Manhas,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Pune Warriors,15,6,SPD Smith,P Awana,M Manhas,4,0,4,,0,0,0,0,0,False,,,,middle
 1,Pune Warriors,16,1,M Manhas,PP Chawla,SPD Smith,1,0,1,,0,0,0,0,0,False,,,,death
 1,Pune Warriors,16,2,SPD Smith,PP Chawla,M Manhas,2,0,2,,0,0,0,0,0,False,,,,death
 1,Pune Warriors,16,3,SPD Smith,PP Chawla,M Manhas,0,0,0,,0,0,0,0,0,False,,,,death
@@ -150,10 +150,10 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Kings XI Punjab,5,6,SE Marsh,MN Samuels,AC Gilchrist,4,0,4,,0,0,0,0,0,False,,,,powerplay
 2,Kings XI Punjab,6,1,AC Gilchrist,AD Mathews,SE Marsh,0,0,0,,0,0,0,0,0,False,,,,powerplay
 2,Kings XI Punjab,6,2,AC Gilchrist,AD Mathews,SE Marsh,4,0,4,,0,0,0,0,0,False,,,,powerplay
-2,Kings XI Punjab,6,3,AC Gilchrist,AD Mathews,SE Marsh,4,0,4,,0,0,0,0,0,False,,,,middle
-2,Kings XI Punjab,6,4,AC Gilchrist,AD Mathews,SE Marsh,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Kings XI Punjab,6,5,AC Gilchrist,AD Mathews,SE Marsh,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Kings XI Punjab,6,6,AC Gilchrist,AD Mathews,SE Marsh,2,0,2,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,6,3,AC Gilchrist,AD Mathews,SE Marsh,4,0,4,,0,0,0,0,0,False,,,,powerplay
+2,Kings XI Punjab,6,4,AC Gilchrist,AD Mathews,SE Marsh,0,0,0,,0,0,0,0,0,False,,,,powerplay
+2,Kings XI Punjab,6,5,AC Gilchrist,AD Mathews,SE Marsh,0,0,0,,0,0,0,0,0,False,,,,powerplay
+2,Kings XI Punjab,6,6,AC Gilchrist,AD Mathews,SE Marsh,2,0,2,,0,0,0,0,0,False,,,,powerplay
 2,Kings XI Punjab,7,1,SE Marsh,JD Ryder,AC Gilchrist,2,0,2,,0,0,0,0,0,False,,,,middle
 2,Kings XI Punjab,7,2,SE Marsh,JD Ryder,AC Gilchrist,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Kings XI Punjab,7,3,SE Marsh,JD Ryder,AC Gilchrist,4,0,4,,0,0,0,0,0,False,,,,middle
@@ -187,27 +187,27 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Kings XI Punjab,12,1,Mandeep Singh,R Sharma,SE Marsh,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Kings XI Punjab,12,2,SE Marsh,R Sharma,Mandeep Singh,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Kings XI Punjab,12,3,Mandeep Singh,R Sharma,SE Marsh,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Kings XI Punjab,12,4,Mandeep Singh,R Sharma,SE Marsh,0,0,0,,0,0,0,0,0,True,caught,Mandeep Singh,SPD Smith,death
-2,Kings XI Punjab,12,5,PP Chawla,R Sharma,SE Marsh,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,12,6,PP Chawla,R Sharma,SE Marsh,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,13,1,PP Chawla,MN Samuels,SE Marsh,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,13,2,PP Chawla,MN Samuels,SE Marsh,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,13,3,PP Chawla,MN Samuels,SE Marsh,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,13,4,PP Chawla,MN Samuels,SE Marsh,4,0,4,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,13,5,PP Chawla,MN Samuels,SE Marsh,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,13,6,PP Chawla,MN Samuels,SE Marsh,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,14,1,SE Marsh,R Sharma,PP Chawla,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,14,2,PP Chawla,R Sharma,SE Marsh,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,14,3,PP Chawla,R Sharma,SE Marsh,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,14,4,SE Marsh,R Sharma,PP Chawla,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,14,5,PP Chawla,R Sharma,SE Marsh,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,14,6,PP Chawla,R Sharma,SE Marsh,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,15,1,SE Marsh,A Nehra,PP Chawla,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,15,2,SE Marsh,A Nehra,PP Chawla,2,0,2,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,15,3,SE Marsh,A Nehra,PP Chawla,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,15,4,PP Chawla,A Nehra,SE Marsh,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,15,5,SE Marsh,A Nehra,PP Chawla,4,0,4,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,15,6,SE Marsh,A Nehra,PP Chawla,2,0,2,,0,0,0,0,0,False,,,,death
+2,Kings XI Punjab,12,4,Mandeep Singh,R Sharma,SE Marsh,0,0,0,,0,0,0,0,0,True,caught,Mandeep Singh,SPD Smith,middle
+2,Kings XI Punjab,12,5,PP Chawla,R Sharma,SE Marsh,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,12,6,PP Chawla,R Sharma,SE Marsh,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,13,1,PP Chawla,MN Samuels,SE Marsh,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,13,2,PP Chawla,MN Samuels,SE Marsh,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,13,3,PP Chawla,MN Samuels,SE Marsh,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,13,4,PP Chawla,MN Samuels,SE Marsh,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,13,5,PP Chawla,MN Samuels,SE Marsh,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,13,6,PP Chawla,MN Samuels,SE Marsh,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,14,1,SE Marsh,R Sharma,PP Chawla,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,14,2,PP Chawla,R Sharma,SE Marsh,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,14,3,PP Chawla,R Sharma,SE Marsh,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,14,4,SE Marsh,R Sharma,PP Chawla,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,14,5,PP Chawla,R Sharma,SE Marsh,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,14,6,PP Chawla,R Sharma,SE Marsh,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,15,1,SE Marsh,A Nehra,PP Chawla,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,15,2,SE Marsh,A Nehra,PP Chawla,2,0,2,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,15,3,SE Marsh,A Nehra,PP Chawla,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,15,4,PP Chawla,A Nehra,SE Marsh,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,15,5,SE Marsh,A Nehra,PP Chawla,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,15,6,SE Marsh,A Nehra,PP Chawla,2,0,2,,0,0,0,0,0,False,,,,middle
 2,Kings XI Punjab,16,1,PP Chawla,R Sharma,SE Marsh,1,0,1,,0,0,0,0,0,False,,,,death
 2,Kings XI Punjab,16,2,SE Marsh,R Sharma,PP Chawla,6,0,6,,0,0,0,0,0,False,,,,death
 2,Kings XI Punjab,16,3,SE Marsh,R Sharma,PP Chawla,1,0,1,,0,0,0,0,0,False,,,,death

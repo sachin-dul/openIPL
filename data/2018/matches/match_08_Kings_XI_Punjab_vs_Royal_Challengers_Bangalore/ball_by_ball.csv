@@ -34,7 +34,7 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 1,Kings XI Punjab,6,3,KL Rahul,UT Yadav,KK Nair,0,0,0,,0,0,0,0,0,False,,,,powerplay
 1,Kings XI Punjab,6,4,KL Rahul,UT Yadav,KK Nair,0,0,0,,0,0,0,0,0,False,,,,powerplay
 1,Kings XI Punjab,6,5,KL Rahul,UT Yadav,KK Nair,1,0,1,,0,0,0,0,0,False,,,,powerplay
-1,Kings XI Punjab,6,6,KK Nair,UT Yadav,KL Rahul,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Kings XI Punjab,6,6,KK Nair,UT Yadav,KL Rahul,0,0,0,,0,0,0,0,0,False,,,,powerplay
 1,Kings XI Punjab,7,1,KL Rahul,YS Chahal,KK Nair,0,0,0,,0,0,0,0,0,False,,,,middle
 1,Kings XI Punjab,7,2,KL Rahul,YS Chahal,KK Nair,1,0,1,,0,0,0,0,0,False,,,,middle
 1,Kings XI Punjab,7,3,KK Nair,YS Chahal,KL Rahul,1,0,1,,0,0,0,0,0,False,,,,middle
@@ -75,21 +75,21 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 1,Kings XI Punjab,13,1,KK Nair,K Khejroliya,MP Stoinis,0,0,0,,0,0,0,0,0,False,,,,middle
 1,Kings XI Punjab,13,2,KK Nair,K Khejroliya,MP Stoinis,1,0,1,,0,0,0,0,0,False,,,,middle
 1,Kings XI Punjab,13,3,MP Stoinis,K Khejroliya,KK Nair,1,0,1,,0,0,0,0,0,False,,,,middle
-1,Kings XI Punjab,13,4,KK Nair,K Khejroliya,MP Stoinis,1,0,1,,0,0,0,0,0,False,,,,death
-1,Kings XI Punjab,13,5,MP Stoinis,K Khejroliya,KK Nair,1,0,1,,0,0,0,0,0,False,,,,death
-1,Kings XI Punjab,13,6,KK Nair,K Khejroliya,MP Stoinis,0,0,0,,0,0,0,0,0,True,bowled,KK Nair,,death
-1,Kings XI Punjab,14,1,MP Stoinis,Washington Sundar,AR Patel,0,1,1,legbyes,0,0,0,1,0,False,,,,death
-1,Kings XI Punjab,14,2,AR Patel,Washington Sundar,MP Stoinis,1,0,1,,0,0,0,0,0,False,,,,death
-1,Kings XI Punjab,14,3,MP Stoinis,Washington Sundar,AR Patel,6,0,6,,0,0,0,0,0,False,,,,death
-1,Kings XI Punjab,14,4,MP Stoinis,Washington Sundar,AR Patel,0,0,0,,0,0,0,0,0,True,stumped,MP Stoinis,Q de Kock,death
-1,Kings XI Punjab,14,5,R Ashwin,Washington Sundar,AR Patel,0,0,0,,0,0,0,0,0,False,,,,death
-1,Kings XI Punjab,14,6,R Ashwin,Washington Sundar,AR Patel,1,0,1,,0,0,0,0,0,False,,,,death
-1,Kings XI Punjab,15,1,R Ashwin,K Khejroliya,AR Patel,4,0,4,,0,0,0,0,0,False,,,,death
-1,Kings XI Punjab,15,2,R Ashwin,K Khejroliya,AR Patel,1,0,1,,0,0,0,0,0,False,,,,death
-1,Kings XI Punjab,15,3,AR Patel,K Khejroliya,R Ashwin,1,0,1,,0,0,0,0,0,False,,,,death
-1,Kings XI Punjab,15,4,R Ashwin,K Khejroliya,AR Patel,4,0,4,,0,0,0,0,0,False,,,,death
-1,Kings XI Punjab,15,5,R Ashwin,K Khejroliya,AR Patel,1,0,1,,0,0,0,0,0,False,,,,death
-1,Kings XI Punjab,15,6,AR Patel,K Khejroliya,R Ashwin,0,0,0,,0,0,0,0,0,True,lbw,AR Patel,,death
+1,Kings XI Punjab,13,4,KK Nair,K Khejroliya,MP Stoinis,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Kings XI Punjab,13,5,MP Stoinis,K Khejroliya,KK Nair,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Kings XI Punjab,13,6,KK Nair,K Khejroliya,MP Stoinis,0,0,0,,0,0,0,0,0,True,bowled,KK Nair,,middle
+1,Kings XI Punjab,14,1,MP Stoinis,Washington Sundar,AR Patel,0,1,1,legbyes,0,0,0,1,0,False,,,,middle
+1,Kings XI Punjab,14,2,AR Patel,Washington Sundar,MP Stoinis,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Kings XI Punjab,14,3,MP Stoinis,Washington Sundar,AR Patel,6,0,6,,0,0,0,0,0,False,,,,middle
+1,Kings XI Punjab,14,4,MP Stoinis,Washington Sundar,AR Patel,0,0,0,,0,0,0,0,0,True,stumped,MP Stoinis,Q de Kock,middle
+1,Kings XI Punjab,14,5,R Ashwin,Washington Sundar,AR Patel,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Kings XI Punjab,14,6,R Ashwin,Washington Sundar,AR Patel,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Kings XI Punjab,15,1,R Ashwin,K Khejroliya,AR Patel,4,0,4,,0,0,0,0,0,False,,,,middle
+1,Kings XI Punjab,15,2,R Ashwin,K Khejroliya,AR Patel,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Kings XI Punjab,15,3,AR Patel,K Khejroliya,R Ashwin,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Kings XI Punjab,15,4,R Ashwin,K Khejroliya,AR Patel,4,0,4,,0,0,0,0,0,False,,,,middle
+1,Kings XI Punjab,15,5,R Ashwin,K Khejroliya,AR Patel,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Kings XI Punjab,15,6,AR Patel,K Khejroliya,R Ashwin,0,0,0,,0,0,0,0,0,True,lbw,AR Patel,,middle
 1,Kings XI Punjab,16,1,R Ashwin,Washington Sundar,AJ Tye,1,0,1,,0,0,0,0,0,False,,,,death
 1,Kings XI Punjab,16,2,AJ Tye,Washington Sundar,R Ashwin,1,0,1,,0,0,0,0,0,False,,,,death
 1,Kings XI Punjab,16,3,R Ashwin,Washington Sundar,AJ Tye,0,0,0,,0,0,0,0,0,False,,,,death
@@ -153,7 +153,7 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Royal Challengers Bangalore,6,3,Q de Kock,R Ashwin,AB de Villiers,1,0,1,,0,0,0,0,0,False,,,,powerplay
 2,Royal Challengers Bangalore,6,4,AB de Villiers,R Ashwin,Q de Kock,1,0,1,,0,0,0,0,0,False,,,,powerplay
 2,Royal Challengers Bangalore,6,5,Q de Kock,R Ashwin,AB de Villiers,1,0,1,,0,0,0,0,0,False,,,,powerplay
-2,Royal Challengers Bangalore,6,6,AB de Villiers,R Ashwin,Q de Kock,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,6,6,AB de Villiers,R Ashwin,Q de Kock,1,0,1,,0,0,0,0,0,False,,,,powerplay
 2,Royal Challengers Bangalore,7,1,AB de Villiers,Mujeeb Ur Rahman,Q de Kock,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Royal Challengers Bangalore,7,2,Q de Kock,Mujeeb Ur Rahman,AB de Villiers,4,0,4,,0,0,0,0,0,False,,,,middle
 2,Royal Challengers Bangalore,7,3,Q de Kock,Mujeeb Ur Rahman,AB de Villiers,0,0,0,,0,0,0,0,0,False,,,,middle
@@ -194,21 +194,21 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Royal Challengers Bangalore,13,2,AB de Villiers,AR Patel,Mandeep Singh,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Royal Challengers Bangalore,13,3,Mandeep Singh,AR Patel,AB de Villiers,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Royal Challengers Bangalore,13,4,AB de Villiers,AR Patel,Mandeep Singh,1,0,1,,0,0,0,0,0,False,,,,middle
-2,Royal Challengers Bangalore,13,5,Mandeep Singh,AR Patel,AB de Villiers,1,0,1,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,13,6,AB de Villiers,AR Patel,Mandeep Singh,0,0,0,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,14,1.wides,Mandeep Singh,AJ Tye,AB de Villiers,0,1,1,wides,1,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,14,1,Mandeep Singh,AJ Tye,AB de Villiers,1,0,1,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,14,2,AB de Villiers,AJ Tye,Mandeep Singh,1,0,1,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,14,3,Mandeep Singh,AJ Tye,AB de Villiers,1,0,1,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,14,4,AB de Villiers,AJ Tye,Mandeep Singh,0,0,0,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,14,5,AB de Villiers,AJ Tye,Mandeep Singh,1,0,1,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,14,6,Mandeep Singh,AJ Tye,AB de Villiers,2,0,2,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,15,1,AB de Villiers,MM Sharma,Mandeep Singh,2,0,2,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,15,2,AB de Villiers,MM Sharma,Mandeep Singh,1,0,1,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,15,3,Mandeep Singh,MM Sharma,AB de Villiers,0,0,0,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,15,4,Mandeep Singh,MM Sharma,AB de Villiers,1,0,1,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,15,5,AB de Villiers,MM Sharma,Mandeep Singh,4,0,4,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,15,6,AB de Villiers,MM Sharma,Mandeep Singh,1,0,1,,0,0,0,0,0,False,,,,death
+2,Royal Challengers Bangalore,13,5,Mandeep Singh,AR Patel,AB de Villiers,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,13,6,AB de Villiers,AR Patel,Mandeep Singh,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,14,1.wides,Mandeep Singh,AJ Tye,AB de Villiers,0,1,1,wides,1,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,14,1,Mandeep Singh,AJ Tye,AB de Villiers,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,14,2,AB de Villiers,AJ Tye,Mandeep Singh,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,14,3,Mandeep Singh,AJ Tye,AB de Villiers,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,14,4,AB de Villiers,AJ Tye,Mandeep Singh,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,14,5,AB de Villiers,AJ Tye,Mandeep Singh,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,14,6,Mandeep Singh,AJ Tye,AB de Villiers,2,0,2,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,15,1,AB de Villiers,MM Sharma,Mandeep Singh,2,0,2,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,15,2,AB de Villiers,MM Sharma,Mandeep Singh,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,15,3,Mandeep Singh,MM Sharma,AB de Villiers,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,15,4,Mandeep Singh,MM Sharma,AB de Villiers,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,15,5,AB de Villiers,MM Sharma,Mandeep Singh,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,15,6,AB de Villiers,MM Sharma,Mandeep Singh,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Royal Challengers Bangalore,16,1,AB de Villiers,AJ Tye,Mandeep Singh,1,0,1,,0,0,0,0,0,False,,,,death
 2,Royal Challengers Bangalore,16,2,Mandeep Singh,AJ Tye,AB de Villiers,1,0,1,,0,0,0,0,0,False,,,,death
 2,Royal Challengers Bangalore,16,3,AB de Villiers,AJ Tye,Mandeep Singh,0,0,0,,0,0,0,0,0,False,,,,death

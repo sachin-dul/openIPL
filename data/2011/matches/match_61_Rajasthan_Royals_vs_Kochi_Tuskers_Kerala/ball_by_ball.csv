@@ -32,9 +32,9 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 1,Rajasthan Royals,6,1,AM Rahane,S Sreesanth,SR Watson,4,0,4,,0,0,0,0,0,False,,,,powerplay
 1,Rajasthan Royals,6,2,AM Rahane,S Sreesanth,SR Watson,0,0,0,,0,0,0,0,0,True,lbw,AM Rahane,,powerplay
 1,Rajasthan Royals,6,3,AL Menaria,S Sreesanth,SR Watson,0,0,0,,0,0,0,0,0,False,,,,powerplay
-1,Rajasthan Royals,6,4,AL Menaria,S Sreesanth,SR Watson,0,0,0,,0,0,0,0,0,False,,,,middle
-1,Rajasthan Royals,6,5,AL Menaria,S Sreesanth,SR Watson,0,0,0,,0,0,0,0,0,False,,,,middle
-1,Rajasthan Royals,6,6,AL Menaria,S Sreesanth,SR Watson,6,0,6,,0,0,0,0,0,False,,,,middle
+1,Rajasthan Royals,6,4,AL Menaria,S Sreesanth,SR Watson,0,0,0,,0,0,0,0,0,False,,,,powerplay
+1,Rajasthan Royals,6,5,AL Menaria,S Sreesanth,SR Watson,0,0,0,,0,0,0,0,0,False,,,,powerplay
+1,Rajasthan Royals,6,6,AL Menaria,S Sreesanth,SR Watson,6,0,6,,0,0,0,0,0,False,,,,powerplay
 1,Rajasthan Royals,7,1,SR Watson,P Parameswaran,AL Menaria,1,0,1,,0,0,0,0,0,False,,,,middle
 1,Rajasthan Royals,7,2,AL Menaria,P Parameswaran,SR Watson,0,0,0,,0,0,0,0,0,False,,,,middle
 1,Rajasthan Royals,7,3,AL Menaria,P Parameswaran,SR Watson,0,0,0,,0,0,0,0,0,False,,,,middle
@@ -72,25 +72,25 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 1,Rajasthan Royals,12,4,SK Warne,BJ Hodge,AL Menaria,0,0,0,,0,0,0,0,0,False,,,,middle
 1,Rajasthan Royals,12,5,SK Warne,BJ Hodge,AL Menaria,1,0,1,,0,0,0,0,0,False,,,,middle
 1,Rajasthan Royals,12,6,AL Menaria,BJ Hodge,SK Warne,2,0,2,,0,0,0,0,0,False,,,,middle
-1,Rajasthan Royals,13,1,SK Warne,P Parameswaran,AL Menaria,0,0,0,,0,0,0,0,0,False,,,,death
-1,Rajasthan Royals,13,2,SK Warne,P Parameswaran,AL Menaria,0,0,0,,0,0,0,0,0,False,,,,death
-1,Rajasthan Royals,13,3,SK Warne,P Parameswaran,AL Menaria,0,0,0,,0,0,0,0,0,False,,,,death
-1,Rajasthan Royals,13,4,SK Warne,P Parameswaran,AL Menaria,0,0,0,,0,0,0,0,0,False,,,,death
-1,Rajasthan Royals,13,5,SK Warne,P Parameswaran,AL Menaria,1,0,1,,0,0,0,0,0,False,,,,death
-1,Rajasthan Royals,13,6,AL Menaria,P Parameswaran,SK Warne,0,0,0,,0,0,0,0,0,False,,,,death
-1,Rajasthan Royals,14,1,SK Warne,BJ Hodge,AL Menaria,0,0,0,,0,0,0,0,0,True,bowled,SK Warne,,death
-1,Rajasthan Royals,14,2,AA Chavan,BJ Hodge,AL Menaria,0,0,0,,0,0,0,0,0,False,,,,death
-1,Rajasthan Royals,14,3,AA Chavan,BJ Hodge,AL Menaria,0,0,0,,0,0,0,0,0,False,,,,death
-1,Rajasthan Royals,14,4,AA Chavan,BJ Hodge,AL Menaria,1,0,1,,0,0,0,0,0,False,,,,death
-1,Rajasthan Royals,14,5,AL Menaria,BJ Hodge,AA Chavan,0,0,0,,0,0,0,0,0,True,run out,AA Chavan,"RA Jadeja, BJ Hodge",death
-1,Rajasthan Royals,14,6,AL Menaria,BJ Hodge,SW Tait,0,0,0,,0,0,0,0,0,False,,,,death
-1,Rajasthan Royals,15,1,SW Tait,RA Jadeja,AL Menaria,1,0,1,,0,0,0,0,0,False,,,,death
-1,Rajasthan Royals,15,2.wides,AL Menaria,RA Jadeja,SW Tait,0,1,1,wides,1,0,0,0,0,False,,,,death
-1,Rajasthan Royals,15,2,AL Menaria,RA Jadeja,SW Tait,1,0,1,,0,0,0,0,0,False,,,,death
-1,Rajasthan Royals,15,3,SW Tait,RA Jadeja,AL Menaria,0,0,0,,0,0,0,0,0,False,,,,death
-1,Rajasthan Royals,15,4,SW Tait,RA Jadeja,AL Menaria,1,0,1,,0,0,0,0,0,False,,,,death
-1,Rajasthan Royals,15,5,AL Menaria,RA Jadeja,SW Tait,0,0,0,,0,0,0,0,0,False,,,,death
-1,Rajasthan Royals,15,6,AL Menaria,RA Jadeja,SW Tait,1,0,1,,0,0,0,0,0,False,,,,death
+1,Rajasthan Royals,13,1,SK Warne,P Parameswaran,AL Menaria,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Rajasthan Royals,13,2,SK Warne,P Parameswaran,AL Menaria,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Rajasthan Royals,13,3,SK Warne,P Parameswaran,AL Menaria,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Rajasthan Royals,13,4,SK Warne,P Parameswaran,AL Menaria,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Rajasthan Royals,13,5,SK Warne,P Parameswaran,AL Menaria,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Rajasthan Royals,13,6,AL Menaria,P Parameswaran,SK Warne,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Rajasthan Royals,14,1,SK Warne,BJ Hodge,AL Menaria,0,0,0,,0,0,0,0,0,True,bowled,SK Warne,,middle
+1,Rajasthan Royals,14,2,AA Chavan,BJ Hodge,AL Menaria,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Rajasthan Royals,14,3,AA Chavan,BJ Hodge,AL Menaria,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Rajasthan Royals,14,4,AA Chavan,BJ Hodge,AL Menaria,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Rajasthan Royals,14,5,AL Menaria,BJ Hodge,AA Chavan,0,0,0,,0,0,0,0,0,True,run out,AA Chavan,"RA Jadeja, BJ Hodge",middle
+1,Rajasthan Royals,14,6,AL Menaria,BJ Hodge,SW Tait,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Rajasthan Royals,15,1,SW Tait,RA Jadeja,AL Menaria,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Rajasthan Royals,15,2.wides,AL Menaria,RA Jadeja,SW Tait,0,1,1,wides,1,0,0,0,0,False,,,,middle
+1,Rajasthan Royals,15,2,AL Menaria,RA Jadeja,SW Tait,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Rajasthan Royals,15,3,SW Tait,RA Jadeja,AL Menaria,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Rajasthan Royals,15,4,SW Tait,RA Jadeja,AL Menaria,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Rajasthan Royals,15,5,AL Menaria,RA Jadeja,SW Tait,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Rajasthan Royals,15,6,AL Menaria,RA Jadeja,SW Tait,1,0,1,,0,0,0,0,0,False,,,,middle
 1,Rajasthan Royals,16,1,AL Menaria,BJ Hodge,SW Tait,2,0,2,,0,0,0,0,0,False,,,,death
 1,Rajasthan Royals,16,2,AL Menaria,BJ Hodge,SW Tait,0,0,0,,0,0,0,0,0,True,caught,AL Menaria,OA Shah,death
 1,Rajasthan Royals,16,3,SW Tait,BJ Hodge,ND Doshi,1,0,1,,0,0,0,0,0,False,,,,death
@@ -127,36 +127,36 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Kochi Tuskers Kerala,2,5,BB McCullum,JDP Oram,PA Patel,0,0,0,,0,0,0,0,0,False,,,,powerplay
 2,Kochi Tuskers Kerala,2,6,BB McCullum,JDP Oram,PA Patel,6,0,6,,0,0,0,0,0,False,,,,powerplay
 2,Kochi Tuskers Kerala,3,1,PA Patel,SW Tait,BB McCullum,0,0,0,,0,0,0,0,0,False,,,,powerplay
-2,Kochi Tuskers Kerala,3,2,PA Patel,SW Tait,BB McCullum,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Kochi Tuskers Kerala,3,3,PA Patel,SW Tait,BB McCullum,6,0,6,,0,0,0,0,0,False,,,,middle
-2,Kochi Tuskers Kerala,3,4,PA Patel,SW Tait,BB McCullum,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Kochi Tuskers Kerala,3,5.wides,PA Patel,SW Tait,BB McCullum,0,1,1,wides,1,0,0,0,0,False,,,,middle
-2,Kochi Tuskers Kerala,3,5,PA Patel,SW Tait,BB McCullum,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Kochi Tuskers Kerala,3,6,PA Patel,SW Tait,BB McCullum,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Kochi Tuskers Kerala,4,1,BB McCullum,ND Doshi,PA Patel,0,0,0,,0,0,0,0,0,True,bowled,BB McCullum,,middle
-2,Kochi Tuskers Kerala,4,2,BJ Hodge,ND Doshi,PA Patel,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Kochi Tuskers Kerala,4,3,BJ Hodge,ND Doshi,PA Patel,4,0,4,,0,0,0,0,0,False,,,,middle
-2,Kochi Tuskers Kerala,4,4,BJ Hodge,ND Doshi,PA Patel,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Kochi Tuskers Kerala,4,5,BJ Hodge,ND Doshi,PA Patel,4,0,4,,0,0,0,0,0,False,,,,middle
-2,Kochi Tuskers Kerala,4,6,BJ Hodge,ND Doshi,PA Patel,6,0,6,,0,0,0,0,0,False,,,,middle
-2,Kochi Tuskers Kerala,5,1,PA Patel,JDP Oram,BJ Hodge,2,0,2,,0,0,0,0,0,False,,,,middle
-2,Kochi Tuskers Kerala,5,2,PA Patel,JDP Oram,BJ Hodge,1,0,1,,0,0,0,0,0,False,,,,middle
-2,Kochi Tuskers Kerala,5,3,BJ Hodge,JDP Oram,PA Patel,1,0,1,,0,0,0,0,0,False,,,,middle
-2,Kochi Tuskers Kerala,5,4,PA Patel,JDP Oram,BJ Hodge,4,0,4,,0,0,0,0,0,False,,,,middle
-2,Kochi Tuskers Kerala,5,5,PA Patel,JDP Oram,BJ Hodge,4,0,4,,0,0,0,0,0,False,,,,death
-2,Kochi Tuskers Kerala,5,6,PA Patel,JDP Oram,BJ Hodge,2,0,2,,0,0,0,0,0,False,,,,death
-2,Kochi Tuskers Kerala,6,1,BJ Hodge,AA Chavan,PA Patel,0,4,4,legbyes,0,0,0,4,0,False,,,,death
-2,Kochi Tuskers Kerala,6,2,BJ Hodge,AA Chavan,PA Patel,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kochi Tuskers Kerala,6,3,BJ Hodge,AA Chavan,PA Patel,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kochi Tuskers Kerala,6,4,BJ Hodge,AA Chavan,PA Patel,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kochi Tuskers Kerala,6,5,BJ Hodge,AA Chavan,PA Patel,6,0,6,,0,0,0,0,0,False,,,,death
-2,Kochi Tuskers Kerala,6,6,BJ Hodge,AA Chavan,PA Patel,4,0,4,,0,0,0,0,0,False,,,,death
-2,Kochi Tuskers Kerala,7,1,PA Patel,SW Tait,BJ Hodge,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kochi Tuskers Kerala,7,2,BJ Hodge,SW Tait,PA Patel,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kochi Tuskers Kerala,7,3.wides,BJ Hodge,SW Tait,PA Patel,0,1,1,wides,1,0,0,0,0,False,,,,death
-2,Kochi Tuskers Kerala,7,3,BJ Hodge,SW Tait,PA Patel,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kochi Tuskers Kerala,7,4,BJ Hodge,SW Tait,PA Patel,4,0,4,,0,0,0,0,0,False,,,,death
-2,Kochi Tuskers Kerala,7,5,BJ Hodge,SW Tait,PA Patel,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kochi Tuskers Kerala,7,6,BJ Hodge,SW Tait,PA Patel,4,0,4,,0,0,0,0,0,False,,,,death
-2,Kochi Tuskers Kerala,8,1,PA Patel,ND Doshi,BJ Hodge,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kochi Tuskers Kerala,8,2,PA Patel,ND Doshi,BJ Hodge,1,0,1,,0,0,0,0,0,False,,,,death
+2,Kochi Tuskers Kerala,3,2,PA Patel,SW Tait,BB McCullum,0,0,0,,0,0,0,0,0,False,,,,powerplay
+2,Kochi Tuskers Kerala,3,3,PA Patel,SW Tait,BB McCullum,6,0,6,,0,0,0,0,0,False,,,,powerplay
+2,Kochi Tuskers Kerala,3,4,PA Patel,SW Tait,BB McCullum,0,0,0,,0,0,0,0,0,False,,,,powerplay
+2,Kochi Tuskers Kerala,3,5.wides,PA Patel,SW Tait,BB McCullum,0,1,1,wides,1,0,0,0,0,False,,,,powerplay
+2,Kochi Tuskers Kerala,3,5,PA Patel,SW Tait,BB McCullum,0,0,0,,0,0,0,0,0,False,,,,powerplay
+2,Kochi Tuskers Kerala,3,6,PA Patel,SW Tait,BB McCullum,0,0,0,,0,0,0,0,0,False,,,,powerplay
+2,Kochi Tuskers Kerala,4,1,BB McCullum,ND Doshi,PA Patel,0,0,0,,0,0,0,0,0,True,bowled,BB McCullum,,powerplay
+2,Kochi Tuskers Kerala,4,2,BJ Hodge,ND Doshi,PA Patel,0,0,0,,0,0,0,0,0,False,,,,powerplay
+2,Kochi Tuskers Kerala,4,3,BJ Hodge,ND Doshi,PA Patel,4,0,4,,0,0,0,0,0,False,,,,powerplay
+2,Kochi Tuskers Kerala,4,4,BJ Hodge,ND Doshi,PA Patel,0,0,0,,0,0,0,0,0,False,,,,powerplay
+2,Kochi Tuskers Kerala,4,5,BJ Hodge,ND Doshi,PA Patel,4,0,4,,0,0,0,0,0,False,,,,powerplay
+2,Kochi Tuskers Kerala,4,6,BJ Hodge,ND Doshi,PA Patel,6,0,6,,0,0,0,0,0,False,,,,powerplay
+2,Kochi Tuskers Kerala,5,1,PA Patel,JDP Oram,BJ Hodge,2,0,2,,0,0,0,0,0,False,,,,powerplay
+2,Kochi Tuskers Kerala,5,2,PA Patel,JDP Oram,BJ Hodge,1,0,1,,0,0,0,0,0,False,,,,powerplay
+2,Kochi Tuskers Kerala,5,3,BJ Hodge,JDP Oram,PA Patel,1,0,1,,0,0,0,0,0,False,,,,powerplay
+2,Kochi Tuskers Kerala,5,4,PA Patel,JDP Oram,BJ Hodge,4,0,4,,0,0,0,0,0,False,,,,powerplay
+2,Kochi Tuskers Kerala,5,5,PA Patel,JDP Oram,BJ Hodge,4,0,4,,0,0,0,0,0,False,,,,powerplay
+2,Kochi Tuskers Kerala,5,6,PA Patel,JDP Oram,BJ Hodge,2,0,2,,0,0,0,0,0,False,,,,powerplay
+2,Kochi Tuskers Kerala,6,1,BJ Hodge,AA Chavan,PA Patel,0,4,4,legbyes,0,0,0,4,0,False,,,,powerplay
+2,Kochi Tuskers Kerala,6,2,BJ Hodge,AA Chavan,PA Patel,0,0,0,,0,0,0,0,0,False,,,,powerplay
+2,Kochi Tuskers Kerala,6,3,BJ Hodge,AA Chavan,PA Patel,0,0,0,,0,0,0,0,0,False,,,,powerplay
+2,Kochi Tuskers Kerala,6,4,BJ Hodge,AA Chavan,PA Patel,0,0,0,,0,0,0,0,0,False,,,,powerplay
+2,Kochi Tuskers Kerala,6,5,BJ Hodge,AA Chavan,PA Patel,6,0,6,,0,0,0,0,0,False,,,,powerplay
+2,Kochi Tuskers Kerala,6,6,BJ Hodge,AA Chavan,PA Patel,4,0,4,,0,0,0,0,0,False,,,,powerplay
+2,Kochi Tuskers Kerala,7,1,PA Patel,SW Tait,BJ Hodge,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kochi Tuskers Kerala,7,2,BJ Hodge,SW Tait,PA Patel,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kochi Tuskers Kerala,7,3.wides,BJ Hodge,SW Tait,PA Patel,0,1,1,wides,1,0,0,0,0,False,,,,middle
+2,Kochi Tuskers Kerala,7,3,BJ Hodge,SW Tait,PA Patel,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kochi Tuskers Kerala,7,4,BJ Hodge,SW Tait,PA Patel,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Kochi Tuskers Kerala,7,5,BJ Hodge,SW Tait,PA Patel,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kochi Tuskers Kerala,7,6,BJ Hodge,SW Tait,PA Patel,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Kochi Tuskers Kerala,8,1,PA Patel,ND Doshi,BJ Hodge,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kochi Tuskers Kerala,8,2,PA Patel,ND Doshi,BJ Hodge,1,0,1,,0,0,0,0,0,False,,,,middle

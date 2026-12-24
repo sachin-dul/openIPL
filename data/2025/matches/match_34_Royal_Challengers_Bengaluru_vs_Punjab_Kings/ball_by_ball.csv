@@ -23,7 +23,7 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 1,Royal Challengers Bengaluru,4,4,LS Livingstone,XC Bartlett,RM Patidar,4,0,4,,0,0,0,0,0,False,,,,powerplay
 1,Royal Challengers Bengaluru,4,5,LS Livingstone,XC Bartlett,RM Patidar,0,0,0,,0,0,0,0,0,False,,,,powerplay
 1,Royal Challengers Bengaluru,4,6,LS Livingstone,XC Bartlett,RM Patidar,0,0,0,,0,0,0,0,0,True,caught,LS Livingstone,Priyansh Arya,powerplay
-1,Royal Challengers Bengaluru,5,1,RM Patidar,M Jansen,JM Sharma,1,0,1,,0,0,0,0,0,False,,,,powerplay
+1,Royal Challengers Bengaluru,5,1,RM Patidar,M Jansen,JM Sharma,1,0,1,,0,0,0,0,0,False,,,,middle
 1,Royal Challengers Bengaluru,5,2,JM Sharma,M Jansen,RM Patidar,0,0,0,,0,0,0,0,0,False,,,,middle
 1,Royal Challengers Bengaluru,5,3,JM Sharma,M Jansen,RM Patidar,1,0,1,,0,0,0,0,0,False,,,,middle
 1,Royal Challengers Bengaluru,5,4,RM Patidar,M Jansen,JM Sharma,1,0,1,,0,0,0,0,0,False,,,,middle
@@ -53,37 +53,37 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 1,Royal Challengers Bengaluru,9,4,B Kumar,M Jansen,TH David,0,0,0,,0,0,0,0,0,False,,,,middle
 1,Royal Challengers Bengaluru,9,5,B Kumar,M Jansen,TH David,0,0,0,,0,0,0,0,0,False,,,,middle
 1,Royal Challengers Bengaluru,9,6,B Kumar,M Jansen,TH David,1,0,1,,0,0,0,0,0,False,,,,middle
-1,Royal Challengers Bengaluru,10,1,B Kumar,YS Chahal,TH David,1,0,1,,0,0,0,0,0,False,,,,death
-1,Royal Challengers Bengaluru,10,2,TH David,YS Chahal,B Kumar,1,0,1,,0,0,0,0,0,False,,,,death
-1,Royal Challengers Bengaluru,10,3,B Kumar,YS Chahal,TH David,0,0,0,,0,0,0,0,0,False,,,,death
-1,Royal Challengers Bengaluru,10,4,B Kumar,YS Chahal,TH David,0,0,0,,0,0,0,0,0,False,,,,death
-1,Royal Challengers Bengaluru,10,5,B Kumar,YS Chahal,TH David,1,0,1,,0,0,0,0,0,False,,,,death
-1,Royal Challengers Bengaluru,10,6,TH David,YS Chahal,B Kumar,1,0,1,,0,0,0,0,0,False,,,,death
-1,Royal Challengers Bengaluru,11,1,TH David,Arshdeep Singh,B Kumar,4,0,4,,0,0,0,0,0,False,,,,death
-1,Royal Challengers Bengaluru,11,2,TH David,Arshdeep Singh,B Kumar,0,0,0,,0,0,0,0,0,False,,,,death
-1,Royal Challengers Bengaluru,11,3,TH David,Arshdeep Singh,B Kumar,4,0,4,,0,0,0,0,0,False,,,,death
-1,Royal Challengers Bengaluru,11,4,TH David,Arshdeep Singh,B Kumar,2,0,2,,0,0,0,0,0,False,,,,death
-1,Royal Challengers Bengaluru,11,5,TH David,Arshdeep Singh,B Kumar,1,0,1,,0,0,0,0,0,False,,,,death
-1,Royal Challengers Bengaluru,11,6,B Kumar,Arshdeep Singh,TH David,1,0,1,,0,0,0,0,0,False,,,,death
-1,Royal Challengers Bengaluru,12,1,B Kumar,Harpreet Brar,TH David,0,0,0,,0,0,0,0,0,False,,,,death
-1,Royal Challengers Bengaluru,12,2,B Kumar,Harpreet Brar,TH David,0,0,0,,0,0,0,0,0,False,,,,death
-1,Royal Challengers Bengaluru,12,3,B Kumar,Harpreet Brar,TH David,4,0,4,,0,0,0,0,0,False,,,,death
-1,Royal Challengers Bengaluru,12,4,B Kumar,Harpreet Brar,TH David,0,0,0,,0,0,0,0,0,True,caught,B Kumar,XC Bartlett,death
-1,Royal Challengers Bengaluru,12,5,Yash Dayal,Harpreet Brar,TH David,0,0,0,,0,0,0,0,0,True,lbw,Yash Dayal,,death
-1,Royal Challengers Bengaluru,12,6,JR Hazlewood,Harpreet Brar,TH David,0,0,0,,0,0,0,0,0,False,,,,death
-1,Royal Challengers Bengaluru,13,1,TH David,XC Bartlett,JR Hazlewood,0,0,0,,0,0,0,0,0,False,,,,death
-1,Royal Challengers Bengaluru,13,2,TH David,XC Bartlett,JR Hazlewood,4,0,4,,0,0,0,0,0,False,,,,death
-1,Royal Challengers Bengaluru,13,3,TH David,XC Bartlett,JR Hazlewood,2,0,2,,0,0,0,0,0,False,,,,death
-1,Royal Challengers Bengaluru,13,4,TH David,XC Bartlett,JR Hazlewood,4,0,4,,0,0,0,0,0,False,,,,death
-1,Royal Challengers Bengaluru,13,5,TH David,XC Bartlett,JR Hazlewood,0,0,0,,0,0,0,0,0,False,,,,death
-1,Royal Challengers Bengaluru,13,6,TH David,XC Bartlett,JR Hazlewood,1,0,1,,0,0,0,0,0,False,,,,death
-1,Royal Challengers Bengaluru,14,1,TH David,Harpreet Brar,JR Hazlewood,0,0,0,,0,0,0,0,0,False,,,,death
-1,Royal Challengers Bengaluru,14,2,TH David,Harpreet Brar,JR Hazlewood,0,0,0,,0,0,0,0,0,False,,,,death
-1,Royal Challengers Bengaluru,14,3,TH David,Harpreet Brar,JR Hazlewood,0,0,0,,0,0,0,0,0,False,,,,death
-1,Royal Challengers Bengaluru,14,4,TH David,Harpreet Brar,JR Hazlewood,6,0,6,,0,0,0,0,0,False,,,,death
-1,Royal Challengers Bengaluru,14,5,TH David,Harpreet Brar,JR Hazlewood,6,0,6,,0,0,0,0,0,False,,,,death
-1,Royal Challengers Bengaluru,14,6.noballs,TH David,Harpreet Brar,JR Hazlewood,6,1,7,noballs,0,1,0,0,0,False,,,,death
-1,Royal Challengers Bengaluru,14,6,TH David,Harpreet Brar,JR Hazlewood,2,0,2,,0,0,0,0,0,False,,,,death
+1,Royal Challengers Bengaluru,10,1,B Kumar,YS Chahal,TH David,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Royal Challengers Bengaluru,10,2,TH David,YS Chahal,B Kumar,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Royal Challengers Bengaluru,10,3,B Kumar,YS Chahal,TH David,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Royal Challengers Bengaluru,10,4,B Kumar,YS Chahal,TH David,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Royal Challengers Bengaluru,10,5,B Kumar,YS Chahal,TH David,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Royal Challengers Bengaluru,10,6,TH David,YS Chahal,B Kumar,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Royal Challengers Bengaluru,11,1,TH David,Arshdeep Singh,B Kumar,4,0,4,,0,0,0,0,0,False,,,,middle
+1,Royal Challengers Bengaluru,11,2,TH David,Arshdeep Singh,B Kumar,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Royal Challengers Bengaluru,11,3,TH David,Arshdeep Singh,B Kumar,4,0,4,,0,0,0,0,0,False,,,,middle
+1,Royal Challengers Bengaluru,11,4,TH David,Arshdeep Singh,B Kumar,2,0,2,,0,0,0,0,0,False,,,,middle
+1,Royal Challengers Bengaluru,11,5,TH David,Arshdeep Singh,B Kumar,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Royal Challengers Bengaluru,11,6,B Kumar,Arshdeep Singh,TH David,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Royal Challengers Bengaluru,12,1,B Kumar,Harpreet Brar,TH David,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Royal Challengers Bengaluru,12,2,B Kumar,Harpreet Brar,TH David,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Royal Challengers Bengaluru,12,3,B Kumar,Harpreet Brar,TH David,4,0,4,,0,0,0,0,0,False,,,,middle
+1,Royal Challengers Bengaluru,12,4,B Kumar,Harpreet Brar,TH David,0,0,0,,0,0,0,0,0,True,caught,B Kumar,XC Bartlett,middle
+1,Royal Challengers Bengaluru,12,5,Yash Dayal,Harpreet Brar,TH David,0,0,0,,0,0,0,0,0,True,lbw,Yash Dayal,,middle
+1,Royal Challengers Bengaluru,12,6,JR Hazlewood,Harpreet Brar,TH David,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Royal Challengers Bengaluru,13,1,TH David,XC Bartlett,JR Hazlewood,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Royal Challengers Bengaluru,13,2,TH David,XC Bartlett,JR Hazlewood,4,0,4,,0,0,0,0,0,False,,,,middle
+1,Royal Challengers Bengaluru,13,3,TH David,XC Bartlett,JR Hazlewood,2,0,2,,0,0,0,0,0,False,,,,middle
+1,Royal Challengers Bengaluru,13,4,TH David,XC Bartlett,JR Hazlewood,4,0,4,,0,0,0,0,0,False,,,,middle
+1,Royal Challengers Bengaluru,13,5,TH David,XC Bartlett,JR Hazlewood,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Royal Challengers Bengaluru,13,6,TH David,XC Bartlett,JR Hazlewood,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Royal Challengers Bengaluru,14,1,TH David,Harpreet Brar,JR Hazlewood,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Royal Challengers Bengaluru,14,2,TH David,Harpreet Brar,JR Hazlewood,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Royal Challengers Bengaluru,14,3,TH David,Harpreet Brar,JR Hazlewood,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Royal Challengers Bengaluru,14,4,TH David,Harpreet Brar,JR Hazlewood,6,0,6,,0,0,0,0,0,False,,,,middle
+1,Royal Challengers Bengaluru,14,5,TH David,Harpreet Brar,JR Hazlewood,6,0,6,,0,0,0,0,0,False,,,,middle
+1,Royal Challengers Bengaluru,14,6.noballs,TH David,Harpreet Brar,JR Hazlewood,6,1,7,noballs,0,1,0,0,0,False,,,,middle
+1,Royal Challengers Bengaluru,14,6,TH David,Harpreet Brar,JR Hazlewood,2,0,2,,0,0,0,0,0,False,,,,middle
 2,Punjab Kings,1,1,Priyansh Arya,B Kumar,P Simran Singh,0,0,0,,0,0,0,0,0,False,,,,powerplay
 2,Punjab Kings,1,2,Priyansh Arya,B Kumar,P Simran Singh,1,0,1,,0,0,0,0,0,False,,,,powerplay
 2,Punjab Kings,1,3,P Simran Singh,B Kumar,Priyansh Arya,1,0,1,,0,0,0,0,0,False,,,,powerplay
@@ -107,8 +107,8 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Punjab Kings,4,2,Priyansh Arya,JR Hazlewood,SS Iyer,2,0,2,,0,0,0,0,0,False,,,,powerplay
 2,Punjab Kings,4,3,Priyansh Arya,JR Hazlewood,SS Iyer,6,0,6,,0,0,0,0,0,False,,,,powerplay
 2,Punjab Kings,4,4,Priyansh Arya,JR Hazlewood,SS Iyer,0,0,0,,0,0,0,0,0,True,caught,Priyansh Arya,TH David,powerplay
-2,Punjab Kings,4,5,JP Inglis,JR Hazlewood,SS Iyer,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Punjab Kings,4,6,JP Inglis,JR Hazlewood,SS Iyer,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Punjab Kings,4,5,JP Inglis,JR Hazlewood,SS Iyer,0,0,0,,0,0,0,0,0,False,,,,powerplay
+2,Punjab Kings,4,6,JP Inglis,JR Hazlewood,SS Iyer,1,0,1,,0,0,0,0,0,False,,,,powerplay
 2,Punjab Kings,5,1.wides,JP Inglis,Yash Dayal,SS Iyer,0,1,1,wides,1,0,0,0,0,False,,,,middle
 2,Punjab Kings,5,1,JP Inglis,Yash Dayal,SS Iyer,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Punjab Kings,5,2,JP Inglis,Yash Dayal,SS Iyer,1,0,1,,0,0,0,0,0,False,,,,middle
@@ -133,19 +133,19 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Punjab Kings,8,3,SS Iyer,JR Hazlewood,JP Inglis,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Punjab Kings,8,4,SS Iyer,JR Hazlewood,JP Inglis,0,0,0,,0,0,0,0,0,True,caught,SS Iyer,JM Sharma,middle
 2,Punjab Kings,8,5,N Wadhera,JR Hazlewood,JP Inglis,1,0,1,,0,0,0,0,0,False,,,,middle
-2,Punjab Kings,8,6,JP Inglis,JR Hazlewood,N Wadhera,0,0,0,,0,0,0,0,0,True,caught,JP Inglis,Suyash Sharma,death
-2,Punjab Kings,9,1,N Wadhera,Suyash Sharma,Shashank Singh,0,0,0,,0,0,0,0,0,False,,,,death
-2,Punjab Kings,9,2,N Wadhera,Suyash Sharma,Shashank Singh,0,0,0,,0,0,0,0,0,False,,,,death
-2,Punjab Kings,9,3,N Wadhera,Suyash Sharma,Shashank Singh,0,0,0,,0,0,0,0,0,False,,,,death
-2,Punjab Kings,9,4,N Wadhera,Suyash Sharma,Shashank Singh,0,0,0,,0,0,0,0,0,False,,,,death
-2,Punjab Kings,9,5,N Wadhera,Suyash Sharma,Shashank Singh,4,0,4,,0,0,0,0,0,False,,,,death
-2,Punjab Kings,9,6,N Wadhera,Suyash Sharma,Shashank Singh,6,0,6,,0,0,0,0,0,False,,,,death
-2,Punjab Kings,10,1,Shashank Singh,JR Hazlewood,N Wadhera,0,0,0,,0,0,0,0,0,False,,,,death
-2,Punjab Kings,10,2,Shashank Singh,JR Hazlewood,N Wadhera,0,0,0,,0,0,0,0,0,False,,,,death
-2,Punjab Kings,10,3,Shashank Singh,JR Hazlewood,N Wadhera,1,0,1,,0,0,0,0,0,False,,,,death
-2,Punjab Kings,10,4,N Wadhera,JR Hazlewood,Shashank Singh,0,0,0,,0,0,0,0,0,False,,,,death
-2,Punjab Kings,10,5,N Wadhera,JR Hazlewood,Shashank Singh,0,1,1,legbyes,0,0,0,1,0,False,,,,death
-2,Punjab Kings,10,6,Shashank Singh,JR Hazlewood,N Wadhera,0,0,0,,0,0,0,0,0,False,,,,death
+2,Punjab Kings,8,6,JP Inglis,JR Hazlewood,N Wadhera,0,0,0,,0,0,0,0,0,True,caught,JP Inglis,Suyash Sharma,middle
+2,Punjab Kings,9,1,N Wadhera,Suyash Sharma,Shashank Singh,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Punjab Kings,9,2,N Wadhera,Suyash Sharma,Shashank Singh,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Punjab Kings,9,3,N Wadhera,Suyash Sharma,Shashank Singh,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Punjab Kings,9,4,N Wadhera,Suyash Sharma,Shashank Singh,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Punjab Kings,9,5,N Wadhera,Suyash Sharma,Shashank Singh,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Punjab Kings,9,6,N Wadhera,Suyash Sharma,Shashank Singh,6,0,6,,0,0,0,0,0,False,,,,middle
+2,Punjab Kings,10,1,Shashank Singh,JR Hazlewood,N Wadhera,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Punjab Kings,10,2,Shashank Singh,JR Hazlewood,N Wadhera,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Punjab Kings,10,3,Shashank Singh,JR Hazlewood,N Wadhera,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Punjab Kings,10,4,N Wadhera,JR Hazlewood,Shashank Singh,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Punjab Kings,10,5,N Wadhera,JR Hazlewood,Shashank Singh,0,1,1,legbyes,0,0,0,1,0,False,,,,middle
+2,Punjab Kings,10,6,Shashank Singh,JR Hazlewood,N Wadhera,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Punjab Kings,11,1,N Wadhera,Suyash Sharma,Shashank Singh,6,0,6,,0,0,0,0,0,False,,,,death
 2,Punjab Kings,11,2,N Wadhera,Suyash Sharma,Shashank Singh,0,4,4,byes,0,0,4,0,0,False,,,,death
 2,Punjab Kings,11,3,N Wadhera,Suyash Sharma,Shashank Singh,4,0,4,,0,0,0,0,0,False,,,,death

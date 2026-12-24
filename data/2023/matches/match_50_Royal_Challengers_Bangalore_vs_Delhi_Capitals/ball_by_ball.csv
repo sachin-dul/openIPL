@@ -155,12 +155,12 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Delhi Capitals,5,4,PD Salt,Mohammed Siraj,DA Warner,0,0,0,,0,0,0,0,0,False,,,,powerplay
 2,Delhi Capitals,5,5,PD Salt,Mohammed Siraj,DA Warner,1,0,1,,0,0,0,0,0,False,,,,powerplay
 2,Delhi Capitals,5,6,DA Warner,Mohammed Siraj,PD Salt,1,0,1,,0,0,0,0,0,False,,,,powerplay
-2,Delhi Capitals,6,1,DA Warner,JR Hazlewood,PD Salt,0,0,0,,0,0,0,0,0,True,caught,DA Warner,F du Plessis,middle
-2,Delhi Capitals,6,2,MR Marsh,JR Hazlewood,PD Salt,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Delhi Capitals,6,3,MR Marsh,JR Hazlewood,PD Salt,6,0,6,,0,0,0,0,0,False,,,,middle
-2,Delhi Capitals,6,4,MR Marsh,JR Hazlewood,PD Salt,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Delhi Capitals,6,5,MR Marsh,JR Hazlewood,PD Salt,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Delhi Capitals,6,6,MR Marsh,JR Hazlewood,PD Salt,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Delhi Capitals,6,1,DA Warner,JR Hazlewood,PD Salt,0,0,0,,0,0,0,0,0,True,caught,DA Warner,F du Plessis,powerplay
+2,Delhi Capitals,6,2,MR Marsh,JR Hazlewood,PD Salt,0,0,0,,0,0,0,0,0,False,,,,powerplay
+2,Delhi Capitals,6,3,MR Marsh,JR Hazlewood,PD Salt,6,0,6,,0,0,0,0,0,False,,,,powerplay
+2,Delhi Capitals,6,4,MR Marsh,JR Hazlewood,PD Salt,0,0,0,,0,0,0,0,0,False,,,,powerplay
+2,Delhi Capitals,6,5,MR Marsh,JR Hazlewood,PD Salt,0,0,0,,0,0,0,0,0,False,,,,powerplay
+2,Delhi Capitals,6,6,MR Marsh,JR Hazlewood,PD Salt,4,0,4,,0,0,0,0,0,False,,,,powerplay
 2,Delhi Capitals,7,1,PD Salt,KV Sharma,MR Marsh,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Delhi Capitals,7,2,PD Salt,KV Sharma,MR Marsh,2,0,2,,0,0,0,0,0,False,,,,middle
 2,Delhi Capitals,7,3,PD Salt,KV Sharma,MR Marsh,4,0,4,,0,0,0,0,0,False,,,,middle
@@ -190,33 +190,33 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Delhi Capitals,11,3,MR Marsh,HV Patel,PD Salt,0,0,0,,0,0,0,0,0,True,caught,MR Marsh,MK Lomror,middle
 2,Delhi Capitals,11,4,RR Rossouw,HV Patel,PD Salt,2,0,2,,0,0,0,0,0,False,,,,middle
 2,Delhi Capitals,11,5,RR Rossouw,HV Patel,PD Salt,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Delhi Capitals,11,6,RR Rossouw,HV Patel,PD Salt,2,0,2,,0,0,0,0,0,False,,,,death
-2,Delhi Capitals,12,1,PD Salt,PWH de Silva,RR Rossouw,0,0,0,,0,0,0,0,0,False,,,,death
-2,Delhi Capitals,12,2,PD Salt,PWH de Silva,RR Rossouw,2,0,2,,0,0,0,0,0,False,,,,death
-2,Delhi Capitals,12,3,PD Salt,PWH de Silva,RR Rossouw,1,0,1,,0,0,0,0,0,False,,,,death
-2,Delhi Capitals,12,4,RR Rossouw,PWH de Silva,PD Salt,0,0,0,,0,0,0,0,0,False,,,,death
-2,Delhi Capitals,12,5,RR Rossouw,PWH de Silva,PD Salt,0,0,0,,0,0,0,0,0,False,,,,death
-2,Delhi Capitals,12,6,RR Rossouw,PWH de Silva,PD Salt,0,0,0,,0,0,0,0,0,False,,,,death
-2,Delhi Capitals,13,1,PD Salt,HV Patel,RR Rossouw,6,0,6,,0,0,0,0,0,False,,,,death
-2,Delhi Capitals,13,2,PD Salt,HV Patel,RR Rossouw,1,0,1,,0,0,0,0,0,False,,,,death
-2,Delhi Capitals,13,3,RR Rossouw,HV Patel,PD Salt,6,0,6,,0,0,0,0,0,False,,,,death
-2,Delhi Capitals,13,4,RR Rossouw,HV Patel,PD Salt,0,0,0,,0,0,0,0,0,False,,,,death
-2,Delhi Capitals,13,5.wides,RR Rossouw,HV Patel,PD Salt,0,1,1,wides,1,0,0,0,0,False,,,,death
-2,Delhi Capitals,13,5,RR Rossouw,HV Patel,PD Salt,6,0,6,,0,0,0,0,0,False,,,,death
-2,Delhi Capitals,13,6,RR Rossouw,HV Patel,PD Salt,4,0,4,,0,0,0,0,0,False,,,,death
-2,Delhi Capitals,14,1,PD Salt,PWH de Silva,RR Rossouw,1,0,1,,0,0,0,0,0,False,,,,death
-2,Delhi Capitals,14,2,RR Rossouw,PWH de Silva,PD Salt,1,0,1,,0,0,0,0,0,False,,,,death
-2,Delhi Capitals,14,3,PD Salt,PWH de Silva,RR Rossouw,0,0,0,,0,0,0,0,0,False,,,,death
-2,Delhi Capitals,14,4,PD Salt,PWH de Silva,RR Rossouw,6,0,6,,0,0,0,0,0,False,,,,death
-2,Delhi Capitals,14,5,PD Salt,PWH de Silva,RR Rossouw,1,0,1,,0,0,0,0,0,False,,,,death
-2,Delhi Capitals,14,6,RR Rossouw,PWH de Silva,PD Salt,0,0,0,,0,0,0,0,0,False,,,,death
-2,Delhi Capitals,15,1,PD Salt,JR Hazlewood,RR Rossouw,0,0,0,,0,0,0,0,0,False,,,,death
-2,Delhi Capitals,15,2,PD Salt,JR Hazlewood,RR Rossouw,1,0,1,,0,0,0,0,0,False,,,,death
-2,Delhi Capitals,15,3,RR Rossouw,JR Hazlewood,PD Salt,0,0,0,,0,0,0,0,0,False,,,,death
-2,Delhi Capitals,15,4.noballs,RR Rossouw,JR Hazlewood,PD Salt,2,1,3,noballs,0,1,0,0,0,False,,,,death
-2,Delhi Capitals,15,4,RR Rossouw,JR Hazlewood,PD Salt,0,0,0,,0,0,0,0,0,False,,,,death
-2,Delhi Capitals,15,5,RR Rossouw,JR Hazlewood,PD Salt,2,0,2,,0,0,0,0,0,False,,,,death
-2,Delhi Capitals,15,6,RR Rossouw,JR Hazlewood,PD Salt,1,0,1,,0,0,0,0,0,False,,,,death
+2,Delhi Capitals,11,6,RR Rossouw,HV Patel,PD Salt,2,0,2,,0,0,0,0,0,False,,,,middle
+2,Delhi Capitals,12,1,PD Salt,PWH de Silva,RR Rossouw,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Delhi Capitals,12,2,PD Salt,PWH de Silva,RR Rossouw,2,0,2,,0,0,0,0,0,False,,,,middle
+2,Delhi Capitals,12,3,PD Salt,PWH de Silva,RR Rossouw,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Delhi Capitals,12,4,RR Rossouw,PWH de Silva,PD Salt,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Delhi Capitals,12,5,RR Rossouw,PWH de Silva,PD Salt,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Delhi Capitals,12,6,RR Rossouw,PWH de Silva,PD Salt,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Delhi Capitals,13,1,PD Salt,HV Patel,RR Rossouw,6,0,6,,0,0,0,0,0,False,,,,middle
+2,Delhi Capitals,13,2,PD Salt,HV Patel,RR Rossouw,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Delhi Capitals,13,3,RR Rossouw,HV Patel,PD Salt,6,0,6,,0,0,0,0,0,False,,,,middle
+2,Delhi Capitals,13,4,RR Rossouw,HV Patel,PD Salt,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Delhi Capitals,13,5.wides,RR Rossouw,HV Patel,PD Salt,0,1,1,wides,1,0,0,0,0,False,,,,middle
+2,Delhi Capitals,13,5,RR Rossouw,HV Patel,PD Salt,6,0,6,,0,0,0,0,0,False,,,,middle
+2,Delhi Capitals,13,6,RR Rossouw,HV Patel,PD Salt,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Delhi Capitals,14,1,PD Salt,PWH de Silva,RR Rossouw,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Delhi Capitals,14,2,RR Rossouw,PWH de Silva,PD Salt,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Delhi Capitals,14,3,PD Salt,PWH de Silva,RR Rossouw,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Delhi Capitals,14,4,PD Salt,PWH de Silva,RR Rossouw,6,0,6,,0,0,0,0,0,False,,,,middle
+2,Delhi Capitals,14,5,PD Salt,PWH de Silva,RR Rossouw,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Delhi Capitals,14,6,RR Rossouw,PWH de Silva,PD Salt,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Delhi Capitals,15,1,PD Salt,JR Hazlewood,RR Rossouw,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Delhi Capitals,15,2,PD Salt,JR Hazlewood,RR Rossouw,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Delhi Capitals,15,3,RR Rossouw,JR Hazlewood,PD Salt,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Delhi Capitals,15,4.noballs,RR Rossouw,JR Hazlewood,PD Salt,2,1,3,noballs,0,1,0,0,0,False,,,,middle
+2,Delhi Capitals,15,4,RR Rossouw,JR Hazlewood,PD Salt,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Delhi Capitals,15,5,RR Rossouw,JR Hazlewood,PD Salt,2,0,2,,0,0,0,0,0,False,,,,middle
+2,Delhi Capitals,15,6,RR Rossouw,JR Hazlewood,PD Salt,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Delhi Capitals,16,1,RR Rossouw,KV Sharma,PD Salt,1,0,1,,0,0,0,0,0,False,,,,death
 2,Delhi Capitals,16,2,PD Salt,KV Sharma,RR Rossouw,4,0,4,,0,0,0,0,0,False,,,,death
 2,Delhi Capitals,16,3,PD Salt,KV Sharma,RR Rossouw,0,0,0,,0,0,0,0,0,True,bowled,PD Salt,,death

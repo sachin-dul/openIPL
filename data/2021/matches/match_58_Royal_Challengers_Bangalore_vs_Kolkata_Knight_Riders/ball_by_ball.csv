@@ -160,7 +160,7 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Kolkata Knight Riders,6,3,VR Iyer,HV Patel,RA Tripathi,2,0,2,,0,0,0,0,0,False,,,,powerplay
 2,Kolkata Knight Riders,6,4,VR Iyer,HV Patel,RA Tripathi,1,0,1,,0,0,0,0,0,False,,,,powerplay
 2,Kolkata Knight Riders,6,5,RA Tripathi,HV Patel,VR Iyer,0,0,0,,0,0,0,0,0,False,,,,powerplay
-2,Kolkata Knight Riders,6,6,RA Tripathi,HV Patel,VR Iyer,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,6,6,RA Tripathi,HV Patel,VR Iyer,4,0,4,,0,0,0,0,0,False,,,,powerplay
 2,Kolkata Knight Riders,7,1,VR Iyer,YS Chahal,RA Tripathi,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Kolkata Knight Riders,7,2,RA Tripathi,YS Chahal,VR Iyer,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Kolkata Knight Riders,7,3,VR Iyer,YS Chahal,RA Tripathi,1,0,1,,0,0,0,0,0,False,,,,middle
@@ -204,20 +204,20 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Kolkata Knight Riders,13,2,N Rana,YS Chahal,SP Narine,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Kolkata Knight Riders,13,3,SP Narine,YS Chahal,N Rana,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Kolkata Knight Riders,13,4,N Rana,YS Chahal,SP Narine,1,0,1,,0,0,0,0,0,False,,,,middle
-2,Kolkata Knight Riders,13,5,SP Narine,YS Chahal,N Rana,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,13,6,N Rana,YS Chahal,SP Narine,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,14,1,N Rana,HV Patel,SP Narine,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,14,2,N Rana,HV Patel,SP Narine,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,14,3,N Rana,HV Patel,SP Narine,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,14,4,SP Narine,HV Patel,N Rana,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,14,5,N Rana,HV Patel,SP Narine,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,14,6,N Rana,HV Patel,SP Narine,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,15,1,N Rana,YS Chahal,SP Narine,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,15,2,N Rana,YS Chahal,SP Narine,0,0,0,,0,0,0,0,0,True,caught,N Rana,AB de Villiers,death
-2,Kolkata Knight Riders,15,3,SP Narine,YS Chahal,KD Karthik,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,15,4,KD Karthik,YS Chahal,SP Narine,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,15,5,KD Karthik,YS Chahal,SP Narine,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,15,6,KD Karthik,YS Chahal,SP Narine,1,0,1,,0,0,0,0,0,False,,,,death
+2,Kolkata Knight Riders,13,5,SP Narine,YS Chahal,N Rana,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,13,6,N Rana,YS Chahal,SP Narine,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,14,1,N Rana,HV Patel,SP Narine,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,14,2,N Rana,HV Patel,SP Narine,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,14,3,N Rana,HV Patel,SP Narine,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,14,4,SP Narine,HV Patel,N Rana,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,14,5,N Rana,HV Patel,SP Narine,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,14,6,N Rana,HV Patel,SP Narine,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,15,1,N Rana,YS Chahal,SP Narine,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,15,2,N Rana,YS Chahal,SP Narine,0,0,0,,0,0,0,0,0,True,caught,N Rana,AB de Villiers,middle
+2,Kolkata Knight Riders,15,3,SP Narine,YS Chahal,KD Karthik,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,15,4,KD Karthik,YS Chahal,SP Narine,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,15,5,KD Karthik,YS Chahal,SP Narine,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,15,6,KD Karthik,YS Chahal,SP Narine,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Kolkata Knight Riders,16,1,KD Karthik,GJ Maxwell,SP Narine,4,0,4,,0,0,0,0,0,False,,,,death
 2,Kolkata Knight Riders,16,2,KD Karthik,GJ Maxwell,SP Narine,0,0,0,,0,0,0,0,0,False,,,,death
 2,Kolkata Knight Riders,16,3,KD Karthik,GJ Maxwell,SP Narine,1,0,1,,0,0,0,0,0,False,,,,death

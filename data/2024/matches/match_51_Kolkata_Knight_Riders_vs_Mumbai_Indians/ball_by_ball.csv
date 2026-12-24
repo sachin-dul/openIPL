@@ -79,19 +79,19 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 1,Kolkata Knight Riders,13,3,MK Pandey,HH Pandya,VR Iyer,1,0,1,,0,0,0,0,0,False,,,,middle
 1,Kolkata Knight Riders,13,4,VR Iyer,HH Pandya,MK Pandey,0,0,0,,0,0,0,0,0,False,,,,middle
 1,Kolkata Knight Riders,13,5,VR Iyer,HH Pandya,MK Pandey,1,0,1,,0,0,0,0,0,False,,,,middle
-1,Kolkata Knight Riders,13,6,MK Pandey,HH Pandya,VR Iyer,1,0,1,,0,0,0,0,0,False,,,,death
-1,Kolkata Knight Riders,14,1,MK Pandey,JJ Bumrah,VR Iyer,4,0,4,,0,0,0,0,0,False,,,,death
-1,Kolkata Knight Riders,14,2,MK Pandey,JJ Bumrah,VR Iyer,0,0,0,,0,0,0,0,0,False,,,,death
-1,Kolkata Knight Riders,14,3,MK Pandey,JJ Bumrah,VR Iyer,6,0,6,,0,0,0,0,0,False,,,,death
-1,Kolkata Knight Riders,14,4,MK Pandey,JJ Bumrah,VR Iyer,1,0,1,,0,0,0,0,0,False,,,,death
-1,Kolkata Knight Riders,14,5,VR Iyer,JJ Bumrah,MK Pandey,1,0,1,,0,0,0,0,0,False,,,,death
-1,Kolkata Knight Riders,14,6,MK Pandey,JJ Bumrah,VR Iyer,0,0,0,,0,0,0,0,0,False,,,,death
-1,Kolkata Knight Riders,15,1,VR Iyer,HH Pandya,MK Pandey,2,0,2,,0,0,0,0,0,False,,,,death
-1,Kolkata Knight Riders,15,2,VR Iyer,HH Pandya,MK Pandey,1,0,1,,0,0,0,0,0,False,,,,death
-1,Kolkata Knight Riders,15,3,MK Pandey,HH Pandya,VR Iyer,0,0,0,,0,0,0,0,0,False,,,,death
-1,Kolkata Knight Riders,15,4,MK Pandey,HH Pandya,VR Iyer,2,0,2,,0,0,0,0,0,False,,,,death
-1,Kolkata Knight Riders,15,5,MK Pandey,HH Pandya,VR Iyer,1,0,1,,0,0,0,0,0,False,,,,death
-1,Kolkata Knight Riders,15,6,VR Iyer,HH Pandya,MK Pandey,1,0,1,,0,0,0,0,0,False,,,,death
+1,Kolkata Knight Riders,13,6,MK Pandey,HH Pandya,VR Iyer,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Kolkata Knight Riders,14,1,MK Pandey,JJ Bumrah,VR Iyer,4,0,4,,0,0,0,0,0,False,,,,middle
+1,Kolkata Knight Riders,14,2,MK Pandey,JJ Bumrah,VR Iyer,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Kolkata Knight Riders,14,3,MK Pandey,JJ Bumrah,VR Iyer,6,0,6,,0,0,0,0,0,False,,,,middle
+1,Kolkata Knight Riders,14,4,MK Pandey,JJ Bumrah,VR Iyer,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Kolkata Knight Riders,14,5,VR Iyer,JJ Bumrah,MK Pandey,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Kolkata Knight Riders,14,6,MK Pandey,JJ Bumrah,VR Iyer,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Kolkata Knight Riders,15,1,VR Iyer,HH Pandya,MK Pandey,2,0,2,,0,0,0,0,0,False,,,,middle
+1,Kolkata Knight Riders,15,2,VR Iyer,HH Pandya,MK Pandey,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Kolkata Knight Riders,15,3,MK Pandey,HH Pandya,VR Iyer,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Kolkata Knight Riders,15,4,MK Pandey,HH Pandya,VR Iyer,2,0,2,,0,0,0,0,0,False,,,,middle
+1,Kolkata Knight Riders,15,5,MK Pandey,HH Pandya,VR Iyer,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Kolkata Knight Riders,15,6,VR Iyer,HH Pandya,MK Pandey,1,0,1,,0,0,0,0,0,False,,,,middle
 1,Kolkata Knight Riders,16,1,VR Iyer,N Thushara,MK Pandey,1,0,1,,0,0,0,0,0,False,,,,death
 1,Kolkata Knight Riders,16,2.noballs,MK Pandey,N Thushara,VR Iyer,0,1,1,noballs,0,1,0,0,0,False,,,,death
 1,Kolkata Knight Riders,16,2,MK Pandey,N Thushara,VR Iyer,1,0,1,,0,0,0,0,0,False,,,,death
@@ -160,8 +160,8 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Mumbai Indians,6,2,SA Yadav,SP Narine,RG Sharma,1,0,1,,0,0,0,0,0,False,,,,powerplay
 2,Mumbai Indians,6,3,RG Sharma,SP Narine,SA Yadav,0,0,0,,0,0,0,0,0,False,,,,powerplay
 2,Mumbai Indians,6,4,RG Sharma,SP Narine,SA Yadav,0,0,0,,0,0,0,0,0,False,,,,powerplay
-2,Mumbai Indians,6,5,RG Sharma,SP Narine,SA Yadav,0,0,0,,0,0,0,0,0,True,caught,RG Sharma,MK Pandey,middle
-2,Mumbai Indians,6,6,Tilak Varma,SP Narine,SA Yadav,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,6,5,RG Sharma,SP Narine,SA Yadav,0,0,0,,0,0,0,0,0,True,caught,RG Sharma,MK Pandey,powerplay
+2,Mumbai Indians,6,6,Tilak Varma,SP Narine,SA Yadav,0,0,0,,0,0,0,0,0,False,,,,powerplay
 2,Mumbai Indians,7,1,SA Yadav,CV Varun,Tilak Varma,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Mumbai Indians,7,2,Tilak Varma,CV Varun,SA Yadav,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Mumbai Indians,7,3,SA Yadav,CV Varun,Tilak Varma,0,0,0,,0,0,0,0,0,False,,,,middle
@@ -201,24 +201,24 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Mumbai Indians,12,5,SA Yadav,AD Russell,TH David,2,0,2,,0,0,0,0,0,False,,,,middle
 2,Mumbai Indians,12,6,SA Yadav,AD Russell,TH David,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Mumbai Indians,13,1,SA Yadav,SP Narine,TH David,2,0,2,,0,0,0,0,0,False,,,,middle
-2,Mumbai Indians,13,2,SA Yadav,SP Narine,TH David,0,0,0,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,13,3,SA Yadav,SP Narine,TH David,1,0,1,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,13,4,TH David,SP Narine,SA Yadav,0,0,0,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,13,5,TH David,SP Narine,SA Yadav,1,0,1,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,13,6,SA Yadav,SP Narine,TH David,4,0,4,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,14,1,TH David,VG Arora,SA Yadav,1,0,1,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,14,2,SA Yadav,VG Arora,TH David,0,0,0,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,14,3,SA Yadav,VG Arora,TH David,4,0,4,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,14,4.noballs,SA Yadav,VG Arora,TH David,0,1,1,noballs,0,1,0,0,0,False,,,,death
-2,Mumbai Indians,14,4,SA Yadav,VG Arora,TH David,6,0,6,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,14,5,SA Yadav,VG Arora,TH David,4,0,4,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,14,6,SA Yadav,VG Arora,TH David,4,0,4,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,15,1,TH David,CV Varun,SA Yadav,4,0,4,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,15,2,TH David,CV Varun,SA Yadav,0,0,0,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,15,3,TH David,CV Varun,SA Yadav,2,0,2,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,15,4,TH David,CV Varun,SA Yadav,1,0,1,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,15,5,SA Yadav,CV Varun,TH David,2,0,2,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,15,6,SA Yadav,CV Varun,TH David,0,0,0,,0,0,0,0,0,False,,,,death
+2,Mumbai Indians,13,2,SA Yadav,SP Narine,TH David,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,13,3,SA Yadav,SP Narine,TH David,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,13,4,TH David,SP Narine,SA Yadav,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,13,5,TH David,SP Narine,SA Yadav,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,13,6,SA Yadav,SP Narine,TH David,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,14,1,TH David,VG Arora,SA Yadav,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,14,2,SA Yadav,VG Arora,TH David,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,14,3,SA Yadav,VG Arora,TH David,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,14,4.noballs,SA Yadav,VG Arora,TH David,0,1,1,noballs,0,1,0,0,0,False,,,,middle
+2,Mumbai Indians,14,4,SA Yadav,VG Arora,TH David,6,0,6,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,14,5,SA Yadav,VG Arora,TH David,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,14,6,SA Yadav,VG Arora,TH David,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,15,1,TH David,CV Varun,SA Yadav,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,15,2,TH David,CV Varun,SA Yadav,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,15,3,TH David,CV Varun,SA Yadav,2,0,2,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,15,4,TH David,CV Varun,SA Yadav,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,15,5,SA Yadav,CV Varun,TH David,2,0,2,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,15,6,SA Yadav,CV Varun,TH David,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Mumbai Indians,16,1,TH David,AD Russell,SA Yadav,1,0,1,,0,0,0,0,0,False,,,,death
 2,Mumbai Indians,16,2,SA Yadav,AD Russell,TH David,0,0,0,,0,0,0,0,0,False,,,,death
 2,Mumbai Indians,16,3,SA Yadav,AD Russell,TH David,0,0,0,,0,0,0,0,0,True,caught,SA Yadav,PD Salt,death

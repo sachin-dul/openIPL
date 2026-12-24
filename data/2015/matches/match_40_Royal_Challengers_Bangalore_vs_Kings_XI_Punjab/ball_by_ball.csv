@@ -153,17 +153,17 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Kings XI Punjab,4,5,DA Miller,S Aravind,WP Saha,4,0,4,,0,0,0,0,0,False,,,,powerplay
 2,Kings XI Punjab,4,6,DA Miller,S Aravind,WP Saha,1,0,1,,0,0,0,0,0,False,,,,powerplay
 2,Kings XI Punjab,5,1,DA Miller,MA Starc,WP Saha,1,0,1,,0,0,0,0,0,False,,,,powerplay
-2,Kings XI Punjab,5,2,WP Saha,MA Starc,DA Miller,1,0,1,,0,0,0,0,0,False,,,,middle
-2,Kings XI Punjab,5,3,DA Miller,MA Starc,WP Saha,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Kings XI Punjab,5,4,DA Miller,MA Starc,WP Saha,1,0,1,,0,0,0,0,0,False,,,,middle
-2,Kings XI Punjab,5,5,WP Saha,MA Starc,DA Miller,1,0,1,,0,0,0,0,0,False,,,,middle
-2,Kings XI Punjab,5,6,DA Miller,MA Starc,WP Saha,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Kings XI Punjab,6,1,WP Saha,S Aravind,DA Miller,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Kings XI Punjab,6,2,WP Saha,S Aravind,DA Miller,4,0,4,,0,0,0,0,0,False,,,,middle
-2,Kings XI Punjab,6,3,WP Saha,S Aravind,DA Miller,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Kings XI Punjab,6,4,WP Saha,S Aravind,DA Miller,0,0,0,,0,0,0,0,0,True,caught,WP Saha,V Kohli,middle
-2,Kings XI Punjab,6,5,GJ Bailey,S Aravind,DA Miller,1,0,1,,0,0,0,0,0,False,,,,middle
-2,Kings XI Punjab,6,6,DA Miller,S Aravind,GJ Bailey,0,0,0,,0,0,0,0,0,True,bowled,DA Miller,,middle
+2,Kings XI Punjab,5,2,WP Saha,MA Starc,DA Miller,1,0,1,,0,0,0,0,0,False,,,,powerplay
+2,Kings XI Punjab,5,3,DA Miller,MA Starc,WP Saha,0,0,0,,0,0,0,0,0,False,,,,powerplay
+2,Kings XI Punjab,5,4,DA Miller,MA Starc,WP Saha,1,0,1,,0,0,0,0,0,False,,,,powerplay
+2,Kings XI Punjab,5,5,WP Saha,MA Starc,DA Miller,1,0,1,,0,0,0,0,0,False,,,,powerplay
+2,Kings XI Punjab,5,6,DA Miller,MA Starc,WP Saha,0,0,0,,0,0,0,0,0,False,,,,powerplay
+2,Kings XI Punjab,6,1,WP Saha,S Aravind,DA Miller,0,0,0,,0,0,0,0,0,False,,,,powerplay
+2,Kings XI Punjab,6,2,WP Saha,S Aravind,DA Miller,4,0,4,,0,0,0,0,0,False,,,,powerplay
+2,Kings XI Punjab,6,3,WP Saha,S Aravind,DA Miller,0,0,0,,0,0,0,0,0,False,,,,powerplay
+2,Kings XI Punjab,6,4,WP Saha,S Aravind,DA Miller,0,0,0,,0,0,0,0,0,True,caught,WP Saha,V Kohli,powerplay
+2,Kings XI Punjab,6,5,GJ Bailey,S Aravind,DA Miller,1,0,1,,0,0,0,0,0,False,,,,powerplay
+2,Kings XI Punjab,6,6,DA Miller,S Aravind,GJ Bailey,0,0,0,,0,0,0,0,0,True,bowled,DA Miller,,powerplay
 2,Kings XI Punjab,7,1,GJ Bailey,YS Chahal,AR Patel,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Kings XI Punjab,7,2,GJ Bailey,YS Chahal,AR Patel,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Kings XI Punjab,7,3,AR Patel,YS Chahal,GJ Bailey,4,0,4,,0,0,0,0,0,False,,,,middle
@@ -182,32 +182,32 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Kings XI Punjab,9,3,Anureet Singh,MA Starc,AR Patel,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Kings XI Punjab,9,4,Anureet Singh,MA Starc,AR Patel,0,0,0,,0,0,0,0,0,True,bowled,Anureet Singh,,middle
 2,Kings XI Punjab,9,5,Karanveer Singh,MA Starc,AR Patel,2,0,2,,0,0,0,0,0,False,,,,middle
-2,Kings XI Punjab,9,6,Karanveer Singh,MA Starc,AR Patel,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,10,1,AR Patel,HV Patel,Karanveer Singh,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,10,2,AR Patel,HV Patel,Karanveer Singh,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,10,3,Karanveer Singh,HV Patel,AR Patel,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,10,4,Karanveer Singh,HV Patel,AR Patel,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,10,5,AR Patel,HV Patel,Karanveer Singh,6,0,6,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,10,6,AR Patel,HV Patel,Karanveer Singh,4,0,4,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,11,1,Karanveer Singh,MA Starc,AR Patel,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,11,2,AR Patel,MA Starc,Karanveer Singh,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,11,3,Karanveer Singh,MA Starc,AR Patel,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,11,4,Karanveer Singh,MA Starc,AR Patel,0,0,0,,0,0,0,0,0,True,bowled,Karanveer Singh,,death
-2,Kings XI Punjab,11,5,Sandeep Sharma,MA Starc,AR Patel,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,11,6,Sandeep Sharma,MA Starc,AR Patel,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,12,1,AR Patel,YS Chahal,Sandeep Sharma,2,0,2,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,12,2,AR Patel,YS Chahal,Sandeep Sharma,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,12,3,AR Patel,YS Chahal,Sandeep Sharma,4,0,4,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,12,4,AR Patel,YS Chahal,Sandeep Sharma,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,12,5,AR Patel,YS Chahal,Sandeep Sharma,6,0,6,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,12,6,AR Patel,YS Chahal,Sandeep Sharma,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,13,1,AR Patel,D Wiese,Sandeep Sharma,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,13,2,Sandeep Sharma,D Wiese,AR Patel,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,13,3,Sandeep Sharma,D Wiese,AR Patel,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,13,4,Sandeep Sharma,D Wiese,AR Patel,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,13,5,AR Patel,D Wiese,Sandeep Sharma,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,13,6,Sandeep Sharma,D Wiese,AR Patel,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,14,1,Sandeep Sharma,YS Chahal,AR Patel,4,0,4,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,14,2,Sandeep Sharma,YS Chahal,AR Patel,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,14,3,AR Patel,YS Chahal,Sandeep Sharma,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,14,4,Sandeep Sharma,YS Chahal,AR Patel,0,0,0,,0,0,0,0,0,True,caught and bowled,Sandeep Sharma,,death
+2,Kings XI Punjab,9,6,Karanveer Singh,MA Starc,AR Patel,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,10,1,AR Patel,HV Patel,Karanveer Singh,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,10,2,AR Patel,HV Patel,Karanveer Singh,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,10,3,Karanveer Singh,HV Patel,AR Patel,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,10,4,Karanveer Singh,HV Patel,AR Patel,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,10,5,AR Patel,HV Patel,Karanveer Singh,6,0,6,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,10,6,AR Patel,HV Patel,Karanveer Singh,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,11,1,Karanveer Singh,MA Starc,AR Patel,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,11,2,AR Patel,MA Starc,Karanveer Singh,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,11,3,Karanveer Singh,MA Starc,AR Patel,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,11,4,Karanveer Singh,MA Starc,AR Patel,0,0,0,,0,0,0,0,0,True,bowled,Karanveer Singh,,middle
+2,Kings XI Punjab,11,5,Sandeep Sharma,MA Starc,AR Patel,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,11,6,Sandeep Sharma,MA Starc,AR Patel,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,12,1,AR Patel,YS Chahal,Sandeep Sharma,2,0,2,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,12,2,AR Patel,YS Chahal,Sandeep Sharma,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,12,3,AR Patel,YS Chahal,Sandeep Sharma,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,12,4,AR Patel,YS Chahal,Sandeep Sharma,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,12,5,AR Patel,YS Chahal,Sandeep Sharma,6,0,6,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,12,6,AR Patel,YS Chahal,Sandeep Sharma,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,13,1,AR Patel,D Wiese,Sandeep Sharma,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,13,2,Sandeep Sharma,D Wiese,AR Patel,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,13,3,Sandeep Sharma,D Wiese,AR Patel,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,13,4,Sandeep Sharma,D Wiese,AR Patel,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,13,5,AR Patel,D Wiese,Sandeep Sharma,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,13,6,Sandeep Sharma,D Wiese,AR Patel,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,14,1,Sandeep Sharma,YS Chahal,AR Patel,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,14,2,Sandeep Sharma,YS Chahal,AR Patel,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,14,3,AR Patel,YS Chahal,Sandeep Sharma,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,14,4,Sandeep Sharma,YS Chahal,AR Patel,0,0,0,,0,0,0,0,0,True,caught and bowled,Sandeep Sharma,,middle

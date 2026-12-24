@@ -165,7 +165,7 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Royal Challengers Bangalore,6,3,V Kohli,JD Unadkat,D Padikkal,0,0,0,,0,0,0,0,0,False,,,,powerplay
 2,Royal Challengers Bangalore,6,4,V Kohli,JD Unadkat,D Padikkal,4,0,4,,0,0,0,0,0,False,,,,powerplay
 2,Royal Challengers Bangalore,6,5,V Kohli,JD Unadkat,D Padikkal,0,0,0,,0,0,0,0,0,False,,,,powerplay
-2,Royal Challengers Bangalore,6,6,V Kohli,JD Unadkat,D Padikkal,2,0,2,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,6,6,V Kohli,JD Unadkat,D Padikkal,2,0,2,,0,0,0,0,0,False,,,,powerplay
 2,Royal Challengers Bangalore,7,1,D Padikkal,R Tewatia,V Kohli,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Royal Challengers Bangalore,7,2,V Kohli,R Tewatia,D Padikkal,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Royal Challengers Bangalore,7,3,V Kohli,R Tewatia,D Padikkal,1,0,1,,0,0,0,0,0,False,,,,middle
@@ -213,22 +213,22 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Royal Challengers Bangalore,13,3,V Kohli,R Tewatia,D Padikkal,6,0,6,,0,0,0,0,0,False,,,,middle
 2,Royal Challengers Bangalore,13,4.wides,V Kohli,R Tewatia,D Padikkal,0,1,1,wides,1,0,0,0,0,False,,,,middle
 2,Royal Challengers Bangalore,13,4,V Kohli,R Tewatia,D Padikkal,1,0,1,,0,0,0,0,0,False,,,,middle
-2,Royal Challengers Bangalore,13,5,D Padikkal,R Tewatia,V Kohli,0,0,0,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,13,6,D Padikkal,R Tewatia,V Kohli,0,0,0,,0,0,0,0,0,True,caught,D Padikkal,BA Stokes,death
-2,Royal Challengers Bangalore,14,1,V Kohli,Kartik Tyagi,AB de Villiers,0,0,0,,0,0,0,0,0,True,caught,V Kohli,R Tewatia,death
-2,Royal Challengers Bangalore,14,2,AB de Villiers,Kartik Tyagi,Gurkeerat Singh,0,0,0,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,14,3.wides,AB de Villiers,Kartik Tyagi,Gurkeerat Singh,0,1,1,wides,1,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,14,3,AB de Villiers,Kartik Tyagi,Gurkeerat Singh,0,0,0,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,14,4,AB de Villiers,Kartik Tyagi,Gurkeerat Singh,0,0,0,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,14,5,AB de Villiers,Kartik Tyagi,Gurkeerat Singh,1,0,1,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,14,6,Gurkeerat Singh,Kartik Tyagi,AB de Villiers,0,0,0,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,15,1,AB de Villiers,S Gopal,Gurkeerat Singh,1,0,1,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,15,2,Gurkeerat Singh,S Gopal,AB de Villiers,1,0,1,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,15,3,AB de Villiers,S Gopal,Gurkeerat Singh,1,0,1,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,15,4.wides,Gurkeerat Singh,S Gopal,AB de Villiers,0,1,1,wides,1,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,15,4,Gurkeerat Singh,S Gopal,AB de Villiers,1,0,1,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,15,5,AB de Villiers,S Gopal,Gurkeerat Singh,3,0,3,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,15,6,Gurkeerat Singh,S Gopal,AB de Villiers,2,0,2,,0,0,0,0,0,False,,,,death
+2,Royal Challengers Bangalore,13,5,D Padikkal,R Tewatia,V Kohli,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,13,6,D Padikkal,R Tewatia,V Kohli,0,0,0,,0,0,0,0,0,True,caught,D Padikkal,BA Stokes,middle
+2,Royal Challengers Bangalore,14,1,V Kohli,Kartik Tyagi,AB de Villiers,0,0,0,,0,0,0,0,0,True,caught,V Kohli,R Tewatia,middle
+2,Royal Challengers Bangalore,14,2,AB de Villiers,Kartik Tyagi,Gurkeerat Singh,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,14,3.wides,AB de Villiers,Kartik Tyagi,Gurkeerat Singh,0,1,1,wides,1,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,14,3,AB de Villiers,Kartik Tyagi,Gurkeerat Singh,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,14,4,AB de Villiers,Kartik Tyagi,Gurkeerat Singh,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,14,5,AB de Villiers,Kartik Tyagi,Gurkeerat Singh,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,14,6,Gurkeerat Singh,Kartik Tyagi,AB de Villiers,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,15,1,AB de Villiers,S Gopal,Gurkeerat Singh,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,15,2,Gurkeerat Singh,S Gopal,AB de Villiers,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,15,3,AB de Villiers,S Gopal,Gurkeerat Singh,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,15,4.wides,Gurkeerat Singh,S Gopal,AB de Villiers,0,1,1,wides,1,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,15,4,Gurkeerat Singh,S Gopal,AB de Villiers,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,15,5,AB de Villiers,S Gopal,Gurkeerat Singh,3,0,3,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,15,6,Gurkeerat Singh,S Gopal,AB de Villiers,2,0,2,,0,0,0,0,0,False,,,,middle
 2,Royal Challengers Bangalore,16,1,AB de Villiers,JC Archer,Gurkeerat Singh,1,0,1,,0,0,0,0,0,False,,,,death
 2,Royal Challengers Bangalore,16,2,Gurkeerat Singh,JC Archer,AB de Villiers,1,0,1,,0,0,0,0,0,False,,,,death
 2,Royal Challengers Bangalore,16,3,AB de Villiers,JC Archer,Gurkeerat Singh,1,0,1,,0,0,0,0,0,False,,,,death

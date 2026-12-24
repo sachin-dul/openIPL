@@ -36,7 +36,7 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 1,Kolkata Knight Riders,6,3,SP Narine,STR Binny,RV Uthappa,4,0,4,,0,0,0,0,0,False,,,,powerplay
 1,Kolkata Knight Riders,6,4,SP Narine,STR Binny,RV Uthappa,0,0,0,,0,0,0,0,0,True,caught,SP Narine,YS Chahal,powerplay
 1,Kolkata Knight Riders,6,5,RV Uthappa,STR Binny,MK Pandey,0,0,0,,0,0,0,0,0,False,,,,powerplay
-1,Kolkata Knight Riders,6,6,RV Uthappa,STR Binny,MK Pandey,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Kolkata Knight Riders,6,6,RV Uthappa,STR Binny,MK Pandey,0,0,0,,0,0,0,0,0,False,,,,powerplay
 1,Kolkata Knight Riders,7,1,MK Pandey,S Badree,RV Uthappa,1,0,1,,0,0,0,0,0,False,,,,middle
 1,Kolkata Knight Riders,7,2,RV Uthappa,S Badree,MK Pandey,0,0,0,,0,0,0,0,0,True,lbw,RV Uthappa,,middle
 1,Kolkata Knight Riders,7,3,YK Pathan,S Badree,MK Pandey,1,0,1,,0,0,0,0,0,False,,,,middle
@@ -78,20 +78,20 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 1,Kolkata Knight Riders,13,2,CR Woakes,P Negi,SA Yadav,0,0,0,,0,0,0,0,0,False,,,,middle
 1,Kolkata Knight Riders,13,3,CR Woakes,P Negi,SA Yadav,0,0,0,,0,0,0,0,0,False,,,,middle
 1,Kolkata Knight Riders,13,4,CR Woakes,P Negi,SA Yadav,0,0,0,,0,0,0,0,0,False,,,,middle
-1,Kolkata Knight Riders,13,5,CR Woakes,P Negi,SA Yadav,4,0,4,,0,0,0,0,0,False,,,,death
-1,Kolkata Knight Riders,13,6,CR Woakes,P Negi,SA Yadav,0,0,0,,0,0,0,0,0,False,,,,death
-1,Kolkata Knight Riders,14,1,SA Yadav,YS Chahal,CR Woakes,0,0,0,,0,0,0,0,0,False,,,,death
-1,Kolkata Knight Riders,14,2,SA Yadav,YS Chahal,CR Woakes,1,0,1,,0,0,0,0,0,False,,,,death
-1,Kolkata Knight Riders,14,3,CR Woakes,YS Chahal,SA Yadav,0,0,0,,0,0,0,0,0,False,,,,death
-1,Kolkata Knight Riders,14,4,CR Woakes,YS Chahal,SA Yadav,1,0,1,,0,0,0,0,0,False,,,,death
-1,Kolkata Knight Riders,14,5,SA Yadav,YS Chahal,CR Woakes,0,0,0,,0,0,0,0,0,False,,,,death
-1,Kolkata Knight Riders,14,6,SA Yadav,YS Chahal,CR Woakes,0,0,0,,0,0,0,0,0,False,,,,death
-1,Kolkata Knight Riders,15,1,CR Woakes,P Negi,SA Yadav,4,0,4,,0,0,0,0,0,False,,,,death
-1,Kolkata Knight Riders,15,2,CR Woakes,P Negi,SA Yadav,1,0,1,,0,0,0,0,0,False,,,,death
-1,Kolkata Knight Riders,15,3,SA Yadav,P Negi,CR Woakes,1,0,1,,0,0,0,0,0,False,,,,death
-1,Kolkata Knight Riders,15,4,CR Woakes,P Negi,SA Yadav,0,0,0,,0,0,0,0,0,False,,,,death
-1,Kolkata Knight Riders,15,5,CR Woakes,P Negi,SA Yadav,0,0,0,,0,0,0,0,0,False,,,,death
-1,Kolkata Knight Riders,15,6,CR Woakes,P Negi,SA Yadav,1,0,1,,0,0,0,0,0,False,,,,death
+1,Kolkata Knight Riders,13,5,CR Woakes,P Negi,SA Yadav,4,0,4,,0,0,0,0,0,False,,,,middle
+1,Kolkata Knight Riders,13,6,CR Woakes,P Negi,SA Yadav,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Kolkata Knight Riders,14,1,SA Yadav,YS Chahal,CR Woakes,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Kolkata Knight Riders,14,2,SA Yadav,YS Chahal,CR Woakes,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Kolkata Knight Riders,14,3,CR Woakes,YS Chahal,SA Yadav,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Kolkata Knight Riders,14,4,CR Woakes,YS Chahal,SA Yadav,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Kolkata Knight Riders,14,5,SA Yadav,YS Chahal,CR Woakes,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Kolkata Knight Riders,14,6,SA Yadav,YS Chahal,CR Woakes,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Kolkata Knight Riders,15,1,CR Woakes,P Negi,SA Yadav,4,0,4,,0,0,0,0,0,False,,,,middle
+1,Kolkata Knight Riders,15,2,CR Woakes,P Negi,SA Yadav,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Kolkata Knight Riders,15,3,SA Yadav,P Negi,CR Woakes,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Kolkata Knight Riders,15,4,CR Woakes,P Negi,SA Yadav,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Kolkata Knight Riders,15,5,CR Woakes,P Negi,SA Yadav,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Kolkata Knight Riders,15,6,CR Woakes,P Negi,SA Yadav,1,0,1,,0,0,0,0,0,False,,,,middle
 1,Kolkata Knight Riders,16,1,CR Woakes,S Aravind,SA Yadav,1,0,1,,0,0,0,0,0,False,,,,death
 1,Kolkata Knight Riders,16,2,SA Yadav,S Aravind,CR Woakes,4,0,4,,0,0,0,0,0,False,,,,death
 1,Kolkata Knight Riders,16,3,SA Yadav,S Aravind,CR Woakes,1,0,1,,0,0,0,0,0,False,,,,death
@@ -140,45 +140,45 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Royal Challengers Bangalore,3,4.wides,KM Jadhav,NM Coulter-Nile,CH Gayle,0,1,1,wides,1,0,0,0,0,False,,,,powerplay
 2,Royal Challengers Bangalore,3,4,KM Jadhav,NM Coulter-Nile,CH Gayle,4,0,4,,0,0,0,0,0,False,,,,powerplay
 2,Royal Challengers Bangalore,3,5,KM Jadhav,NM Coulter-Nile,CH Gayle,0,0,0,,0,0,0,0,0,False,,,,powerplay
-2,Royal Challengers Bangalore,3,6,KM Jadhav,NM Coulter-Nile,CH Gayle,4,0,4,,0,0,0,0,0,False,,,,middle
-2,Royal Challengers Bangalore,4,1,CH Gayle,UT Yadav,KM Jadhav,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Royal Challengers Bangalore,4,2,CH Gayle,UT Yadav,KM Jadhav,1,0,1,,0,0,0,0,0,False,,,,middle
-2,Royal Challengers Bangalore,4,3,KM Jadhav,UT Yadav,CH Gayle,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Royal Challengers Bangalore,4,4,KM Jadhav,UT Yadav,CH Gayle,1,0,1,,0,0,0,0,0,False,,,,middle
-2,Royal Challengers Bangalore,4,5,CH Gayle,UT Yadav,KM Jadhav,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Royal Challengers Bangalore,4,6,CH Gayle,UT Yadav,KM Jadhav,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Royal Challengers Bangalore,5,1,KM Jadhav,NM Coulter-Nile,CH Gayle,0,0,0,,0,0,0,0,0,True,caught,KM Jadhav,CR Woakes,middle
-2,Royal Challengers Bangalore,5,2,STR Binny,NM Coulter-Nile,CH Gayle,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Royal Challengers Bangalore,5,3,STR Binny,NM Coulter-Nile,CH Gayle,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Royal Challengers Bangalore,5,4,STR Binny,NM Coulter-Nile,CH Gayle,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Royal Challengers Bangalore,5,5,STR Binny,NM Coulter-Nile,CH Gayle,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Royal Challengers Bangalore,5,6,STR Binny,NM Coulter-Nile,CH Gayle,4,0,4,,0,0,0,0,0,False,,,,middle
-2,Royal Challengers Bangalore,6,1,CH Gayle,UT Yadav,STR Binny,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Royal Challengers Bangalore,6,2,CH Gayle,UT Yadav,STR Binny,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Royal Challengers Bangalore,6,3,CH Gayle,UT Yadav,STR Binny,4,0,4,,0,0,0,0,0,False,,,,middle
-2,Royal Challengers Bangalore,6,4,CH Gayle,UT Yadav,STR Binny,0,2,2,legbyes,0,0,0,2,0,False,,,,middle
-2,Royal Challengers Bangalore,6,5,CH Gayle,UT Yadav,STR Binny,1,0,1,,0,0,0,0,0,False,,,,middle
-2,Royal Challengers Bangalore,6,6,STR Binny,UT Yadav,CH Gayle,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,3,6,KM Jadhav,NM Coulter-Nile,CH Gayle,4,0,4,,0,0,0,0,0,False,,,,powerplay
+2,Royal Challengers Bangalore,4,1,CH Gayle,UT Yadav,KM Jadhav,0,0,0,,0,0,0,0,0,False,,,,powerplay
+2,Royal Challengers Bangalore,4,2,CH Gayle,UT Yadav,KM Jadhav,1,0,1,,0,0,0,0,0,False,,,,powerplay
+2,Royal Challengers Bangalore,4,3,KM Jadhav,UT Yadav,CH Gayle,0,0,0,,0,0,0,0,0,False,,,,powerplay
+2,Royal Challengers Bangalore,4,4,KM Jadhav,UT Yadav,CH Gayle,1,0,1,,0,0,0,0,0,False,,,,powerplay
+2,Royal Challengers Bangalore,4,5,CH Gayle,UT Yadav,KM Jadhav,0,0,0,,0,0,0,0,0,False,,,,powerplay
+2,Royal Challengers Bangalore,4,6,CH Gayle,UT Yadav,KM Jadhav,0,0,0,,0,0,0,0,0,False,,,,powerplay
+2,Royal Challengers Bangalore,5,1,KM Jadhav,NM Coulter-Nile,CH Gayle,0,0,0,,0,0,0,0,0,True,caught,KM Jadhav,CR Woakes,powerplay
+2,Royal Challengers Bangalore,5,2,STR Binny,NM Coulter-Nile,CH Gayle,0,0,0,,0,0,0,0,0,False,,,,powerplay
+2,Royal Challengers Bangalore,5,3,STR Binny,NM Coulter-Nile,CH Gayle,0,0,0,,0,0,0,0,0,False,,,,powerplay
+2,Royal Challengers Bangalore,5,4,STR Binny,NM Coulter-Nile,CH Gayle,0,0,0,,0,0,0,0,0,False,,,,powerplay
+2,Royal Challengers Bangalore,5,5,STR Binny,NM Coulter-Nile,CH Gayle,0,0,0,,0,0,0,0,0,False,,,,powerplay
+2,Royal Challengers Bangalore,5,6,STR Binny,NM Coulter-Nile,CH Gayle,4,0,4,,0,0,0,0,0,False,,,,powerplay
+2,Royal Challengers Bangalore,6,1,CH Gayle,UT Yadav,STR Binny,0,0,0,,0,0,0,0,0,False,,,,powerplay
+2,Royal Challengers Bangalore,6,2,CH Gayle,UT Yadav,STR Binny,0,0,0,,0,0,0,0,0,False,,,,powerplay
+2,Royal Challengers Bangalore,6,3,CH Gayle,UT Yadav,STR Binny,4,0,4,,0,0,0,0,0,False,,,,powerplay
+2,Royal Challengers Bangalore,6,4,CH Gayle,UT Yadav,STR Binny,0,2,2,legbyes,0,0,0,2,0,False,,,,powerplay
+2,Royal Challengers Bangalore,6,5,CH Gayle,UT Yadav,STR Binny,1,0,1,,0,0,0,0,0,False,,,,powerplay
+2,Royal Challengers Bangalore,6,6,STR Binny,UT Yadav,CH Gayle,4,0,4,,0,0,0,0,0,False,,,,powerplay
 2,Royal Challengers Bangalore,7,1,CH Gayle,CR Woakes,STR Binny,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Royal Challengers Bangalore,7,2.wides,CH Gayle,CR Woakes,STR Binny,0,1,1,wides,1,0,0,0,0,False,,,,middle
-2,Royal Challengers Bangalore,7,2,CH Gayle,CR Woakes,STR Binny,0,0,0,,0,0,0,0,0,True,caught,CH Gayle,NM Coulter-Nile,death
-2,Royal Challengers Bangalore,7,3,STR Binny,CR Woakes,P Negi,0,0,0,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,7,4,STR Binny,CR Woakes,P Negi,0,0,0,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,7,5,STR Binny,CR Woakes,P Negi,0,0,0,,0,0,0,0,0,True,caught,STR Binny,RV Uthappa,death
-2,Royal Challengers Bangalore,7,6,S Badree,CR Woakes,P Negi,0,0,0,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,8,1,P Negi,C de Grandhomme,S Badree,2,0,2,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,8,2,P Negi,C de Grandhomme,S Badree,0,0,0,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,8,3,P Negi,C de Grandhomme,S Badree,0,0,0,,0,0,0,0,0,True,lbw,P Negi,,death
-2,Royal Challengers Bangalore,8,4,TS Mills,C de Grandhomme,S Badree,0,0,0,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,8,5,TS Mills,C de Grandhomme,S Badree,0,0,0,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,8,6,TS Mills,C de Grandhomme,S Badree,1,0,1,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,9,1,TS Mills,CR Woakes,S Badree,1,0,1,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,9,2,S Badree,CR Woakes,TS Mills,0,0,0,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,9,3,S Badree,CR Woakes,TS Mills,0,0,0,,0,0,0,0,0,True,lbw,S Badree,,death
-2,Royal Challengers Bangalore,9,4,S Aravind,CR Woakes,TS Mills,0,0,0,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,9,5,S Aravind,CR Woakes,TS Mills,4,0,4,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,9,6,S Aravind,CR Woakes,TS Mills,0,0,0,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,10,1,TS Mills,C de Grandhomme,S Aravind,0,0,0,,0,0,0,0,0,True,caught,TS Mills,Kuldeep Yadav,death
-2,Royal Challengers Bangalore,10,2,S Aravind,C de Grandhomme,YS Chahal,1,0,1,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,10,3,YS Chahal,C de Grandhomme,S Aravind,0,0,0,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,10,4,YS Chahal,C de Grandhomme,S Aravind,0,0,0,,0,0,0,0,0,True,caught,YS Chahal,MK Pandey,death
+2,Royal Challengers Bangalore,7,2,CH Gayle,CR Woakes,STR Binny,0,0,0,,0,0,0,0,0,True,caught,CH Gayle,NM Coulter-Nile,middle
+2,Royal Challengers Bangalore,7,3,STR Binny,CR Woakes,P Negi,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,7,4,STR Binny,CR Woakes,P Negi,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,7,5,STR Binny,CR Woakes,P Negi,0,0,0,,0,0,0,0,0,True,caught,STR Binny,RV Uthappa,middle
+2,Royal Challengers Bangalore,7,6,S Badree,CR Woakes,P Negi,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,8,1,P Negi,C de Grandhomme,S Badree,2,0,2,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,8,2,P Negi,C de Grandhomme,S Badree,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,8,3,P Negi,C de Grandhomme,S Badree,0,0,0,,0,0,0,0,0,True,lbw,P Negi,,middle
+2,Royal Challengers Bangalore,8,4,TS Mills,C de Grandhomme,S Badree,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,8,5,TS Mills,C de Grandhomme,S Badree,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,8,6,TS Mills,C de Grandhomme,S Badree,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,9,1,TS Mills,CR Woakes,S Badree,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,9,2,S Badree,CR Woakes,TS Mills,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,9,3,S Badree,CR Woakes,TS Mills,0,0,0,,0,0,0,0,0,True,lbw,S Badree,,middle
+2,Royal Challengers Bangalore,9,4,S Aravind,CR Woakes,TS Mills,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,9,5,S Aravind,CR Woakes,TS Mills,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,9,6,S Aravind,CR Woakes,TS Mills,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,10,1,TS Mills,C de Grandhomme,S Aravind,0,0,0,,0,0,0,0,0,True,caught,TS Mills,Kuldeep Yadav,middle
+2,Royal Challengers Bangalore,10,2,S Aravind,C de Grandhomme,YS Chahal,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,10,3,YS Chahal,C de Grandhomme,S Aravind,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,10,4,YS Chahal,C de Grandhomme,S Aravind,0,0,0,,0,0,0,0,0,True,caught,YS Chahal,MK Pandey,middle

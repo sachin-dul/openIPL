@@ -158,8 +158,8 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Delhi Daredevils,6,2,M Vijay,Harbhajan Singh,Q de Kock,0,1,1,legbyes,0,0,0,1,0,False,,,,powerplay
 2,Delhi Daredevils,6,3,Q de Kock,Harbhajan Singh,M Vijay,0,0,0,,0,0,0,0,0,False,,,,powerplay
 2,Delhi Daredevils,6,4,Q de Kock,Harbhajan Singh,M Vijay,0,0,0,,0,0,0,0,0,False,,,,powerplay
-2,Delhi Daredevils,6,5,Q de Kock,Harbhajan Singh,M Vijay,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Delhi Daredevils,6,6,Q de Kock,Harbhajan Singh,M Vijay,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Delhi Daredevils,6,5,Q de Kock,Harbhajan Singh,M Vijay,0,0,0,,0,0,0,0,0,False,,,,powerplay
+2,Delhi Daredevils,6,6,Q de Kock,Harbhajan Singh,M Vijay,0,0,0,,0,0,0,0,0,False,,,,powerplay
 2,Delhi Daredevils,7,1,M Vijay,CJ Anderson,Q de Kock,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Delhi Daredevils,7,2,M Vijay,CJ Anderson,Q de Kock,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Delhi Daredevils,7,3,Q de Kock,CJ Anderson,M Vijay,1,0,1,,0,0,0,0,0,False,,,,middle
@@ -197,23 +197,23 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Delhi Daredevils,12,5,JP Duminy,PP Ojha,M Vijay,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Delhi Daredevils,12,6,JP Duminy,PP Ojha,M Vijay,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Delhi Daredevils,13,1,JP Duminy,RG Sharma,M Vijay,1,0,1,,0,0,0,0,0,False,,,,middle
-2,Delhi Daredevils,13,2,M Vijay,RG Sharma,JP Duminy,0,0,0,,0,0,0,0,0,True,bowled,M Vijay,,death
-2,Delhi Daredevils,13,3,KP Pietersen,RG Sharma,JP Duminy,0,0,0,,0,0,0,0,0,False,,,,death
-2,Delhi Daredevils,13,4,KP Pietersen,RG Sharma,JP Duminy,0,0,0,,0,0,0,0,0,False,,,,death
-2,Delhi Daredevils,13,5,KP Pietersen,RG Sharma,JP Duminy,2,0,2,,0,0,0,0,0,False,,,,death
-2,Delhi Daredevils,13,6,KP Pietersen,RG Sharma,JP Duminy,0,0,0,,0,0,0,0,0,False,,,,death
-2,Delhi Daredevils,14,1,JP Duminy,PP Ojha,KP Pietersen,0,0,0,,0,0,0,0,0,False,,,,death
-2,Delhi Daredevils,14,2,JP Duminy,PP Ojha,KP Pietersen,1,0,1,,0,0,0,0,0,False,,,,death
-2,Delhi Daredevils,14,3,KP Pietersen,PP Ojha,JP Duminy,1,0,1,,0,0,0,0,0,False,,,,death
-2,Delhi Daredevils,14,4,JP Duminy,PP Ojha,KP Pietersen,1,0,1,,0,0,0,0,0,False,,,,death
-2,Delhi Daredevils,14,5,KP Pietersen,PP Ojha,JP Duminy,1,0,1,,0,0,0,0,0,False,,,,death
-2,Delhi Daredevils,14,6,JP Duminy,PP Ojha,KP Pietersen,1,0,1,,0,0,0,0,0,False,,,,death
-2,Delhi Daredevils,15,1,JP Duminy,RG Sharma,KP Pietersen,1,0,1,,0,0,0,0,0,False,,,,death
-2,Delhi Daredevils,15,2,KP Pietersen,RG Sharma,JP Duminy,6,0,6,,0,0,0,0,0,False,,,,death
-2,Delhi Daredevils,15,3,KP Pietersen,RG Sharma,JP Duminy,4,0,4,,0,0,0,0,0,False,,,,death
-2,Delhi Daredevils,15,4,KP Pietersen,RG Sharma,JP Duminy,4,0,4,,0,0,0,0,0,False,,,,death
-2,Delhi Daredevils,15,5,KP Pietersen,RG Sharma,JP Duminy,1,0,1,,0,0,0,0,0,False,,,,death
-2,Delhi Daredevils,15,6,JP Duminy,RG Sharma,KP Pietersen,1,0,1,,0,0,0,0,0,False,,,,death
+2,Delhi Daredevils,13,2,M Vijay,RG Sharma,JP Duminy,0,0,0,,0,0,0,0,0,True,bowled,M Vijay,,middle
+2,Delhi Daredevils,13,3,KP Pietersen,RG Sharma,JP Duminy,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Delhi Daredevils,13,4,KP Pietersen,RG Sharma,JP Duminy,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Delhi Daredevils,13,5,KP Pietersen,RG Sharma,JP Duminy,2,0,2,,0,0,0,0,0,False,,,,middle
+2,Delhi Daredevils,13,6,KP Pietersen,RG Sharma,JP Duminy,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Delhi Daredevils,14,1,JP Duminy,PP Ojha,KP Pietersen,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Delhi Daredevils,14,2,JP Duminy,PP Ojha,KP Pietersen,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Delhi Daredevils,14,3,KP Pietersen,PP Ojha,JP Duminy,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Delhi Daredevils,14,4,JP Duminy,PP Ojha,KP Pietersen,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Delhi Daredevils,14,5,KP Pietersen,PP Ojha,JP Duminy,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Delhi Daredevils,14,6,JP Duminy,PP Ojha,KP Pietersen,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Delhi Daredevils,15,1,JP Duminy,RG Sharma,KP Pietersen,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Delhi Daredevils,15,2,KP Pietersen,RG Sharma,JP Duminy,6,0,6,,0,0,0,0,0,False,,,,middle
+2,Delhi Daredevils,15,3,KP Pietersen,RG Sharma,JP Duminy,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Delhi Daredevils,15,4,KP Pietersen,RG Sharma,JP Duminy,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Delhi Daredevils,15,5,KP Pietersen,RG Sharma,JP Duminy,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Delhi Daredevils,15,6,JP Duminy,RG Sharma,KP Pietersen,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Delhi Daredevils,16,1,JP Duminy,SL Malinga,KP Pietersen,0,0,0,,0,0,0,0,0,False,,,,death
 2,Delhi Daredevils,16,2,JP Duminy,SL Malinga,KP Pietersen,0,0,0,,0,0,0,0,0,True,caught,JP Duminy,AV Wankhade,death
 2,Delhi Daredevils,16,3,KD Karthik,SL Malinga,KP Pietersen,2,0,2,,0,0,0,0,0,False,,,,death

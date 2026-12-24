@@ -159,7 +159,7 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Royal Challengers Bangalore,6,3,W Jaffer,MS Gony,LRPL Taylor,4,0,4,,0,0,0,0,0,False,,,,powerplay
 2,Royal Challengers Bangalore,6,4,W Jaffer,MS Gony,LRPL Taylor,1,0,1,,0,0,0,0,0,False,,,,powerplay
 2,Royal Challengers Bangalore,6,5,LRPL Taylor,MS Gony,W Jaffer,0,0,0,,0,0,0,0,0,False,,,,powerplay
-2,Royal Challengers Bangalore,6,6,LRPL Taylor,MS Gony,W Jaffer,6,0,6,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,6,6,LRPL Taylor,MS Gony,W Jaffer,6,0,6,,0,0,0,0,0,False,,,,powerplay
 2,Royal Challengers Bangalore,7,1,W Jaffer,JA Morkel,LRPL Taylor,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Royal Challengers Bangalore,7,2,LRPL Taylor,JA Morkel,W Jaffer,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Royal Challengers Bangalore,7,3,W Jaffer,JA Morkel,LRPL Taylor,1,0,1,,0,0,0,0,0,False,,,,middle
@@ -203,21 +203,21 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Royal Challengers Bangalore,13,2,JH Kallis,P Amarnath,LRPL Taylor,4,0,4,,0,0,0,0,0,False,,,,middle
 2,Royal Challengers Bangalore,13,3,JH Kallis,P Amarnath,LRPL Taylor,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Royal Challengers Bangalore,13,4,LRPL Taylor,P Amarnath,JH Kallis,1,0,1,,0,0,0,0,0,False,,,,middle
-2,Royal Challengers Bangalore,13,5,JH Kallis,P Amarnath,LRPL Taylor,1,0,1,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,13,6,LRPL Taylor,P Amarnath,JH Kallis,1,0,1,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,14,1,LRPL Taylor,JA Morkel,JH Kallis,0,0,0,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,14,2,LRPL Taylor,JA Morkel,JH Kallis,0,0,0,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,14,3,LRPL Taylor,JA Morkel,JH Kallis,6,0,6,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,14,4,LRPL Taylor,JA Morkel,JH Kallis,1,0,1,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,14,5,JH Kallis,JA Morkel,LRPL Taylor,1,0,1,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,14,6,LRPL Taylor,JA Morkel,JH Kallis,0,0,0,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,15,1,JH Kallis,Joginder Sharma,LRPL Taylor,0,0,0,,0,0,0,0,0,True,caught,JH Kallis,MS Dhoni,death
-2,Royal Challengers Bangalore,15,2,MV Boucher,Joginder Sharma,LRPL Taylor,0,0,0,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,15,3,MV Boucher,Joginder Sharma,LRPL Taylor,1,0,1,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,15,4,LRPL Taylor,Joginder Sharma,MV Boucher,2,0,2,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,15,5.wides,LRPL Taylor,Joginder Sharma,MV Boucher,0,1,1,wides,1,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,15,5,LRPL Taylor,Joginder Sharma,MV Boucher,1,0,1,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,15,6,MV Boucher,Joginder Sharma,LRPL Taylor,0,0,0,,0,0,0,0,0,False,,,,death
+2,Royal Challengers Bangalore,13,5,JH Kallis,P Amarnath,LRPL Taylor,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,13,6,LRPL Taylor,P Amarnath,JH Kallis,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,14,1,LRPL Taylor,JA Morkel,JH Kallis,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,14,2,LRPL Taylor,JA Morkel,JH Kallis,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,14,3,LRPL Taylor,JA Morkel,JH Kallis,6,0,6,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,14,4,LRPL Taylor,JA Morkel,JH Kallis,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,14,5,JH Kallis,JA Morkel,LRPL Taylor,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,14,6,LRPL Taylor,JA Morkel,JH Kallis,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,15,1,JH Kallis,Joginder Sharma,LRPL Taylor,0,0,0,,0,0,0,0,0,True,caught,JH Kallis,MS Dhoni,middle
+2,Royal Challengers Bangalore,15,2,MV Boucher,Joginder Sharma,LRPL Taylor,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,15,3,MV Boucher,Joginder Sharma,LRPL Taylor,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,15,4,LRPL Taylor,Joginder Sharma,MV Boucher,2,0,2,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,15,5.wides,LRPL Taylor,Joginder Sharma,MV Boucher,0,1,1,wides,1,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,15,5,LRPL Taylor,Joginder Sharma,MV Boucher,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,15,6,MV Boucher,Joginder Sharma,LRPL Taylor,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Royal Challengers Bangalore,16,1,LRPL Taylor,P Amarnath,MV Boucher,0,0,0,,0,0,0,0,0,True,caught,LRPL Taylor,SK Raina,death
 2,Royal Challengers Bangalore,16,2,V Kohli,P Amarnath,MV Boucher,1,0,1,,0,0,0,0,0,False,,,,death
 2,Royal Challengers Bangalore,16,3,MV Boucher,P Amarnath,V Kohli,1,0,1,,0,0,0,0,0,False,,,,death

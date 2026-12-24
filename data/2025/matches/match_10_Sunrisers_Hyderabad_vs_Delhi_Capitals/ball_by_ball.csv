@@ -37,8 +37,8 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 1,Sunrisers Hyderabad,6,2,Aniket Verma,AR Patel,H Klaasen,1,0,1,,0,0,0,0,0,False,,,,powerplay
 1,Sunrisers Hyderabad,6,3,H Klaasen,AR Patel,Aniket Verma,4,0,4,,0,0,0,0,0,False,,,,powerplay
 1,Sunrisers Hyderabad,6,4,H Klaasen,AR Patel,Aniket Verma,1,0,1,,0,0,0,0,0,False,,,,powerplay
-1,Sunrisers Hyderabad,6,5,Aniket Verma,AR Patel,H Klaasen,1,0,1,,0,0,0,0,0,False,,,,middle
-1,Sunrisers Hyderabad,6,6,H Klaasen,AR Patel,Aniket Verma,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Sunrisers Hyderabad,6,5,Aniket Verma,AR Patel,H Klaasen,1,0,1,,0,0,0,0,0,False,,,,powerplay
+1,Sunrisers Hyderabad,6,6,H Klaasen,AR Patel,Aniket Verma,1,0,1,,0,0,0,0,0,False,,,,powerplay
 1,Sunrisers Hyderabad,7,1,H Klaasen,V Nigam,Aniket Verma,1,0,1,,0,0,0,0,0,False,,,,middle
 1,Sunrisers Hyderabad,7,2,Aniket Verma,V Nigam,H Klaasen,1,0,1,,0,0,0,0,0,False,,,,middle
 1,Sunrisers Hyderabad,7,3.noballs,H Klaasen,V Nigam,Aniket Verma,1,1,2,noballs,0,1,0,0,0,False,,,,middle
@@ -78,23 +78,23 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 1,Sunrisers Hyderabad,12,5,A Manohar,Kuldeep Yadav,Aniket Verma,2,0,2,,0,0,0,0,0,False,,,,middle
 1,Sunrisers Hyderabad,12,6,A Manohar,Kuldeep Yadav,Aniket Verma,0,0,0,,0,0,0,0,0,True,caught,A Manohar,F du Plessis,middle
 1,Sunrisers Hyderabad,13,1,Aniket Verma,AR Patel,PJ Cummins,0,0,0,,0,0,0,0,0,False,,,,middle
-1,Sunrisers Hyderabad,13,2,Aniket Verma,AR Patel,PJ Cummins,1,0,1,,0,0,0,0,0,False,,,,death
-1,Sunrisers Hyderabad,13,3,PJ Cummins,AR Patel,Aniket Verma,0,0,0,,0,0,0,0,0,False,,,,death
-1,Sunrisers Hyderabad,13,4,PJ Cummins,AR Patel,Aniket Verma,1,0,1,,0,0,0,0,0,False,,,,death
-1,Sunrisers Hyderabad,13,5,Aniket Verma,AR Patel,PJ Cummins,0,0,0,,0,0,0,0,0,False,,,,death
-1,Sunrisers Hyderabad,13,6,Aniket Verma,AR Patel,PJ Cummins,0,0,0,,0,0,0,0,0,False,,,,death
-1,Sunrisers Hyderabad,14,1,PJ Cummins,Kuldeep Yadav,Aniket Verma,0,0,0,,0,0,0,0,0,False,,,,death
-1,Sunrisers Hyderabad,14,2,PJ Cummins,Kuldeep Yadav,Aniket Verma,0,0,0,,0,0,0,0,0,False,,,,death
-1,Sunrisers Hyderabad,14,3,PJ Cummins,Kuldeep Yadav,Aniket Verma,0,0,0,,0,0,0,0,0,False,,,,death
-1,Sunrisers Hyderabad,14,4,PJ Cummins,Kuldeep Yadav,Aniket Verma,1,0,1,,0,0,0,0,0,False,,,,death
-1,Sunrisers Hyderabad,14,5,Aniket Verma,Kuldeep Yadav,PJ Cummins,1,0,1,,0,0,0,0,0,False,,,,death
-1,Sunrisers Hyderabad,14,6,PJ Cummins,Kuldeep Yadav,Aniket Verma,0,0,0,,0,0,0,0,0,True,caught,PJ Cummins,J Fraser-McGurk,death
-1,Sunrisers Hyderabad,15,1,Aniket Verma,AR Patel,PWA Mulder,4,0,4,,0,0,0,0,0,False,,,,death
-1,Sunrisers Hyderabad,15,2,Aniket Verma,AR Patel,PWA Mulder,6,0,6,,0,0,0,0,0,False,,,,death
-1,Sunrisers Hyderabad,15,3,Aniket Verma,AR Patel,PWA Mulder,6,0,6,,0,0,0,0,0,False,,,,death
-1,Sunrisers Hyderabad,15,4,Aniket Verma,AR Patel,PWA Mulder,1,0,1,,0,0,0,0,0,False,,,,death
-1,Sunrisers Hyderabad,15,5,PWA Mulder,AR Patel,Aniket Verma,0,0,0,,0,0,0,0,0,False,,,,death
-1,Sunrisers Hyderabad,15,6,PWA Mulder,AR Patel,Aniket Verma,0,0,0,,0,0,0,0,0,False,,,,death
+1,Sunrisers Hyderabad,13,2,Aniket Verma,AR Patel,PJ Cummins,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Sunrisers Hyderabad,13,3,PJ Cummins,AR Patel,Aniket Verma,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Sunrisers Hyderabad,13,4,PJ Cummins,AR Patel,Aniket Verma,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Sunrisers Hyderabad,13,5,Aniket Verma,AR Patel,PJ Cummins,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Sunrisers Hyderabad,13,6,Aniket Verma,AR Patel,PJ Cummins,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Sunrisers Hyderabad,14,1,PJ Cummins,Kuldeep Yadav,Aniket Verma,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Sunrisers Hyderabad,14,2,PJ Cummins,Kuldeep Yadav,Aniket Verma,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Sunrisers Hyderabad,14,3,PJ Cummins,Kuldeep Yadav,Aniket Verma,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Sunrisers Hyderabad,14,4,PJ Cummins,Kuldeep Yadav,Aniket Verma,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Sunrisers Hyderabad,14,5,Aniket Verma,Kuldeep Yadav,PJ Cummins,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Sunrisers Hyderabad,14,6,PJ Cummins,Kuldeep Yadav,Aniket Verma,0,0,0,,0,0,0,0,0,True,caught,PJ Cummins,J Fraser-McGurk,middle
+1,Sunrisers Hyderabad,15,1,Aniket Verma,AR Patel,PWA Mulder,4,0,4,,0,0,0,0,0,False,,,,middle
+1,Sunrisers Hyderabad,15,2,Aniket Verma,AR Patel,PWA Mulder,6,0,6,,0,0,0,0,0,False,,,,middle
+1,Sunrisers Hyderabad,15,3,Aniket Verma,AR Patel,PWA Mulder,6,0,6,,0,0,0,0,0,False,,,,middle
+1,Sunrisers Hyderabad,15,4,Aniket Verma,AR Patel,PWA Mulder,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Sunrisers Hyderabad,15,5,PWA Mulder,AR Patel,Aniket Verma,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Sunrisers Hyderabad,15,6,PWA Mulder,AR Patel,Aniket Verma,0,0,0,,0,0,0,0,0,False,,,,middle
 1,Sunrisers Hyderabad,16,1,Aniket Verma,Kuldeep Yadav,PWA Mulder,1,0,1,,0,0,0,0,0,False,,,,death
 1,Sunrisers Hyderabad,16,2,PWA Mulder,Kuldeep Yadav,Aniket Verma,0,0,0,,0,0,0,0,0,False,,,,death
 1,Sunrisers Hyderabad,16,3,PWA Mulder,Kuldeep Yadav,Aniket Verma,1,0,1,,0,0,0,0,0,False,,,,death
@@ -147,14 +147,14 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Delhi Capitals,5,3,F du Plessis,Abhishek Sharma,J Fraser-McGurk,1,0,1,,0,0,0,0,0,False,,,,powerplay
 2,Delhi Capitals,5,4,J Fraser-McGurk,Abhishek Sharma,F du Plessis,0,0,0,,0,0,0,0,0,False,,,,powerplay
 2,Delhi Capitals,5,5,J Fraser-McGurk,Abhishek Sharma,F du Plessis,1,0,1,,0,0,0,0,0,False,,,,powerplay
-2,Delhi Capitals,5,6,F du Plessis,Abhishek Sharma,J Fraser-McGurk,1,0,1,,0,0,0,0,0,False,,,,middle
-2,Delhi Capitals,6,1.wides,F du Plessis,HV Patel,J Fraser-McGurk,0,1,1,wides,1,0,0,0,0,False,,,,middle
-2,Delhi Capitals,6,1,F du Plessis,HV Patel,J Fraser-McGurk,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Delhi Capitals,6,2,F du Plessis,HV Patel,J Fraser-McGurk,2,0,2,,0,0,0,0,0,False,,,,middle
-2,Delhi Capitals,6,3,F du Plessis,HV Patel,J Fraser-McGurk,1,0,1,,0,0,0,0,0,False,,,,middle
-2,Delhi Capitals,6,4,J Fraser-McGurk,HV Patel,F du Plessis,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Delhi Capitals,6,5,J Fraser-McGurk,HV Patel,F du Plessis,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Delhi Capitals,6,6,J Fraser-McGurk,HV Patel,F du Plessis,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Delhi Capitals,5,6,F du Plessis,Abhishek Sharma,J Fraser-McGurk,1,0,1,,0,0,0,0,0,False,,,,powerplay
+2,Delhi Capitals,6,1.wides,F du Plessis,HV Patel,J Fraser-McGurk,0,1,1,wides,1,0,0,0,0,False,,,,powerplay
+2,Delhi Capitals,6,1,F du Plessis,HV Patel,J Fraser-McGurk,0,0,0,,0,0,0,0,0,False,,,,powerplay
+2,Delhi Capitals,6,2,F du Plessis,HV Patel,J Fraser-McGurk,2,0,2,,0,0,0,0,0,False,,,,powerplay
+2,Delhi Capitals,6,3,F du Plessis,HV Patel,J Fraser-McGurk,1,0,1,,0,0,0,0,0,False,,,,powerplay
+2,Delhi Capitals,6,4,J Fraser-McGurk,HV Patel,F du Plessis,0,0,0,,0,0,0,0,0,False,,,,powerplay
+2,Delhi Capitals,6,5,J Fraser-McGurk,HV Patel,F du Plessis,0,0,0,,0,0,0,0,0,False,,,,powerplay
+2,Delhi Capitals,6,6,J Fraser-McGurk,HV Patel,F du Plessis,0,0,0,,0,0,0,0,0,False,,,,powerplay
 2,Delhi Capitals,7,1,F du Plessis,PJ Cummins,J Fraser-McGurk,4,0,4,,0,0,0,0,0,False,,,,middle
 2,Delhi Capitals,7,2,F du Plessis,PJ Cummins,J Fraser-McGurk,6,0,6,,0,0,0,0,0,False,,,,middle
 2,Delhi Capitals,7,3,F du Plessis,PJ Cummins,J Fraser-McGurk,1,0,1,,0,0,0,0,0,False,,,,middle
@@ -182,34 +182,34 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Delhi Capitals,11,1,Abishek Porel,Mohammed Shami,KL Rahul,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Delhi Capitals,11,2,KL Rahul,Mohammed Shami,Abishek Porel,4,0,4,,0,0,0,0,0,False,,,,middle
 2,Delhi Capitals,11,3.wides,KL Rahul,Mohammed Shami,Abishek Porel,0,1,1,wides,1,0,0,0,0,False,,,,middle
-2,Delhi Capitals,11,3,KL Rahul,Mohammed Shami,Abishek Porel,6,0,6,,0,0,0,0,0,False,,,,death
-2,Delhi Capitals,11,4,KL Rahul,Mohammed Shami,Abishek Porel,4,0,4,,0,0,0,0,0,False,,,,death
-2,Delhi Capitals,11,5,KL Rahul,Mohammed Shami,Abishek Porel,1,0,1,,0,0,0,0,0,False,,,,death
-2,Delhi Capitals,11,6,Abishek Porel,Mohammed Shami,KL Rahul,1,0,1,,0,0,0,0,0,False,,,,death
-2,Delhi Capitals,12,1,Abishek Porel,Zeeshan Ansari,KL Rahul,1,0,1,,0,0,0,0,0,False,,,,death
-2,Delhi Capitals,12,2,KL Rahul,Zeeshan Ansari,Abishek Porel,0,0,0,,0,0,0,0,0,True,bowled,KL Rahul,,death
-2,Delhi Capitals,12,3,T Stubbs,Zeeshan Ansari,Abishek Porel,1,0,1,,0,0,0,0,0,False,,,,death
-2,Delhi Capitals,12,4,Abishek Porel,Zeeshan Ansari,T Stubbs,1,0,1,,0,0,0,0,0,False,,,,death
-2,Delhi Capitals,12,5,T Stubbs,Zeeshan Ansari,Abishek Porel,1,0,1,,0,0,0,0,0,False,,,,death
-2,Delhi Capitals,12,6,Abishek Porel,Zeeshan Ansari,T Stubbs,1,0,1,,0,0,0,0,0,False,,,,death
-2,Delhi Capitals,13,1,Abishek Porel,Abhishek Sharma,T Stubbs,1,0,1,,0,0,0,0,0,False,,,,death
-2,Delhi Capitals,13,2,T Stubbs,Abhishek Sharma,Abishek Porel,1,0,1,,0,0,0,0,0,False,,,,death
-2,Delhi Capitals,13,3,Abishek Porel,Abhishek Sharma,T Stubbs,1,0,1,,0,0,0,0,0,False,,,,death
-2,Delhi Capitals,13,4,T Stubbs,Abhishek Sharma,Abishek Porel,1,0,1,,0,0,0,0,0,False,,,,death
-2,Delhi Capitals,13,5,Abishek Porel,Abhishek Sharma,T Stubbs,4,0,4,,0,0,0,0,0,False,,,,death
-2,Delhi Capitals,13,6,Abishek Porel,Abhishek Sharma,T Stubbs,1,0,1,,0,0,0,0,0,False,,,,death
-2,Delhi Capitals,14,1,Abishek Porel,Zeeshan Ansari,T Stubbs,1,0,1,,0,0,0,0,0,False,,,,death
-2,Delhi Capitals,14,2,T Stubbs,Zeeshan Ansari,Abishek Porel,1,0,1,,0,0,0,0,0,False,,,,death
-2,Delhi Capitals,14,3,Abishek Porel,Zeeshan Ansari,T Stubbs,6,0,6,,0,0,0,0,0,False,,,,death
-2,Delhi Capitals,14,4,Abishek Porel,Zeeshan Ansari,T Stubbs,1,0,1,,0,0,0,0,0,False,,,,death
-2,Delhi Capitals,14,5,T Stubbs,Zeeshan Ansari,Abishek Porel,1,0,1,,0,0,0,0,0,False,,,,death
-2,Delhi Capitals,14,6,Abishek Porel,Zeeshan Ansari,T Stubbs,4,0,4,,0,0,0,0,0,False,,,,death
-2,Delhi Capitals,15,1,T Stubbs,HV Patel,Abishek Porel,1,0,1,,0,0,0,0,0,False,,,,death
-2,Delhi Capitals,15,2,Abishek Porel,HV Patel,T Stubbs,1,0,1,,0,0,0,0,0,False,,,,death
-2,Delhi Capitals,15,3,T Stubbs,HV Patel,Abishek Porel,0,0,0,,0,0,0,0,0,False,,,,death
-2,Delhi Capitals,15,4,T Stubbs,HV Patel,Abishek Porel,1,0,1,,0,0,0,0,0,False,,,,death
-2,Delhi Capitals,15,5,Abishek Porel,HV Patel,T Stubbs,1,0,1,,0,0,0,0,0,False,,,,death
-2,Delhi Capitals,15,6,T Stubbs,HV Patel,Abishek Porel,4,0,4,,0,0,0,0,0,False,,,,death
+2,Delhi Capitals,11,3,KL Rahul,Mohammed Shami,Abishek Porel,6,0,6,,0,0,0,0,0,False,,,,middle
+2,Delhi Capitals,11,4,KL Rahul,Mohammed Shami,Abishek Porel,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Delhi Capitals,11,5,KL Rahul,Mohammed Shami,Abishek Porel,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Delhi Capitals,11,6,Abishek Porel,Mohammed Shami,KL Rahul,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Delhi Capitals,12,1,Abishek Porel,Zeeshan Ansari,KL Rahul,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Delhi Capitals,12,2,KL Rahul,Zeeshan Ansari,Abishek Porel,0,0,0,,0,0,0,0,0,True,bowled,KL Rahul,,middle
+2,Delhi Capitals,12,3,T Stubbs,Zeeshan Ansari,Abishek Porel,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Delhi Capitals,12,4,Abishek Porel,Zeeshan Ansari,T Stubbs,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Delhi Capitals,12,5,T Stubbs,Zeeshan Ansari,Abishek Porel,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Delhi Capitals,12,6,Abishek Porel,Zeeshan Ansari,T Stubbs,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Delhi Capitals,13,1,Abishek Porel,Abhishek Sharma,T Stubbs,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Delhi Capitals,13,2,T Stubbs,Abhishek Sharma,Abishek Porel,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Delhi Capitals,13,3,Abishek Porel,Abhishek Sharma,T Stubbs,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Delhi Capitals,13,4,T Stubbs,Abhishek Sharma,Abishek Porel,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Delhi Capitals,13,5,Abishek Porel,Abhishek Sharma,T Stubbs,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Delhi Capitals,13,6,Abishek Porel,Abhishek Sharma,T Stubbs,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Delhi Capitals,14,1,Abishek Porel,Zeeshan Ansari,T Stubbs,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Delhi Capitals,14,2,T Stubbs,Zeeshan Ansari,Abishek Porel,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Delhi Capitals,14,3,Abishek Porel,Zeeshan Ansari,T Stubbs,6,0,6,,0,0,0,0,0,False,,,,middle
+2,Delhi Capitals,14,4,Abishek Porel,Zeeshan Ansari,T Stubbs,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Delhi Capitals,14,5,T Stubbs,Zeeshan Ansari,Abishek Porel,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Delhi Capitals,14,6,Abishek Porel,Zeeshan Ansari,T Stubbs,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Delhi Capitals,15,1,T Stubbs,HV Patel,Abishek Porel,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Delhi Capitals,15,2,Abishek Porel,HV Patel,T Stubbs,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Delhi Capitals,15,3,T Stubbs,HV Patel,Abishek Porel,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Delhi Capitals,15,4,T Stubbs,HV Patel,Abishek Porel,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Delhi Capitals,15,5,Abishek Porel,HV Patel,T Stubbs,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Delhi Capitals,15,6,T Stubbs,HV Patel,Abishek Porel,4,0,4,,0,0,0,0,0,False,,,,middle
 2,Delhi Capitals,16,1,Abishek Porel,PWA Mulder,T Stubbs,1,0,1,,0,0,0,0,0,False,,,,death
 2,Delhi Capitals,16,2,T Stubbs,PWA Mulder,Abishek Porel,4,0,4,,0,0,0,0,0,False,,,,death
 2,Delhi Capitals,16,3,T Stubbs,PWA Mulder,Abishek Porel,0,0,0,,0,0,0,0,0,False,,,,death

@@ -18,8 +18,8 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 1,Sunrisers Hyderabad,3,4,DA Warner,D Wiese,MC Henriques,0,0,0,,0,0,0,0,0,False,,,,powerplay
 1,Sunrisers Hyderabad,3,5,DA Warner,D Wiese,MC Henriques,1,0,1,,0,0,0,0,0,False,,,,powerplay
 1,Sunrisers Hyderabad,3,6,MC Henriques,D Wiese,DA Warner,1,0,1,,0,0,0,0,0,False,,,,powerplay
-1,Sunrisers Hyderabad,4,1,MC Henriques,AB Dinda,DA Warner,1,0,1,,0,0,0,0,0,False,,,,powerplay
-1,Sunrisers Hyderabad,4,2,DA Warner,AB Dinda,MC Henriques,1,0,1,,0,0,0,0,0,False,,,,powerplay
+1,Sunrisers Hyderabad,4,1,MC Henriques,AB Dinda,DA Warner,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Sunrisers Hyderabad,4,2,DA Warner,AB Dinda,MC Henriques,1,0,1,,0,0,0,0,0,False,,,,middle
 1,Sunrisers Hyderabad,4,3,MC Henriques,AB Dinda,DA Warner,1,0,1,,0,0,0,0,0,False,,,,middle
 1,Sunrisers Hyderabad,4,4,DA Warner,AB Dinda,MC Henriques,1,0,1,,0,0,0,0,0,False,,,,middle
 1,Sunrisers Hyderabad,4,5,MC Henriques,AB Dinda,DA Warner,0,1,1,legbyes,0,0,0,1,0,False,,,,middle
@@ -46,29 +46,29 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 1,Sunrisers Hyderabad,7,5,MC Henriques,HV Patel,DA Warner,4,0,4,,0,0,0,0,0,False,,,,middle
 1,Sunrisers Hyderabad,7,6,MC Henriques,HV Patel,DA Warner,0,0,0,,0,0,0,0,0,False,,,,middle
 1,Sunrisers Hyderabad,8,1,DA Warner,MA Starc,MC Henriques,1,0,1,,0,0,0,0,0,False,,,,middle
-1,Sunrisers Hyderabad,8,2,MC Henriques,MA Starc,DA Warner,1,0,1,,0,0,0,0,0,False,,,,death
-1,Sunrisers Hyderabad,8,3,DA Warner,MA Starc,MC Henriques,4,0,4,,0,0,0,0,0,False,,,,death
-1,Sunrisers Hyderabad,8,4,DA Warner,MA Starc,MC Henriques,2,0,2,,0,0,0,0,0,False,,,,death
-1,Sunrisers Hyderabad,8,5,DA Warner,MA Starc,MC Henriques,1,0,1,,0,0,0,0,0,False,,,,death
-1,Sunrisers Hyderabad,8,6,MC Henriques,MA Starc,DA Warner,2,0,2,,0,0,0,0,0,False,,,,death
-1,Sunrisers Hyderabad,9,1,DA Warner,YS Chahal,MC Henriques,6,0,6,,0,0,0,0,0,False,,,,death
-1,Sunrisers Hyderabad,9,2,DA Warner,YS Chahal,MC Henriques,2,0,2,,0,0,0,0,0,False,,,,death
-1,Sunrisers Hyderabad,9,3,DA Warner,YS Chahal,MC Henriques,0,0,0,,0,0,0,0,0,False,,,,death
-1,Sunrisers Hyderabad,9,4,DA Warner,YS Chahal,MC Henriques,1,0,1,,0,0,0,0,0,False,,,,death
-1,Sunrisers Hyderabad,9,5,MC Henriques,YS Chahal,DA Warner,2,0,2,,0,0,0,0,0,False,,,,death
-1,Sunrisers Hyderabad,9,6,MC Henriques,YS Chahal,DA Warner,6,0,6,,0,0,0,0,0,False,,,,death
-1,Sunrisers Hyderabad,10,1,DA Warner,D Wiese,MC Henriques,4,0,4,,0,0,0,0,0,False,,,,death
-1,Sunrisers Hyderabad,10,2,DA Warner,D Wiese,MC Henriques,1,0,1,,0,0,0,0,0,False,,,,death
-1,Sunrisers Hyderabad,10,3,MC Henriques,D Wiese,DA Warner,0,0,0,,0,0,0,0,0,True,caught,MC Henriques,KD Karthik,death
-1,Sunrisers Hyderabad,10,4,EJG Morgan,D Wiese,DA Warner,1,0,1,,0,0,0,0,0,False,,,,death
-1,Sunrisers Hyderabad,10,5,DA Warner,D Wiese,EJG Morgan,1,0,1,,0,0,0,0,0,False,,,,death
-1,Sunrisers Hyderabad,10,6,EJG Morgan,D Wiese,DA Warner,1,0,1,,0,0,0,0,0,False,,,,death
-1,Sunrisers Hyderabad,11,1,EJG Morgan,MA Starc,DA Warner,0,0,0,,0,0,0,0,0,False,,,,death
-1,Sunrisers Hyderabad,11,2,EJG Morgan,MA Starc,DA Warner,1,0,1,,0,0,0,0,0,False,,,,death
-1,Sunrisers Hyderabad,11,3,DA Warner,MA Starc,EJG Morgan,1,0,1,,0,0,0,0,0,False,,,,death
-1,Sunrisers Hyderabad,11,4,EJG Morgan,MA Starc,DA Warner,2,0,2,,0,0,0,0,0,False,,,,death
-1,Sunrisers Hyderabad,11,5,EJG Morgan,MA Starc,DA Warner,6,0,6,,0,0,0,0,0,False,,,,death
-1,Sunrisers Hyderabad,11,6,EJG Morgan,MA Starc,DA Warner,0,0,0,,0,0,0,0,0,True,caught,EJG Morgan,Mandeep Singh,death
+1,Sunrisers Hyderabad,8,2,MC Henriques,MA Starc,DA Warner,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Sunrisers Hyderabad,8,3,DA Warner,MA Starc,MC Henriques,4,0,4,,0,0,0,0,0,False,,,,middle
+1,Sunrisers Hyderabad,8,4,DA Warner,MA Starc,MC Henriques,2,0,2,,0,0,0,0,0,False,,,,middle
+1,Sunrisers Hyderabad,8,5,DA Warner,MA Starc,MC Henriques,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Sunrisers Hyderabad,8,6,MC Henriques,MA Starc,DA Warner,2,0,2,,0,0,0,0,0,False,,,,middle
+1,Sunrisers Hyderabad,9,1,DA Warner,YS Chahal,MC Henriques,6,0,6,,0,0,0,0,0,False,,,,middle
+1,Sunrisers Hyderabad,9,2,DA Warner,YS Chahal,MC Henriques,2,0,2,,0,0,0,0,0,False,,,,middle
+1,Sunrisers Hyderabad,9,3,DA Warner,YS Chahal,MC Henriques,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Sunrisers Hyderabad,9,4,DA Warner,YS Chahal,MC Henriques,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Sunrisers Hyderabad,9,5,MC Henriques,YS Chahal,DA Warner,2,0,2,,0,0,0,0,0,False,,,,middle
+1,Sunrisers Hyderabad,9,6,MC Henriques,YS Chahal,DA Warner,6,0,6,,0,0,0,0,0,False,,,,middle
+1,Sunrisers Hyderabad,10,1,DA Warner,D Wiese,MC Henriques,4,0,4,,0,0,0,0,0,False,,,,middle
+1,Sunrisers Hyderabad,10,2,DA Warner,D Wiese,MC Henriques,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Sunrisers Hyderabad,10,3,MC Henriques,D Wiese,DA Warner,0,0,0,,0,0,0,0,0,True,caught,MC Henriques,KD Karthik,middle
+1,Sunrisers Hyderabad,10,4,EJG Morgan,D Wiese,DA Warner,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Sunrisers Hyderabad,10,5,DA Warner,D Wiese,EJG Morgan,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Sunrisers Hyderabad,10,6,EJG Morgan,D Wiese,DA Warner,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Sunrisers Hyderabad,11,1,EJG Morgan,MA Starc,DA Warner,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Sunrisers Hyderabad,11,2,EJG Morgan,MA Starc,DA Warner,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Sunrisers Hyderabad,11,3,DA Warner,MA Starc,EJG Morgan,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Sunrisers Hyderabad,11,4,EJG Morgan,MA Starc,DA Warner,2,0,2,,0,0,0,0,0,False,,,,middle
+1,Sunrisers Hyderabad,11,5,EJG Morgan,MA Starc,DA Warner,6,0,6,,0,0,0,0,0,False,,,,middle
+1,Sunrisers Hyderabad,11,6,EJG Morgan,MA Starc,DA Warner,0,0,0,,0,0,0,0,0,True,caught,EJG Morgan,Mandeep Singh,middle
 2,Royal Challengers Bangalore,1,1,CH Gayle,DW Steyn,V Kohli,4,0,4,,0,0,0,0,0,False,,,,powerplay
 2,Royal Challengers Bangalore,1,2,CH Gayle,DW Steyn,V Kohli,6,0,6,,0,0,0,0,0,False,,,,powerplay
 2,Royal Challengers Bangalore,1,3,CH Gayle,DW Steyn,V Kohli,1,0,1,,0,0,0,0,0,False,,,,powerplay
@@ -79,8 +79,8 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Royal Challengers Bangalore,2,2,CH Gayle,B Kumar,V Kohli,4,0,4,,0,0,0,0,0,False,,,,powerplay
 2,Royal Challengers Bangalore,2,3,CH Gayle,B Kumar,V Kohli,0,0,0,,0,0,0,0,0,False,,,,powerplay
 2,Royal Challengers Bangalore,2,4,CH Gayle,B Kumar,V Kohli,6,0,6,,0,0,0,0,0,False,,,,powerplay
-2,Royal Challengers Bangalore,2,5,CH Gayle,B Kumar,V Kohli,4,0,4,,0,0,0,0,0,False,,,,middle
-2,Royal Challengers Bangalore,2,6,CH Gayle,B Kumar,V Kohli,6,0,6,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,2,5,CH Gayle,B Kumar,V Kohli,4,0,4,,0,0,0,0,0,False,,,,powerplay
+2,Royal Challengers Bangalore,2,6,CH Gayle,B Kumar,V Kohli,6,0,6,,0,0,0,0,0,False,,,,powerplay
 2,Royal Challengers Bangalore,3,1,V Kohli,MC Henriques,CH Gayle,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Royal Challengers Bangalore,3,2,V Kohli,MC Henriques,CH Gayle,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Royal Challengers Bangalore,3,3.wides,CH Gayle,MC Henriques,V Kohli,0,1,1,wides,1,0,0,0,0,False,,,,middle
@@ -92,14 +92,14 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Royal Challengers Bangalore,4,2,V Kohli,KV Sharma,Mandeep Singh,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Royal Challengers Bangalore,4,3,Mandeep Singh,KV Sharma,V Kohli,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Royal Challengers Bangalore,4,4,V Kohli,KV Sharma,Mandeep Singh,2,0,2,,0,0,0,0,0,False,,,,middle
-2,Royal Challengers Bangalore,4,5,V Kohli,KV Sharma,Mandeep Singh,2,0,2,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,4,6,V Kohli,KV Sharma,Mandeep Singh,6,0,6,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,5,1,Mandeep Singh,P Kumar,V Kohli,0,0,0,,0,0,0,0,0,True,caught,Mandeep Singh,EJG Morgan,death
-2,Royal Challengers Bangalore,5,2,V Kohli,P Kumar,KD Karthik,0,0,0,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,5,3,V Kohli,P Kumar,KD Karthik,2,0,2,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,5,4,V Kohli,P Kumar,KD Karthik,6,0,6,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,5,5,V Kohli,P Kumar,KD Karthik,1,0,1,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,5,6,KD Karthik,P Kumar,V Kohli,1,0,1,,0,0,0,0,0,False,,,,death
+2,Royal Challengers Bangalore,4,5,V Kohli,KV Sharma,Mandeep Singh,2,0,2,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,4,6,V Kohli,KV Sharma,Mandeep Singh,6,0,6,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,5,1,Mandeep Singh,P Kumar,V Kohli,0,0,0,,0,0,0,0,0,True,caught,Mandeep Singh,EJG Morgan,middle
+2,Royal Challengers Bangalore,5,2,V Kohli,P Kumar,KD Karthik,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,5,3,V Kohli,P Kumar,KD Karthik,2,0,2,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,5,4,V Kohli,P Kumar,KD Karthik,6,0,6,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,5,5,V Kohli,P Kumar,KD Karthik,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,5,6,KD Karthik,P Kumar,V Kohli,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Royal Challengers Bangalore,6,1,KD Karthik,B Kumar,V Kohli,1,0,1,,0,0,0,0,0,False,,,,death
 2,Royal Challengers Bangalore,6,2,V Kohli,B Kumar,KD Karthik,0,0,0,,0,0,0,0,0,True,run out,KD Karthik,B Kumar,death
 2,Royal Challengers Bangalore,6,3,V Kohli,B Kumar,SN Khan,4,0,4,,0,0,0,0,0,False,,,,death

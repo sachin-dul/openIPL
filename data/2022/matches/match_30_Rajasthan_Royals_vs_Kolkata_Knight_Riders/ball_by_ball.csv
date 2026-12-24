@@ -162,7 +162,7 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Kolkata Knight Riders,6,3,SS Iyer,R Ashwin,AJ Finch,2,0,2,,0,0,0,0,0,False,,,,powerplay
 2,Kolkata Knight Riders,6,4,SS Iyer,R Ashwin,AJ Finch,4,0,4,,0,0,0,0,0,False,,,,powerplay
 2,Kolkata Knight Riders,6,5,SS Iyer,R Ashwin,AJ Finch,1,0,1,,0,0,0,0,0,False,,,,powerplay
-2,Kolkata Knight Riders,6,6,AJ Finch,R Ashwin,SS Iyer,6,0,6,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,6,6,AJ Finch,R Ashwin,SS Iyer,6,0,6,,0,0,0,0,0,False,,,,powerplay
 2,Kolkata Knight Riders,7,1,SS Iyer,YS Chahal,AJ Finch,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Kolkata Knight Riders,7,2.wides,AJ Finch,YS Chahal,SS Iyer,0,1,1,wides,1,0,0,0,0,False,,,,middle
 2,Kolkata Knight Riders,7,2,AJ Finch,YS Chahal,SS Iyer,4,0,4,,0,0,0,0,0,False,,,,middle
@@ -211,22 +211,22 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Kolkata Knight Riders,13,2,N Rana,YS Chahal,SS Iyer,4,0,4,,0,0,0,0,0,False,,,,middle
 2,Kolkata Knight Riders,13,3,N Rana,YS Chahal,SS Iyer,6,0,6,,0,0,0,0,0,False,,,,middle
 2,Kolkata Knight Riders,13,4,N Rana,YS Chahal,SS Iyer,3,0,3,,0,0,0,0,0,False,,,,middle
-2,Kolkata Knight Riders,13,5,SS Iyer,YS Chahal,N Rana,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,13,6,N Rana,YS Chahal,SS Iyer,0,0,0,,0,0,0,0,0,True,caught,N Rana,JC Buttler,death
-2,Kolkata Knight Riders,14,1,SS Iyer,R Ashwin,AD Russell,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,14,2,SS Iyer,R Ashwin,AD Russell,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,14,3,SS Iyer,R Ashwin,AD Russell,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,14,4,AD Russell,R Ashwin,SS Iyer,0,0,0,,0,0,0,0,0,True,bowled,AD Russell,,death
-2,Kolkata Knight Riders,14,5,VR Iyer,R Ashwin,SS Iyer,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,14,6,SS Iyer,R Ashwin,VR Iyer,2,0,2,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,15,1,VR Iyer,OC McCoy,SS Iyer,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,15,2.wides,SS Iyer,OC McCoy,VR Iyer,0,1,1,wides,1,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,15,2,SS Iyer,OC McCoy,VR Iyer,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,15,3,VR Iyer,OC McCoy,SS Iyer,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,15,4,SS Iyer,OC McCoy,VR Iyer,6,0,6,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,15,5.wides,SS Iyer,OC McCoy,VR Iyer,0,1,1,wides,1,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,15,5,SS Iyer,OC McCoy,VR Iyer,4,0,4,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,15,6,SS Iyer,OC McCoy,VR Iyer,0,0,0,,0,0,0,0,0,False,,,,death
+2,Kolkata Knight Riders,13,5,SS Iyer,YS Chahal,N Rana,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,13,6,N Rana,YS Chahal,SS Iyer,0,0,0,,0,0,0,0,0,True,caught,N Rana,JC Buttler,middle
+2,Kolkata Knight Riders,14,1,SS Iyer,R Ashwin,AD Russell,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,14,2,SS Iyer,R Ashwin,AD Russell,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,14,3,SS Iyer,R Ashwin,AD Russell,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,14,4,AD Russell,R Ashwin,SS Iyer,0,0,0,,0,0,0,0,0,True,bowled,AD Russell,,middle
+2,Kolkata Knight Riders,14,5,VR Iyer,R Ashwin,SS Iyer,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,14,6,SS Iyer,R Ashwin,VR Iyer,2,0,2,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,15,1,VR Iyer,OC McCoy,SS Iyer,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,15,2.wides,SS Iyer,OC McCoy,VR Iyer,0,1,1,wides,1,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,15,2,SS Iyer,OC McCoy,VR Iyer,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,15,3,VR Iyer,OC McCoy,SS Iyer,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,15,4,SS Iyer,OC McCoy,VR Iyer,6,0,6,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,15,5.wides,SS Iyer,OC McCoy,VR Iyer,0,1,1,wides,1,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,15,5,SS Iyer,OC McCoy,VR Iyer,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,15,6,SS Iyer,OC McCoy,VR Iyer,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Kolkata Knight Riders,16,1,VR Iyer,TA Boult,SS Iyer,1,0,1,,0,0,0,0,0,False,,,,death
 2,Kolkata Knight Riders,16,2,SS Iyer,TA Boult,VR Iyer,6,0,6,,0,0,0,0,0,False,,,,death
 2,Kolkata Knight Riders,16,3,SS Iyer,TA Boult,VR Iyer,1,0,1,,0,0,0,0,0,False,,,,death

@@ -161,11 +161,11 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Deccan Chargers,5,6,A Symonds,Z Khan,MD Mishra,1,0,1,,0,0,0,0,0,False,,,,powerplay
 2,Deccan Chargers,6,1,A Symonds,SL Malinga,MD Mishra,0,1,1,legbyes,0,0,0,1,0,False,,,,powerplay
 2,Deccan Chargers,6,2,MD Mishra,SL Malinga,A Symonds,0,0,0,,0,0,0,0,0,True,caught,MD Mishra,R McLaren,powerplay
-2,Deccan Chargers,6,3,A Symonds,SL Malinga,RG Sharma,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Deccan Chargers,6,4,A Symonds,SL Malinga,RG Sharma,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Deccan Chargers,6,5,A Symonds,SL Malinga,RG Sharma,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Deccan Chargers,6,6.wides,A Symonds,SL Malinga,RG Sharma,0,1,1,wides,1,0,0,0,0,False,,,,middle
-2,Deccan Chargers,6,6,A Symonds,SL Malinga,RG Sharma,0,0,0,,0,0,0,0,0,True,caught,A Symonds,DJ Bravo,middle
+2,Deccan Chargers,6,3,A Symonds,SL Malinga,RG Sharma,0,0,0,,0,0,0,0,0,False,,,,powerplay
+2,Deccan Chargers,6,4,A Symonds,SL Malinga,RG Sharma,0,0,0,,0,0,0,0,0,False,,,,powerplay
+2,Deccan Chargers,6,5,A Symonds,SL Malinga,RG Sharma,0,0,0,,0,0,0,0,0,False,,,,powerplay
+2,Deccan Chargers,6,6.wides,A Symonds,SL Malinga,RG Sharma,0,1,1,wides,1,0,0,0,0,False,,,,powerplay
+2,Deccan Chargers,6,6,A Symonds,SL Malinga,RG Sharma,0,0,0,,0,0,0,0,0,True,caught,A Symonds,DJ Bravo,powerplay
 2,Deccan Chargers,7,1,RG Sharma,DJ Bravo,TL Suman,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Deccan Chargers,7,2,RG Sharma,DJ Bravo,TL Suman,6,0,6,,0,0,0,0,0,False,,,,middle
 2,Deccan Chargers,7,3,RG Sharma,DJ Bravo,TL Suman,0,0,0,,0,0,0,0,0,False,,,,middle
@@ -201,27 +201,27 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Deccan Chargers,12,1,RG Sharma,KA Pollard,Y Venugopal Rao,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Deccan Chargers,12,2,RG Sharma,KA Pollard,Y Venugopal Rao,2,0,2,,0,0,0,0,0,False,,,,middle
 2,Deccan Chargers,12,3,RG Sharma,KA Pollard,Y Venugopal Rao,1,0,1,,0,0,0,0,0,False,,,,middle
-2,Deccan Chargers,12,4,Y Venugopal Rao,KA Pollard,RG Sharma,1,0,1,,0,0,0,0,0,False,,,,death
-2,Deccan Chargers,12,5,RG Sharma,KA Pollard,Y Venugopal Rao,1,0,1,,0,0,0,0,0,False,,,,death
-2,Deccan Chargers,12,6,Y Venugopal Rao,KA Pollard,RG Sharma,1,0,1,,0,0,0,0,0,False,,,,death
-2,Deccan Chargers,13,1,Y Venugopal Rao,R McLaren,RG Sharma,0,0,0,,0,0,0,0,0,False,,,,death
-2,Deccan Chargers,13,2,Y Venugopal Rao,R McLaren,RG Sharma,0,0,0,,0,0,0,0,0,False,,,,death
-2,Deccan Chargers,13,3,Y Venugopal Rao,R McLaren,RG Sharma,0,0,0,,0,0,0,0,0,False,,,,death
-2,Deccan Chargers,13,4,Y Venugopal Rao,R McLaren,RG Sharma,1,0,1,,0,0,0,0,0,False,,,,death
-2,Deccan Chargers,13,5,RG Sharma,R McLaren,Y Venugopal Rao,4,0,4,,0,0,0,0,0,False,,,,death
-2,Deccan Chargers,13,6,RG Sharma,R McLaren,Y Venugopal Rao,4,0,4,,0,0,0,0,0,False,,,,death
-2,Deccan Chargers,14,1,Y Venugopal Rao,KA Pollard,RG Sharma,0,0,0,,0,0,0,0,0,True,caught,Y Venugopal Rao,R McLaren,death
-2,Deccan Chargers,14,2,RG Sharma,KA Pollard,Jaskaran Singh,0,0,0,,0,0,0,0,0,False,,,,death
-2,Deccan Chargers,14,3,RG Sharma,KA Pollard,Jaskaran Singh,2,0,2,,0,0,0,0,0,False,,,,death
-2,Deccan Chargers,14,4,RG Sharma,KA Pollard,Jaskaran Singh,4,0,4,,0,0,0,0,0,False,,,,death
-2,Deccan Chargers,14,5,RG Sharma,KA Pollard,Jaskaran Singh,2,0,2,,0,0,0,0,0,False,,,,death
-2,Deccan Chargers,14,6,RG Sharma,KA Pollard,Jaskaran Singh,6,0,6,,0,0,0,0,0,False,,,,death
-2,Deccan Chargers,15,1,Jaskaran Singh,Harbhajan Singh,RG Sharma,1,0,1,,0,0,0,0,0,False,,,,death
-2,Deccan Chargers,15,2,RG Sharma,Harbhajan Singh,Jaskaran Singh,1,0,1,,0,0,0,0,0,False,,,,death
-2,Deccan Chargers,15,3,Jaskaran Singh,Harbhajan Singh,RG Sharma,0,0,0,,0,0,0,0,0,True,caught,Jaskaran Singh,JP Duminy,death
-2,Deccan Chargers,15,4,RG Sharma,Harbhajan Singh,KAJ Roach,1,0,1,,0,0,0,0,0,False,,,,death
-2,Deccan Chargers,15,5,KAJ Roach,Harbhajan Singh,RG Sharma,4,0,4,,0,0,0,0,0,False,,,,death
-2,Deccan Chargers,15,6,KAJ Roach,Harbhajan Singh,RG Sharma,1,0,1,,0,0,0,0,0,False,,,,death
+2,Deccan Chargers,12,4,Y Venugopal Rao,KA Pollard,RG Sharma,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Deccan Chargers,12,5,RG Sharma,KA Pollard,Y Venugopal Rao,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Deccan Chargers,12,6,Y Venugopal Rao,KA Pollard,RG Sharma,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Deccan Chargers,13,1,Y Venugopal Rao,R McLaren,RG Sharma,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Deccan Chargers,13,2,Y Venugopal Rao,R McLaren,RG Sharma,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Deccan Chargers,13,3,Y Venugopal Rao,R McLaren,RG Sharma,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Deccan Chargers,13,4,Y Venugopal Rao,R McLaren,RG Sharma,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Deccan Chargers,13,5,RG Sharma,R McLaren,Y Venugopal Rao,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Deccan Chargers,13,6,RG Sharma,R McLaren,Y Venugopal Rao,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Deccan Chargers,14,1,Y Venugopal Rao,KA Pollard,RG Sharma,0,0,0,,0,0,0,0,0,True,caught,Y Venugopal Rao,R McLaren,middle
+2,Deccan Chargers,14,2,RG Sharma,KA Pollard,Jaskaran Singh,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Deccan Chargers,14,3,RG Sharma,KA Pollard,Jaskaran Singh,2,0,2,,0,0,0,0,0,False,,,,middle
+2,Deccan Chargers,14,4,RG Sharma,KA Pollard,Jaskaran Singh,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Deccan Chargers,14,5,RG Sharma,KA Pollard,Jaskaran Singh,2,0,2,,0,0,0,0,0,False,,,,middle
+2,Deccan Chargers,14,6,RG Sharma,KA Pollard,Jaskaran Singh,6,0,6,,0,0,0,0,0,False,,,,middle
+2,Deccan Chargers,15,1,Jaskaran Singh,Harbhajan Singh,RG Sharma,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Deccan Chargers,15,2,RG Sharma,Harbhajan Singh,Jaskaran Singh,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Deccan Chargers,15,3,Jaskaran Singh,Harbhajan Singh,RG Sharma,0,0,0,,0,0,0,0,0,True,caught,Jaskaran Singh,JP Duminy,middle
+2,Deccan Chargers,15,4,RG Sharma,Harbhajan Singh,KAJ Roach,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Deccan Chargers,15,5,KAJ Roach,Harbhajan Singh,RG Sharma,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Deccan Chargers,15,6,KAJ Roach,Harbhajan Singh,RG Sharma,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Deccan Chargers,16,1,KAJ Roach,SL Malinga,RG Sharma,2,0,2,,0,0,0,0,0,False,,,,death
 2,Deccan Chargers,16,2,KAJ Roach,SL Malinga,RG Sharma,1,0,1,,0,0,0,0,0,False,,,,death
 2,Deccan Chargers,16,3,RG Sharma,SL Malinga,KAJ Roach,1,0,1,,0,0,0,0,0,False,,,,death

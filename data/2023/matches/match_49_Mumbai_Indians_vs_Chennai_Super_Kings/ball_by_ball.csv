@@ -35,7 +35,7 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 1,Mumbai Indians,6,4,SA Yadav,TU Deshpande,N Wadhera,4,0,4,,0,0,0,0,0,False,,,,powerplay
 1,Mumbai Indians,6,5,SA Yadav,TU Deshpande,N Wadhera,0,0,0,,0,0,0,0,0,False,,,,powerplay
 1,Mumbai Indians,6,6,SA Yadav,TU Deshpande,N Wadhera,1,0,1,,0,0,0,0,0,False,,,,powerplay
-1,Mumbai Indians,7,1.wides,SA Yadav,RA Jadeja,N Wadhera,0,2,2,wides,2,0,0,0,0,False,,,,powerplay
+1,Mumbai Indians,7,1.wides,SA Yadav,RA Jadeja,N Wadhera,0,2,2,wides,2,0,0,0,0,False,,,,middle
 1,Mumbai Indians,7,1,N Wadhera,RA Jadeja,SA Yadav,1,0,1,,0,0,0,0,0,False,,,,middle
 1,Mumbai Indians,7,2,SA Yadav,RA Jadeja,N Wadhera,1,0,1,,0,0,0,0,0,False,,,,middle
 1,Mumbai Indians,7,3,N Wadhera,RA Jadeja,SA Yadav,4,0,4,,0,0,0,0,0,False,,,,middle
@@ -155,11 +155,11 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Chennai Super Kings,5,6,AM Rahane,PP Chawla,DP Conway,2,0,2,,0,0,0,0,0,False,,,,powerplay
 2,Chennai Super Kings,6,1,DP Conway,JC Archer,AM Rahane,1,0,1,,0,0,0,0,0,False,,,,powerplay
 2,Chennai Super Kings,6,2,AM Rahane,JC Archer,DP Conway,0,0,0,,0,0,0,0,0,False,,,,powerplay
-2,Chennai Super Kings,6,3,AM Rahane,JC Archer,DP Conway,0,1,1,legbyes,0,0,0,1,0,False,,,,middle
-2,Chennai Super Kings,6,4,DP Conway,JC Archer,AM Rahane,2,0,2,,0,0,0,0,0,False,,,,middle
-2,Chennai Super Kings,6,5,DP Conway,JC Archer,AM Rahane,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Chennai Super Kings,6,6.wides,DP Conway,JC Archer,AM Rahane,0,1,1,wides,1,0,0,0,0,False,,,,middle
-2,Chennai Super Kings,6,6,DP Conway,JC Archer,AM Rahane,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Chennai Super Kings,6,3,AM Rahane,JC Archer,DP Conway,0,1,1,legbyes,0,0,0,1,0,False,,,,powerplay
+2,Chennai Super Kings,6,4,DP Conway,JC Archer,AM Rahane,2,0,2,,0,0,0,0,0,False,,,,powerplay
+2,Chennai Super Kings,6,5,DP Conway,JC Archer,AM Rahane,0,0,0,,0,0,0,0,0,False,,,,powerplay
+2,Chennai Super Kings,6,6.wides,DP Conway,JC Archer,AM Rahane,0,1,1,wides,1,0,0,0,0,False,,,,powerplay
+2,Chennai Super Kings,6,6,DP Conway,JC Archer,AM Rahane,0,0,0,,0,0,0,0,0,False,,,,powerplay
 2,Chennai Super Kings,7,1,AM Rahane,PP Chawla,DP Conway,4,0,4,,0,0,0,0,0,False,,,,middle
 2,Chennai Super Kings,7,2,AM Rahane,PP Chawla,DP Conway,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Chennai Super Kings,7,3,DP Conway,PP Chawla,AM Rahane,1,0,1,,0,0,0,0,0,False,,,,middle
@@ -193,27 +193,27 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Chennai Super Kings,12,1,AT Rayudu,R Goyal,DP Conway,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Chennai Super Kings,12,2,DP Conway,R Goyal,AT Rayudu,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Chennai Super Kings,12,3,AT Rayudu,R Goyal,DP Conway,1,0,1,,0,0,0,0,0,False,,,,middle
-2,Chennai Super Kings,12,4,DP Conway,R Goyal,AT Rayudu,2,0,2,,0,0,0,0,0,False,,,,death
-2,Chennai Super Kings,12,5,DP Conway,R Goyal,AT Rayudu,2,0,2,,0,0,0,0,0,False,,,,death
-2,Chennai Super Kings,12,6,DP Conway,R Goyal,AT Rayudu,1,0,1,,0,0,0,0,0,False,,,,death
-2,Chennai Super Kings,13,1,DP Conway,T Stubbs,AT Rayudu,1,0,1,,0,0,0,0,0,False,,,,death
-2,Chennai Super Kings,13,2,AT Rayudu,T Stubbs,DP Conway,1,0,1,,0,0,0,0,0,False,,,,death
-2,Chennai Super Kings,13,3,DP Conway,T Stubbs,AT Rayudu,1,0,1,,0,0,0,0,0,False,,,,death
-2,Chennai Super Kings,13,4,AT Rayudu,T Stubbs,DP Conway,6,0,6,,0,0,0,0,0,False,,,,death
-2,Chennai Super Kings,13,5,AT Rayudu,T Stubbs,DP Conway,0,0,0,,0,0,0,0,0,True,caught,AT Rayudu,R Goyal,death
-2,Chennai Super Kings,13,6,S Dube,T Stubbs,DP Conway,0,0,0,,0,0,0,0,0,False,,,,death
-2,Chennai Super Kings,14,1,DP Conway,R Goyal,S Dube,1,0,1,,0,0,0,0,0,False,,,,death
-2,Chennai Super Kings,14,2,S Dube,R Goyal,DP Conway,6,0,6,,0,0,0,0,0,False,,,,death
-2,Chennai Super Kings,14,3,S Dube,R Goyal,DP Conway,0,0,0,,0,0,0,0,0,False,,,,death
-2,Chennai Super Kings,14,4,S Dube,R Goyal,DP Conway,0,0,0,,0,0,0,0,0,False,,,,death
-2,Chennai Super Kings,14,5,S Dube,R Goyal,DP Conway,6,0,6,,0,0,0,0,0,False,,,,death
-2,Chennai Super Kings,14,6,S Dube,R Goyal,DP Conway,1,0,1,,0,0,0,0,0,False,,,,death
-2,Chennai Super Kings,15,1,S Dube,JC Archer,DP Conway,0,0,0,,0,0,0,0,0,False,,,,death
-2,Chennai Super Kings,15,2,S Dube,JC Archer,DP Conway,0,0,0,,0,0,0,0,0,False,,,,death
-2,Chennai Super Kings,15,3,S Dube,JC Archer,DP Conway,1,0,1,,0,0,0,0,0,False,,,,death
-2,Chennai Super Kings,15,4,DP Conway,JC Archer,S Dube,1,0,1,,0,0,0,0,0,False,,,,death
-2,Chennai Super Kings,15,5,S Dube,JC Archer,DP Conway,1,0,1,,0,0,0,0,0,False,,,,death
-2,Chennai Super Kings,15,6,DP Conway,JC Archer,S Dube,1,0,1,,0,0,0,0,0,False,,,,death
+2,Chennai Super Kings,12,4,DP Conway,R Goyal,AT Rayudu,2,0,2,,0,0,0,0,0,False,,,,middle
+2,Chennai Super Kings,12,5,DP Conway,R Goyal,AT Rayudu,2,0,2,,0,0,0,0,0,False,,,,middle
+2,Chennai Super Kings,12,6,DP Conway,R Goyal,AT Rayudu,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Chennai Super Kings,13,1,DP Conway,T Stubbs,AT Rayudu,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Chennai Super Kings,13,2,AT Rayudu,T Stubbs,DP Conway,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Chennai Super Kings,13,3,DP Conway,T Stubbs,AT Rayudu,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Chennai Super Kings,13,4,AT Rayudu,T Stubbs,DP Conway,6,0,6,,0,0,0,0,0,False,,,,middle
+2,Chennai Super Kings,13,5,AT Rayudu,T Stubbs,DP Conway,0,0,0,,0,0,0,0,0,True,caught,AT Rayudu,R Goyal,middle
+2,Chennai Super Kings,13,6,S Dube,T Stubbs,DP Conway,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Chennai Super Kings,14,1,DP Conway,R Goyal,S Dube,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Chennai Super Kings,14,2,S Dube,R Goyal,DP Conway,6,0,6,,0,0,0,0,0,False,,,,middle
+2,Chennai Super Kings,14,3,S Dube,R Goyal,DP Conway,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Chennai Super Kings,14,4,S Dube,R Goyal,DP Conway,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Chennai Super Kings,14,5,S Dube,R Goyal,DP Conway,6,0,6,,0,0,0,0,0,False,,,,middle
+2,Chennai Super Kings,14,6,S Dube,R Goyal,DP Conway,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Chennai Super Kings,15,1,S Dube,JC Archer,DP Conway,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Chennai Super Kings,15,2,S Dube,JC Archer,DP Conway,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Chennai Super Kings,15,3,S Dube,JC Archer,DP Conway,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Chennai Super Kings,15,4,DP Conway,JC Archer,S Dube,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Chennai Super Kings,15,5,S Dube,JC Archer,DP Conway,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Chennai Super Kings,15,6,DP Conway,JC Archer,S Dube,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Chennai Super Kings,16,1,DP Conway,T Stubbs,S Dube,1,0,1,,0,0,0,0,0,False,,,,death
 2,Chennai Super Kings,16,2,S Dube,T Stubbs,DP Conway,0,0,0,,0,0,0,0,0,False,,,,death
 2,Chennai Super Kings,16,3,S Dube,T Stubbs,DP Conway,1,0,1,,0,0,0,0,0,False,,,,death

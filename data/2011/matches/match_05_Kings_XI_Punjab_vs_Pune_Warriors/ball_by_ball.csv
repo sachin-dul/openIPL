@@ -36,8 +36,8 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 1,Kings XI Punjab,6,4.noballs,AM Nayar,M Kartik,Sunny Singh,1,1,2,noballs,0,1,0,0,0,False,,,,powerplay
 1,Kings XI Punjab,6,4,Sunny Singh,M Kartik,AM Nayar,4,0,4,,0,0,0,0,0,False,,,,powerplay
 1,Kings XI Punjab,6,5,Sunny Singh,M Kartik,AM Nayar,0,0,0,,0,0,0,0,0,True,run out,Sunny Singh,"Yuvraj Singh, RV Uthappa",powerplay
-1,Kings XI Punjab,7,1,AM Nayar,JD Ryder,R McLaren,1,0,1,,0,0,0,0,0,False,,,,powerplay
-1,Kings XI Punjab,7,2.wides,R McLaren,JD Ryder,AM Nayar,0,1,1,wides,1,0,0,0,0,False,,,,powerplay
+1,Kings XI Punjab,7,1,AM Nayar,JD Ryder,R McLaren,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Kings XI Punjab,7,2.wides,R McLaren,JD Ryder,AM Nayar,0,1,1,wides,1,0,0,0,0,False,,,,middle
 1,Kings XI Punjab,7,2,R McLaren,JD Ryder,AM Nayar,1,0,1,,0,0,0,0,0,False,,,,middle
 1,Kings XI Punjab,7,3,AM Nayar,JD Ryder,R McLaren,1,0,1,,0,0,0,0,0,False,,,,middle
 1,Kings XI Punjab,7,4,R McLaren,JD Ryder,AM Nayar,1,0,1,,0,0,0,0,0,False,,,,middle
@@ -79,18 +79,18 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 1,Kings XI Punjab,13,4,PP Chawla,R Sharma,R McLaren,1,0,1,,0,0,0,0,0,False,,,,middle
 1,Kings XI Punjab,13,5,R McLaren,R Sharma,PP Chawla,1,0,1,,0,0,0,0,0,False,,,,middle
 1,Kings XI Punjab,13,6,PP Chawla,R Sharma,R McLaren,0,0,0,,0,0,0,0,0,False,,,,middle
-1,Kings XI Punjab,14,1,R McLaren,M Manhas,PP Chawla,1,0,1,,0,0,0,0,0,False,,,,death
-1,Kings XI Punjab,14,2,PP Chawla,M Manhas,R McLaren,0,0,0,,0,0,0,0,0,False,,,,death
-1,Kings XI Punjab,14,3,PP Chawla,M Manhas,R McLaren,1,0,1,,0,0,0,0,0,False,,,,death
-1,Kings XI Punjab,14,4,R McLaren,M Manhas,PP Chawla,1,0,1,,0,0,0,0,0,False,,,,death
-1,Kings XI Punjab,14,5,PP Chawla,M Manhas,R McLaren,1,0,1,,0,0,0,0,0,False,,,,death
-1,Kings XI Punjab,14,6,R McLaren,M Manhas,PP Chawla,0,0,0,,0,0,0,0,0,False,,,,death
-1,Kings XI Punjab,15,1,PP Chawla,R Sharma,R McLaren,0,0,0,,0,0,0,0,0,False,,,,death
-1,Kings XI Punjab,15,2,PP Chawla,R Sharma,R McLaren,0,0,0,,0,0,0,0,0,False,,,,death
-1,Kings XI Punjab,15,3,PP Chawla,R Sharma,R McLaren,2,0,2,,0,0,0,0,0,False,,,,death
-1,Kings XI Punjab,15,4,PP Chawla,R Sharma,R McLaren,1,0,1,,0,0,0,0,0,False,,,,death
-1,Kings XI Punjab,15,5,R McLaren,R Sharma,PP Chawla,0,0,0,,0,0,0,0,0,False,,,,death
-1,Kings XI Punjab,15,6,R McLaren,R Sharma,PP Chawla,4,0,4,,0,0,0,0,0,False,,,,death
+1,Kings XI Punjab,14,1,R McLaren,M Manhas,PP Chawla,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Kings XI Punjab,14,2,PP Chawla,M Manhas,R McLaren,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Kings XI Punjab,14,3,PP Chawla,M Manhas,R McLaren,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Kings XI Punjab,14,4,R McLaren,M Manhas,PP Chawla,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Kings XI Punjab,14,5,PP Chawla,M Manhas,R McLaren,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Kings XI Punjab,14,6,R McLaren,M Manhas,PP Chawla,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Kings XI Punjab,15,1,PP Chawla,R Sharma,R McLaren,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Kings XI Punjab,15,2,PP Chawla,R Sharma,R McLaren,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Kings XI Punjab,15,3,PP Chawla,R Sharma,R McLaren,2,0,2,,0,0,0,0,0,False,,,,middle
+1,Kings XI Punjab,15,4,PP Chawla,R Sharma,R McLaren,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Kings XI Punjab,15,5,R McLaren,R Sharma,PP Chawla,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Kings XI Punjab,15,6,R McLaren,R Sharma,PP Chawla,4,0,4,,0,0,0,0,0,False,,,,middle
 1,Kings XI Punjab,16,1,PP Chawla,M Manhas,R McLaren,2,0,2,,0,0,0,0,0,False,,,,death
 1,Kings XI Punjab,16,2,PP Chawla,M Manhas,R McLaren,1,0,1,,0,0,0,0,0,False,,,,death
 1,Kings XI Punjab,16,3,R McLaren,M Manhas,PP Chawla,0,0,0,,0,0,0,0,0,False,,,,death
@@ -149,18 +149,18 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Pune Warriors,4,4,JD Ryder,NJ Rimmington,M Manhas,0,1,1,legbyes,0,0,0,1,0,False,,,,powerplay
 2,Pune Warriors,4,5,M Manhas,NJ Rimmington,JD Ryder,1,0,1,,0,0,0,0,0,False,,,,powerplay
 2,Pune Warriors,4,6,JD Ryder,NJ Rimmington,M Manhas,2,0,2,,0,0,0,0,0,False,,,,powerplay
-2,Pune Warriors,5,1,M Manhas,R McLaren,JD Ryder,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Pune Warriors,5,2,M Manhas,R McLaren,JD Ryder,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Pune Warriors,5,3,M Manhas,R McLaren,JD Ryder,1,0,1,,0,0,0,0,0,False,,,,middle
-2,Pune Warriors,5,4,JD Ryder,R McLaren,M Manhas,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Pune Warriors,5,5,JD Ryder,R McLaren,M Manhas,4,0,4,,0,0,0,0,0,False,,,,middle
-2,Pune Warriors,5,6,JD Ryder,R McLaren,M Manhas,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Pune Warriors,6,1,M Manhas,PP Chawla,JD Ryder,4,0,4,,0,0,0,0,0,False,,,,middle
-2,Pune Warriors,6,2,M Manhas,PP Chawla,JD Ryder,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Pune Warriors,6,3,M Manhas,PP Chawla,JD Ryder,6,0,6,,0,0,0,0,0,False,,,,middle
-2,Pune Warriors,6,4,M Manhas,PP Chawla,JD Ryder,2,0,2,,0,0,0,0,0,False,,,,middle
-2,Pune Warriors,6,5,M Manhas,PP Chawla,JD Ryder,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Pune Warriors,6,6,M Manhas,PP Chawla,JD Ryder,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Pune Warriors,5,1,M Manhas,R McLaren,JD Ryder,0,0,0,,0,0,0,0,0,False,,,,powerplay
+2,Pune Warriors,5,2,M Manhas,R McLaren,JD Ryder,0,0,0,,0,0,0,0,0,False,,,,powerplay
+2,Pune Warriors,5,3,M Manhas,R McLaren,JD Ryder,1,0,1,,0,0,0,0,0,False,,,,powerplay
+2,Pune Warriors,5,4,JD Ryder,R McLaren,M Manhas,0,0,0,,0,0,0,0,0,False,,,,powerplay
+2,Pune Warriors,5,5,JD Ryder,R McLaren,M Manhas,4,0,4,,0,0,0,0,0,False,,,,powerplay
+2,Pune Warriors,5,6,JD Ryder,R McLaren,M Manhas,0,0,0,,0,0,0,0,0,False,,,,powerplay
+2,Pune Warriors,6,1,M Manhas,PP Chawla,JD Ryder,4,0,4,,0,0,0,0,0,False,,,,powerplay
+2,Pune Warriors,6,2,M Manhas,PP Chawla,JD Ryder,0,0,0,,0,0,0,0,0,False,,,,powerplay
+2,Pune Warriors,6,3,M Manhas,PP Chawla,JD Ryder,6,0,6,,0,0,0,0,0,False,,,,powerplay
+2,Pune Warriors,6,4,M Manhas,PP Chawla,JD Ryder,2,0,2,,0,0,0,0,0,False,,,,powerplay
+2,Pune Warriors,6,5,M Manhas,PP Chawla,JD Ryder,0,0,0,,0,0,0,0,0,False,,,,powerplay
+2,Pune Warriors,6,6,M Manhas,PP Chawla,JD Ryder,0,0,0,,0,0,0,0,0,False,,,,powerplay
 2,Pune Warriors,7,1,JD Ryder,R McLaren,M Manhas,4,0,4,,0,0,0,0,0,False,,,,middle
 2,Pune Warriors,7,2,JD Ryder,R McLaren,M Manhas,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Pune Warriors,7,3,JD Ryder,R McLaren,M Manhas,1,0,1,,0,0,0,0,0,False,,,,middle
@@ -176,33 +176,33 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Pune Warriors,9,1,JD Ryder,R McLaren,RV Uthappa,4,0,4,,0,0,0,0,0,False,,,,middle
 2,Pune Warriors,9,2,JD Ryder,R McLaren,RV Uthappa,4,0,4,,0,0,0,0,0,False,,,,middle
 2,Pune Warriors,9,3,JD Ryder,R McLaren,RV Uthappa,0,0,0,,0,0,0,0,0,True,caught,JD Ryder,AC Gilchrist,middle
-2,Pune Warriors,9,4,Yuvraj Singh,R McLaren,RV Uthappa,1,0,1,,0,0,0,0,0,False,,,,death
-2,Pune Warriors,9,5,RV Uthappa,R McLaren,Yuvraj Singh,0,0,0,,0,0,0,0,0,False,,,,death
-2,Pune Warriors,9,6,RV Uthappa,R McLaren,Yuvraj Singh,2,0,2,,0,0,0,0,0,False,,,,death
-2,Pune Warriors,10,1,Yuvraj Singh,AM Nayar,RV Uthappa,0,0,0,,0,0,0,0,0,False,,,,death
-2,Pune Warriors,10,2,Yuvraj Singh,AM Nayar,RV Uthappa,0,0,0,,0,0,0,0,0,False,,,,death
-2,Pune Warriors,10,3,Yuvraj Singh,AM Nayar,RV Uthappa,1,0,1,,0,0,0,0,0,False,,,,death
-2,Pune Warriors,10,4,RV Uthappa,AM Nayar,Yuvraj Singh,0,0,0,,0,0,0,0,0,False,,,,death
-2,Pune Warriors,10,5,RV Uthappa,AM Nayar,Yuvraj Singh,0,0,0,,0,0,0,0,0,False,,,,death
-2,Pune Warriors,10,6.wides,RV Uthappa,AM Nayar,Yuvraj Singh,0,1,1,wides,1,0,0,0,0,False,,,,death
-2,Pune Warriors,10,6,RV Uthappa,AM Nayar,Yuvraj Singh,1,0,1,,0,0,0,0,0,False,,,,death
-2,Pune Warriors,11,1,RV Uthappa,NJ Rimmington,Yuvraj Singh,1,0,1,,0,0,0,0,0,False,,,,death
-2,Pune Warriors,11,2,Yuvraj Singh,NJ Rimmington,RV Uthappa,4,0,4,,0,0,0,0,0,False,,,,death
-2,Pune Warriors,11,3,Yuvraj Singh,NJ Rimmington,RV Uthappa,0,0,0,,0,0,0,0,0,False,,,,death
-2,Pune Warriors,11,4,Yuvraj Singh,NJ Rimmington,RV Uthappa,0,0,0,,0,0,0,0,0,False,,,,death
-2,Pune Warriors,11,5,Yuvraj Singh,NJ Rimmington,RV Uthappa,0,0,0,,0,0,0,0,0,False,,,,death
-2,Pune Warriors,11,6,Yuvraj Singh,NJ Rimmington,RV Uthappa,1,0,1,,0,0,0,0,0,False,,,,death
-2,Pune Warriors,12,1,Yuvraj Singh,AM Nayar,RV Uthappa,1,0,1,,0,0,0,0,0,False,,,,death
-2,Pune Warriors,12,2,RV Uthappa,AM Nayar,Yuvraj Singh,1,0,1,,0,0,0,0,0,False,,,,death
-2,Pune Warriors,12,3,Yuvraj Singh,AM Nayar,RV Uthappa,1,0,1,,0,0,0,0,0,False,,,,death
-2,Pune Warriors,12,4,RV Uthappa,AM Nayar,Yuvraj Singh,0,0,0,,0,0,0,0,0,False,,,,death
-2,Pune Warriors,12,5,RV Uthappa,AM Nayar,Yuvraj Singh,4,0,4,,0,0,0,0,0,False,,,,death
-2,Pune Warriors,12,6,RV Uthappa,AM Nayar,Yuvraj Singh,6,0,6,,0,0,0,0,0,False,,,,death
-2,Pune Warriors,13,1,Yuvraj Singh,P Kumar,RV Uthappa,1,0,1,,0,0,0,0,0,False,,,,death
-2,Pune Warriors,13,2,RV Uthappa,P Kumar,Yuvraj Singh,1,0,1,,0,0,0,0,0,False,,,,death
-2,Pune Warriors,13,3,Yuvraj Singh,P Kumar,RV Uthappa,6,0,6,,0,0,0,0,0,False,,,,death
-2,Pune Warriors,13,4,Yuvraj Singh,P Kumar,RV Uthappa,1,0,1,,0,0,0,0,0,False,,,,death
-2,Pune Warriors,13,5,RV Uthappa,P Kumar,Yuvraj Singh,6,0,6,,0,0,0,0,0,False,,,,death
-2,Pune Warriors,13,6,RV Uthappa,P Kumar,Yuvraj Singh,0,0,0,,0,0,0,0,0,False,,,,death
-2,Pune Warriors,14,1.wides,Yuvraj Singh,AM Nayar,RV Uthappa,0,1,1,wides,1,0,0,0,0,False,,,,death
-2,Pune Warriors,14,1,Yuvraj Singh,AM Nayar,RV Uthappa,4,0,4,,0,0,0,0,0,False,,,,death
+2,Pune Warriors,9,4,Yuvraj Singh,R McLaren,RV Uthappa,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Pune Warriors,9,5,RV Uthappa,R McLaren,Yuvraj Singh,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Pune Warriors,9,6,RV Uthappa,R McLaren,Yuvraj Singh,2,0,2,,0,0,0,0,0,False,,,,middle
+2,Pune Warriors,10,1,Yuvraj Singh,AM Nayar,RV Uthappa,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Pune Warriors,10,2,Yuvraj Singh,AM Nayar,RV Uthappa,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Pune Warriors,10,3,Yuvraj Singh,AM Nayar,RV Uthappa,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Pune Warriors,10,4,RV Uthappa,AM Nayar,Yuvraj Singh,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Pune Warriors,10,5,RV Uthappa,AM Nayar,Yuvraj Singh,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Pune Warriors,10,6.wides,RV Uthappa,AM Nayar,Yuvraj Singh,0,1,1,wides,1,0,0,0,0,False,,,,middle
+2,Pune Warriors,10,6,RV Uthappa,AM Nayar,Yuvraj Singh,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Pune Warriors,11,1,RV Uthappa,NJ Rimmington,Yuvraj Singh,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Pune Warriors,11,2,Yuvraj Singh,NJ Rimmington,RV Uthappa,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Pune Warriors,11,3,Yuvraj Singh,NJ Rimmington,RV Uthappa,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Pune Warriors,11,4,Yuvraj Singh,NJ Rimmington,RV Uthappa,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Pune Warriors,11,5,Yuvraj Singh,NJ Rimmington,RV Uthappa,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Pune Warriors,11,6,Yuvraj Singh,NJ Rimmington,RV Uthappa,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Pune Warriors,12,1,Yuvraj Singh,AM Nayar,RV Uthappa,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Pune Warriors,12,2,RV Uthappa,AM Nayar,Yuvraj Singh,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Pune Warriors,12,3,Yuvraj Singh,AM Nayar,RV Uthappa,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Pune Warriors,12,4,RV Uthappa,AM Nayar,Yuvraj Singh,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Pune Warriors,12,5,RV Uthappa,AM Nayar,Yuvraj Singh,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Pune Warriors,12,6,RV Uthappa,AM Nayar,Yuvraj Singh,6,0,6,,0,0,0,0,0,False,,,,middle
+2,Pune Warriors,13,1,Yuvraj Singh,P Kumar,RV Uthappa,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Pune Warriors,13,2,RV Uthappa,P Kumar,Yuvraj Singh,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Pune Warriors,13,3,Yuvraj Singh,P Kumar,RV Uthappa,6,0,6,,0,0,0,0,0,False,,,,middle
+2,Pune Warriors,13,4,Yuvraj Singh,P Kumar,RV Uthappa,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Pune Warriors,13,5,RV Uthappa,P Kumar,Yuvraj Singh,6,0,6,,0,0,0,0,0,False,,,,middle
+2,Pune Warriors,13,6,RV Uthappa,P Kumar,Yuvraj Singh,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Pune Warriors,14,1.wides,Yuvraj Singh,AM Nayar,RV Uthappa,0,1,1,wides,1,0,0,0,0,False,,,,middle
+2,Pune Warriors,14,1,Yuvraj Singh,AM Nayar,RV Uthappa,4,0,4,,0,0,0,0,0,False,,,,middle

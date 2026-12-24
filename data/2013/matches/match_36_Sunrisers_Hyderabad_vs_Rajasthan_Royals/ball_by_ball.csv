@@ -96,7 +96,7 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 1,Sunrisers Hyderabad,15,4,DJG Sammy,JP Faulkner,A Ashish Reddy,1,0,1,,0,0,0,0,0,False,,,,middle
 1,Sunrisers Hyderabad,15,5,A Ashish Reddy,JP Faulkner,DJG Sammy,2,0,2,,0,0,0,0,0,False,,,,middle
 1,Sunrisers Hyderabad,15,6,A Ashish Reddy,JP Faulkner,DJG Sammy,0,0,0,,0,0,0,0,0,False,,,,middle
-1,Sunrisers Hyderabad,16,1.wides,DJG Sammy,STR Binny,A Ashish Reddy,0,1,1,wides,1,0,0,0,0,False,,,,middle
+1,Sunrisers Hyderabad,16,1.wides,DJG Sammy,STR Binny,A Ashish Reddy,0,1,1,wides,1,0,0,0,0,False,,,,death
 1,Sunrisers Hyderabad,16,1,DJG Sammy,STR Binny,A Ashish Reddy,0,0,0,,0,0,0,0,0,False,,,,death
 1,Sunrisers Hyderabad,16,2,DJG Sammy,STR Binny,A Ashish Reddy,0,0,0,,0,0,0,0,0,False,,,,death
 1,Sunrisers Hyderabad,16,3,DJG Sammy,STR Binny,A Ashish Reddy,1,0,1,,0,0,0,0,0,False,,,,death
@@ -161,10 +161,10 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Rajasthan Royals,5,6,R Dravid,DW Steyn,SR Watson,0,0,0,,0,0,0,0,0,False,,,,powerplay
 2,Rajasthan Royals,6,1,SR Watson,I Sharma,R Dravid,0,0,0,,0,0,0,0,0,False,,,,powerplay
 2,Rajasthan Royals,6,2,SR Watson,I Sharma,R Dravid,1,0,1,,0,0,0,0,0,False,,,,powerplay
-2,Rajasthan Royals,6,3,R Dravid,I Sharma,SR Watson,4,0,4,,0,0,0,0,0,False,,,,middle
-2,Rajasthan Royals,6,4,R Dravid,I Sharma,SR Watson,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Rajasthan Royals,6,5,R Dravid,I Sharma,SR Watson,4,0,4,,0,0,0,0,0,False,,,,middle
-2,Rajasthan Royals,6,6,R Dravid,I Sharma,SR Watson,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Rajasthan Royals,6,3,R Dravid,I Sharma,SR Watson,4,0,4,,0,0,0,0,0,False,,,,powerplay
+2,Rajasthan Royals,6,4,R Dravid,I Sharma,SR Watson,0,0,0,,0,0,0,0,0,False,,,,powerplay
+2,Rajasthan Royals,6,5,R Dravid,I Sharma,SR Watson,4,0,4,,0,0,0,0,0,False,,,,powerplay
+2,Rajasthan Royals,6,6,R Dravid,I Sharma,SR Watson,0,0,0,,0,0,0,0,0,False,,,,powerplay
 2,Rajasthan Royals,7,1,SR Watson,NLTC Perera,R Dravid,4,0,4,,0,0,0,0,0,False,,,,middle
 2,Rajasthan Royals,7,2,SR Watson,NLTC Perera,R Dravid,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Rajasthan Royals,7,3,SR Watson,NLTC Perera,R Dravid,0,0,0,,0,0,0,0,0,False,,,,middle
@@ -198,27 +198,27 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Rajasthan Royals,12,1,R Dravid,DJG Sammy,SR Watson,4,0,4,,0,0,0,0,0,False,,,,middle
 2,Rajasthan Royals,12,2,R Dravid,DJG Sammy,SR Watson,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Rajasthan Royals,12,3,R Dravid,DJG Sammy,SR Watson,1,0,1,,0,0,0,0,0,False,,,,middle
-2,Rajasthan Royals,12,4,SR Watson,DJG Sammy,R Dravid,1,0,1,,0,0,0,0,0,False,,,,death
-2,Rajasthan Royals,12,5,R Dravid,DJG Sammy,SR Watson,0,0,0,,0,0,0,0,0,False,,,,death
-2,Rajasthan Royals,12,6,R Dravid,DJG Sammy,SR Watson,2,0,2,,0,0,0,0,0,False,,,,death
-2,Rajasthan Royals,13,1,SR Watson,NLTC Perera,R Dravid,0,0,0,,0,0,0,0,0,False,,,,death
-2,Rajasthan Royals,13,2,SR Watson,NLTC Perera,R Dravid,1,0,1,,0,0,0,0,0,False,,,,death
-2,Rajasthan Royals,13,3,R Dravid,NLTC Perera,SR Watson,1,0,1,,0,0,0,0,0,False,,,,death
-2,Rajasthan Royals,13,4,SR Watson,NLTC Perera,R Dravid,1,0,1,,0,0,0,0,0,False,,,,death
-2,Rajasthan Royals,13,5,R Dravid,NLTC Perera,SR Watson,0,0,0,,0,0,0,0,0,True,caught,R Dravid,GH Vihari,death
-2,Rajasthan Royals,13,6,SR Watson,NLTC Perera,STR Binny,1,0,1,,0,0,0,0,0,False,,,,death
-2,Rajasthan Royals,14,1,SR Watson,DJG Sammy,STR Binny,1,0,1,,0,0,0,0,0,False,,,,death
-2,Rajasthan Royals,14,2,STR Binny,DJG Sammy,SR Watson,1,0,1,,0,0,0,0,0,False,,,,death
-2,Rajasthan Royals,14,3,SR Watson,DJG Sammy,STR Binny,4,0,4,,0,0,0,0,0,False,,,,death
-2,Rajasthan Royals,14,4,SR Watson,DJG Sammy,STR Binny,0,0,0,,0,0,0,0,0,False,,,,death
-2,Rajasthan Royals,14,5,SR Watson,DJG Sammy,STR Binny,1,0,1,,0,0,0,0,0,False,,,,death
-2,Rajasthan Royals,14,6,STR Binny,DJG Sammy,SR Watson,0,0,0,,0,0,0,0,0,False,,,,death
-2,Rajasthan Royals,15,1,SR Watson,I Sharma,STR Binny,4,0,4,,0,0,0,0,0,False,,,,death
-2,Rajasthan Royals,15,2,SR Watson,I Sharma,STR Binny,4,0,4,,0,0,0,0,0,False,,,,death
-2,Rajasthan Royals,15,3,SR Watson,I Sharma,STR Binny,1,0,1,,0,0,0,0,0,False,,,,death
-2,Rajasthan Royals,15,4,STR Binny,I Sharma,SR Watson,1,0,1,,0,0,0,0,0,False,,,,death
-2,Rajasthan Royals,15,5,SR Watson,I Sharma,STR Binny,4,0,4,,0,0,0,0,0,False,,,,death
-2,Rajasthan Royals,15,6,SR Watson,I Sharma,STR Binny,6,0,6,,0,0,0,0,0,False,,,,death
+2,Rajasthan Royals,12,4,SR Watson,DJG Sammy,R Dravid,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Rajasthan Royals,12,5,R Dravid,DJG Sammy,SR Watson,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Rajasthan Royals,12,6,R Dravid,DJG Sammy,SR Watson,2,0,2,,0,0,0,0,0,False,,,,middle
+2,Rajasthan Royals,13,1,SR Watson,NLTC Perera,R Dravid,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Rajasthan Royals,13,2,SR Watson,NLTC Perera,R Dravid,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Rajasthan Royals,13,3,R Dravid,NLTC Perera,SR Watson,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Rajasthan Royals,13,4,SR Watson,NLTC Perera,R Dravid,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Rajasthan Royals,13,5,R Dravid,NLTC Perera,SR Watson,0,0,0,,0,0,0,0,0,True,caught,R Dravid,GH Vihari,middle
+2,Rajasthan Royals,13,6,SR Watson,NLTC Perera,STR Binny,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Rajasthan Royals,14,1,SR Watson,DJG Sammy,STR Binny,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Rajasthan Royals,14,2,STR Binny,DJG Sammy,SR Watson,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Rajasthan Royals,14,3,SR Watson,DJG Sammy,STR Binny,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Rajasthan Royals,14,4,SR Watson,DJG Sammy,STR Binny,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Rajasthan Royals,14,5,SR Watson,DJG Sammy,STR Binny,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Rajasthan Royals,14,6,STR Binny,DJG Sammy,SR Watson,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Rajasthan Royals,15,1,SR Watson,I Sharma,STR Binny,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Rajasthan Royals,15,2,SR Watson,I Sharma,STR Binny,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Rajasthan Royals,15,3,SR Watson,I Sharma,STR Binny,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Rajasthan Royals,15,4,STR Binny,I Sharma,SR Watson,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Rajasthan Royals,15,5,SR Watson,I Sharma,STR Binny,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Rajasthan Royals,15,6,SR Watson,I Sharma,STR Binny,6,0,6,,0,0,0,0,0,False,,,,middle
 2,Rajasthan Royals,16,1,STR Binny,NLTC Perera,SR Watson,0,0,0,,0,0,0,0,0,False,,,,death
 2,Rajasthan Royals,16,2,STR Binny,NLTC Perera,SR Watson,1,0,1,,0,0,0,0,0,False,,,,death
 2,Rajasthan Royals,16,3,SR Watson,NLTC Perera,STR Binny,6,0,6,,0,0,0,0,0,False,,,,death

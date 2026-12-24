@@ -32,9 +32,9 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 1,Delhi Daredevils,6,1,KP Pietersen,P Awana,KD Karthik,0,1,1,legbyes,0,0,0,1,0,False,,,,powerplay
 1,Delhi Daredevils,6,2,KD Karthik,P Awana,KP Pietersen,0,0,0,,0,0,0,0,0,True,caught,KD Karthik,AR Patel,powerplay
 1,Delhi Daredevils,6,3,KM Jadhav,P Awana,KP Pietersen,0,0,0,,0,0,0,0,0,False,,,,powerplay
-1,Delhi Daredevils,6,4,KM Jadhav,P Awana,KP Pietersen,0,0,0,,0,0,0,0,0,False,,,,middle
-1,Delhi Daredevils,6,5,KM Jadhav,P Awana,KP Pietersen,0,0,0,,0,0,0,0,0,False,,,,middle
-1,Delhi Daredevils,6,6,KM Jadhav,P Awana,KP Pietersen,0,0,0,,0,0,0,0,0,True,caught,KM Jadhav,M Vohra,middle
+1,Delhi Daredevils,6,4,KM Jadhav,P Awana,KP Pietersen,0,0,0,,0,0,0,0,0,False,,,,powerplay
+1,Delhi Daredevils,6,5,KM Jadhav,P Awana,KP Pietersen,0,0,0,,0,0,0,0,0,False,,,,powerplay
+1,Delhi Daredevils,6,6,KM Jadhav,P Awana,KP Pietersen,0,0,0,,0,0,0,0,0,True,caught,KM Jadhav,M Vohra,powerplay
 1,Delhi Daredevils,7,1,KP Pietersen,Karanveer Singh,MK Tiwary,1,0,1,,0,0,0,0,0,False,,,,middle
 1,Delhi Daredevils,7,2,MK Tiwary,Karanveer Singh,KP Pietersen,1,0,1,,0,0,0,0,0,False,,,,middle
 1,Delhi Daredevils,7,3,KP Pietersen,Karanveer Singh,MK Tiwary,1,0,1,,0,0,0,0,0,False,,,,middle
@@ -71,26 +71,26 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 1,Delhi Daredevils,12,3,KP Pietersen,R Dhawan,JP Duminy,1,0,1,,0,0,0,0,0,False,,,,middle
 1,Delhi Daredevils,12,4,JP Duminy,R Dhawan,KP Pietersen,1,0,1,,0,0,0,0,0,False,,,,middle
 1,Delhi Daredevils,12,5,KP Pietersen,R Dhawan,JP Duminy,1,0,1,,0,0,0,0,0,False,,,,middle
-1,Delhi Daredevils,12,6,JP Duminy,R Dhawan,KP Pietersen,0,0,0,,0,0,0,0,0,False,,,,death
-1,Delhi Daredevils,13,1,KP Pietersen,Karanveer Singh,JP Duminy,1,0,1,,0,0,0,0,0,False,,,,death
-1,Delhi Daredevils,13,2,JP Duminy,Karanveer Singh,KP Pietersen,4,0,4,,0,0,0,0,0,False,,,,death
-1,Delhi Daredevils,13,3,JP Duminy,Karanveer Singh,KP Pietersen,0,0,0,,0,0,0,0,0,True,caught,JP Duminy,AR Patel,death
-1,Delhi Daredevils,13,4,JDS Neesham,Karanveer Singh,KP Pietersen,0,0,0,,0,0,0,0,0,False,,,,death
-1,Delhi Daredevils,13,5,JDS Neesham,Karanveer Singh,KP Pietersen,0,0,0,,0,0,0,0,0,False,,,,death
-1,Delhi Daredevils,13,6,JDS Neesham,Karanveer Singh,KP Pietersen,1,0,1,,0,0,0,0,0,False,,,,death
-1,Delhi Daredevils,14,1,JDS Neesham,R Dhawan,KP Pietersen,0,0,0,,0,0,0,0,0,False,,,,death
-1,Delhi Daredevils,14,2,JDS Neesham,R Dhawan,KP Pietersen,0,0,0,,0,0,0,0,0,False,,,,death
-1,Delhi Daredevils,14,3,JDS Neesham,R Dhawan,KP Pietersen,1,0,1,,0,0,0,0,0,False,,,,death
-1,Delhi Daredevils,14,4,KP Pietersen,R Dhawan,JDS Neesham,0,0,0,,0,0,0,0,0,True,lbw,KP Pietersen,,death
-1,Delhi Daredevils,14,5,S Nadeem,R Dhawan,JDS Neesham,0,0,0,,0,0,0,0,0,False,,,,death
-1,Delhi Daredevils,14,6.wides,S Nadeem,R Dhawan,JDS Neesham,0,5,5,wides,5,0,0,0,0,False,,,,death
-1,Delhi Daredevils,14,6,S Nadeem,R Dhawan,JDS Neesham,0,0,0,,0,0,0,0,0,False,,,,death
-1,Delhi Daredevils,15,1,JDS Neesham,MG Johnson,S Nadeem,0,0,0,,0,0,0,0,0,False,,,,death
-1,Delhi Daredevils,15,2,JDS Neesham,MG Johnson,S Nadeem,4,0,4,,0,0,0,0,0,False,,,,death
-1,Delhi Daredevils,15,3,JDS Neesham,MG Johnson,S Nadeem,0,0,0,,0,0,0,0,0,False,,,,death
-1,Delhi Daredevils,15,4,JDS Neesham,MG Johnson,S Nadeem,1,0,1,,0,0,0,0,0,False,,,,death
-1,Delhi Daredevils,15,5,S Nadeem,MG Johnson,JDS Neesham,0,0,0,,0,0,0,0,0,False,,,,death
-1,Delhi Daredevils,15,6,S Nadeem,MG Johnson,JDS Neesham,0,0,0,,0,0,0,0,0,False,,,,death
+1,Delhi Daredevils,12,6,JP Duminy,R Dhawan,KP Pietersen,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Delhi Daredevils,13,1,KP Pietersen,Karanveer Singh,JP Duminy,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Delhi Daredevils,13,2,JP Duminy,Karanveer Singh,KP Pietersen,4,0,4,,0,0,0,0,0,False,,,,middle
+1,Delhi Daredevils,13,3,JP Duminy,Karanveer Singh,KP Pietersen,0,0,0,,0,0,0,0,0,True,caught,JP Duminy,AR Patel,middle
+1,Delhi Daredevils,13,4,JDS Neesham,Karanveer Singh,KP Pietersen,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Delhi Daredevils,13,5,JDS Neesham,Karanveer Singh,KP Pietersen,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Delhi Daredevils,13,6,JDS Neesham,Karanveer Singh,KP Pietersen,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Delhi Daredevils,14,1,JDS Neesham,R Dhawan,KP Pietersen,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Delhi Daredevils,14,2,JDS Neesham,R Dhawan,KP Pietersen,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Delhi Daredevils,14,3,JDS Neesham,R Dhawan,KP Pietersen,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Delhi Daredevils,14,4,KP Pietersen,R Dhawan,JDS Neesham,0,0,0,,0,0,0,0,0,True,lbw,KP Pietersen,,middle
+1,Delhi Daredevils,14,5,S Nadeem,R Dhawan,JDS Neesham,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Delhi Daredevils,14,6.wides,S Nadeem,R Dhawan,JDS Neesham,0,5,5,wides,5,0,0,0,0,False,,,,middle
+1,Delhi Daredevils,14,6,S Nadeem,R Dhawan,JDS Neesham,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Delhi Daredevils,15,1,JDS Neesham,MG Johnson,S Nadeem,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Delhi Daredevils,15,2,JDS Neesham,MG Johnson,S Nadeem,4,0,4,,0,0,0,0,0,False,,,,middle
+1,Delhi Daredevils,15,3,JDS Neesham,MG Johnson,S Nadeem,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Delhi Daredevils,15,4,JDS Neesham,MG Johnson,S Nadeem,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Delhi Daredevils,15,5,S Nadeem,MG Johnson,JDS Neesham,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Delhi Daredevils,15,6,S Nadeem,MG Johnson,JDS Neesham,0,0,0,,0,0,0,0,0,False,,,,middle
 1,Delhi Daredevils,16,1,JDS Neesham,AR Patel,S Nadeem,0,0,0,,0,0,0,0,0,False,,,,death
 1,Delhi Daredevils,16,2,JDS Neesham,AR Patel,S Nadeem,0,0,0,,0,0,0,0,0,False,,,,death
 1,Delhi Daredevils,16,3,JDS Neesham,AR Patel,S Nadeem,2,0,2,,0,0,0,0,0,False,,,,death
@@ -136,18 +136,18 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Kings XI Punjab,4,5,DA Miller,JD Unadkat,M Vohra,0,0,0,,0,0,0,0,0,False,,,,powerplay
 2,Kings XI Punjab,4,6,DA Miller,JD Unadkat,M Vohra,1,0,1,,0,0,0,0,0,False,,,,powerplay
 2,Kings XI Punjab,5,1,DA Miller,Mohammed Shami,M Vohra,0,0,0,,0,0,0,0,0,False,,,,powerplay
-2,Kings XI Punjab,5,2,DA Miller,Mohammed Shami,M Vohra,1,0,1,,0,0,0,0,0,False,,,,middle
-2,Kings XI Punjab,5,3,M Vohra,Mohammed Shami,DA Miller,1,0,1,,0,0,0,0,0,False,,,,middle
-2,Kings XI Punjab,5,4.wides,DA Miller,Mohammed Shami,M Vohra,0,1,1,wides,1,0,0,0,0,False,,,,middle
-2,Kings XI Punjab,5,4,DA Miller,Mohammed Shami,M Vohra,6,0,6,,0,0,0,0,0,False,,,,middle
-2,Kings XI Punjab,5,5,DA Miller,Mohammed Shami,M Vohra,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Kings XI Punjab,5,6,DA Miller,Mohammed Shami,M Vohra,4,0,4,,0,0,0,0,0,False,,,,middle
-2,Kings XI Punjab,6,1,M Vohra,JDS Neesham,DA Miller,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Kings XI Punjab,6,2,M Vohra,JDS Neesham,DA Miller,4,0,4,,0,0,0,0,0,False,,,,middle
-2,Kings XI Punjab,6,3,M Vohra,JDS Neesham,DA Miller,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Kings XI Punjab,6,4,M Vohra,JDS Neesham,DA Miller,4,0,4,,0,0,0,0,0,False,,,,middle
-2,Kings XI Punjab,6,5,M Vohra,JDS Neesham,DA Miller,0,4,4,legbyes,0,0,0,4,0,False,,,,middle
-2,Kings XI Punjab,6,6,M Vohra,JDS Neesham,DA Miller,6,0,6,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,5,2,DA Miller,Mohammed Shami,M Vohra,1,0,1,,0,0,0,0,0,False,,,,powerplay
+2,Kings XI Punjab,5,3,M Vohra,Mohammed Shami,DA Miller,1,0,1,,0,0,0,0,0,False,,,,powerplay
+2,Kings XI Punjab,5,4.wides,DA Miller,Mohammed Shami,M Vohra,0,1,1,wides,1,0,0,0,0,False,,,,powerplay
+2,Kings XI Punjab,5,4,DA Miller,Mohammed Shami,M Vohra,6,0,6,,0,0,0,0,0,False,,,,powerplay
+2,Kings XI Punjab,5,5,DA Miller,Mohammed Shami,M Vohra,0,0,0,,0,0,0,0,0,False,,,,powerplay
+2,Kings XI Punjab,5,6,DA Miller,Mohammed Shami,M Vohra,4,0,4,,0,0,0,0,0,False,,,,powerplay
+2,Kings XI Punjab,6,1,M Vohra,JDS Neesham,DA Miller,0,0,0,,0,0,0,0,0,False,,,,powerplay
+2,Kings XI Punjab,6,2,M Vohra,JDS Neesham,DA Miller,4,0,4,,0,0,0,0,0,False,,,,powerplay
+2,Kings XI Punjab,6,3,M Vohra,JDS Neesham,DA Miller,0,0,0,,0,0,0,0,0,False,,,,powerplay
+2,Kings XI Punjab,6,4,M Vohra,JDS Neesham,DA Miller,4,0,4,,0,0,0,0,0,False,,,,powerplay
+2,Kings XI Punjab,6,5,M Vohra,JDS Neesham,DA Miller,0,4,4,legbyes,0,0,0,4,0,False,,,,powerplay
+2,Kings XI Punjab,6,6,M Vohra,JDS Neesham,DA Miller,6,0,6,,0,0,0,0,0,False,,,,powerplay
 2,Kings XI Punjab,7,1,DA Miller,JP Duminy,M Vohra,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Kings XI Punjab,7,2,DA Miller,JP Duminy,M Vohra,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Kings XI Punjab,7,3,M Vohra,JP Duminy,DA Miller,4,0,4,,0,0,0,0,0,False,,,,middle
@@ -167,35 +167,35 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Kings XI Punjab,9,4,DA Miller,JP Duminy,M Vohra,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Kings XI Punjab,9,5,M Vohra,JP Duminy,DA Miller,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Kings XI Punjab,9,6,DA Miller,JP Duminy,M Vohra,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Kings XI Punjab,10,1,M Vohra,Imran Tahir,DA Miller,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,10,2,DA Miller,Imran Tahir,M Vohra,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,10,3,M Vohra,Imran Tahir,DA Miller,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,10,4,DA Miller,Imran Tahir,M Vohra,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,10,5,M Vohra,Imran Tahir,DA Miller,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,10,6.wides,M Vohra,Imran Tahir,DA Miller,0,1,1,wides,1,0,0,0,0,False,,,,death
-2,Kings XI Punjab,10,6,M Vohra,Imran Tahir,DA Miller,4,0,4,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,11,1,DA Miller,S Nadeem,M Vohra,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,11,2,M Vohra,S Nadeem,DA Miller,6,0,6,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,11,3,M Vohra,S Nadeem,DA Miller,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,11,4,DA Miller,S Nadeem,M Vohra,2,0,2,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,11,5,DA Miller,S Nadeem,M Vohra,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,11,6.wides,M Vohra,S Nadeem,DA Miller,0,1,1,wides,1,0,0,0,0,False,,,,death
-2,Kings XI Punjab,11,6,M Vohra,S Nadeem,DA Miller,2,0,2,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,12,1,DA Miller,Imran Tahir,M Vohra,2,0,2,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,12,2,DA Miller,Imran Tahir,M Vohra,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,12,3,M Vohra,Imran Tahir,DA Miller,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,12,4,M Vohra,Imran Tahir,DA Miller,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,12,5,DA Miller,Imran Tahir,M Vohra,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,12,6.wides,DA Miller,Imran Tahir,M Vohra,0,1,1,wides,1,0,0,0,0,False,,,,death
-2,Kings XI Punjab,12,6,DA Miller,Imran Tahir,M Vohra,4,0,4,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,13,1,M Vohra,S Nadeem,DA Miller,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,13,2,M Vohra,S Nadeem,DA Miller,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,13,3,M Vohra,S Nadeem,DA Miller,3,0,3,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,13,4,DA Miller,S Nadeem,M Vohra,2,0,2,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,13,5,DA Miller,S Nadeem,M Vohra,4,0,4,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,13,6,DA Miller,S Nadeem,M Vohra,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,14,1,DA Miller,Imran Tahir,M Vohra,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,14,2,M Vohra,Imran Tahir,DA Miller,0,0,0,,0,0,0,0,0,True,bowled,M Vohra,,death
-2,Kings XI Punjab,14,3,GJ Bailey,Imran Tahir,DA Miller,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,14,4,DA Miller,Imran Tahir,GJ Bailey,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,14,5,DA Miller,Imran Tahir,GJ Bailey,6,0,6,,0,0,0,0,0,False,,,,death
+2,Kings XI Punjab,10,1,M Vohra,Imran Tahir,DA Miller,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,10,2,DA Miller,Imran Tahir,M Vohra,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,10,3,M Vohra,Imran Tahir,DA Miller,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,10,4,DA Miller,Imran Tahir,M Vohra,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,10,5,M Vohra,Imran Tahir,DA Miller,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,10,6.wides,M Vohra,Imran Tahir,DA Miller,0,1,1,wides,1,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,10,6,M Vohra,Imran Tahir,DA Miller,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,11,1,DA Miller,S Nadeem,M Vohra,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,11,2,M Vohra,S Nadeem,DA Miller,6,0,6,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,11,3,M Vohra,S Nadeem,DA Miller,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,11,4,DA Miller,S Nadeem,M Vohra,2,0,2,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,11,5,DA Miller,S Nadeem,M Vohra,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,11,6.wides,M Vohra,S Nadeem,DA Miller,0,1,1,wides,1,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,11,6,M Vohra,S Nadeem,DA Miller,2,0,2,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,12,1,DA Miller,Imran Tahir,M Vohra,2,0,2,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,12,2,DA Miller,Imran Tahir,M Vohra,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,12,3,M Vohra,Imran Tahir,DA Miller,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,12,4,M Vohra,Imran Tahir,DA Miller,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,12,5,DA Miller,Imran Tahir,M Vohra,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,12,6.wides,DA Miller,Imran Tahir,M Vohra,0,1,1,wides,1,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,12,6,DA Miller,Imran Tahir,M Vohra,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,13,1,M Vohra,S Nadeem,DA Miller,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,13,2,M Vohra,S Nadeem,DA Miller,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,13,3,M Vohra,S Nadeem,DA Miller,3,0,3,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,13,4,DA Miller,S Nadeem,M Vohra,2,0,2,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,13,5,DA Miller,S Nadeem,M Vohra,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,13,6,DA Miller,S Nadeem,M Vohra,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,14,1,DA Miller,Imran Tahir,M Vohra,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,14,2,M Vohra,Imran Tahir,DA Miller,0,0,0,,0,0,0,0,0,True,bowled,M Vohra,,middle
+2,Kings XI Punjab,14,3,GJ Bailey,Imran Tahir,DA Miller,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,14,4,DA Miller,Imran Tahir,GJ Bailey,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,14,5,DA Miller,Imran Tahir,GJ Bailey,6,0,6,,0,0,0,0,0,False,,,,middle

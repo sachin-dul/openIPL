@@ -157,7 +157,7 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Kings XI Punjab,6,3,KL Rahul,S Kaul,CH Gayle,0,0,0,,0,0,0,0,0,False,,,,powerplay
 2,Kings XI Punjab,6,4,KL Rahul,S Kaul,CH Gayle,1,0,1,,0,0,0,0,0,False,,,,powerplay
 2,Kings XI Punjab,6,5,CH Gayle,S Kaul,KL Rahul,4,0,4,,0,0,0,0,0,False,,,,powerplay
-2,Kings XI Punjab,6,6,CH Gayle,S Kaul,KL Rahul,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,6,6,CH Gayle,S Kaul,KL Rahul,0,0,0,,0,0,0,0,0,False,,,,powerplay
 2,Kings XI Punjab,7,1,KL Rahul,Basil Thampi,CH Gayle,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Kings XI Punjab,7,2,CH Gayle,Basil Thampi,KL Rahul,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Kings XI Punjab,7,3,CH Gayle,Basil Thampi,KL Rahul,6,0,6,,0,0,0,0,0,False,,,,middle
@@ -197,21 +197,21 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Kings XI Punjab,13,1,MA Agarwal,Shakib Al Hasan,KK Nair,0,0,0,,0,0,0,0,0,True,caught,MA Agarwal,MK Pandey,middle
 2,Kings XI Punjab,13,2,KK Nair,Shakib Al Hasan,AJ Finch,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Kings XI Punjab,13,3,KK Nair,Shakib Al Hasan,AJ Finch,1,0,1,,0,0,0,0,0,False,,,,middle
-2,Kings XI Punjab,13,4,AJ Finch,Shakib Al Hasan,KK Nair,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,13,5,KK Nair,Shakib Al Hasan,AJ Finch,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,13,6,KK Nair,Shakib Al Hasan,AJ Finch,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,14,1,KK Nair,Rashid Khan,AJ Finch,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,14,2,KK Nair,Rashid Khan,AJ Finch,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,14,3,AJ Finch,Rashid Khan,KK Nair,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,14,4,KK Nair,Rashid Khan,AJ Finch,0,0,0,,0,0,0,0,0,True,lbw,KK Nair,,death
-2,Kings XI Punjab,14,5,MK Tiwary,Rashid Khan,AJ Finch,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,14,6,MK Tiwary,Rashid Khan,AJ Finch,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,15,1,AJ Finch,Shakib Al Hasan,MK Tiwary,6,0,6,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,15,2,AJ Finch,Shakib Al Hasan,MK Tiwary,0,0,0,,0,0,0,0,0,True,caught,AJ Finch,MK Pandey,death
-2,Kings XI Punjab,15,3,R Ashwin,Shakib Al Hasan,MK Tiwary,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,15,4,MK Tiwary,Shakib Al Hasan,R Ashwin,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,15,5,R Ashwin,Shakib Al Hasan,MK Tiwary,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,15,6,R Ashwin,Shakib Al Hasan,MK Tiwary,1,0,1,,0,0,0,0,0,False,,,,death
+2,Kings XI Punjab,13,4,AJ Finch,Shakib Al Hasan,KK Nair,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,13,5,KK Nair,Shakib Al Hasan,AJ Finch,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,13,6,KK Nair,Shakib Al Hasan,AJ Finch,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,14,1,KK Nair,Rashid Khan,AJ Finch,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,14,2,KK Nair,Rashid Khan,AJ Finch,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,14,3,AJ Finch,Rashid Khan,KK Nair,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,14,4,KK Nair,Rashid Khan,AJ Finch,0,0,0,,0,0,0,0,0,True,lbw,KK Nair,,middle
+2,Kings XI Punjab,14,5,MK Tiwary,Rashid Khan,AJ Finch,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,14,6,MK Tiwary,Rashid Khan,AJ Finch,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,15,1,AJ Finch,Shakib Al Hasan,MK Tiwary,6,0,6,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,15,2,AJ Finch,Shakib Al Hasan,MK Tiwary,0,0,0,,0,0,0,0,0,True,caught,AJ Finch,MK Pandey,middle
+2,Kings XI Punjab,15,3,R Ashwin,Shakib Al Hasan,MK Tiwary,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,15,4,MK Tiwary,Shakib Al Hasan,R Ashwin,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,15,5,R Ashwin,Shakib Al Hasan,MK Tiwary,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,15,6,R Ashwin,Shakib Al Hasan,MK Tiwary,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Kings XI Punjab,16,1,R Ashwin,Sandeep Sharma,MK Tiwary,1,0,1,,0,0,0,0,0,False,,,,death
 2,Kings XI Punjab,16,2,MK Tiwary,Sandeep Sharma,R Ashwin,0,0,0,,0,0,0,0,0,False,,,,death
 2,Kings XI Punjab,16,3,MK Tiwary,Sandeep Sharma,R Ashwin,0,0,0,,0,0,0,0,0,True,caught,MK Tiwary,KS Williamson,death

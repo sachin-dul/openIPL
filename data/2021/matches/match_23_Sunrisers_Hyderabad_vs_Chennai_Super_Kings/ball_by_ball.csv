@@ -159,9 +159,9 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Chennai Super Kings,6,1,F du Plessis,Sandeep Sharma,RD Gaikwad,4,0,4,,0,0,0,0,0,False,,,,powerplay
 2,Chennai Super Kings,6,2,F du Plessis,Sandeep Sharma,RD Gaikwad,0,0,0,,0,0,0,0,0,False,,,,powerplay
 2,Chennai Super Kings,6,3,F du Plessis,Sandeep Sharma,RD Gaikwad,1,0,1,,0,0,0,0,0,False,,,,powerplay
-2,Chennai Super Kings,6,4,RD Gaikwad,Sandeep Sharma,F du Plessis,1,0,1,,0,0,0,0,0,False,,,,middle
-2,Chennai Super Kings,6,5,F du Plessis,Sandeep Sharma,RD Gaikwad,1,0,1,,0,0,0,0,0,False,,,,middle
-2,Chennai Super Kings,6,6,RD Gaikwad,Sandeep Sharma,F du Plessis,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Chennai Super Kings,6,4,RD Gaikwad,Sandeep Sharma,F du Plessis,1,0,1,,0,0,0,0,0,False,,,,powerplay
+2,Chennai Super Kings,6,5,F du Plessis,Sandeep Sharma,RD Gaikwad,1,0,1,,0,0,0,0,0,False,,,,powerplay
+2,Chennai Super Kings,6,6,RD Gaikwad,Sandeep Sharma,F du Plessis,0,0,0,,0,0,0,0,0,False,,,,powerplay
 2,Chennai Super Kings,7,1,F du Plessis,J Suchith,RD Gaikwad,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Chennai Super Kings,7,2,RD Gaikwad,J Suchith,F du Plessis,4,0,4,,0,0,0,0,0,False,,,,middle
 2,Chennai Super Kings,7,3,RD Gaikwad,J Suchith,F du Plessis,2,0,2,,0,0,0,0,0,False,,,,middle
@@ -198,25 +198,25 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Chennai Super Kings,12,4,RD Gaikwad,J Suchith,F du Plessis,4,0,4,,0,0,0,0,0,False,,,,middle
 2,Chennai Super Kings,12,5,RD Gaikwad,J Suchith,F du Plessis,4,0,4,,0,0,0,0,0,False,,,,middle
 2,Chennai Super Kings,12,6,RD Gaikwad,J Suchith,F du Plessis,1,0,1,,0,0,0,0,0,False,,,,middle
-2,Chennai Super Kings,13,1,RD Gaikwad,Rashid Khan,F du Plessis,4,0,4,,0,0,0,0,0,False,,,,death
-2,Chennai Super Kings,13,2,RD Gaikwad,Rashid Khan,F du Plessis,1,0,1,,0,0,0,0,0,False,,,,death
-2,Chennai Super Kings,13,3,F du Plessis,Rashid Khan,RD Gaikwad,1,0,1,,0,0,0,0,0,False,,,,death
-2,Chennai Super Kings,13,4,RD Gaikwad,Rashid Khan,F du Plessis,4,0,4,,0,0,0,0,0,False,,,,death
-2,Chennai Super Kings,13,5,RD Gaikwad,Rashid Khan,F du Plessis,4,0,4,,0,0,0,0,0,False,,,,death
-2,Chennai Super Kings,13,6,RD Gaikwad,Rashid Khan,F du Plessis,0,0,0,,0,0,0,0,0,True,bowled,RD Gaikwad,,death
-2,Chennai Super Kings,14,1,F du Plessis,KK Ahmed,MM Ali,1,0,1,,0,0,0,0,0,False,,,,death
-2,Chennai Super Kings,14,2,MM Ali,KK Ahmed,F du Plessis,4,0,4,,0,0,0,0,0,False,,,,death
-2,Chennai Super Kings,14,3,MM Ali,KK Ahmed,F du Plessis,1,0,1,,0,0,0,0,0,False,,,,death
-2,Chennai Super Kings,14,4,F du Plessis,KK Ahmed,MM Ali,1,0,1,,0,0,0,0,0,False,,,,death
-2,Chennai Super Kings,14,5,MM Ali,KK Ahmed,F du Plessis,0,0,0,,0,0,0,0,0,False,,,,death
-2,Chennai Super Kings,14,6,MM Ali,KK Ahmed,F du Plessis,1,0,1,,0,0,0,0,0,False,,,,death
-2,Chennai Super Kings,15,1.wides,MM Ali,Rashid Khan,F du Plessis,0,1,1,wides,1,0,0,0,0,False,,,,death
-2,Chennai Super Kings,15,1,MM Ali,Rashid Khan,F du Plessis,4,0,4,,0,0,0,0,0,False,,,,death
-2,Chennai Super Kings,15,2,MM Ali,Rashid Khan,F du Plessis,1,0,1,,0,0,0,0,0,False,,,,death
-2,Chennai Super Kings,15,3,F du Plessis,Rashid Khan,MM Ali,1,0,1,,0,0,0,0,0,False,,,,death
-2,Chennai Super Kings,15,4,MM Ali,Rashid Khan,F du Plessis,4,0,4,,0,0,0,0,0,False,,,,death
-2,Chennai Super Kings,15,5,MM Ali,Rashid Khan,F du Plessis,0,0,0,,0,0,0,0,0,True,caught,MM Ali,KM Jadhav,death
-2,Chennai Super Kings,15,6,F du Plessis,Rashid Khan,RA Jadeja,0,0,0,,0,0,0,0,0,True,lbw,F du Plessis,,death
+2,Chennai Super Kings,13,1,RD Gaikwad,Rashid Khan,F du Plessis,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Chennai Super Kings,13,2,RD Gaikwad,Rashid Khan,F du Plessis,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Chennai Super Kings,13,3,F du Plessis,Rashid Khan,RD Gaikwad,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Chennai Super Kings,13,4,RD Gaikwad,Rashid Khan,F du Plessis,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Chennai Super Kings,13,5,RD Gaikwad,Rashid Khan,F du Plessis,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Chennai Super Kings,13,6,RD Gaikwad,Rashid Khan,F du Plessis,0,0,0,,0,0,0,0,0,True,bowled,RD Gaikwad,,middle
+2,Chennai Super Kings,14,1,F du Plessis,KK Ahmed,MM Ali,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Chennai Super Kings,14,2,MM Ali,KK Ahmed,F du Plessis,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Chennai Super Kings,14,3,MM Ali,KK Ahmed,F du Plessis,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Chennai Super Kings,14,4,F du Plessis,KK Ahmed,MM Ali,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Chennai Super Kings,14,5,MM Ali,KK Ahmed,F du Plessis,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Chennai Super Kings,14,6,MM Ali,KK Ahmed,F du Plessis,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Chennai Super Kings,15,1.wides,MM Ali,Rashid Khan,F du Plessis,0,1,1,wides,1,0,0,0,0,False,,,,middle
+2,Chennai Super Kings,15,1,MM Ali,Rashid Khan,F du Plessis,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Chennai Super Kings,15,2,MM Ali,Rashid Khan,F du Plessis,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Chennai Super Kings,15,3,F du Plessis,Rashid Khan,MM Ali,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Chennai Super Kings,15,4,MM Ali,Rashid Khan,F du Plessis,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Chennai Super Kings,15,5,MM Ali,Rashid Khan,F du Plessis,0,0,0,,0,0,0,0,0,True,caught,MM Ali,KM Jadhav,middle
+2,Chennai Super Kings,15,6,F du Plessis,Rashid Khan,RA Jadeja,0,0,0,,0,0,0,0,0,True,lbw,F du Plessis,,middle
 2,Chennai Super Kings,16,1,RA Jadeja,S Kaul,SK Raina,0,0,0,,0,0,0,0,0,False,,,,death
 2,Chennai Super Kings,16,2,RA Jadeja,S Kaul,SK Raina,1,0,1,,0,0,0,0,0,False,,,,death
 2,Chennai Super Kings,16,3,SK Raina,S Kaul,RA Jadeja,0,0,0,,0,0,0,0,0,False,,,,death

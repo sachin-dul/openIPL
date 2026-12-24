@@ -154,12 +154,12 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Kings XI Punjab,5,4,N Pooran,KK Ahmed,KL Rahul,0,0,0,,0,0,0,0,0,False,,,,powerplay
 2,Kings XI Punjab,5,5,N Pooran,KK Ahmed,KL Rahul,2,0,2,,0,0,0,0,0,False,,,,powerplay
 2,Kings XI Punjab,5,6,N Pooran,KK Ahmed,KL Rahul,0,0,0,,0,0,0,0,0,False,,,,powerplay
-2,Kings XI Punjab,6,1,KL Rahul,T Natarajan,N Pooran,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Kings XI Punjab,6,2,KL Rahul,T Natarajan,N Pooran,0,1,1,legbyes,0,0,0,1,0,False,,,,middle
-2,Kings XI Punjab,6,3,N Pooran,T Natarajan,KL Rahul,6,0,6,,0,0,0,0,0,False,,,,middle
-2,Kings XI Punjab,6,4,N Pooran,T Natarajan,KL Rahul,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Kings XI Punjab,6,5,N Pooran,T Natarajan,KL Rahul,1,0,1,,0,0,0,0,0,False,,,,middle
-2,Kings XI Punjab,6,6,KL Rahul,T Natarajan,N Pooran,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,6,1,KL Rahul,T Natarajan,N Pooran,0,0,0,,0,0,0,0,0,False,,,,powerplay
+2,Kings XI Punjab,6,2,KL Rahul,T Natarajan,N Pooran,0,1,1,legbyes,0,0,0,1,0,False,,,,powerplay
+2,Kings XI Punjab,6,3,N Pooran,T Natarajan,KL Rahul,6,0,6,,0,0,0,0,0,False,,,,powerplay
+2,Kings XI Punjab,6,4,N Pooran,T Natarajan,KL Rahul,0,0,0,,0,0,0,0,0,False,,,,powerplay
+2,Kings XI Punjab,6,5,N Pooran,T Natarajan,KL Rahul,1,0,1,,0,0,0,0,0,False,,,,powerplay
+2,Kings XI Punjab,6,6,KL Rahul,T Natarajan,N Pooran,0,0,0,,0,0,0,0,0,False,,,,powerplay
 2,Kings XI Punjab,7,1,N Pooran,Abhishek Sharma,KL Rahul,6,0,6,,0,0,0,0,0,False,,,,middle
 2,Kings XI Punjab,7,2,N Pooran,Abhishek Sharma,KL Rahul,6,0,6,,0,0,0,0,0,False,,,,middle
 2,Kings XI Punjab,7,3,N Pooran,Abhishek Sharma,KL Rahul,0,1,1,legbyes,0,0,0,1,0,False,,,,middle
@@ -190,32 +190,32 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Kings XI Punjab,11,3,GJ Maxwell,T Natarajan,N Pooran,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Kings XI Punjab,11,4,N Pooran,T Natarajan,GJ Maxwell,4,0,4,,0,0,0,0,0,False,,,,middle
 2,Kings XI Punjab,11,5,N Pooran,T Natarajan,GJ Maxwell,1,0,1,,0,0,0,0,0,False,,,,middle
-2,Kings XI Punjab,11,6,GJ Maxwell,T Natarajan,N Pooran,0,0,0,,0,0,0,0,0,True,run out,GJ Maxwell,,death
-2,Kings XI Punjab,12,1,Mandeep Singh,Sandeep Sharma,N Pooran,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,12,2,N Pooran,Sandeep Sharma,Mandeep Singh,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,12,3.wides,Mandeep Singh,Sandeep Sharma,N Pooran,0,1,1,wides,1,0,0,0,0,False,,,,death
-2,Kings XI Punjab,12,3,Mandeep Singh,Sandeep Sharma,N Pooran,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,12,4,Mandeep Singh,Sandeep Sharma,N Pooran,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,12,5,N Pooran,Sandeep Sharma,Mandeep Singh,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,12,6,Mandeep Singh,Sandeep Sharma,N Pooran,2,0,2,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,13,1,N Pooran,Rashid Khan,Mandeep Singh,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,13,2,Mandeep Singh,Rashid Khan,N Pooran,2,0,2,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,13,3,Mandeep Singh,Rashid Khan,N Pooran,0,0,0,,0,0,0,0,0,True,bowled,Mandeep Singh,,death
-2,Kings XI Punjab,13,4,Mujeeb Ur Rahman,Rashid Khan,N Pooran,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,13,5,N Pooran,Rashid Khan,Mujeeb Ur Rahman,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,13,6,Mujeeb Ur Rahman,Rashid Khan,N Pooran,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,14,1,N Pooran,KK Ahmed,Mujeeb Ur Rahman,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,14,2,N Pooran,KK Ahmed,Mujeeb Ur Rahman,4,0,4,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,14,3,N Pooran,KK Ahmed,Mujeeb Ur Rahman,4,0,4,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,14,4,N Pooran,KK Ahmed,Mujeeb Ur Rahman,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,14,5,Mujeeb Ur Rahman,KK Ahmed,N Pooran,0,0,0,,0,0,0,0,0,True,caught,Mujeeb Ur Rahman,JM Bairstow,death
-2,Kings XI Punjab,14,6,Ravi Bishnoi,KK Ahmed,N Pooran,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,15,1,N Pooran,Rashid Khan,Ravi Bishnoi,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,15,2,N Pooran,Rashid Khan,Ravi Bishnoi,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,15,3,N Pooran,Rashid Khan,Ravi Bishnoi,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,15,4,N Pooran,Rashid Khan,Ravi Bishnoi,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,15,5,N Pooran,Rashid Khan,Ravi Bishnoi,0,0,0,,0,0,0,0,0,True,caught,N Pooran,T Natarajan,death
-2,Kings XI Punjab,15,6,Mohammed Shami,Rashid Khan,Ravi Bishnoi,0,0,0,,0,0,0,0,0,True,lbw,Mohammed Shami,,death
+2,Kings XI Punjab,11,6,GJ Maxwell,T Natarajan,N Pooran,0,0,0,,0,0,0,0,0,True,run out,GJ Maxwell,,middle
+2,Kings XI Punjab,12,1,Mandeep Singh,Sandeep Sharma,N Pooran,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,12,2,N Pooran,Sandeep Sharma,Mandeep Singh,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,12,3.wides,Mandeep Singh,Sandeep Sharma,N Pooran,0,1,1,wides,1,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,12,3,Mandeep Singh,Sandeep Sharma,N Pooran,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,12,4,Mandeep Singh,Sandeep Sharma,N Pooran,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,12,5,N Pooran,Sandeep Sharma,Mandeep Singh,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,12,6,Mandeep Singh,Sandeep Sharma,N Pooran,2,0,2,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,13,1,N Pooran,Rashid Khan,Mandeep Singh,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,13,2,Mandeep Singh,Rashid Khan,N Pooran,2,0,2,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,13,3,Mandeep Singh,Rashid Khan,N Pooran,0,0,0,,0,0,0,0,0,True,bowled,Mandeep Singh,,middle
+2,Kings XI Punjab,13,4,Mujeeb Ur Rahman,Rashid Khan,N Pooran,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,13,5,N Pooran,Rashid Khan,Mujeeb Ur Rahman,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,13,6,Mujeeb Ur Rahman,Rashid Khan,N Pooran,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,14,1,N Pooran,KK Ahmed,Mujeeb Ur Rahman,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,14,2,N Pooran,KK Ahmed,Mujeeb Ur Rahman,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,14,3,N Pooran,KK Ahmed,Mujeeb Ur Rahman,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,14,4,N Pooran,KK Ahmed,Mujeeb Ur Rahman,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,14,5,Mujeeb Ur Rahman,KK Ahmed,N Pooran,0,0,0,,0,0,0,0,0,True,caught,Mujeeb Ur Rahman,JM Bairstow,middle
+2,Kings XI Punjab,14,6,Ravi Bishnoi,KK Ahmed,N Pooran,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,15,1,N Pooran,Rashid Khan,Ravi Bishnoi,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,15,2,N Pooran,Rashid Khan,Ravi Bishnoi,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,15,3,N Pooran,Rashid Khan,Ravi Bishnoi,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,15,4,N Pooran,Rashid Khan,Ravi Bishnoi,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,15,5,N Pooran,Rashid Khan,Ravi Bishnoi,0,0,0,,0,0,0,0,0,True,caught,N Pooran,T Natarajan,middle
+2,Kings XI Punjab,15,6,Mohammed Shami,Rashid Khan,Ravi Bishnoi,0,0,0,,0,0,0,0,0,True,lbw,Mohammed Shami,,middle
 2,Kings XI Punjab,16,1,Ravi Bishnoi,Sandeep Sharma,SS Cottrell,0,0,0,,0,0,0,0,0,False,,,,death
 2,Kings XI Punjab,16,2,Ravi Bishnoi,Sandeep Sharma,SS Cottrell,0,0,0,,0,0,0,0,0,False,,,,death
 2,Kings XI Punjab,16,3,Ravi Bishnoi,Sandeep Sharma,SS Cottrell,4,0,4,,0,0,0,0,0,False,,,,death

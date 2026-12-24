@@ -150,14 +150,14 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Royal Challengers Bangalore,5,2,MK Pandey,SK Trivedi,KP Pietersen,4,0,4,,0,0,0,0,0,False,,,,powerplay
 2,Royal Challengers Bangalore,5,3,MK Pandey,SK Trivedi,KP Pietersen,0,0,0,,0,0,0,0,0,False,,,,powerplay
 2,Royal Challengers Bangalore,5,4,MK Pandey,SK Trivedi,KP Pietersen,4,0,4,,0,0,0,0,0,False,,,,powerplay
-2,Royal Challengers Bangalore,5,5,MK Pandey,SK Trivedi,KP Pietersen,0,0,0,,0,0,0,0,0,True,caught,MK Pandey,YK Pathan,middle
-2,Royal Challengers Bangalore,5,6,RV Uthappa,SK Trivedi,KP Pietersen,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Royal Challengers Bangalore,6,1,KP Pietersen,AC Voges,RV Uthappa,4,0,4,,0,0,0,0,0,False,,,,middle
-2,Royal Challengers Bangalore,6,2,KP Pietersen,AC Voges,RV Uthappa,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Royal Challengers Bangalore,6,3,KP Pietersen,AC Voges,RV Uthappa,4,0,4,,0,0,0,0,0,False,,,,middle
-2,Royal Challengers Bangalore,6,4,KP Pietersen,AC Voges,RV Uthappa,4,0,4,,0,0,0,0,0,False,,,,middle
-2,Royal Challengers Bangalore,6,5,KP Pietersen,AC Voges,RV Uthappa,1,0,1,,0,0,0,0,0,False,,,,middle
-2,Royal Challengers Bangalore,6,6,RV Uthappa,AC Voges,KP Pietersen,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,5,5,MK Pandey,SK Trivedi,KP Pietersen,0,0,0,,0,0,0,0,0,True,caught,MK Pandey,YK Pathan,powerplay
+2,Royal Challengers Bangalore,5,6,RV Uthappa,SK Trivedi,KP Pietersen,0,0,0,,0,0,0,0,0,False,,,,powerplay
+2,Royal Challengers Bangalore,6,1,KP Pietersen,AC Voges,RV Uthappa,4,0,4,,0,0,0,0,0,False,,,,powerplay
+2,Royal Challengers Bangalore,6,2,KP Pietersen,AC Voges,RV Uthappa,0,0,0,,0,0,0,0,0,False,,,,powerplay
+2,Royal Challengers Bangalore,6,3,KP Pietersen,AC Voges,RV Uthappa,4,0,4,,0,0,0,0,0,False,,,,powerplay
+2,Royal Challengers Bangalore,6,4,KP Pietersen,AC Voges,RV Uthappa,4,0,4,,0,0,0,0,0,False,,,,powerplay
+2,Royal Challengers Bangalore,6,5,KP Pietersen,AC Voges,RV Uthappa,1,0,1,,0,0,0,0,0,False,,,,powerplay
+2,Royal Challengers Bangalore,6,6,RV Uthappa,AC Voges,KP Pietersen,4,0,4,,0,0,0,0,0,False,,,,powerplay
 2,Royal Challengers Bangalore,7,1,KP Pietersen,SK Trivedi,RV Uthappa,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Royal Challengers Bangalore,7,2,RV Uthappa,SK Trivedi,KP Pietersen,0,1,1,legbyes,0,0,0,1,0,False,,,,middle
 2,Royal Challengers Bangalore,7,3,KP Pietersen,SK Trivedi,RV Uthappa,1,0,1,,0,0,0,0,0,False,,,,middle
@@ -183,35 +183,35 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Royal Challengers Bangalore,10,5,KP Pietersen,SR Watson,RV Uthappa,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Royal Challengers Bangalore,10,6,RV Uthappa,SR Watson,KP Pietersen,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Royal Challengers Bangalore,11,1,KP Pietersen,SK Warne,RV Uthappa,4,0,4,,0,0,0,0,0,False,,,,middle
-2,Royal Challengers Bangalore,11,2,KP Pietersen,SK Warne,RV Uthappa,6,0,6,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,11,3,KP Pietersen,SK Warne,RV Uthappa,1,0,1,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,11,4,RV Uthappa,SK Warne,KP Pietersen,0,0,0,,0,0,0,0,0,True,stumped,RV Uthappa,NV Ojha,death
-2,Royal Challengers Bangalore,11,5,V Kohli,SK Warne,KP Pietersen,1,0,1,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,11,6,KP Pietersen,SK Warne,V Kohli,0,0,0,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,12,1,V Kohli,Kamran Khan,KP Pietersen,1,0,1,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,12,2,KP Pietersen,Kamran Khan,V Kohli,1,0,1,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,12,3,V Kohli,Kamran Khan,KP Pietersen,4,0,4,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,12,4,V Kohli,Kamran Khan,KP Pietersen,4,0,4,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,12,5,V Kohli,Kamran Khan,KP Pietersen,0,0,0,,0,0,0,0,0,True,run out,KP Pietersen,"AC Voges, Kamran Khan",death
-2,Royal Challengers Bangalore,12,6,V Kohli,Kamran Khan,LRPL Taylor,1,0,1,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,13,1,V Kohli,SK Warne,LRPL Taylor,0,0,0,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,13,2,V Kohli,SK Warne,LRPL Taylor,0,0,0,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,13,3,V Kohli,SK Warne,LRPL Taylor,0,0,0,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,13,4,V Kohli,SK Warne,LRPL Taylor,1,0,1,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,13,5,LRPL Taylor,SK Warne,V Kohli,0,0,0,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,13,6,LRPL Taylor,SK Warne,V Kohli,1,0,1,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,14,1,LRPL Taylor,SK Trivedi,V Kohli,1,0,1,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,14,2,V Kohli,SK Trivedi,LRPL Taylor,2,0,2,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,14,3,V Kohli,SK Trivedi,LRPL Taylor,0,0,0,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,14,4,V Kohli,SK Trivedi,LRPL Taylor,0,0,0,,0,0,0,0,0,True,caught,V Kohli,SR Watson,death
-2,Royal Challengers Bangalore,14,5,R Dravid,SK Trivedi,LRPL Taylor,0,0,0,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,14,6,R Dravid,SK Trivedi,LRPL Taylor,4,0,4,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,15,1,LRPL Taylor,SK Warne,R Dravid,0,0,0,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,15,2,LRPL Taylor,SK Warne,R Dravid,0,0,0,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,15,3,LRPL Taylor,SK Warne,R Dravid,0,0,0,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,15,4,LRPL Taylor,SK Warne,R Dravid,0,0,0,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,15,5,LRPL Taylor,SK Warne,R Dravid,1,0,1,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,15,6,R Dravid,SK Warne,LRPL Taylor,0,0,0,,0,0,0,0,0,False,,,,death
+2,Royal Challengers Bangalore,11,2,KP Pietersen,SK Warne,RV Uthappa,6,0,6,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,11,3,KP Pietersen,SK Warne,RV Uthappa,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,11,4,RV Uthappa,SK Warne,KP Pietersen,0,0,0,,0,0,0,0,0,True,stumped,RV Uthappa,NV Ojha,middle
+2,Royal Challengers Bangalore,11,5,V Kohli,SK Warne,KP Pietersen,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,11,6,KP Pietersen,SK Warne,V Kohli,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,12,1,V Kohli,Kamran Khan,KP Pietersen,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,12,2,KP Pietersen,Kamran Khan,V Kohli,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,12,3,V Kohli,Kamran Khan,KP Pietersen,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,12,4,V Kohli,Kamran Khan,KP Pietersen,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,12,5,V Kohli,Kamran Khan,KP Pietersen,0,0,0,,0,0,0,0,0,True,run out,KP Pietersen,"AC Voges, Kamran Khan",middle
+2,Royal Challengers Bangalore,12,6,V Kohli,Kamran Khan,LRPL Taylor,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,13,1,V Kohli,SK Warne,LRPL Taylor,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,13,2,V Kohli,SK Warne,LRPL Taylor,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,13,3,V Kohli,SK Warne,LRPL Taylor,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,13,4,V Kohli,SK Warne,LRPL Taylor,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,13,5,LRPL Taylor,SK Warne,V Kohli,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,13,6,LRPL Taylor,SK Warne,V Kohli,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,14,1,LRPL Taylor,SK Trivedi,V Kohli,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,14,2,V Kohli,SK Trivedi,LRPL Taylor,2,0,2,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,14,3,V Kohli,SK Trivedi,LRPL Taylor,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,14,4,V Kohli,SK Trivedi,LRPL Taylor,0,0,0,,0,0,0,0,0,True,caught,V Kohli,SR Watson,middle
+2,Royal Challengers Bangalore,14,5,R Dravid,SK Trivedi,LRPL Taylor,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,14,6,R Dravid,SK Trivedi,LRPL Taylor,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,15,1,LRPL Taylor,SK Warne,R Dravid,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,15,2,LRPL Taylor,SK Warne,R Dravid,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,15,3,LRPL Taylor,SK Warne,R Dravid,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,15,4,LRPL Taylor,SK Warne,R Dravid,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,15,5,LRPL Taylor,SK Warne,R Dravid,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,15,6,R Dravid,SK Warne,LRPL Taylor,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Royal Challengers Bangalore,16,1,LRPL Taylor,SK Trivedi,R Dravid,1,0,1,,0,0,0,0,0,False,,,,death
 2,Royal Challengers Bangalore,16,2,R Dravid,SK Trivedi,LRPL Taylor,1,0,1,,0,0,0,0,0,False,,,,death
 2,Royal Challengers Bangalore,16,3,LRPL Taylor,SK Trivedi,R Dravid,0,0,0,,0,0,0,0,0,False,,,,death

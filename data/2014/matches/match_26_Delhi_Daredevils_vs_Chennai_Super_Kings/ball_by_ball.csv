@@ -91,7 +91,7 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 1,Delhi Daredevils,15,4,JP Duminy,RA Jadeja,KM Jadhav,0,0,0,,0,0,0,0,0,False,,,,middle
 1,Delhi Daredevils,15,5,JP Duminy,RA Jadeja,KM Jadhav,1,0,1,,0,0,0,0,0,False,,,,middle
 1,Delhi Daredevils,15,6,KM Jadhav,RA Jadeja,JP Duminy,1,0,1,,0,0,0,0,0,False,,,,middle
-1,Delhi Daredevils,16,1.wides,KM Jadhav,R Ashwin,JP Duminy,0,1,1,wides,1,0,0,0,0,False,,,,middle
+1,Delhi Daredevils,16,1.wides,KM Jadhav,R Ashwin,JP Duminy,0,1,1,wides,1,0,0,0,0,False,,,,death
 1,Delhi Daredevils,16,1,KM Jadhav,R Ashwin,JP Duminy,1,0,1,,0,0,0,0,0,False,,,,death
 1,Delhi Daredevils,16,2,JP Duminy,R Ashwin,KM Jadhav,1,0,1,,0,0,0,0,0,False,,,,death
 1,Delhi Daredevils,16,3,KM Jadhav,R Ashwin,JP Duminy,1,0,1,,0,0,0,0,0,False,,,,death
@@ -158,7 +158,7 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Chennai Super Kings,6,3,BB McCullum,WD Parnell,DR Smith,0,0,0,,0,0,0,0,0,False,,,,powerplay
 2,Chennai Super Kings,6,4,BB McCullum,WD Parnell,DR Smith,1,0,1,,0,0,0,0,0,False,,,,powerplay
 2,Chennai Super Kings,6,5,DR Smith,WD Parnell,BB McCullum,0,0,0,,0,0,0,0,0,False,,,,powerplay
-2,Chennai Super Kings,6,6,DR Smith,WD Parnell,BB McCullum,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Chennai Super Kings,6,6,DR Smith,WD Parnell,BB McCullum,0,0,0,,0,0,0,0,0,False,,,,powerplay
 2,Chennai Super Kings,7,1,BB McCullum,S Nadeem,DR Smith,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Chennai Super Kings,7,2,BB McCullum,S Nadeem,DR Smith,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Chennai Super Kings,7,3,BB McCullum,S Nadeem,DR Smith,0,0,0,,0,0,0,0,0,False,,,,middle
@@ -201,20 +201,20 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Chennai Super Kings,13,3,DR Smith,Mohammed Shami,SK Raina,0,1,1,legbyes,0,0,0,1,0,False,,,,middle
 2,Chennai Super Kings,13,4.wides,SK Raina,Mohammed Shami,DR Smith,0,1,1,wides,1,0,0,0,0,False,,,,middle
 2,Chennai Super Kings,13,4,SK Raina,Mohammed Shami,DR Smith,1,0,1,,0,0,0,0,0,False,,,,middle
-2,Chennai Super Kings,13,5,DR Smith,Mohammed Shami,SK Raina,6,0,6,,0,0,0,0,0,False,,,,death
-2,Chennai Super Kings,13,6,DR Smith,Mohammed Shami,SK Raina,1,0,1,,0,0,0,0,0,False,,,,death
-2,Chennai Super Kings,14,1,DR Smith,LR Shukla,SK Raina,4,0,4,,0,0,0,0,0,False,,,,death
-2,Chennai Super Kings,14,2,DR Smith,LR Shukla,SK Raina,6,0,6,,0,0,0,0,0,False,,,,death
-2,Chennai Super Kings,14,3,DR Smith,LR Shukla,SK Raina,1,0,1,,0,0,0,0,0,False,,,,death
-2,Chennai Super Kings,14,4,SK Raina,LR Shukla,DR Smith,0,0,0,,0,0,0,0,0,False,,,,death
-2,Chennai Super Kings,14,5,SK Raina,LR Shukla,DR Smith,2,0,2,,0,0,0,0,0,False,,,,death
-2,Chennai Super Kings,14,6,SK Raina,LR Shukla,DR Smith,0,0,0,,0,0,0,0,0,False,,,,death
-2,Chennai Super Kings,15,1,DR Smith,JD Unadkat,SK Raina,1,0,1,,0,0,0,0,0,False,,,,death
-2,Chennai Super Kings,15,2,SK Raina,JD Unadkat,DR Smith,4,0,4,,0,0,0,0,0,False,,,,death
-2,Chennai Super Kings,15,3,SK Raina,JD Unadkat,DR Smith,2,0,2,,0,0,0,0,0,False,,,,death
-2,Chennai Super Kings,15,4,SK Raina,JD Unadkat,DR Smith,0,0,0,,0,0,0,0,0,False,,,,death
-2,Chennai Super Kings,15,5,SK Raina,JD Unadkat,DR Smith,4,0,4,,0,0,0,0,0,False,,,,death
-2,Chennai Super Kings,15,6,SK Raina,JD Unadkat,DR Smith,0,0,0,,0,0,0,0,0,False,,,,death
+2,Chennai Super Kings,13,5,DR Smith,Mohammed Shami,SK Raina,6,0,6,,0,0,0,0,0,False,,,,middle
+2,Chennai Super Kings,13,6,DR Smith,Mohammed Shami,SK Raina,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Chennai Super Kings,14,1,DR Smith,LR Shukla,SK Raina,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Chennai Super Kings,14,2,DR Smith,LR Shukla,SK Raina,6,0,6,,0,0,0,0,0,False,,,,middle
+2,Chennai Super Kings,14,3,DR Smith,LR Shukla,SK Raina,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Chennai Super Kings,14,4,SK Raina,LR Shukla,DR Smith,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Chennai Super Kings,14,5,SK Raina,LR Shukla,DR Smith,2,0,2,,0,0,0,0,0,False,,,,middle
+2,Chennai Super Kings,14,6,SK Raina,LR Shukla,DR Smith,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Chennai Super Kings,15,1,DR Smith,JD Unadkat,SK Raina,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Chennai Super Kings,15,2,SK Raina,JD Unadkat,DR Smith,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Chennai Super Kings,15,3,SK Raina,JD Unadkat,DR Smith,2,0,2,,0,0,0,0,0,False,,,,middle
+2,Chennai Super Kings,15,4,SK Raina,JD Unadkat,DR Smith,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Chennai Super Kings,15,5,SK Raina,JD Unadkat,DR Smith,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Chennai Super Kings,15,6,SK Raina,JD Unadkat,DR Smith,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Chennai Super Kings,16,1,DR Smith,WD Parnell,SK Raina,1,0,1,,0,0,0,0,0,False,,,,death
 2,Chennai Super Kings,16,2,SK Raina,WD Parnell,DR Smith,1,0,1,,0,0,0,0,0,False,,,,death
 2,Chennai Super Kings,16,3,DR Smith,WD Parnell,SK Raina,1,0,1,,0,0,0,0,0,False,,,,death

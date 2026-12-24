@@ -29,8 +29,8 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 1,Royal Challengers Bangalore,5,4,MV Boucher,SM Pollock,SP Goswami,0,0,0,,0,0,0,0,0,False,,,,powerplay
 1,Royal Challengers Bangalore,5,5,MV Boucher,SM Pollock,SP Goswami,1,0,1,,0,0,0,0,0,False,,,,powerplay
 1,Royal Challengers Bangalore,5,6,SP Goswami,SM Pollock,MV Boucher,1,0,1,,0,0,0,0,0,False,,,,powerplay
-1,Royal Challengers Bangalore,6,1,SP Goswami,CRD Fernando,MV Boucher,1,0,1,,0,0,0,0,0,False,,,,powerplay
-1,Royal Challengers Bangalore,6,2,MV Boucher,CRD Fernando,SP Goswami,0,0,0,,0,0,0,0,0,False,,,,powerplay
+1,Royal Challengers Bangalore,6,1,SP Goswami,CRD Fernando,MV Boucher,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Royal Challengers Bangalore,6,2,MV Boucher,CRD Fernando,SP Goswami,0,0,0,,0,0,0,0,0,False,,,,middle
 1,Royal Challengers Bangalore,6,3,MV Boucher,CRD Fernando,SP Goswami,0,0,0,,0,0,0,0,0,True,caught,MV Boucher,RV Uthappa,middle
 1,Royal Challengers Bangalore,6,4,SP Goswami,CRD Fernando,Misbah-ul-Haq,0,0,0,,0,0,0,0,0,False,,,,middle
 1,Royal Challengers Bangalore,6,5,SP Goswami,CRD Fernando,Misbah-ul-Haq,1,0,1,,0,0,0,0,0,False,,,,middle
@@ -71,27 +71,27 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 1,Royal Challengers Bangalore,12,2,CL White,DR Smith,R Dravid,0,0,0,,0,0,0,0,0,False,,,,middle
 1,Royal Challengers Bangalore,12,3,CL White,DR Smith,R Dravid,0,0,0,,0,0,0,0,0,False,,,,middle
 1,Royal Challengers Bangalore,12,4,CL White,DR Smith,R Dravid,0,0,0,,0,0,0,0,0,True,caught,CL White,CRD Fernando,middle
-1,Royal Challengers Bangalore,12,5,R Dravid,DR Smith,V Kohli,0,0,0,,0,0,0,0,0,False,,,,death
-1,Royal Challengers Bangalore,12,6,R Dravid,DR Smith,V Kohli,1,0,1,,0,0,0,0,0,False,,,,death
-1,Royal Challengers Bangalore,13,1,R Dravid,A Nehra,V Kohli,1,0,1,,0,0,0,0,0,False,,,,death
-1,Royal Challengers Bangalore,13,2,V Kohli,A Nehra,R Dravid,0,0,0,,0,0,0,0,0,True,caught,V Kohli,YV Takawale,death
-1,Royal Challengers Bangalore,13,3,B Akhil,A Nehra,R Dravid,4,0,4,,0,0,0,0,0,False,,,,death
-1,Royal Challengers Bangalore,13,4,B Akhil,A Nehra,R Dravid,0,0,0,,0,0,0,0,0,False,,,,death
-1,Royal Challengers Bangalore,13,5,B Akhil,A Nehra,R Dravid,1,0,1,,0,0,0,0,0,False,,,,death
-1,Royal Challengers Bangalore,13,6,R Dravid,A Nehra,B Akhil,1,0,1,,0,0,0,0,0,False,,,,death
-1,Royal Challengers Bangalore,14,1,R Dravid,DR Smith,B Akhil,0,0,0,,0,0,0,0,0,True,bowled,R Dravid,,death
-1,Royal Challengers Bangalore,14,2,P Kumar,DR Smith,B Akhil,0,0,0,,0,0,0,0,0,False,,,,death
-1,Royal Challengers Bangalore,14,3,P Kumar,DR Smith,B Akhil,1,0,1,,0,0,0,0,0,False,,,,death
-1,Royal Challengers Bangalore,14,4,B Akhil,DR Smith,P Kumar,0,0,0,,0,0,0,0,0,True,lbw,B Akhil,,death
-1,Royal Challengers Bangalore,14,5,R Vinay Kumar,DR Smith,P Kumar,0,0,0,,0,0,0,0,0,False,,,,death
-1,Royal Challengers Bangalore,14,6,R Vinay Kumar,DR Smith,P Kumar,1,0,1,,0,0,0,0,0,False,,,,death
-1,Royal Challengers Bangalore,15,1.wides,R Vinay Kumar,CRD Fernando,P Kumar,0,1,1,wides,1,0,0,0,0,False,,,,death
-1,Royal Challengers Bangalore,15,1,R Vinay Kumar,CRD Fernando,P Kumar,0,0,0,,0,0,0,0,0,False,,,,death
-1,Royal Challengers Bangalore,15,2,R Vinay Kumar,CRD Fernando,P Kumar,4,0,4,,0,0,0,0,0,False,,,,death
-1,Royal Challengers Bangalore,15,3,R Vinay Kumar,CRD Fernando,P Kumar,2,0,2,,0,0,0,0,0,False,,,,death
-1,Royal Challengers Bangalore,15,4,R Vinay Kumar,CRD Fernando,P Kumar,0,0,0,,0,0,0,0,0,False,,,,death
-1,Royal Challengers Bangalore,15,5,R Vinay Kumar,CRD Fernando,P Kumar,1,0,1,,0,0,0,0,0,False,,,,death
-1,Royal Challengers Bangalore,15,6,P Kumar,CRD Fernando,R Vinay Kumar,0,0,0,,0,0,0,0,0,False,,,,death
+1,Royal Challengers Bangalore,12,5,R Dravid,DR Smith,V Kohli,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Royal Challengers Bangalore,12,6,R Dravid,DR Smith,V Kohli,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Royal Challengers Bangalore,13,1,R Dravid,A Nehra,V Kohli,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Royal Challengers Bangalore,13,2,V Kohli,A Nehra,R Dravid,0,0,0,,0,0,0,0,0,True,caught,V Kohli,YV Takawale,middle
+1,Royal Challengers Bangalore,13,3,B Akhil,A Nehra,R Dravid,4,0,4,,0,0,0,0,0,False,,,,middle
+1,Royal Challengers Bangalore,13,4,B Akhil,A Nehra,R Dravid,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Royal Challengers Bangalore,13,5,B Akhil,A Nehra,R Dravid,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Royal Challengers Bangalore,13,6,R Dravid,A Nehra,B Akhil,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Royal Challengers Bangalore,14,1,R Dravid,DR Smith,B Akhil,0,0,0,,0,0,0,0,0,True,bowled,R Dravid,,middle
+1,Royal Challengers Bangalore,14,2,P Kumar,DR Smith,B Akhil,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Royal Challengers Bangalore,14,3,P Kumar,DR Smith,B Akhil,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Royal Challengers Bangalore,14,4,B Akhil,DR Smith,P Kumar,0,0,0,,0,0,0,0,0,True,lbw,B Akhil,,middle
+1,Royal Challengers Bangalore,14,5,R Vinay Kumar,DR Smith,P Kumar,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Royal Challengers Bangalore,14,6,R Vinay Kumar,DR Smith,P Kumar,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Royal Challengers Bangalore,15,1.wides,R Vinay Kumar,CRD Fernando,P Kumar,0,1,1,wides,1,0,0,0,0,False,,,,middle
+1,Royal Challengers Bangalore,15,1,R Vinay Kumar,CRD Fernando,P Kumar,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Royal Challengers Bangalore,15,2,R Vinay Kumar,CRD Fernando,P Kumar,4,0,4,,0,0,0,0,0,False,,,,middle
+1,Royal Challengers Bangalore,15,3,R Vinay Kumar,CRD Fernando,P Kumar,2,0,2,,0,0,0,0,0,False,,,,middle
+1,Royal Challengers Bangalore,15,4,R Vinay Kumar,CRD Fernando,P Kumar,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Royal Challengers Bangalore,15,5,R Vinay Kumar,CRD Fernando,P Kumar,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Royal Challengers Bangalore,15,6,P Kumar,CRD Fernando,R Vinay Kumar,0,0,0,,0,0,0,0,0,False,,,,middle
 1,Royal Challengers Bangalore,16,1.wides,R Vinay Kumar,DR Smith,P Kumar,0,5,5,wides,5,0,0,0,0,False,,,,death
 1,Royal Challengers Bangalore,16,1,R Vinay Kumar,DR Smith,P Kumar,0,0,0,,0,0,0,0,0,False,,,,death
 1,Royal Challengers Bangalore,16,2,R Vinay Kumar,DR Smith,P Kumar,1,0,1,,0,0,0,0,0,False,,,,death
@@ -147,7 +147,7 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Mumbai Indians,5,5,SR Tendulkar,P Kumar,ST Jayasuriya,2,0,2,,0,0,0,0,0,False,,,,powerplay
 2,Mumbai Indians,5,6.wides,SR Tendulkar,P Kumar,ST Jayasuriya,0,1,1,wides,1,0,0,0,0,False,,,,powerplay
 2,Mumbai Indians,5,6.wides,SR Tendulkar,P Kumar,ST Jayasuriya,0,5,5,wides,5,0,0,0,0,False,,,,powerplay
-2,Mumbai Indians,5,6,SR Tendulkar,P Kumar,ST Jayasuriya,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,5,6,SR Tendulkar,P Kumar,ST Jayasuriya,1,0,1,,0,0,0,0,0,False,,,,powerplay
 2,Mumbai Indians,6,1,SR Tendulkar,R Vinay Kumar,ST Jayasuriya,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Mumbai Indians,6,2,SR Tendulkar,R Vinay Kumar,ST Jayasuriya,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Mumbai Indians,6,3,ST Jayasuriya,R Vinay Kumar,SR Tendulkar,0,0,0,,0,0,0,0,0,False,,,,middle
@@ -181,22 +181,22 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Mumbai Indians,10,6,SR Tendulkar,B Akhil,ST Jayasuriya,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Mumbai Indians,11,1,ST Jayasuriya,A Kumble,SR Tendulkar,6,0,6,,0,0,0,0,0,False,,,,middle
 2,Mumbai Indians,11,2,ST Jayasuriya,A Kumble,SR Tendulkar,1,0,1,,0,0,0,0,0,False,,,,middle
-2,Mumbai Indians,11,3,SR Tendulkar,A Kumble,ST Jayasuriya,1,0,1,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,11,4,ST Jayasuriya,A Kumble,SR Tendulkar,1,0,1,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,11,5,SR Tendulkar,A Kumble,ST Jayasuriya,6,0,6,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,11,6,SR Tendulkar,A Kumble,ST Jayasuriya,1,0,1,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,12,1,SR Tendulkar,DW Steyn,ST Jayasuriya,0,0,0,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,12,2,SR Tendulkar,DW Steyn,ST Jayasuriya,1,0,1,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,12,3,ST Jayasuriya,DW Steyn,SR Tendulkar,0,0,0,,0,0,0,0,0,True,caught,ST Jayasuriya,B Akhil,death
-2,Mumbai Indians,12,4,RV Uthappa,DW Steyn,SR Tendulkar,0,0,0,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,12,5,RV Uthappa,DW Steyn,SR Tendulkar,0,0,0,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,12,6,RV Uthappa,DW Steyn,SR Tendulkar,0,0,0,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,13,1,SR Tendulkar,R Vinay Kumar,RV Uthappa,0,0,0,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,13,2,SR Tendulkar,R Vinay Kumar,RV Uthappa,1,0,1,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,13,3,RV Uthappa,R Vinay Kumar,SR Tendulkar,4,0,4,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,13,4,RV Uthappa,R Vinay Kumar,SR Tendulkar,0,0,0,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,13,5,RV Uthappa,R Vinay Kumar,SR Tendulkar,0,0,0,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,13,6,RV Uthappa,R Vinay Kumar,SR Tendulkar,1,0,1,,0,0,0,0,0,False,,,,death
+2,Mumbai Indians,11,3,SR Tendulkar,A Kumble,ST Jayasuriya,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,11,4,ST Jayasuriya,A Kumble,SR Tendulkar,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,11,5,SR Tendulkar,A Kumble,ST Jayasuriya,6,0,6,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,11,6,SR Tendulkar,A Kumble,ST Jayasuriya,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,12,1,SR Tendulkar,DW Steyn,ST Jayasuriya,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,12,2,SR Tendulkar,DW Steyn,ST Jayasuriya,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,12,3,ST Jayasuriya,DW Steyn,SR Tendulkar,0,0,0,,0,0,0,0,0,True,caught,ST Jayasuriya,B Akhil,middle
+2,Mumbai Indians,12,4,RV Uthappa,DW Steyn,SR Tendulkar,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,12,5,RV Uthappa,DW Steyn,SR Tendulkar,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,12,6,RV Uthappa,DW Steyn,SR Tendulkar,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,13,1,SR Tendulkar,R Vinay Kumar,RV Uthappa,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,13,2,SR Tendulkar,R Vinay Kumar,RV Uthappa,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,13,3,RV Uthappa,R Vinay Kumar,SR Tendulkar,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,13,4,RV Uthappa,R Vinay Kumar,SR Tendulkar,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,13,5,RV Uthappa,R Vinay Kumar,SR Tendulkar,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,13,6,RV Uthappa,R Vinay Kumar,SR Tendulkar,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Mumbai Indians,14,1,RV Uthappa,DW Steyn,SR Tendulkar,0,0,0,,0,0,0,0,0,False,,,,death
 2,Mumbai Indians,14,2,RV Uthappa,DW Steyn,SR Tendulkar,6,0,6,,0,0,0,0,0,False,,,,death
 2,Mumbai Indians,14,3,RV Uthappa,DW Steyn,SR Tendulkar,1,0,1,,0,0,0,0,0,False,,,,death

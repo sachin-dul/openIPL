@@ -36,7 +36,7 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 1,Delhi Daredevils,6,4,DA Warner,S Sreesanth,NV Ojha,0,0,0,,0,0,0,0,0,False,,,,powerplay
 1,Delhi Daredevils,6,5,DA Warner,S Sreesanth,NV Ojha,0,0,0,,0,0,0,0,0,True,caught,DA Warner,R Vinay Kumar,powerplay
 1,Delhi Daredevils,6,6,Y Nagar,S Sreesanth,NV Ojha,0,0,0,,0,0,0,0,0,False,,,,powerplay
-1,Delhi Daredevils,7,1.wides,NV Ojha,RP Singh,Y Nagar,0,1,1,wides,1,0,0,0,0,False,,,,powerplay
+1,Delhi Daredevils,7,1.wides,NV Ojha,RP Singh,Y Nagar,0,1,1,wides,1,0,0,0,0,False,,,,middle
 1,Delhi Daredevils,7,1,NV Ojha,RP Singh,Y Nagar,0,0,0,,0,0,0,0,0,False,,,,middle
 1,Delhi Daredevils,7,2,NV Ojha,RP Singh,Y Nagar,0,0,0,,0,0,0,0,0,True,caught,NV Ojha,PA Patel,middle
 1,Delhi Daredevils,7,3,Y Venugopal Rao,RP Singh,Y Nagar,0,0,0,,0,0,0,0,0,False,,,,middle
@@ -156,18 +156,18 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Kochi Tuskers Kerala,5,1,M Klinger,IK Pathan,BB McCullum,0,0,0,,0,0,0,0,0,False,,,,powerplay
 2,Kochi Tuskers Kerala,5,2,M Klinger,IK Pathan,BB McCullum,0,0,0,,0,0,0,0,0,False,,,,powerplay
 2,Kochi Tuskers Kerala,5,3,M Klinger,IK Pathan,BB McCullum,4,0,4,,0,0,0,0,0,False,,,,powerplay
-2,Kochi Tuskers Kerala,5,4,M Klinger,IK Pathan,BB McCullum,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Kochi Tuskers Kerala,5,5,M Klinger,IK Pathan,BB McCullum,4,0,4,,0,0,0,0,0,False,,,,middle
-2,Kochi Tuskers Kerala,5,6,M Klinger,IK Pathan,BB McCullum,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Kochi Tuskers Kerala,6,1,BB McCullum,M Morkel,M Klinger,0,0,0,,0,0,0,0,0,True,caught,BB McCullum,UT Yadav,middle
-2,Kochi Tuskers Kerala,6,2,PA Patel,M Morkel,M Klinger,1,0,1,,0,0,0,0,0,False,,,,middle
-2,Kochi Tuskers Kerala,6,3.noballs,M Klinger,M Morkel,PA Patel,0,1,1,noballs,0,1,0,0,0,False,,,,middle
-2,Kochi Tuskers Kerala,6,3,M Klinger,M Morkel,PA Patel,1,0,1,,0,0,0,0,0,False,,,,middle
-2,Kochi Tuskers Kerala,6,4,PA Patel,M Morkel,M Klinger,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Kochi Tuskers Kerala,6,5.wides,PA Patel,M Morkel,M Klinger,0,1,1,wides,1,0,0,0,0,False,,,,middle
-2,Kochi Tuskers Kerala,6,5,PA Patel,M Morkel,M Klinger,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Kochi Tuskers Kerala,6,6.wides,PA Patel,M Morkel,M Klinger,0,1,1,wides,1,0,0,0,0,False,,,,middle
-2,Kochi Tuskers Kerala,6,6,PA Patel,M Morkel,M Klinger,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kochi Tuskers Kerala,5,4,M Klinger,IK Pathan,BB McCullum,0,0,0,,0,0,0,0,0,False,,,,powerplay
+2,Kochi Tuskers Kerala,5,5,M Klinger,IK Pathan,BB McCullum,4,0,4,,0,0,0,0,0,False,,,,powerplay
+2,Kochi Tuskers Kerala,5,6,M Klinger,IK Pathan,BB McCullum,0,0,0,,0,0,0,0,0,False,,,,powerplay
+2,Kochi Tuskers Kerala,6,1,BB McCullum,M Morkel,M Klinger,0,0,0,,0,0,0,0,0,True,caught,BB McCullum,UT Yadav,powerplay
+2,Kochi Tuskers Kerala,6,2,PA Patel,M Morkel,M Klinger,1,0,1,,0,0,0,0,0,False,,,,powerplay
+2,Kochi Tuskers Kerala,6,3.noballs,M Klinger,M Morkel,PA Patel,0,1,1,noballs,0,1,0,0,0,False,,,,powerplay
+2,Kochi Tuskers Kerala,6,3,M Klinger,M Morkel,PA Patel,1,0,1,,0,0,0,0,0,False,,,,powerplay
+2,Kochi Tuskers Kerala,6,4,PA Patel,M Morkel,M Klinger,0,0,0,,0,0,0,0,0,False,,,,powerplay
+2,Kochi Tuskers Kerala,6,5.wides,PA Patel,M Morkel,M Klinger,0,1,1,wides,1,0,0,0,0,False,,,,powerplay
+2,Kochi Tuskers Kerala,6,5,PA Patel,M Morkel,M Klinger,0,0,0,,0,0,0,0,0,False,,,,powerplay
+2,Kochi Tuskers Kerala,6,6.wides,PA Patel,M Morkel,M Klinger,0,1,1,wides,1,0,0,0,0,False,,,,powerplay
+2,Kochi Tuskers Kerala,6,6,PA Patel,M Morkel,M Klinger,1,0,1,,0,0,0,0,0,False,,,,powerplay
 2,Kochi Tuskers Kerala,7,1,PA Patel,AB Agarkar,M Klinger,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Kochi Tuskers Kerala,7,2,M Klinger,AB Agarkar,PA Patel,2,0,2,,0,0,0,0,0,False,,,,middle
 2,Kochi Tuskers Kerala,7,3,M Klinger,AB Agarkar,PA Patel,0,0,0,,0,0,0,0,0,False,,,,middle
@@ -192,36 +192,36 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Kochi Tuskers Kerala,10,2,DPMD Jayawardene,RE van der Merwe,PA Patel,4,0,4,,0,0,0,0,0,False,,,,middle
 2,Kochi Tuskers Kerala,10,3,DPMD Jayawardene,RE van der Merwe,PA Patel,0,1,1,legbyes,0,0,0,1,0,False,,,,middle
 2,Kochi Tuskers Kerala,10,4,PA Patel,RE van der Merwe,DPMD Jayawardene,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Kochi Tuskers Kerala,10,5,PA Patel,RE van der Merwe,DPMD Jayawardene,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kochi Tuskers Kerala,10,6,DPMD Jayawardene,RE van der Merwe,PA Patel,0,0,0,,0,0,0,0,0,True,run out,DPMD Jayawardene,Y Nagar,death
-2,Kochi Tuskers Kerala,11,1,PA Patel,AB Agarkar,BJ Hodge,4,0,4,,0,0,0,0,0,False,,,,death
-2,Kochi Tuskers Kerala,11,2,PA Patel,AB Agarkar,BJ Hodge,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kochi Tuskers Kerala,11,3,BJ Hodge,AB Agarkar,PA Patel,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kochi Tuskers Kerala,11,4,PA Patel,AB Agarkar,BJ Hodge,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kochi Tuskers Kerala,11,5,PA Patel,AB Agarkar,BJ Hodge,4,0,4,,0,0,0,0,0,False,,,,death
-2,Kochi Tuskers Kerala,11,6,PA Patel,AB Agarkar,BJ Hodge,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kochi Tuskers Kerala,12,1,BJ Hodge,M Morkel,PA Patel,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kochi Tuskers Kerala,12,2,PA Patel,M Morkel,BJ Hodge,4,0,4,,0,0,0,0,0,False,,,,death
-2,Kochi Tuskers Kerala,12,3,PA Patel,M Morkel,BJ Hodge,4,0,4,,0,0,0,0,0,False,,,,death
-2,Kochi Tuskers Kerala,12,4,PA Patel,M Morkel,BJ Hodge,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kochi Tuskers Kerala,12,5,BJ Hodge,M Morkel,PA Patel,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kochi Tuskers Kerala,12,6,BJ Hodge,M Morkel,PA Patel,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kochi Tuskers Kerala,13,1,PA Patel,Y Nagar,BJ Hodge,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kochi Tuskers Kerala,13,2,BJ Hodge,Y Nagar,PA Patel,6,0,6,,0,0,0,0,0,False,,,,death
-2,Kochi Tuskers Kerala,13,3,BJ Hodge,Y Nagar,PA Patel,4,0,4,,0,0,0,0,0,False,,,,death
-2,Kochi Tuskers Kerala,13,4.noballs,BJ Hodge,Y Nagar,PA Patel,0,1,1,noballs,0,1,0,0,0,False,,,,death
-2,Kochi Tuskers Kerala,13,4,BJ Hodge,Y Nagar,PA Patel,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kochi Tuskers Kerala,13,5,PA Patel,Y Nagar,BJ Hodge,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kochi Tuskers Kerala,13,6,BJ Hodge,Y Nagar,PA Patel,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kochi Tuskers Kerala,14,1,BJ Hodge,RE van der Merwe,PA Patel,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kochi Tuskers Kerala,14,2,PA Patel,RE van der Merwe,BJ Hodge,2,0,2,,0,0,0,0,0,False,,,,death
-2,Kochi Tuskers Kerala,14,3,PA Patel,RE van der Merwe,BJ Hodge,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kochi Tuskers Kerala,14,4,PA Patel,RE van der Merwe,BJ Hodge,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kochi Tuskers Kerala,14,5,PA Patel,RE van der Merwe,BJ Hodge,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kochi Tuskers Kerala,14,6,PA Patel,RE van der Merwe,BJ Hodge,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kochi Tuskers Kerala,15,1,BJ Hodge,IK Pathan,PA Patel,4,0,4,,0,0,0,0,0,False,,,,death
-2,Kochi Tuskers Kerala,15,2,BJ Hodge,IK Pathan,PA Patel,4,0,4,,0,0,0,0,0,False,,,,death
-2,Kochi Tuskers Kerala,15,3,BJ Hodge,IK Pathan,PA Patel,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kochi Tuskers Kerala,15,4,PA Patel,IK Pathan,BJ Hodge,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kochi Tuskers Kerala,15,5,PA Patel,IK Pathan,BJ Hodge,4,0,4,,0,0,0,0,0,False,,,,death
-2,Kochi Tuskers Kerala,15,6,PA Patel,IK Pathan,BJ Hodge,1,0,1,,0,0,0,0,0,False,,,,death
+2,Kochi Tuskers Kerala,10,5,PA Patel,RE van der Merwe,DPMD Jayawardene,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kochi Tuskers Kerala,10,6,DPMD Jayawardene,RE van der Merwe,PA Patel,0,0,0,,0,0,0,0,0,True,run out,DPMD Jayawardene,Y Nagar,middle
+2,Kochi Tuskers Kerala,11,1,PA Patel,AB Agarkar,BJ Hodge,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Kochi Tuskers Kerala,11,2,PA Patel,AB Agarkar,BJ Hodge,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kochi Tuskers Kerala,11,3,BJ Hodge,AB Agarkar,PA Patel,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kochi Tuskers Kerala,11,4,PA Patel,AB Agarkar,BJ Hodge,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kochi Tuskers Kerala,11,5,PA Patel,AB Agarkar,BJ Hodge,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Kochi Tuskers Kerala,11,6,PA Patel,AB Agarkar,BJ Hodge,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kochi Tuskers Kerala,12,1,BJ Hodge,M Morkel,PA Patel,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kochi Tuskers Kerala,12,2,PA Patel,M Morkel,BJ Hodge,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Kochi Tuskers Kerala,12,3,PA Patel,M Morkel,BJ Hodge,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Kochi Tuskers Kerala,12,4,PA Patel,M Morkel,BJ Hodge,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kochi Tuskers Kerala,12,5,BJ Hodge,M Morkel,PA Patel,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kochi Tuskers Kerala,12,6,BJ Hodge,M Morkel,PA Patel,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kochi Tuskers Kerala,13,1,PA Patel,Y Nagar,BJ Hodge,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kochi Tuskers Kerala,13,2,BJ Hodge,Y Nagar,PA Patel,6,0,6,,0,0,0,0,0,False,,,,middle
+2,Kochi Tuskers Kerala,13,3,BJ Hodge,Y Nagar,PA Patel,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Kochi Tuskers Kerala,13,4.noballs,BJ Hodge,Y Nagar,PA Patel,0,1,1,noballs,0,1,0,0,0,False,,,,middle
+2,Kochi Tuskers Kerala,13,4,BJ Hodge,Y Nagar,PA Patel,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kochi Tuskers Kerala,13,5,PA Patel,Y Nagar,BJ Hodge,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kochi Tuskers Kerala,13,6,BJ Hodge,Y Nagar,PA Patel,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kochi Tuskers Kerala,14,1,BJ Hodge,RE van der Merwe,PA Patel,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kochi Tuskers Kerala,14,2,PA Patel,RE van der Merwe,BJ Hodge,2,0,2,,0,0,0,0,0,False,,,,middle
+2,Kochi Tuskers Kerala,14,3,PA Patel,RE van der Merwe,BJ Hodge,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kochi Tuskers Kerala,14,4,PA Patel,RE van der Merwe,BJ Hodge,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kochi Tuskers Kerala,14,5,PA Patel,RE van der Merwe,BJ Hodge,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kochi Tuskers Kerala,14,6,PA Patel,RE van der Merwe,BJ Hodge,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kochi Tuskers Kerala,15,1,BJ Hodge,IK Pathan,PA Patel,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Kochi Tuskers Kerala,15,2,BJ Hodge,IK Pathan,PA Patel,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Kochi Tuskers Kerala,15,3,BJ Hodge,IK Pathan,PA Patel,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kochi Tuskers Kerala,15,4,PA Patel,IK Pathan,BJ Hodge,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kochi Tuskers Kerala,15,5,PA Patel,IK Pathan,BJ Hodge,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Kochi Tuskers Kerala,15,6,PA Patel,IK Pathan,BJ Hodge,1,0,1,,0,0,0,0,0,False,,,,middle

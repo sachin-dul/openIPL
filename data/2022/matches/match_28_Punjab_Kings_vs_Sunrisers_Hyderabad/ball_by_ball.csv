@@ -91,7 +91,7 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 1,Punjab Kings,15,4,LS Livingstone,M Jansen,M Shahrukh Khan,1,0,1,,0,0,0,0,0,False,,,,middle
 1,Punjab Kings,15,5,M Shahrukh Khan,M Jansen,LS Livingstone,0,0,0,,0,0,0,0,0,False,,,,middle
 1,Punjab Kings,15,6,M Shahrukh Khan,M Jansen,LS Livingstone,0,0,0,,0,0,0,0,0,False,,,,middle
-1,Punjab Kings,16,1.wides,LS Livingstone,T Natarajan,M Shahrukh Khan,0,1,1,wides,1,0,0,0,0,False,,,,middle
+1,Punjab Kings,16,1.wides,LS Livingstone,T Natarajan,M Shahrukh Khan,0,1,1,wides,1,0,0,0,0,False,,,,death
 1,Punjab Kings,16,1,LS Livingstone,T Natarajan,M Shahrukh Khan,2,0,2,,0,0,0,0,0,False,,,,death
 1,Punjab Kings,16,2.wides,LS Livingstone,T Natarajan,M Shahrukh Khan,0,1,1,wides,1,0,0,0,0,False,,,,death
 1,Punjab Kings,16,2.wides,LS Livingstone,T Natarajan,M Shahrukh Khan,0,2,2,wides,2,0,0,0,0,False,,,,death
@@ -159,8 +159,8 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Sunrisers Hyderabad,6,2,RA Tripathi,Arshdeep Singh,Abhishek Sharma,0,0,0,,0,0,0,0,0,False,,,,powerplay
 2,Sunrisers Hyderabad,6,3,RA Tripathi,Arshdeep Singh,Abhishek Sharma,0,0,0,,0,0,0,0,0,False,,,,powerplay
 2,Sunrisers Hyderabad,6,4,RA Tripathi,Arshdeep Singh,Abhishek Sharma,1,0,1,,0,0,0,0,0,False,,,,powerplay
-2,Sunrisers Hyderabad,6,5,Abhishek Sharma,Arshdeep Singh,RA Tripathi,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Sunrisers Hyderabad,6,6,Abhishek Sharma,Arshdeep Singh,RA Tripathi,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,6,5,Abhishek Sharma,Arshdeep Singh,RA Tripathi,0,0,0,,0,0,0,0,0,False,,,,powerplay
+2,Sunrisers Hyderabad,6,6,Abhishek Sharma,Arshdeep Singh,RA Tripathi,4,0,4,,0,0,0,0,0,False,,,,powerplay
 2,Sunrisers Hyderabad,7,1,RA Tripathi,RD Chahar,Abhishek Sharma,4,0,4,,0,0,0,0,0,False,,,,middle
 2,Sunrisers Hyderabad,7,2,RA Tripathi,RD Chahar,Abhishek Sharma,2,0,2,,0,0,0,0,0,False,,,,middle
 2,Sunrisers Hyderabad,7,3,RA Tripathi,RD Chahar,Abhishek Sharma,1,0,1,,0,0,0,0,0,False,,,,middle
@@ -200,23 +200,23 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Sunrisers Hyderabad,12,5,AK Markram,Arshdeep Singh,N Pooran,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Sunrisers Hyderabad,12,6,N Pooran,Arshdeep Singh,AK Markram,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Sunrisers Hyderabad,13,1,N Pooran,LS Livingstone,AK Markram,1,0,1,,0,0,0,0,0,False,,,,middle
-2,Sunrisers Hyderabad,13,2,AK Markram,LS Livingstone,N Pooran,0,0,0,,0,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,13,3,AK Markram,LS Livingstone,N Pooran,1,0,1,,0,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,13,4,N Pooran,LS Livingstone,AK Markram,0,0,0,,0,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,13,5,N Pooran,LS Livingstone,AK Markram,6,0,6,,0,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,13,6,N Pooran,LS Livingstone,AK Markram,1,0,1,,0,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,14,1,N Pooran,K Rabada,AK Markram,1,0,1,,0,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,14,2,AK Markram,K Rabada,N Pooran,1,0,1,,0,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,14,3,N Pooran,K Rabada,AK Markram,0,0,0,,0,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,14,4,N Pooran,K Rabada,AK Markram,1,0,1,,0,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,14,5,AK Markram,K Rabada,N Pooran,4,0,4,,0,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,14,6,AK Markram,K Rabada,N Pooran,2,0,2,,0,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,15,1,N Pooran,RD Chahar,AK Markram,1,0,1,,0,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,15,2,AK Markram,RD Chahar,N Pooran,1,0,1,,0,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,15,3,N Pooran,RD Chahar,AK Markram,0,0,0,,0,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,15,4,N Pooran,RD Chahar,AK Markram,1,0,1,,0,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,15,5,AK Markram,RD Chahar,N Pooran,1,0,1,,0,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,15,6,N Pooran,RD Chahar,AK Markram,1,0,1,,0,0,0,0,0,False,,,,death
+2,Sunrisers Hyderabad,13,2,AK Markram,LS Livingstone,N Pooran,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,13,3,AK Markram,LS Livingstone,N Pooran,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,13,4,N Pooran,LS Livingstone,AK Markram,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,13,5,N Pooran,LS Livingstone,AK Markram,6,0,6,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,13,6,N Pooran,LS Livingstone,AK Markram,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,14,1,N Pooran,K Rabada,AK Markram,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,14,2,AK Markram,K Rabada,N Pooran,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,14,3,N Pooran,K Rabada,AK Markram,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,14,4,N Pooran,K Rabada,AK Markram,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,14,5,AK Markram,K Rabada,N Pooran,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,14,6,AK Markram,K Rabada,N Pooran,2,0,2,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,15,1,N Pooran,RD Chahar,AK Markram,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,15,2,AK Markram,RD Chahar,N Pooran,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,15,3,N Pooran,RD Chahar,AK Markram,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,15,4,N Pooran,RD Chahar,AK Markram,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,15,5,AK Markram,RD Chahar,N Pooran,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,15,6,N Pooran,RD Chahar,AK Markram,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Sunrisers Hyderabad,16,1,N Pooran,Arshdeep Singh,AK Markram,1,0,1,,0,0,0,0,0,False,,,,death
 2,Sunrisers Hyderabad,16,2,AK Markram,Arshdeep Singh,N Pooran,1,0,1,,0,0,0,0,0,False,,,,death
 2,Sunrisers Hyderabad,16,3,N Pooran,Arshdeep Singh,AK Markram,2,0,2,,0,0,0,0,0,False,,,,death

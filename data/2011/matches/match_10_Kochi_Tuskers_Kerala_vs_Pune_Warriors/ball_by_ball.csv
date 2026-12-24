@@ -160,8 +160,8 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Pune Warriors,6,2,M Manhas,R Vinay Kumar,GC Smith,1,0,1,,0,0,0,0,0,False,,,,powerplay
 2,Pune Warriors,6,3,GC Smith,R Vinay Kumar,M Manhas,0,0,0,,0,0,0,0,0,False,,,,powerplay
 2,Pune Warriors,6,4,GC Smith,R Vinay Kumar,M Manhas,1,0,1,,0,0,0,0,0,False,,,,powerplay
-2,Pune Warriors,6,5,M Manhas,R Vinay Kumar,GC Smith,0,1,1,legbyes,0,0,0,1,0,False,,,,middle
-2,Pune Warriors,6,6,GC Smith,R Vinay Kumar,M Manhas,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Pune Warriors,6,5,M Manhas,R Vinay Kumar,GC Smith,0,1,1,legbyes,0,0,0,1,0,False,,,,powerplay
+2,Pune Warriors,6,6,GC Smith,R Vinay Kumar,M Manhas,4,0,4,,0,0,0,0,0,False,,,,powerplay
 2,Pune Warriors,7,1,M Manhas,S Sreesanth,GC Smith,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Pune Warriors,7,2,M Manhas,S Sreesanth,GC Smith,4,0,4,,0,0,0,0,0,False,,,,middle
 2,Pune Warriors,7,3,M Manhas,S Sreesanth,GC Smith,0,0,0,,0,0,0,0,0,False,,,,middle
@@ -201,24 +201,24 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Pune Warriors,12,6.wides,RV Uthappa,BJ Hodge,MD Mishra,0,1,1,wides,1,0,0,0,0,False,,,,middle
 2,Pune Warriors,12,6,RV Uthappa,BJ Hodge,MD Mishra,4,0,4,,0,0,0,0,0,False,,,,middle
 2,Pune Warriors,13,1,MD Mishra,RA Jadeja,RV Uthappa,1,0,1,,0,0,0,0,0,False,,,,middle
-2,Pune Warriors,13,2,RV Uthappa,RA Jadeja,MD Mishra,1,0,1,,0,0,0,0,0,False,,,,death
-2,Pune Warriors,13,3,MD Mishra,RA Jadeja,RV Uthappa,0,0,0,,0,0,0,0,0,False,,,,death
-2,Pune Warriors,13,4,MD Mishra,RA Jadeja,RV Uthappa,4,0,4,,0,0,0,0,0,False,,,,death
-2,Pune Warriors,13,5,MD Mishra,RA Jadeja,RV Uthappa,2,0,2,,0,0,0,0,0,False,,,,death
-2,Pune Warriors,13,6,MD Mishra,RA Jadeja,RV Uthappa,1,0,1,,0,0,0,0,0,False,,,,death
-2,Pune Warriors,14,1,MD Mishra,RP Singh,RV Uthappa,1,0,1,,0,0,0,0,0,False,,,,death
-2,Pune Warriors,14,2,RV Uthappa,RP Singh,MD Mishra,6,0,6,,0,0,0,0,0,False,,,,death
-2,Pune Warriors,14,3,RV Uthappa,RP Singh,MD Mishra,2,0,2,,0,0,0,0,0,False,,,,death
-2,Pune Warriors,14,4,RV Uthappa,RP Singh,MD Mishra,1,0,1,,0,0,0,0,0,False,,,,death
-2,Pune Warriors,14,5,MD Mishra,RP Singh,RV Uthappa,2,0,2,,0,0,0,0,0,False,,,,death
-2,Pune Warriors,14,6,MD Mishra,RP Singh,RV Uthappa,2,0,2,,0,0,0,0,0,False,,,,death
-2,Pune Warriors,15,1,RV Uthappa,M Muralitharan,MD Mishra,6,0,6,,0,0,0,0,0,False,,,,death
-2,Pune Warriors,15,2,RV Uthappa,M Muralitharan,MD Mishra,1,0,1,,0,0,0,0,0,False,,,,death
-2,Pune Warriors,15,3,MD Mishra,M Muralitharan,RV Uthappa,1,0,1,,0,0,0,0,0,False,,,,death
-2,Pune Warriors,15,4.wides,RV Uthappa,M Muralitharan,MD Mishra,0,1,1,wides,1,0,0,0,0,False,,,,death
-2,Pune Warriors,15,4,RV Uthappa,M Muralitharan,MD Mishra,0,0,0,,0,0,0,0,0,True,bowled,RV Uthappa,,death
-2,Pune Warriors,15,5,WD Parnell,M Muralitharan,MD Mishra,0,0,0,,0,0,0,0,0,False,,,,death
-2,Pune Warriors,15,6,WD Parnell,M Muralitharan,MD Mishra,0,0,0,,0,0,0,0,0,False,,,,death
+2,Pune Warriors,13,2,RV Uthappa,RA Jadeja,MD Mishra,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Pune Warriors,13,3,MD Mishra,RA Jadeja,RV Uthappa,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Pune Warriors,13,4,MD Mishra,RA Jadeja,RV Uthappa,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Pune Warriors,13,5,MD Mishra,RA Jadeja,RV Uthappa,2,0,2,,0,0,0,0,0,False,,,,middle
+2,Pune Warriors,13,6,MD Mishra,RA Jadeja,RV Uthappa,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Pune Warriors,14,1,MD Mishra,RP Singh,RV Uthappa,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Pune Warriors,14,2,RV Uthappa,RP Singh,MD Mishra,6,0,6,,0,0,0,0,0,False,,,,middle
+2,Pune Warriors,14,3,RV Uthappa,RP Singh,MD Mishra,2,0,2,,0,0,0,0,0,False,,,,middle
+2,Pune Warriors,14,4,RV Uthappa,RP Singh,MD Mishra,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Pune Warriors,14,5,MD Mishra,RP Singh,RV Uthappa,2,0,2,,0,0,0,0,0,False,,,,middle
+2,Pune Warriors,14,6,MD Mishra,RP Singh,RV Uthappa,2,0,2,,0,0,0,0,0,False,,,,middle
+2,Pune Warriors,15,1,RV Uthappa,M Muralitharan,MD Mishra,6,0,6,,0,0,0,0,0,False,,,,middle
+2,Pune Warriors,15,2,RV Uthappa,M Muralitharan,MD Mishra,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Pune Warriors,15,3,MD Mishra,M Muralitharan,RV Uthappa,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Pune Warriors,15,4.wides,RV Uthappa,M Muralitharan,MD Mishra,0,1,1,wides,1,0,0,0,0,False,,,,middle
+2,Pune Warriors,15,4,RV Uthappa,M Muralitharan,MD Mishra,0,0,0,,0,0,0,0,0,True,bowled,RV Uthappa,,middle
+2,Pune Warriors,15,5,WD Parnell,M Muralitharan,MD Mishra,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Pune Warriors,15,6,WD Parnell,M Muralitharan,MD Mishra,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Pune Warriors,16,1,MD Mishra,RA Jadeja,WD Parnell,1,0,1,,0,0,0,0,0,False,,,,death
 2,Pune Warriors,16,2.wides,WD Parnell,RA Jadeja,MD Mishra,0,1,1,wides,1,0,0,0,0,False,,,,death
 2,Pune Warriors,16,2,WD Parnell,RA Jadeja,MD Mishra,0,0,0,,0,0,0,0,0,False,,,,death

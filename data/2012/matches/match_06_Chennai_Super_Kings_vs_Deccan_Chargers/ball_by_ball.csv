@@ -160,11 +160,11 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Deccan Chargers,5,5,S Dhawan,R Ashwin,PA Patel,0,0,0,,0,0,0,0,0,False,,,,powerplay
 2,Deccan Chargers,5,6,S Dhawan,R Ashwin,PA Patel,2,0,2,,0,0,0,0,0,False,,,,powerplay
 2,Deccan Chargers,6,1,PA Patel,DE Bollinger,S Dhawan,0,0,0,,0,0,0,0,0,False,,,,powerplay
-2,Deccan Chargers,6,2,PA Patel,DE Bollinger,S Dhawan,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Deccan Chargers,6,3,PA Patel,DE Bollinger,S Dhawan,4,0,4,,0,0,0,0,0,False,,,,middle
-2,Deccan Chargers,6,4,PA Patel,DE Bollinger,S Dhawan,0,1,1,legbyes,0,0,0,1,0,False,,,,middle
-2,Deccan Chargers,6,5,S Dhawan,DE Bollinger,PA Patel,4,0,4,,0,0,0,0,0,False,,,,middle
-2,Deccan Chargers,6,6,S Dhawan,DE Bollinger,PA Patel,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Deccan Chargers,6,2,PA Patel,DE Bollinger,S Dhawan,0,0,0,,0,0,0,0,0,False,,,,powerplay
+2,Deccan Chargers,6,3,PA Patel,DE Bollinger,S Dhawan,4,0,4,,0,0,0,0,0,False,,,,powerplay
+2,Deccan Chargers,6,4,PA Patel,DE Bollinger,S Dhawan,0,1,1,legbyes,0,0,0,1,0,False,,,,powerplay
+2,Deccan Chargers,6,5,S Dhawan,DE Bollinger,PA Patel,4,0,4,,0,0,0,0,0,False,,,,powerplay
+2,Deccan Chargers,6,6,S Dhawan,DE Bollinger,PA Patel,1,0,1,,0,0,0,0,0,False,,,,powerplay
 2,Deccan Chargers,7,1,S Dhawan,SK Raina,PA Patel,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Deccan Chargers,7,2,S Dhawan,SK Raina,PA Patel,0,0,0,,0,0,0,0,0,True,caught,S Dhawan,DJ Bravo,middle
 2,Deccan Chargers,7,3,PA Patel,SK Raina,CL White,1,0,1,,0,0,0,0,0,False,,,,middle
@@ -196,29 +196,29 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Deccan Chargers,11,5,B Chipli,RA Jadeja,CL White,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Deccan Chargers,11,6,B Chipli,RA Jadeja,CL White,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Deccan Chargers,12,1,B Chipli,SB Jakati,CL White,1,0,1,,0,0,0,0,0,False,,,,middle
-2,Deccan Chargers,12,2,CL White,SB Jakati,B Chipli,6,0,6,,0,0,0,0,0,False,,,,death
-2,Deccan Chargers,12,3,CL White,SB Jakati,B Chipli,0,0,0,,0,0,0,0,0,True,caught,CL White,SK Raina,death
-2,Deccan Chargers,12,4,B Chipli,SB Jakati,DT Christian,1,0,1,,0,0,0,0,0,False,,,,death
-2,Deccan Chargers,12,5,DT Christian,SB Jakati,B Chipli,1,0,1,,0,0,0,0,0,False,,,,death
-2,Deccan Chargers,12,6,B Chipli,SB Jakati,DT Christian,1,0,1,,0,0,0,0,0,False,,,,death
-2,Deccan Chargers,13,1,B Chipli,RA Jadeja,DT Christian,6,0,6,,0,0,0,0,0,False,,,,death
-2,Deccan Chargers,13,2,B Chipli,RA Jadeja,DT Christian,0,0,0,,0,0,0,0,0,False,,,,death
-2,Deccan Chargers,13,3,B Chipli,RA Jadeja,DT Christian,0,0,0,,0,0,0,0,0,True,bowled,B Chipli,,death
-2,Deccan Chargers,13,4,MS Gony,RA Jadeja,DT Christian,0,0,0,,0,0,0,0,0,False,,,,death
-2,Deccan Chargers,13,5,MS Gony,RA Jadeja,DT Christian,0,0,0,,0,0,0,0,0,False,,,,death
-2,Deccan Chargers,13,6,MS Gony,RA Jadeja,DT Christian,1,0,1,,0,0,0,0,0,False,,,,death
-2,Deccan Chargers,14,1,MS Gony,SB Jakati,DT Christian,1,0,1,,0,0,0,0,0,False,,,,death
-2,Deccan Chargers,14,2,DT Christian,SB Jakati,MS Gony,1,0,1,,0,0,0,0,0,False,,,,death
-2,Deccan Chargers,14,3,MS Gony,SB Jakati,DT Christian,0,0,0,,0,0,0,0,0,False,,,,death
-2,Deccan Chargers,14,4,MS Gony,SB Jakati,DT Christian,1,0,1,,0,0,0,0,0,False,,,,death
-2,Deccan Chargers,14,5,DT Christian,SB Jakati,MS Gony,0,0,0,,0,0,0,0,0,True,caught,DT Christian,DJ Bravo,death
-2,Deccan Chargers,14,6,MS Gony,SB Jakati,DB Ravi Teja,1,0,1,,0,0,0,0,0,False,,,,death
-2,Deccan Chargers,15,1,MS Gony,RA Jadeja,DB Ravi Teja,0,0,0,,0,0,0,0,0,True,caught,MS Gony,SK Raina,death
-2,Deccan Chargers,15,2,DB Ravi Teja,RA Jadeja,Ankit Sharma,0,0,0,,0,0,0,0,0,False,,,,death
-2,Deccan Chargers,15,3,DB Ravi Teja,RA Jadeja,Ankit Sharma,0,0,0,,0,0,0,0,0,True,stumped,DB Ravi Teja,MS Dhoni,death
-2,Deccan Chargers,15,4,DW Steyn,RA Jadeja,Ankit Sharma,0,0,0,,0,0,0,0,0,False,,,,death
-2,Deccan Chargers,15,5,DW Steyn,RA Jadeja,Ankit Sharma,0,0,0,,0,0,0,0,0,False,,,,death
-2,Deccan Chargers,15,6,DW Steyn,RA Jadeja,Ankit Sharma,2,0,2,,0,0,0,0,0,False,,,,death
+2,Deccan Chargers,12,2,CL White,SB Jakati,B Chipli,6,0,6,,0,0,0,0,0,False,,,,middle
+2,Deccan Chargers,12,3,CL White,SB Jakati,B Chipli,0,0,0,,0,0,0,0,0,True,caught,CL White,SK Raina,middle
+2,Deccan Chargers,12,4,B Chipli,SB Jakati,DT Christian,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Deccan Chargers,12,5,DT Christian,SB Jakati,B Chipli,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Deccan Chargers,12,6,B Chipli,SB Jakati,DT Christian,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Deccan Chargers,13,1,B Chipli,RA Jadeja,DT Christian,6,0,6,,0,0,0,0,0,False,,,,middle
+2,Deccan Chargers,13,2,B Chipli,RA Jadeja,DT Christian,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Deccan Chargers,13,3,B Chipli,RA Jadeja,DT Christian,0,0,0,,0,0,0,0,0,True,bowled,B Chipli,,middle
+2,Deccan Chargers,13,4,MS Gony,RA Jadeja,DT Christian,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Deccan Chargers,13,5,MS Gony,RA Jadeja,DT Christian,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Deccan Chargers,13,6,MS Gony,RA Jadeja,DT Christian,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Deccan Chargers,14,1,MS Gony,SB Jakati,DT Christian,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Deccan Chargers,14,2,DT Christian,SB Jakati,MS Gony,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Deccan Chargers,14,3,MS Gony,SB Jakati,DT Christian,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Deccan Chargers,14,4,MS Gony,SB Jakati,DT Christian,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Deccan Chargers,14,5,DT Christian,SB Jakati,MS Gony,0,0,0,,0,0,0,0,0,True,caught,DT Christian,DJ Bravo,middle
+2,Deccan Chargers,14,6,MS Gony,SB Jakati,DB Ravi Teja,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Deccan Chargers,15,1,MS Gony,RA Jadeja,DB Ravi Teja,0,0,0,,0,0,0,0,0,True,caught,MS Gony,SK Raina,middle
+2,Deccan Chargers,15,2,DB Ravi Teja,RA Jadeja,Ankit Sharma,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Deccan Chargers,15,3,DB Ravi Teja,RA Jadeja,Ankit Sharma,0,0,0,,0,0,0,0,0,True,stumped,DB Ravi Teja,MS Dhoni,middle
+2,Deccan Chargers,15,4,DW Steyn,RA Jadeja,Ankit Sharma,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Deccan Chargers,15,5,DW Steyn,RA Jadeja,Ankit Sharma,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Deccan Chargers,15,6,DW Steyn,RA Jadeja,Ankit Sharma,2,0,2,,0,0,0,0,0,False,,,,middle
 2,Deccan Chargers,16,1,Ankit Sharma,F du Plessis,DW Steyn,1,0,1,,0,0,0,0,0,False,,,,death
 2,Deccan Chargers,16,2,DW Steyn,F du Plessis,Ankit Sharma,1,0,1,,0,0,0,0,0,False,,,,death
 2,Deccan Chargers,16,3,Ankit Sharma,F du Plessis,DW Steyn,6,0,6,,0,0,0,0,0,False,,,,death

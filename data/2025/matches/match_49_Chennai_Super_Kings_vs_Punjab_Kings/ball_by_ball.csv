@@ -38,7 +38,7 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 1,Chennai Super Kings,6,3,RA Jadeja,Harpreet Brar,SM Curran,4,0,4,,0,0,0,0,0,False,,,,powerplay
 1,Chennai Super Kings,6,4,RA Jadeja,Harpreet Brar,SM Curran,4,0,4,,0,0,0,0,0,False,,,,powerplay
 1,Chennai Super Kings,6,5,RA Jadeja,Harpreet Brar,SM Curran,0,0,0,,0,0,0,0,0,True,caught,RA Jadeja,JP Inglis,powerplay
-1,Chennai Super Kings,6,6,D Brevis,Harpreet Brar,SM Curran,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Chennai Super Kings,6,6,D Brevis,Harpreet Brar,SM Curran,0,0,0,,0,0,0,0,0,False,,,,powerplay
 1,Chennai Super Kings,7,1,SM Curran,YS Chahal,D Brevis,1,0,1,,0,0,0,0,0,False,,,,middle
 1,Chennai Super Kings,7,2,D Brevis,YS Chahal,SM Curran,1,0,1,,0,0,0,0,0,False,,,,middle
 1,Chennai Super Kings,7,3,SM Curran,YS Chahal,D Brevis,1,0,1,,0,0,0,0,0,False,,,,middle
@@ -80,22 +80,22 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 1,Chennai Super Kings,13,1,SM Curran,Suryansh Shedge,D Brevis,4,0,4,,0,0,0,0,0,False,,,,middle
 1,Chennai Super Kings,13,2,SM Curran,Suryansh Shedge,D Brevis,1,0,1,,0,0,0,0,0,False,,,,middle
 1,Chennai Super Kings,13,3,D Brevis,Suryansh Shedge,SM Curran,1,0,1,,0,0,0,0,0,False,,,,middle
-1,Chennai Super Kings,13,4,SM Curran,Suryansh Shedge,D Brevis,1,0,1,,0,0,0,0,0,False,,,,death
-1,Chennai Super Kings,13,5,D Brevis,Suryansh Shedge,SM Curran,1,0,1,,0,0,0,0,0,False,,,,death
-1,Chennai Super Kings,13,6,SM Curran,Suryansh Shedge,D Brevis,1,0,1,,0,0,0,0,0,False,,,,death
-1,Chennai Super Kings,14,1,SM Curran,M Jansen,D Brevis,0,1,1,legbyes,0,0,0,1,0,False,,,,death
-1,Chennai Super Kings,14,2,D Brevis,M Jansen,SM Curran,1,0,1,,0,0,0,0,0,False,,,,death
-1,Chennai Super Kings,14,3,SM Curran,M Jansen,D Brevis,1,0,1,,0,0,0,0,0,False,,,,death
-1,Chennai Super Kings,14,4,D Brevis,M Jansen,SM Curran,4,0,4,,0,0,0,0,0,False,,,,death
-1,Chennai Super Kings,14,5,D Brevis,M Jansen,SM Curran,1,0,1,,0,0,0,0,0,False,,,,death
-1,Chennai Super Kings,14,6.wides,SM Curran,M Jansen,D Brevis,0,1,1,wides,1,0,0,0,0,False,,,,death
-1,Chennai Super Kings,14,6,SM Curran,M Jansen,D Brevis,0,0,0,,0,0,0,0,0,False,,,,death
-1,Chennai Super Kings,15,1,D Brevis,Azmatullah Omarzai,SM Curran,0,0,0,,0,0,0,0,0,True,bowled,D Brevis,,death
-1,Chennai Super Kings,15,2,S Dube,Azmatullah Omarzai,SM Curran,1,0,1,,0,0,0,0,0,False,,,,death
-1,Chennai Super Kings,15,3,SM Curran,Azmatullah Omarzai,S Dube,2,0,2,,0,0,0,0,0,False,,,,death
-1,Chennai Super Kings,15,4,SM Curran,Azmatullah Omarzai,S Dube,4,0,4,,0,0,0,0,0,False,,,,death
-1,Chennai Super Kings,15,5,SM Curran,Azmatullah Omarzai,S Dube,1,0,1,,0,0,0,0,0,False,,,,death
-1,Chennai Super Kings,15,6,S Dube,Azmatullah Omarzai,SM Curran,0,0,0,,0,0,0,0,0,False,,,,death
+1,Chennai Super Kings,13,4,SM Curran,Suryansh Shedge,D Brevis,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Chennai Super Kings,13,5,D Brevis,Suryansh Shedge,SM Curran,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Chennai Super Kings,13,6,SM Curran,Suryansh Shedge,D Brevis,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Chennai Super Kings,14,1,SM Curran,M Jansen,D Brevis,0,1,1,legbyes,0,0,0,1,0,False,,,,middle
+1,Chennai Super Kings,14,2,D Brevis,M Jansen,SM Curran,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Chennai Super Kings,14,3,SM Curran,M Jansen,D Brevis,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Chennai Super Kings,14,4,D Brevis,M Jansen,SM Curran,4,0,4,,0,0,0,0,0,False,,,,middle
+1,Chennai Super Kings,14,5,D Brevis,M Jansen,SM Curran,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Chennai Super Kings,14,6.wides,SM Curran,M Jansen,D Brevis,0,1,1,wides,1,0,0,0,0,False,,,,middle
+1,Chennai Super Kings,14,6,SM Curran,M Jansen,D Brevis,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Chennai Super Kings,15,1,D Brevis,Azmatullah Omarzai,SM Curran,0,0,0,,0,0,0,0,0,True,bowled,D Brevis,,middle
+1,Chennai Super Kings,15,2,S Dube,Azmatullah Omarzai,SM Curran,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Chennai Super Kings,15,3,SM Curran,Azmatullah Omarzai,S Dube,2,0,2,,0,0,0,0,0,False,,,,middle
+1,Chennai Super Kings,15,4,SM Curran,Azmatullah Omarzai,S Dube,4,0,4,,0,0,0,0,0,False,,,,middle
+1,Chennai Super Kings,15,5,SM Curran,Azmatullah Omarzai,S Dube,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Chennai Super Kings,15,6,S Dube,Azmatullah Omarzai,SM Curran,0,0,0,,0,0,0,0,0,False,,,,middle
 1,Chennai Super Kings,16,1,SM Curran,Suryansh Shedge,S Dube,6,0,6,,0,0,0,0,0,False,,,,death
 1,Chennai Super Kings,16,2,SM Curran,Suryansh Shedge,S Dube,6,0,6,,0,0,0,0,0,False,,,,death
 1,Chennai Super Kings,16,3.noballs,SM Curran,Suryansh Shedge,S Dube,2,1,3,noballs,0,1,0,0,0,False,,,,death
@@ -162,7 +162,7 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Punjab Kings,6,3,P Simran Singh,RA Jadeja,SS Iyer,0,0,0,,0,0,0,0,0,False,,,,powerplay
 2,Punjab Kings,6,4,P Simran Singh,RA Jadeja,SS Iyer,0,0,0,,0,0,0,0,0,False,,,,powerplay
 2,Punjab Kings,6,5,P Simran Singh,RA Jadeja,SS Iyer,1,0,1,,0,0,0,0,0,False,,,,powerplay
-2,Punjab Kings,6,6,SS Iyer,RA Jadeja,P Simran Singh,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Punjab Kings,6,6,SS Iyer,RA Jadeja,P Simran Singh,4,0,4,,0,0,0,0,0,False,,,,powerplay
 2,Punjab Kings,7,1,P Simran Singh,Noor Ahmad,SS Iyer,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Punjab Kings,7,2,SS Iyer,Noor Ahmad,P Simran Singh,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Punjab Kings,7,3,SS Iyer,Noor Ahmad,P Simran Singh,1,0,1,,0,0,0,0,0,False,,,,middle
@@ -204,20 +204,20 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Punjab Kings,13,2,SS Iyer,Noor Ahmad,P Simran Singh,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Punjab Kings,13,3,P Simran Singh,Noor Ahmad,SS Iyer,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Punjab Kings,13,4,SS Iyer,Noor Ahmad,P Simran Singh,6,0,6,,0,0,0,0,0,False,,,,middle
-2,Punjab Kings,13,5,SS Iyer,Noor Ahmad,P Simran Singh,1,0,1,,0,0,0,0,0,False,,,,death
-2,Punjab Kings,13,6,P Simran Singh,Noor Ahmad,SS Iyer,0,0,0,,0,0,0,0,0,True,caught,P Simran Singh,D Brevis,death
-2,Punjab Kings,14,1,SS Iyer,SM Curran,N Wadhera,1,0,1,,0,0,0,0,0,False,,,,death
-2,Punjab Kings,14,2,N Wadhera,SM Curran,SS Iyer,1,0,1,,0,0,0,0,0,False,,,,death
-2,Punjab Kings,14,3,SS Iyer,SM Curran,N Wadhera,6,0,6,,0,0,0,0,0,False,,,,death
-2,Punjab Kings,14,4,SS Iyer,SM Curran,N Wadhera,2,0,2,,0,0,0,0,0,False,,,,death
-2,Punjab Kings,14,5,SS Iyer,SM Curran,N Wadhera,4,0,4,,0,0,0,0,0,False,,,,death
-2,Punjab Kings,14,6,SS Iyer,SM Curran,N Wadhera,1,0,1,,0,0,0,0,0,False,,,,death
-2,Punjab Kings,15,1,SS Iyer,M Pathirana,N Wadhera,1,0,1,,0,0,0,0,0,False,,,,death
-2,Punjab Kings,15,2,N Wadhera,M Pathirana,SS Iyer,4,0,4,,0,0,0,0,0,False,,,,death
-2,Punjab Kings,15,3,N Wadhera,M Pathirana,SS Iyer,0,0,0,,0,0,0,0,0,True,caught,N Wadhera,RA Jadeja,death
-2,Punjab Kings,15,4,Shashank Singh,M Pathirana,SS Iyer,0,0,0,,0,0,0,0,0,False,,,,death
-2,Punjab Kings,15,5,Shashank Singh,M Pathirana,SS Iyer,1,0,1,,0,0,0,0,0,False,,,,death
-2,Punjab Kings,15,6,SS Iyer,M Pathirana,Shashank Singh,2,0,2,,0,0,0,0,0,False,,,,death
+2,Punjab Kings,13,5,SS Iyer,Noor Ahmad,P Simran Singh,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Punjab Kings,13,6,P Simran Singh,Noor Ahmad,SS Iyer,0,0,0,,0,0,0,0,0,True,caught,P Simran Singh,D Brevis,middle
+2,Punjab Kings,14,1,SS Iyer,SM Curran,N Wadhera,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Punjab Kings,14,2,N Wadhera,SM Curran,SS Iyer,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Punjab Kings,14,3,SS Iyer,SM Curran,N Wadhera,6,0,6,,0,0,0,0,0,False,,,,middle
+2,Punjab Kings,14,4,SS Iyer,SM Curran,N Wadhera,2,0,2,,0,0,0,0,0,False,,,,middle
+2,Punjab Kings,14,5,SS Iyer,SM Curran,N Wadhera,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Punjab Kings,14,6,SS Iyer,SM Curran,N Wadhera,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Punjab Kings,15,1,SS Iyer,M Pathirana,N Wadhera,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Punjab Kings,15,2,N Wadhera,M Pathirana,SS Iyer,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Punjab Kings,15,3,N Wadhera,M Pathirana,SS Iyer,0,0,0,,0,0,0,0,0,True,caught,N Wadhera,RA Jadeja,middle
+2,Punjab Kings,15,4,Shashank Singh,M Pathirana,SS Iyer,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Punjab Kings,15,5,Shashank Singh,M Pathirana,SS Iyer,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Punjab Kings,15,6,SS Iyer,M Pathirana,Shashank Singh,2,0,2,,0,0,0,0,0,False,,,,middle
 2,Punjab Kings,16,1,Shashank Singh,Noor Ahmad,SS Iyer,6,0,6,,0,0,0,0,0,False,,,,death
 2,Punjab Kings,16,2,Shashank Singh,Noor Ahmad,SS Iyer,0,0,0,,0,0,0,0,0,False,,,,death
 2,Punjab Kings,16,3,Shashank Singh,Noor Ahmad,SS Iyer,1,0,1,,0,0,0,0,0,False,,,,death

@@ -96,7 +96,7 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 1,Kolkata Knight Riders,15,4,AD Russell,Rasikh Salam,SS Iyer,6,0,6,,0,0,0,0,0,False,,,,middle
 1,Kolkata Knight Riders,15,5,AD Russell,Rasikh Salam,SS Iyer,4,0,4,,0,0,0,0,0,False,,,,middle
 1,Kolkata Knight Riders,15,6,AD Russell,Rasikh Salam,SS Iyer,1,0,1,,0,0,0,0,0,False,,,,middle
-1,Kolkata Knight Riders,16,1.wides,AD Russell,KK Ahmed,SS Iyer,0,1,1,wides,1,0,0,0,0,False,,,,middle
+1,Kolkata Knight Riders,16,1.wides,AD Russell,KK Ahmed,SS Iyer,0,1,1,wides,1,0,0,0,0,False,,,,death
 1,Kolkata Knight Riders,16,1,AD Russell,KK Ahmed,SS Iyer,0,0,0,,0,0,0,0,0,False,,,,death
 1,Kolkata Knight Riders,16,2,AD Russell,KK Ahmed,SS Iyer,6,0,6,,0,0,0,0,0,False,,,,death
 1,Kolkata Knight Riders,16,3.wides,AD Russell,KK Ahmed,SS Iyer,0,1,1,wides,1,0,0,0,0,False,,,,death
@@ -165,12 +165,12 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Delhi Capitals,5,5,T Stubbs,MA Starc,RR Pant,1,0,1,,0,0,0,0,0,False,,,,powerplay
 2,Delhi Capitals,5,6,RR Pant,MA Starc,T Stubbs,6,0,6,,0,0,0,0,0,False,,,,powerplay
 2,Delhi Capitals,6,1,T Stubbs,VG Arora,RR Pant,0,0,0,,0,0,0,0,0,False,,,,powerplay
-2,Delhi Capitals,6,2,T Stubbs,VG Arora,RR Pant,4,0,4,,0,0,0,0,0,False,,,,middle
-2,Delhi Capitals,6,3,T Stubbs,VG Arora,RR Pant,4,0,4,,0,0,0,0,0,False,,,,middle
-2,Delhi Capitals,6,4,T Stubbs,VG Arora,RR Pant,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Delhi Capitals,6,5,T Stubbs,VG Arora,RR Pant,1,0,1,,0,0,0,0,0,False,,,,middle
-2,Delhi Capitals,6,6.wides,RR Pant,VG Arora,T Stubbs,0,1,1,wides,1,0,0,0,0,False,,,,middle
-2,Delhi Capitals,6,6,RR Pant,VG Arora,T Stubbs,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Delhi Capitals,6,2,T Stubbs,VG Arora,RR Pant,4,0,4,,0,0,0,0,0,False,,,,powerplay
+2,Delhi Capitals,6,3,T Stubbs,VG Arora,RR Pant,4,0,4,,0,0,0,0,0,False,,,,powerplay
+2,Delhi Capitals,6,4,T Stubbs,VG Arora,RR Pant,0,0,0,,0,0,0,0,0,False,,,,powerplay
+2,Delhi Capitals,6,5,T Stubbs,VG Arora,RR Pant,1,0,1,,0,0,0,0,0,False,,,,powerplay
+2,Delhi Capitals,6,6.wides,RR Pant,VG Arora,T Stubbs,0,1,1,wides,1,0,0,0,0,False,,,,powerplay
+2,Delhi Capitals,6,6,RR Pant,VG Arora,T Stubbs,1,0,1,,0,0,0,0,0,False,,,,powerplay
 2,Delhi Capitals,7,1,RR Pant,AD Russell,T Stubbs,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Delhi Capitals,7,2,T Stubbs,AD Russell,RR Pant,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Delhi Capitals,7,3,T Stubbs,AD Russell,RR Pant,1,0,1,,0,0,0,0,0,False,,,,middle
@@ -203,31 +203,31 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Delhi Capitals,11,5,RR Pant,CV Varun,T Stubbs,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Delhi Capitals,11,6,T Stubbs,CV Varun,RR Pant,4,0,4,,0,0,0,0,0,False,,,,middle
 2,Delhi Capitals,12,1,RR Pant,VR Iyer,T Stubbs,4,0,4,,0,0,0,0,0,False,,,,middle
-2,Delhi Capitals,12,2,RR Pant,VR Iyer,T Stubbs,6,0,6,,0,0,0,0,0,False,,,,death
-2,Delhi Capitals,12,3,RR Pant,VR Iyer,T Stubbs,6,0,6,,0,0,0,0,0,False,,,,death
-2,Delhi Capitals,12,4,RR Pant,VR Iyer,T Stubbs,4,0,4,,0,0,0,0,0,False,,,,death
-2,Delhi Capitals,12,5,RR Pant,VR Iyer,T Stubbs,4,0,4,,0,0,0,0,0,False,,,,death
-2,Delhi Capitals,12,6,RR Pant,VR Iyer,T Stubbs,4,0,4,,0,0,0,0,0,False,,,,death
-2,Delhi Capitals,13,1,T Stubbs,CV Varun,RR Pant,1,0,1,,0,0,0,0,0,False,,,,death
-2,Delhi Capitals,13,2,RR Pant,CV Varun,T Stubbs,0,0,0,,0,0,0,0,0,True,caught,RR Pant,SS Iyer,death
-2,Delhi Capitals,13,3,AR Patel,CV Varun,T Stubbs,0,0,0,,0,0,0,0,0,True,caught,AR Patel,MK Pandey,death
-2,Delhi Capitals,13,4.wides,Sumit Kumar,CV Varun,T Stubbs,0,1,1,wides,1,0,0,0,0,False,,,,death
-2,Delhi Capitals,13,4,Sumit Kumar,CV Varun,T Stubbs,0,0,0,,0,0,0,0,0,False,,,,death
-2,Delhi Capitals,13,5,Sumit Kumar,CV Varun,T Stubbs,1,0,1,,0,0,0,0,0,False,,,,death
-2,Delhi Capitals,13,6,T Stubbs,CV Varun,Sumit Kumar,1,0,1,,0,0,0,0,0,False,,,,death
-2,Delhi Capitals,14,1,T Stubbs,SP Narine,Sumit Kumar,0,0,0,,0,0,0,0,0,False,,,,death
-2,Delhi Capitals,14,2,T Stubbs,SP Narine,Sumit Kumar,6,0,6,,0,0,0,0,0,False,,,,death
-2,Delhi Capitals,14,3,T Stubbs,SP Narine,Sumit Kumar,6,0,6,,0,0,0,0,0,False,,,,death
-2,Delhi Capitals,14,4,T Stubbs,SP Narine,Sumit Kumar,1,0,1,,0,0,0,0,0,False,,,,death
-2,Delhi Capitals,14,5,Sumit Kumar,SP Narine,T Stubbs,0,0,0,,0,0,0,0,0,False,,,,death
-2,Delhi Capitals,14,6,Sumit Kumar,SP Narine,T Stubbs,6,0,6,,0,0,0,0,0,False,,,,death
-2,Delhi Capitals,15,1,T Stubbs,CV Varun,Sumit Kumar,1,0,1,,0,0,0,0,0,False,,,,death
-2,Delhi Capitals,15,2,Sumit Kumar,CV Varun,T Stubbs,0,1,1,legbyes,0,0,0,1,0,False,,,,death
-2,Delhi Capitals,15,"3.byes, noballs",T Stubbs,CV Varun,Sumit Kumar,0,5,5,"byes, noballs",0,1,4,0,0,False,,,,death
-2,Delhi Capitals,15,3,T Stubbs,CV Varun,Sumit Kumar,0,0,0,,0,0,0,0,0,False,,,,death
-2,Delhi Capitals,15,4,T Stubbs,CV Varun,Sumit Kumar,4,0,4,,0,0,0,0,0,False,,,,death
-2,Delhi Capitals,15,5,T Stubbs,CV Varun,Sumit Kumar,0,0,0,,0,0,0,0,0,True,caught,T Stubbs,MA Starc,death
-2,Delhi Capitals,15,6,Rasikh Salam,CV Varun,Sumit Kumar,0,0,0,,0,0,0,0,0,False,,,,death
+2,Delhi Capitals,12,2,RR Pant,VR Iyer,T Stubbs,6,0,6,,0,0,0,0,0,False,,,,middle
+2,Delhi Capitals,12,3,RR Pant,VR Iyer,T Stubbs,6,0,6,,0,0,0,0,0,False,,,,middle
+2,Delhi Capitals,12,4,RR Pant,VR Iyer,T Stubbs,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Delhi Capitals,12,5,RR Pant,VR Iyer,T Stubbs,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Delhi Capitals,12,6,RR Pant,VR Iyer,T Stubbs,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Delhi Capitals,13,1,T Stubbs,CV Varun,RR Pant,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Delhi Capitals,13,2,RR Pant,CV Varun,T Stubbs,0,0,0,,0,0,0,0,0,True,caught,RR Pant,SS Iyer,middle
+2,Delhi Capitals,13,3,AR Patel,CV Varun,T Stubbs,0,0,0,,0,0,0,0,0,True,caught,AR Patel,MK Pandey,middle
+2,Delhi Capitals,13,4.wides,Sumit Kumar,CV Varun,T Stubbs,0,1,1,wides,1,0,0,0,0,False,,,,middle
+2,Delhi Capitals,13,4,Sumit Kumar,CV Varun,T Stubbs,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Delhi Capitals,13,5,Sumit Kumar,CV Varun,T Stubbs,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Delhi Capitals,13,6,T Stubbs,CV Varun,Sumit Kumar,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Delhi Capitals,14,1,T Stubbs,SP Narine,Sumit Kumar,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Delhi Capitals,14,2,T Stubbs,SP Narine,Sumit Kumar,6,0,6,,0,0,0,0,0,False,,,,middle
+2,Delhi Capitals,14,3,T Stubbs,SP Narine,Sumit Kumar,6,0,6,,0,0,0,0,0,False,,,,middle
+2,Delhi Capitals,14,4,T Stubbs,SP Narine,Sumit Kumar,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Delhi Capitals,14,5,Sumit Kumar,SP Narine,T Stubbs,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Delhi Capitals,14,6,Sumit Kumar,SP Narine,T Stubbs,6,0,6,,0,0,0,0,0,False,,,,middle
+2,Delhi Capitals,15,1,T Stubbs,CV Varun,Sumit Kumar,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Delhi Capitals,15,2,Sumit Kumar,CV Varun,T Stubbs,0,1,1,legbyes,0,0,0,1,0,False,,,,middle
+2,Delhi Capitals,15,"3.byes, noballs",T Stubbs,CV Varun,Sumit Kumar,0,5,5,"byes, noballs",0,1,4,0,0,False,,,,middle
+2,Delhi Capitals,15,3,T Stubbs,CV Varun,Sumit Kumar,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Delhi Capitals,15,4,T Stubbs,CV Varun,Sumit Kumar,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Delhi Capitals,15,5,T Stubbs,CV Varun,Sumit Kumar,0,0,0,,0,0,0,0,0,True,caught,T Stubbs,MA Starc,middle
+2,Delhi Capitals,15,6,Rasikh Salam,CV Varun,Sumit Kumar,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Delhi Capitals,16,1,Sumit Kumar,SP Narine,Rasikh Salam,0,0,0,,0,0,0,0,0,True,caught,Sumit Kumar,MK Pandey,death
 2,Delhi Capitals,16,2,A Nortje,SP Narine,Rasikh Salam,0,0,0,,0,0,0,0,0,False,,,,death
 2,Delhi Capitals,16,3,A Nortje,SP Narine,Rasikh Salam,1,0,1,,0,0,0,0,0,False,,,,death

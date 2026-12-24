@@ -156,8 +156,8 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Kings XI Punjab,6,2,Mandeep Singh,CV Varun,KL Rahul,0,0,0,,0,0,0,0,0,False,,,,powerplay
 2,Kings XI Punjab,6,3,Mandeep Singh,CV Varun,KL Rahul,0,0,0,,0,0,0,0,0,False,,,,powerplay
 2,Kings XI Punjab,6,4,Mandeep Singh,CV Varun,KL Rahul,1,0,1,,0,0,0,0,0,False,,,,powerplay
-2,Kings XI Punjab,6,5,KL Rahul,CV Varun,Mandeep Singh,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Kings XI Punjab,6,6,KL Rahul,CV Varun,Mandeep Singh,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,6,5,KL Rahul,CV Varun,Mandeep Singh,0,0,0,,0,0,0,0,0,False,,,,powerplay
+2,Kings XI Punjab,6,6,KL Rahul,CV Varun,Mandeep Singh,1,0,1,,0,0,0,0,0,False,,,,powerplay
 2,Kings XI Punjab,7,1,KL Rahul,SP Narine,Mandeep Singh,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Kings XI Punjab,7,2,KL Rahul,SP Narine,Mandeep Singh,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Kings XI Punjab,7,3,Mandeep Singh,SP Narine,KL Rahul,0,0,0,,0,0,0,0,0,False,,,,middle
@@ -195,24 +195,24 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Kings XI Punjab,12,5,CH Gayle,LH Ferguson,Mandeep Singh,4,0,4,,0,0,0,0,0,False,,,,middle
 2,Kings XI Punjab,12,6,CH Gayle,LH Ferguson,Mandeep Singh,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Kings XI Punjab,13,1,CH Gayle,SP Narine,Mandeep Singh,1,0,1,,0,0,0,0,0,False,,,,middle
-2,Kings XI Punjab,13,2,Mandeep Singh,SP Narine,CH Gayle,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,13,3,CH Gayle,SP Narine,Mandeep Singh,6,0,6,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,13,4,CH Gayle,SP Narine,Mandeep Singh,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,13,5,CH Gayle,SP Narine,Mandeep Singh,2,0,2,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,13,6,CH Gayle,SP Narine,Mandeep Singh,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,14,1,Mandeep Singh,LH Ferguson,CH Gayle,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,14,2,CH Gayle,LH Ferguson,Mandeep Singh,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,14,3,CH Gayle,LH Ferguson,Mandeep Singh,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,14,4,Mandeep Singh,LH Ferguson,CH Gayle,4,0,4,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,14,5,Mandeep Singh,LH Ferguson,CH Gayle,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,14,6.wides,Mandeep Singh,LH Ferguson,CH Gayle,0,1,1,wides,1,0,0,0,0,False,,,,death
-2,Kings XI Punjab,14,6,Mandeep Singh,LH Ferguson,CH Gayle,0,1,1,legbyes,0,0,0,1,0,False,,,,death
-2,Kings XI Punjab,15,1,Mandeep Singh,CV Varun,CH Gayle,4,0,4,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,15,2,Mandeep Singh,CV Varun,CH Gayle,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,15,3,Mandeep Singh,CV Varun,CH Gayle,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,15,4,CH Gayle,CV Varun,Mandeep Singh,2,0,2,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,15,5,CH Gayle,CV Varun,Mandeep Singh,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,15,6,Mandeep Singh,CV Varun,CH Gayle,1,0,1,,0,0,0,0,0,False,,,,death
+2,Kings XI Punjab,13,2,Mandeep Singh,SP Narine,CH Gayle,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,13,3,CH Gayle,SP Narine,Mandeep Singh,6,0,6,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,13,4,CH Gayle,SP Narine,Mandeep Singh,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,13,5,CH Gayle,SP Narine,Mandeep Singh,2,0,2,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,13,6,CH Gayle,SP Narine,Mandeep Singh,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,14,1,Mandeep Singh,LH Ferguson,CH Gayle,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,14,2,CH Gayle,LH Ferguson,Mandeep Singh,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,14,3,CH Gayle,LH Ferguson,Mandeep Singh,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,14,4,Mandeep Singh,LH Ferguson,CH Gayle,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,14,5,Mandeep Singh,LH Ferguson,CH Gayle,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,14,6.wides,Mandeep Singh,LH Ferguson,CH Gayle,0,1,1,wides,1,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,14,6,Mandeep Singh,LH Ferguson,CH Gayle,0,1,1,legbyes,0,0,0,1,0,False,,,,middle
+2,Kings XI Punjab,15,1,Mandeep Singh,CV Varun,CH Gayle,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,15,2,Mandeep Singh,CV Varun,CH Gayle,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,15,3,Mandeep Singh,CV Varun,CH Gayle,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,15,4,CH Gayle,CV Varun,Mandeep Singh,2,0,2,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,15,5,CH Gayle,CV Varun,Mandeep Singh,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,15,6,Mandeep Singh,CV Varun,CH Gayle,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Kings XI Punjab,16,1,Mandeep Singh,M Prasidh Krishna,CH Gayle,0,0,0,,0,0,0,0,0,False,,,,death
 2,Kings XI Punjab,16,2,Mandeep Singh,M Prasidh Krishna,CH Gayle,4,0,4,,0,0,0,0,0,False,,,,death
 2,Kings XI Punjab,16,3,Mandeep Singh,M Prasidh Krishna,CH Gayle,0,0,0,,0,0,0,0,0,False,,,,death

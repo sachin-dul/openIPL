@@ -159,7 +159,7 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Royal Challengers Bangalore,6,3,V Kohli,T Natarajan,F du Plessis,0,0,0,,0,0,0,0,0,False,,,,powerplay
 2,Royal Challengers Bangalore,6,4,V Kohli,T Natarajan,F du Plessis,1,0,1,,0,0,0,0,0,False,,,,powerplay
 2,Royal Challengers Bangalore,6,5,F du Plessis,T Natarajan,V Kohli,0,0,0,,0,0,0,0,0,False,,,,powerplay
-2,Royal Challengers Bangalore,6,6,F du Plessis,T Natarajan,V Kohli,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,6,6,F du Plessis,T Natarajan,V Kohli,1,0,1,,0,0,0,0,0,False,,,,powerplay
 2,Royal Challengers Bangalore,7,1,F du Plessis,Nithish Kumar Reddy,V Kohli,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Royal Challengers Bangalore,7,2,V Kohli,Nithish Kumar Reddy,F du Plessis,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Royal Challengers Bangalore,7,3,V Kohli,Nithish Kumar Reddy,F du Plessis,4,0,4,,0,0,0,0,0,False,,,,middle
@@ -200,22 +200,22 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Royal Challengers Bangalore,13,1,V Kohli,Mayank Dagar,F du Plessis,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Royal Challengers Bangalore,13,2,V Kohli,Mayank Dagar,F du Plessis,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Royal Challengers Bangalore,13,3,V Kohli,Mayank Dagar,F du Plessis,6,0,6,,0,0,0,0,0,False,,,,middle
-2,Royal Challengers Bangalore,13,4,V Kohli,Mayank Dagar,F du Plessis,1,0,1,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,13,5,F du Plessis,Mayank Dagar,V Kohli,1,0,1,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,13,6,V Kohli,Mayank Dagar,F du Plessis,1,0,1,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,14,1,V Kohli,Abhishek Sharma,F du Plessis,1,0,1,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,14,2,F du Plessis,Abhishek Sharma,V Kohli,4,0,4,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,14,3,F du Plessis,Abhishek Sharma,V Kohli,1,0,1,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,14,4,V Kohli,Abhishek Sharma,F du Plessis,0,2,2,byes,0,0,2,0,0,False,,,,death
-2,Royal Challengers Bangalore,14,5,V Kohli,Abhishek Sharma,F du Plessis,1,0,1,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,14,6,F du Plessis,Abhishek Sharma,V Kohli,6,0,6,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,15,1.wides,V Kohli,B Kumar,F du Plessis,0,1,1,wides,1,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,15,1,V Kohli,B Kumar,F du Plessis,4,0,4,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,15,2,V Kohli,B Kumar,F du Plessis,4,0,4,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,15,3,V Kohli,B Kumar,F du Plessis,0,0,0,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,15,4,V Kohli,B Kumar,F du Plessis,4,0,4,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,15,5,V Kohli,B Kumar,F du Plessis,4,0,4,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,15,6,V Kohli,B Kumar,F du Plessis,1,0,1,,0,0,0,0,0,False,,,,death
+2,Royal Challengers Bangalore,13,4,V Kohli,Mayank Dagar,F du Plessis,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,13,5,F du Plessis,Mayank Dagar,V Kohli,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,13,6,V Kohli,Mayank Dagar,F du Plessis,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,14,1,V Kohli,Abhishek Sharma,F du Plessis,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,14,2,F du Plessis,Abhishek Sharma,V Kohli,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,14,3,F du Plessis,Abhishek Sharma,V Kohli,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,14,4,V Kohli,Abhishek Sharma,F du Plessis,0,2,2,byes,0,0,2,0,0,False,,,,middle
+2,Royal Challengers Bangalore,14,5,V Kohli,Abhishek Sharma,F du Plessis,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,14,6,F du Plessis,Abhishek Sharma,V Kohli,6,0,6,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,15,1.wides,V Kohli,B Kumar,F du Plessis,0,1,1,wides,1,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,15,1,V Kohli,B Kumar,F du Plessis,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,15,2,V Kohli,B Kumar,F du Plessis,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,15,3,V Kohli,B Kumar,F du Plessis,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,15,4,V Kohli,B Kumar,F du Plessis,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,15,5,V Kohli,B Kumar,F du Plessis,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,15,6,V Kohli,B Kumar,F du Plessis,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Royal Challengers Bangalore,16,1,V Kohli,Mayank Dagar,F du Plessis,1,0,1,,0,0,0,0,0,False,,,,death
 2,Royal Challengers Bangalore,16,2,F du Plessis,Mayank Dagar,V Kohli,1,0,1,,0,0,0,0,0,False,,,,death
 2,Royal Challengers Bangalore,16,3,V Kohli,Mayank Dagar,F du Plessis,1,0,1,,0,0,0,0,0,False,,,,death

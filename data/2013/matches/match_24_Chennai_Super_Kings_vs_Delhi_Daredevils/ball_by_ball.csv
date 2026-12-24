@@ -160,10 +160,10 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Delhi Daredevils,5,6,DPMD Jayawardene,CH Morris,V Sehwag,0,0,0,,0,0,0,0,0,True,lbw,DPMD Jayawardene,,powerplay
 2,Delhi Daredevils,6,1,V Sehwag,MM Sharma,BMAJ Mendis,0,0,0,,0,0,0,0,0,True,caught,V Sehwag,MEK Hussey,powerplay
 2,Delhi Daredevils,6,2,KM Jadhav,MM Sharma,BMAJ Mendis,0,0,0,,0,0,0,0,0,False,,,,powerplay
-2,Delhi Daredevils,6,3,KM Jadhav,MM Sharma,BMAJ Mendis,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Delhi Daredevils,6,4,KM Jadhav,MM Sharma,BMAJ Mendis,1,0,1,,0,0,0,0,0,False,,,,middle
-2,Delhi Daredevils,6,5,BMAJ Mendis,MM Sharma,KM Jadhav,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Delhi Daredevils,6,6,BMAJ Mendis,MM Sharma,KM Jadhav,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Delhi Daredevils,6,3,KM Jadhav,MM Sharma,BMAJ Mendis,0,0,0,,0,0,0,0,0,False,,,,powerplay
+2,Delhi Daredevils,6,4,KM Jadhav,MM Sharma,BMAJ Mendis,1,0,1,,0,0,0,0,0,False,,,,powerplay
+2,Delhi Daredevils,6,5,BMAJ Mendis,MM Sharma,KM Jadhav,0,0,0,,0,0,0,0,0,False,,,,powerplay
+2,Delhi Daredevils,6,6,BMAJ Mendis,MM Sharma,KM Jadhav,1,0,1,,0,0,0,0,0,False,,,,powerplay
 2,Delhi Daredevils,7,1,BMAJ Mendis,JA Morkel,KM Jadhav,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Delhi Daredevils,7,2,BMAJ Mendis,JA Morkel,KM Jadhav,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Delhi Daredevils,7,3,BMAJ Mendis,JA Morkel,KM Jadhav,1,0,1,,0,0,0,0,0,False,,,,middle
@@ -196,28 +196,28 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Delhi Daredevils,11,6,IK Pathan,RA Jadeja,KM Jadhav,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Delhi Daredevils,12,1,KM Jadhav,R Ashwin,IK Pathan,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Delhi Daredevils,12,2,IK Pathan,R Ashwin,KM Jadhav,1,0,1,,0,0,0,0,0,False,,,,middle
-2,Delhi Daredevils,12,3,KM Jadhav,R Ashwin,IK Pathan,1,0,1,,0,0,0,0,0,False,,,,death
-2,Delhi Daredevils,12,4,IK Pathan,R Ashwin,KM Jadhav,1,0,1,,0,0,0,0,0,False,,,,death
-2,Delhi Daredevils,12,5,KM Jadhav,R Ashwin,IK Pathan,0,0,0,,0,0,0,0,0,False,,,,death
-2,Delhi Daredevils,12,6,KM Jadhav,R Ashwin,IK Pathan,1,0,1,,0,0,0,0,0,False,,,,death
-2,Delhi Daredevils,13,1,KM Jadhav,RA Jadeja,IK Pathan,1,0,1,,0,0,0,0,0,False,,,,death
-2,Delhi Daredevils,13,2,IK Pathan,RA Jadeja,KM Jadhav,0,0,0,,0,0,0,0,0,True,caught,IK Pathan,DJ Bravo,death
-2,Delhi Daredevils,13,3,AB Agarkar,RA Jadeja,KM Jadhav,0,0,0,,0,0,0,0,0,False,,,,death
-2,Delhi Daredevils,13,4,AB Agarkar,RA Jadeja,KM Jadhav,1,0,1,,0,0,0,0,0,False,,,,death
-2,Delhi Daredevils,13,5,KM Jadhav,RA Jadeja,AB Agarkar,1,0,1,,0,0,0,0,0,False,,,,death
-2,Delhi Daredevils,13,6,AB Agarkar,RA Jadeja,KM Jadhav,1,0,1,,0,0,0,0,0,False,,,,death
-2,Delhi Daredevils,14,1,AB Agarkar,R Ashwin,KM Jadhav,0,0,0,,0,0,0,0,0,False,,,,death
-2,Delhi Daredevils,14,2,AB Agarkar,R Ashwin,KM Jadhav,1,0,1,,0,0,0,0,0,False,,,,death
-2,Delhi Daredevils,14,3,KM Jadhav,R Ashwin,AB Agarkar,1,0,1,,0,0,0,0,0,False,,,,death
-2,Delhi Daredevils,14,4,AB Agarkar,R Ashwin,KM Jadhav,0,0,0,,0,0,0,0,0,False,,,,death
-2,Delhi Daredevils,14,5,AB Agarkar,R Ashwin,KM Jadhav,0,0,0,,0,0,0,0,0,True,caught,AB Agarkar,DJ Bravo,death
-2,Delhi Daredevils,14,6,KM Jadhav,R Ashwin,M Morkel,0,0,0,,0,0,0,0,0,False,,,,death
-2,Delhi Daredevils,15,1,M Morkel,RA Jadeja,KM Jadhav,1,0,1,,0,0,0,0,0,False,,,,death
-2,Delhi Daredevils,15,2,KM Jadhav,RA Jadeja,M Morkel,4,0,4,,0,0,0,0,0,False,,,,death
-2,Delhi Daredevils,15,3,KM Jadhav,RA Jadeja,M Morkel,0,0,0,,0,0,0,0,0,False,,,,death
-2,Delhi Daredevils,15,4,KM Jadhav,RA Jadeja,M Morkel,1,0,1,,0,0,0,0,0,False,,,,death
-2,Delhi Daredevils,15,5,M Morkel,RA Jadeja,KM Jadhav,1,0,1,,0,0,0,0,0,False,,,,death
-2,Delhi Daredevils,15,6,KM Jadhav,RA Jadeja,M Morkel,0,0,0,,0,0,0,0,0,False,,,,death
+2,Delhi Daredevils,12,3,KM Jadhav,R Ashwin,IK Pathan,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Delhi Daredevils,12,4,IK Pathan,R Ashwin,KM Jadhav,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Delhi Daredevils,12,5,KM Jadhav,R Ashwin,IK Pathan,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Delhi Daredevils,12,6,KM Jadhav,R Ashwin,IK Pathan,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Delhi Daredevils,13,1,KM Jadhav,RA Jadeja,IK Pathan,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Delhi Daredevils,13,2,IK Pathan,RA Jadeja,KM Jadhav,0,0,0,,0,0,0,0,0,True,caught,IK Pathan,DJ Bravo,middle
+2,Delhi Daredevils,13,3,AB Agarkar,RA Jadeja,KM Jadhav,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Delhi Daredevils,13,4,AB Agarkar,RA Jadeja,KM Jadhav,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Delhi Daredevils,13,5,KM Jadhav,RA Jadeja,AB Agarkar,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Delhi Daredevils,13,6,AB Agarkar,RA Jadeja,KM Jadhav,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Delhi Daredevils,14,1,AB Agarkar,R Ashwin,KM Jadhav,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Delhi Daredevils,14,2,AB Agarkar,R Ashwin,KM Jadhav,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Delhi Daredevils,14,3,KM Jadhav,R Ashwin,AB Agarkar,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Delhi Daredevils,14,4,AB Agarkar,R Ashwin,KM Jadhav,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Delhi Daredevils,14,5,AB Agarkar,R Ashwin,KM Jadhav,0,0,0,,0,0,0,0,0,True,caught,AB Agarkar,DJ Bravo,middle
+2,Delhi Daredevils,14,6,KM Jadhav,R Ashwin,M Morkel,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Delhi Daredevils,15,1,M Morkel,RA Jadeja,KM Jadhav,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Delhi Daredevils,15,2,KM Jadhav,RA Jadeja,M Morkel,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Delhi Daredevils,15,3,KM Jadhav,RA Jadeja,M Morkel,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Delhi Daredevils,15,4,KM Jadhav,RA Jadeja,M Morkel,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Delhi Daredevils,15,5,M Morkel,RA Jadeja,KM Jadhav,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Delhi Daredevils,15,6,KM Jadhav,RA Jadeja,M Morkel,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Delhi Daredevils,16,1,M Morkel,R Ashwin,KM Jadhav,0,0,0,,0,0,0,0,0,False,,,,death
 2,Delhi Daredevils,16,2,M Morkel,R Ashwin,KM Jadhav,0,0,0,,0,0,0,0,0,True,bowled,M Morkel,,death
 2,Delhi Daredevils,16,3,S Nadeem,R Ashwin,KM Jadhav,0,0,0,,0,0,0,0,0,False,,,,death

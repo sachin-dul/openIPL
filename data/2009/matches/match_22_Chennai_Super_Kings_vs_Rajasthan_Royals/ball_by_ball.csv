@@ -158,7 +158,7 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Rajasthan Royals,6,3,SA Asnodkar,JA Morkel,RJ Quiney,0,0,0,,0,0,0,0,0,True,hit wicket,SA Asnodkar,,powerplay
 2,Rajasthan Royals,6,4,RA Jadeja,JA Morkel,RJ Quiney,1,0,1,,0,0,0,0,0,False,,,,powerplay
 2,Rajasthan Royals,6,5,RJ Quiney,JA Morkel,RA Jadeja,4,0,4,,0,0,0,0,0,False,,,,powerplay
-2,Rajasthan Royals,6,6,RJ Quiney,JA Morkel,RA Jadeja,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Rajasthan Royals,6,6,RJ Quiney,JA Morkel,RA Jadeja,4,0,4,,0,0,0,0,0,False,,,,powerplay
 2,Rajasthan Royals,7,1,RA Jadeja,M Muralitharan,RJ Quiney,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Rajasthan Royals,7,2,RA Jadeja,M Muralitharan,RJ Quiney,2,0,2,,0,0,0,0,0,False,,,,middle
 2,Rajasthan Royals,7,3,RA Jadeja,M Muralitharan,RJ Quiney,0,1,1,legbyes,0,0,0,1,0,False,,,,middle
@@ -200,20 +200,20 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Rajasthan Royals,13,2,RA Jadeja,L Balaji,YK Pathan,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Rajasthan Royals,13,3,RA Jadeja,L Balaji,YK Pathan,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Rajasthan Royals,13,4,YK Pathan,L Balaji,RA Jadeja,4,0,4,,0,0,0,0,0,False,,,,middle
-2,Rajasthan Royals,13,5,YK Pathan,L Balaji,RA Jadeja,0,0,0,,0,0,0,0,0,False,,,,death
-2,Rajasthan Royals,13,6,YK Pathan,L Balaji,RA Jadeja,0,0,0,,0,0,0,0,0,True,caught,YK Pathan,SK Raina,death
-2,Rajasthan Royals,14,1,RA Jadeja,JA Morkel,AD Mascarenhas,1,0,1,,0,0,0,0,0,False,,,,death
-2,Rajasthan Royals,14,2,AD Mascarenhas,JA Morkel,RA Jadeja,1,0,1,,0,0,0,0,0,False,,,,death
-2,Rajasthan Royals,14,3,RA Jadeja,JA Morkel,AD Mascarenhas,1,0,1,,0,0,0,0,0,False,,,,death
-2,Rajasthan Royals,14,4,AD Mascarenhas,JA Morkel,RA Jadeja,0,0,0,,0,0,0,0,0,False,,,,death
-2,Rajasthan Royals,14,5,AD Mascarenhas,JA Morkel,RA Jadeja,2,0,2,,0,0,0,0,0,False,,,,death
-2,Rajasthan Royals,14,6,AD Mascarenhas,JA Morkel,RA Jadeja,0,0,0,,0,0,0,0,0,False,,,,death
-2,Rajasthan Royals,15,1,RA Jadeja,JDP Oram,AD Mascarenhas,1,0,1,,0,0,0,0,0,False,,,,death
-2,Rajasthan Royals,15,2,AD Mascarenhas,JDP Oram,RA Jadeja,0,0,0,,0,0,0,0,0,False,,,,death
-2,Rajasthan Royals,15,3,AD Mascarenhas,JDP Oram,RA Jadeja,1,0,1,,0,0,0,0,0,False,,,,death
-2,Rajasthan Royals,15,4,RA Jadeja,JDP Oram,AD Mascarenhas,1,0,1,,0,0,0,0,0,False,,,,death
-2,Rajasthan Royals,15,5,AD Mascarenhas,JDP Oram,RA Jadeja,4,0,4,,0,0,0,0,0,False,,,,death
-2,Rajasthan Royals,15,6,AD Mascarenhas,JDP Oram,RA Jadeja,0,0,0,,0,0,0,0,0,True,caught,AD Mascarenhas,M Muralitharan,death
+2,Rajasthan Royals,13,5,YK Pathan,L Balaji,RA Jadeja,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Rajasthan Royals,13,6,YK Pathan,L Balaji,RA Jadeja,0,0,0,,0,0,0,0,0,True,caught,YK Pathan,SK Raina,middle
+2,Rajasthan Royals,14,1,RA Jadeja,JA Morkel,AD Mascarenhas,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Rajasthan Royals,14,2,AD Mascarenhas,JA Morkel,RA Jadeja,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Rajasthan Royals,14,3,RA Jadeja,JA Morkel,AD Mascarenhas,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Rajasthan Royals,14,4,AD Mascarenhas,JA Morkel,RA Jadeja,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Rajasthan Royals,14,5,AD Mascarenhas,JA Morkel,RA Jadeja,2,0,2,,0,0,0,0,0,False,,,,middle
+2,Rajasthan Royals,14,6,AD Mascarenhas,JA Morkel,RA Jadeja,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Rajasthan Royals,15,1,RA Jadeja,JDP Oram,AD Mascarenhas,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Rajasthan Royals,15,2,AD Mascarenhas,JDP Oram,RA Jadeja,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Rajasthan Royals,15,3,AD Mascarenhas,JDP Oram,RA Jadeja,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Rajasthan Royals,15,4,RA Jadeja,JDP Oram,AD Mascarenhas,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Rajasthan Royals,15,5,AD Mascarenhas,JDP Oram,RA Jadeja,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Rajasthan Royals,15,6,AD Mascarenhas,JDP Oram,RA Jadeja,0,0,0,,0,0,0,0,0,True,caught,AD Mascarenhas,M Muralitharan,middle
 2,Rajasthan Royals,16,1,RA Jadeja,M Muralitharan,SK Warne,0,0,0,,0,0,0,0,0,False,,,,death
 2,Rajasthan Royals,16,2,RA Jadeja,M Muralitharan,SK Warne,6,0,6,,0,0,0,0,0,False,,,,death
 2,Rajasthan Royals,16,3,RA Jadeja,M Muralitharan,SK Warne,0,0,0,,0,0,0,0,0,False,,,,death

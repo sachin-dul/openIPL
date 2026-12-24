@@ -162,7 +162,7 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Sunrisers Hyderabad,6,3,Y Venugopal Rao,R Dhawan,KL Rahul,0,0,0,,0,0,0,0,0,False,,,,powerplay
 2,Sunrisers Hyderabad,6,4,Y Venugopal Rao,R Dhawan,KL Rahul,4,0,4,,0,0,0,0,0,False,,,,powerplay
 2,Sunrisers Hyderabad,6,5,Y Venugopal Rao,R Dhawan,KL Rahul,4,0,4,,0,0,0,0,0,False,,,,powerplay
-2,Sunrisers Hyderabad,6,6,Y Venugopal Rao,R Dhawan,KL Rahul,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,6,6,Y Venugopal Rao,R Dhawan,KL Rahul,1,0,1,,0,0,0,0,0,False,,,,powerplay
 2,Sunrisers Hyderabad,7,1,Y Venugopal Rao,Sandeep Sharma,KL Rahul,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Sunrisers Hyderabad,7,2,KL Rahul,Sandeep Sharma,Y Venugopal Rao,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Sunrisers Hyderabad,7,3,Y Venugopal Rao,Sandeep Sharma,KL Rahul,0,0,0,,0,0,0,0,0,False,,,,middle
@@ -203,21 +203,21 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Sunrisers Hyderabad,13,1,DJG Sammy,AR Patel,KL Rahul,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Sunrisers Hyderabad,13,2,DJG Sammy,AR Patel,KL Rahul,6,0,6,,0,0,0,0,0,False,,,,middle
 2,Sunrisers Hyderabad,13,3,DJG Sammy,AR Patel,KL Rahul,1,0,1,,0,0,0,0,0,False,,,,middle
-2,Sunrisers Hyderabad,13,4,KL Rahul,AR Patel,DJG Sammy,0,0,0,,0,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,13,5,KL Rahul,AR Patel,DJG Sammy,0,0,0,,0,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,13,6,KL Rahul,AR Patel,DJG Sammy,1,0,1,,0,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,14,1,KL Rahul,L Balaji,DJG Sammy,0,0,0,,0,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,14,2,KL Rahul,L Balaji,DJG Sammy,1,0,1,,0,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,14,3,DJG Sammy,L Balaji,KL Rahul,0,0,0,,0,0,0,0,0,True,caught,DJG Sammy,AR Patel,death
-2,Sunrisers Hyderabad,14,4,KV Sharma,L Balaji,KL Rahul,1,0,1,,0,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,14,5,KL Rahul,L Balaji,KV Sharma,0,0,0,,0,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,14,6,KL Rahul,L Balaji,KV Sharma,0,1,1,legbyes,0,0,0,1,0,False,,,,death
-2,Sunrisers Hyderabad,15,1,KL Rahul,AR Patel,KV Sharma,0,0,0,,0,0,0,0,0,True,caught,KL Rahul,DA Miller,death
-2,Sunrisers Hyderabad,15,2,KV Sharma,AR Patel,DW Steyn,1,0,1,,0,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,15,3,DW Steyn,AR Patel,KV Sharma,1,0,1,,0,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,15,4,KV Sharma,AR Patel,DW Steyn,1,0,1,,0,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,15,5,DW Steyn,AR Patel,KV Sharma,0,0,0,,0,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,15,6,DW Steyn,AR Patel,KV Sharma,1,0,1,,0,0,0,0,0,False,,,,death
+2,Sunrisers Hyderabad,13,4,KL Rahul,AR Patel,DJG Sammy,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,13,5,KL Rahul,AR Patel,DJG Sammy,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,13,6,KL Rahul,AR Patel,DJG Sammy,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,14,1,KL Rahul,L Balaji,DJG Sammy,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,14,2,KL Rahul,L Balaji,DJG Sammy,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,14,3,DJG Sammy,L Balaji,KL Rahul,0,0,0,,0,0,0,0,0,True,caught,DJG Sammy,AR Patel,middle
+2,Sunrisers Hyderabad,14,4,KV Sharma,L Balaji,KL Rahul,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,14,5,KL Rahul,L Balaji,KV Sharma,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,14,6,KL Rahul,L Balaji,KV Sharma,0,1,1,legbyes,0,0,0,1,0,False,,,,middle
+2,Sunrisers Hyderabad,15,1,KL Rahul,AR Patel,KV Sharma,0,0,0,,0,0,0,0,0,True,caught,KL Rahul,DA Miller,middle
+2,Sunrisers Hyderabad,15,2,KV Sharma,AR Patel,DW Steyn,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,15,3,DW Steyn,AR Patel,KV Sharma,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,15,4,KV Sharma,AR Patel,DW Steyn,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,15,5,DW Steyn,AR Patel,KV Sharma,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,15,6,DW Steyn,AR Patel,KV Sharma,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Sunrisers Hyderabad,16,1,DW Steyn,MG Johnson,KV Sharma,0,0,0,,0,0,0,0,0,False,,,,death
 2,Sunrisers Hyderabad,16,2,DW Steyn,MG Johnson,KV Sharma,0,0,0,,0,0,0,0,0,False,,,,death
 2,Sunrisers Hyderabad,16,3,DW Steyn,MG Johnson,KV Sharma,2,0,2,,0,0,0,0,0,False,,,,death

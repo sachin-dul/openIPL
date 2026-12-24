@@ -156,8 +156,8 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Kings XI Punjab,6,2,WP Saha,VR Aaron,V Sehwag,0,0,0,,0,0,0,0,0,False,,,,powerplay
 2,Kings XI Punjab,6,3,WP Saha,VR Aaron,V Sehwag,1,0,1,,0,0,0,0,0,False,,,,powerplay
 2,Kings XI Punjab,6,4,V Sehwag,VR Aaron,WP Saha,1,0,1,,0,0,0,0,0,False,,,,powerplay
-2,Kings XI Punjab,6,5,WP Saha,VR Aaron,V Sehwag,0,0,0,,0,0,0,0,0,True,caught,WP Saha,MA Starc,middle
-2,Kings XI Punjab,6,6,V Sehwag,VR Aaron,GJ Maxwell,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,6,5,WP Saha,VR Aaron,V Sehwag,0,0,0,,0,0,0,0,0,True,caught,WP Saha,MA Starc,powerplay
+2,Kings XI Punjab,6,6,V Sehwag,VR Aaron,GJ Maxwell,0,0,0,,0,0,0,0,0,False,,,,powerplay
 2,Kings XI Punjab,7,1,GJ Maxwell,YS Chahal,V Sehwag,2,0,2,,0,0,0,0,0,False,,,,middle
 2,Kings XI Punjab,7,2,GJ Maxwell,YS Chahal,V Sehwag,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Kings XI Punjab,7,3,V Sehwag,YS Chahal,GJ Maxwell,1,0,1,,0,0,0,0,0,False,,,,middle
@@ -198,23 +198,23 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Kings XI Punjab,12,5,DA Miller,JA Morkel,V Sehwag,4,0,4,,0,0,0,0,0,False,,,,middle
 2,Kings XI Punjab,12,6,DA Miller,JA Morkel,V Sehwag,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Kings XI Punjab,13,1,V Sehwag,YS Chahal,DA Miller,1,0,1,,0,0,0,0,0,False,,,,middle
-2,Kings XI Punjab,13,2,DA Miller,YS Chahal,V Sehwag,0,0,0,,0,0,0,0,0,True,caught,DA Miller,PA Patel,death
-2,Kings XI Punjab,13,3,GJ Bailey,YS Chahal,V Sehwag,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,13,4,GJ Bailey,YS Chahal,V Sehwag,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,13,5,V Sehwag,YS Chahal,GJ Bailey,2,0,2,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,13,6,V Sehwag,YS Chahal,GJ Bailey,0,0,0,,0,0,0,0,0,True,caught,V Sehwag,PA Patel,death
-2,Kings XI Punjab,14,1,GJ Bailey,AB Dinda,R Dhawan,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,14,2,R Dhawan,AB Dinda,GJ Bailey,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,14,3,R Dhawan,AB Dinda,GJ Bailey,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,14,4,R Dhawan,AB Dinda,GJ Bailey,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,14,5,R Dhawan,AB Dinda,GJ Bailey,4,0,4,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,14,6,R Dhawan,AB Dinda,GJ Bailey,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,15,1,GJ Bailey,Yuvraj Singh,R Dhawan,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,15,2,R Dhawan,Yuvraj Singh,GJ Bailey,4,0,4,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,15,3,R Dhawan,Yuvraj Singh,GJ Bailey,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,15,4,R Dhawan,Yuvraj Singh,GJ Bailey,2,0,2,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,15,5,R Dhawan,Yuvraj Singh,GJ Bailey,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,15,6,R Dhawan,Yuvraj Singh,GJ Bailey,1,0,1,,0,0,0,0,0,False,,,,death
+2,Kings XI Punjab,13,2,DA Miller,YS Chahal,V Sehwag,0,0,0,,0,0,0,0,0,True,caught,DA Miller,PA Patel,middle
+2,Kings XI Punjab,13,3,GJ Bailey,YS Chahal,V Sehwag,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,13,4,GJ Bailey,YS Chahal,V Sehwag,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,13,5,V Sehwag,YS Chahal,GJ Bailey,2,0,2,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,13,6,V Sehwag,YS Chahal,GJ Bailey,0,0,0,,0,0,0,0,0,True,caught,V Sehwag,PA Patel,middle
+2,Kings XI Punjab,14,1,GJ Bailey,AB Dinda,R Dhawan,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,14,2,R Dhawan,AB Dinda,GJ Bailey,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,14,3,R Dhawan,AB Dinda,GJ Bailey,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,14,4,R Dhawan,AB Dinda,GJ Bailey,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,14,5,R Dhawan,AB Dinda,GJ Bailey,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,14,6,R Dhawan,AB Dinda,GJ Bailey,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,15,1,GJ Bailey,Yuvraj Singh,R Dhawan,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,15,2,R Dhawan,Yuvraj Singh,GJ Bailey,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,15,3,R Dhawan,Yuvraj Singh,GJ Bailey,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,15,4,R Dhawan,Yuvraj Singh,GJ Bailey,2,0,2,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,15,5,R Dhawan,Yuvraj Singh,GJ Bailey,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,15,6,R Dhawan,Yuvraj Singh,GJ Bailey,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Kings XI Punjab,16,1,R Dhawan,MA Starc,GJ Bailey,0,0,0,,0,0,0,0,0,False,,,,death
 2,Kings XI Punjab,16,2,R Dhawan,MA Starc,GJ Bailey,1,0,1,,0,0,0,0,0,False,,,,death
 2,Kings XI Punjab,16,3,GJ Bailey,MA Starc,R Dhawan,0,0,0,,0,0,0,0,0,False,,,,death

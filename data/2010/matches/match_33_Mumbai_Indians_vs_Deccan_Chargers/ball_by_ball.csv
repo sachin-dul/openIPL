@@ -156,9 +156,9 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Deccan Chargers,6,1,VVS Laxman,DJ Bravo,AC Gilchrist,2,0,2,,0,0,0,0,0,False,,,,powerplay
 2,Deccan Chargers,6,2,VVS Laxman,DJ Bravo,AC Gilchrist,0,0,0,,0,0,0,0,0,False,,,,powerplay
 2,Deccan Chargers,6,3,VVS Laxman,DJ Bravo,AC Gilchrist,0,0,0,,0,0,0,0,0,False,,,,powerplay
-2,Deccan Chargers,6,4,VVS Laxman,DJ Bravo,AC Gilchrist,1,0,1,,0,0,0,0,0,False,,,,middle
-2,Deccan Chargers,6,5,AC Gilchrist,DJ Bravo,VVS Laxman,1,0,1,,0,0,0,0,0,True,run out,VVS Laxman,"KA Pollard, AT Rayudu",middle
-2,Deccan Chargers,6,6,A Symonds,DJ Bravo,AC Gilchrist,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Deccan Chargers,6,4,VVS Laxman,DJ Bravo,AC Gilchrist,1,0,1,,0,0,0,0,0,False,,,,powerplay
+2,Deccan Chargers,6,5,AC Gilchrist,DJ Bravo,VVS Laxman,1,0,1,,0,0,0,0,0,True,run out,VVS Laxman,"KA Pollard, AT Rayudu",powerplay
+2,Deccan Chargers,6,6,A Symonds,DJ Bravo,AC Gilchrist,0,0,0,,0,0,0,0,0,False,,,,powerplay
 2,Deccan Chargers,7,1,AC Gilchrist,Z Khan,A Symonds,0,0,0,,0,0,0,0,0,True,bowled,AC Gilchrist,,middle
 2,Deccan Chargers,7,2,RG Sharma,Z Khan,A Symonds,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Deccan Chargers,7,3,RG Sharma,Z Khan,A Symonds,1,0,1,,0,0,0,0,0,False,,,,middle
@@ -197,25 +197,25 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Deccan Chargers,12,3,A Symonds,R McLaren,MD Mishra,2,0,2,,0,0,0,0,0,False,,,,middle
 2,Deccan Chargers,12,4,A Symonds,R McLaren,MD Mishra,2,0,2,,0,0,0,0,0,False,,,,middle
 2,Deccan Chargers,12,5,A Symonds,R McLaren,MD Mishra,0,0,0,,0,0,0,0,0,True,bowled,A Symonds,,middle
-2,Deccan Chargers,12,6,TL Suman,R McLaren,MD Mishra,1,0,1,,0,0,0,0,0,False,,,,death
-2,Deccan Chargers,13,1,TL Suman,KA Pollard,MD Mishra,1,0,1,,0,0,0,0,0,False,,,,death
-2,Deccan Chargers,13,2,MD Mishra,KA Pollard,TL Suman,0,0,0,,0,0,0,0,0,False,,,,death
-2,Deccan Chargers,13,3,MD Mishra,KA Pollard,TL Suman,0,0,0,,0,0,0,0,0,True,caught,MD Mishra,DJ Bravo,death
-2,Deccan Chargers,13,4,TL Suman,KA Pollard,RJ Harris,0,0,0,,0,0,0,0,0,False,,,,death
-2,Deccan Chargers,13,5,TL Suman,KA Pollard,RJ Harris,0,0,0,,0,0,0,0,0,False,,,,death
-2,Deccan Chargers,13,6,TL Suman,KA Pollard,RJ Harris,2,0,2,,0,0,0,0,0,False,,,,death
-2,Deccan Chargers,14,1,RJ Harris,R McLaren,TL Suman,1,0,1,,0,0,0,0,0,False,,,,death
-2,Deccan Chargers,14,2,TL Suman,R McLaren,RJ Harris,1,0,1,,0,0,0,0,0,False,,,,death
-2,Deccan Chargers,14,3,RJ Harris,R McLaren,TL Suman,1,0,1,,0,0,0,0,0,False,,,,death
-2,Deccan Chargers,14,4,TL Suman,R McLaren,RJ Harris,1,0,1,,0,0,0,0,0,False,,,,death
-2,Deccan Chargers,14,5,RJ Harris,R McLaren,TL Suman,0,0,0,,0,0,0,0,0,False,,,,death
-2,Deccan Chargers,14,6,RJ Harris,R McLaren,TL Suman,1,0,1,,0,0,0,0,0,False,,,,death
-2,Deccan Chargers,15,1,RJ Harris,KA Pollard,TL Suman,2,0,2,,0,0,0,0,0,False,,,,death
-2,Deccan Chargers,15,2,RJ Harris,KA Pollard,TL Suman,1,0,1,,0,0,0,0,0,False,,,,death
-2,Deccan Chargers,15,3,TL Suman,KA Pollard,RJ Harris,1,0,1,,0,0,0,0,0,False,,,,death
-2,Deccan Chargers,15,4,RJ Harris,KA Pollard,TL Suman,1,0,1,,0,0,0,0,0,False,,,,death
-2,Deccan Chargers,15,5,TL Suman,KA Pollard,RJ Harris,1,0,1,,0,0,0,0,0,False,,,,death
-2,Deccan Chargers,15,6,RJ Harris,KA Pollard,TL Suman,2,0,2,,0,0,0,0,0,False,,,,death
+2,Deccan Chargers,12,6,TL Suman,R McLaren,MD Mishra,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Deccan Chargers,13,1,TL Suman,KA Pollard,MD Mishra,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Deccan Chargers,13,2,MD Mishra,KA Pollard,TL Suman,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Deccan Chargers,13,3,MD Mishra,KA Pollard,TL Suman,0,0,0,,0,0,0,0,0,True,caught,MD Mishra,DJ Bravo,middle
+2,Deccan Chargers,13,4,TL Suman,KA Pollard,RJ Harris,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Deccan Chargers,13,5,TL Suman,KA Pollard,RJ Harris,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Deccan Chargers,13,6,TL Suman,KA Pollard,RJ Harris,2,0,2,,0,0,0,0,0,False,,,,middle
+2,Deccan Chargers,14,1,RJ Harris,R McLaren,TL Suman,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Deccan Chargers,14,2,TL Suman,R McLaren,RJ Harris,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Deccan Chargers,14,3,RJ Harris,R McLaren,TL Suman,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Deccan Chargers,14,4,TL Suman,R McLaren,RJ Harris,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Deccan Chargers,14,5,RJ Harris,R McLaren,TL Suman,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Deccan Chargers,14,6,RJ Harris,R McLaren,TL Suman,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Deccan Chargers,15,1,RJ Harris,KA Pollard,TL Suman,2,0,2,,0,0,0,0,0,False,,,,middle
+2,Deccan Chargers,15,2,RJ Harris,KA Pollard,TL Suman,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Deccan Chargers,15,3,TL Suman,KA Pollard,RJ Harris,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Deccan Chargers,15,4,RJ Harris,KA Pollard,TL Suman,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Deccan Chargers,15,5,TL Suman,KA Pollard,RJ Harris,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Deccan Chargers,15,6,RJ Harris,KA Pollard,TL Suman,2,0,2,,0,0,0,0,0,False,,,,middle
 2,Deccan Chargers,16,1,TL Suman,R McLaren,RJ Harris,0,1,1,legbyes,0,0,0,1,0,False,,,,death
 2,Deccan Chargers,16,2,RJ Harris,R McLaren,TL Suman,4,0,4,,0,0,0,0,0,False,,,,death
 2,Deccan Chargers,16,3,RJ Harris,R McLaren,TL Suman,0,0,0,,0,0,0,0,0,True,caught,RJ Harris,S Dhawan,death

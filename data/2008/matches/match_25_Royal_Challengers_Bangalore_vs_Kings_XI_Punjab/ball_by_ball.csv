@@ -37,7 +37,7 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 1,Royal Challengers Bangalore,6,3,R Dravid,Gagandeep Singh,V Kohli,4,0,4,,0,0,0,0,0,False,,,,powerplay
 1,Royal Challengers Bangalore,6,4,R Dravid,Gagandeep Singh,V Kohli,0,0,0,,0,0,0,0,0,False,,,,powerplay
 1,Royal Challengers Bangalore,6,5,R Dravid,Gagandeep Singh,V Kohli,0,0,0,,0,0,0,0,0,False,,,,powerplay
-1,Royal Challengers Bangalore,6,6,R Dravid,Gagandeep Singh,V Kohli,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Royal Challengers Bangalore,6,6,R Dravid,Gagandeep Singh,V Kohli,0,0,0,,0,0,0,0,0,False,,,,powerplay
 1,Royal Challengers Bangalore,7,1.wides,V Kohli,VRV Singh,R Dravid,0,1,1,wides,1,0,0,0,0,False,,,,middle
 1,Royal Challengers Bangalore,7,1,V Kohli,VRV Singh,R Dravid,0,0,0,,0,0,0,0,0,False,,,,middle
 1,Royal Challengers Bangalore,7,2,V Kohli,VRV Singh,R Dravid,1,0,1,,0,0,0,0,0,False,,,,middle
@@ -78,22 +78,22 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 1,Royal Challengers Bangalore,13,1,V Kohli,IK Pathan,R Dravid,0,0,0,,0,0,0,0,0,True,caught,V Kohli,S Sreesanth,middle
 1,Royal Challengers Bangalore,13,2,R Dravid,IK Pathan,Misbah-ul-Haq,1,0,1,,0,0,0,0,0,False,,,,middle
 1,Royal Challengers Bangalore,13,3,Misbah-ul-Haq,IK Pathan,R Dravid,1,0,1,,0,0,0,0,0,False,,,,middle
-1,Royal Challengers Bangalore,13,4,R Dravid,IK Pathan,Misbah-ul-Haq,0,0,0,,0,0,0,0,0,False,,,,death
-1,Royal Challengers Bangalore,13,5,R Dravid,IK Pathan,Misbah-ul-Haq,0,0,0,,0,0,0,0,0,False,,,,death
-1,Royal Challengers Bangalore,13,6,R Dravid,IK Pathan,Misbah-ul-Haq,1,0,1,,0,0,0,0,0,False,,,,death
-1,Royal Challengers Bangalore,14,1,R Dravid,PP Chawla,Misbah-ul-Haq,4,0,4,,0,0,0,0,0,False,,,,death
-1,Royal Challengers Bangalore,14,2,R Dravid,PP Chawla,Misbah-ul-Haq,0,0,0,,0,0,0,0,0,False,,,,death
-1,Royal Challengers Bangalore,14,3,R Dravid,PP Chawla,Misbah-ul-Haq,2,0,2,,0,0,0,0,0,False,,,,death
-1,Royal Challengers Bangalore,14,4,R Dravid,PP Chawla,Misbah-ul-Haq,0,0,0,,0,0,0,0,0,False,,,,death
-1,Royal Challengers Bangalore,14,5,R Dravid,PP Chawla,Misbah-ul-Haq,1,0,1,,0,0,0,0,0,False,,,,death
-1,Royal Challengers Bangalore,14,6.wides,Misbah-ul-Haq,PP Chawla,R Dravid,0,5,5,wides,5,0,0,0,0,False,,,,death
-1,Royal Challengers Bangalore,14,6,Misbah-ul-Haq,PP Chawla,R Dravid,0,0,0,,0,0,0,0,0,False,,,,death
-1,Royal Challengers Bangalore,15,1,R Dravid,Gagandeep Singh,Misbah-ul-Haq,1,0,1,,0,0,0,0,0,False,,,,death
-1,Royal Challengers Bangalore,15,2,Misbah-ul-Haq,Gagandeep Singh,R Dravid,1,0,1,,0,0,0,0,0,False,,,,death
-1,Royal Challengers Bangalore,15,3,R Dravid,Gagandeep Singh,Misbah-ul-Haq,4,0,4,,0,0,0,0,0,False,,,,death
-1,Royal Challengers Bangalore,15,4,R Dravid,Gagandeep Singh,Misbah-ul-Haq,1,0,1,,0,0,0,0,0,False,,,,death
-1,Royal Challengers Bangalore,15,5,Misbah-ul-Haq,Gagandeep Singh,R Dravid,4,0,4,,0,0,0,0,0,False,,,,death
-1,Royal Challengers Bangalore,15,6,Misbah-ul-Haq,Gagandeep Singh,R Dravid,2,0,2,,0,0,0,0,0,False,,,,death
+1,Royal Challengers Bangalore,13,4,R Dravid,IK Pathan,Misbah-ul-Haq,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Royal Challengers Bangalore,13,5,R Dravid,IK Pathan,Misbah-ul-Haq,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Royal Challengers Bangalore,13,6,R Dravid,IK Pathan,Misbah-ul-Haq,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Royal Challengers Bangalore,14,1,R Dravid,PP Chawla,Misbah-ul-Haq,4,0,4,,0,0,0,0,0,False,,,,middle
+1,Royal Challengers Bangalore,14,2,R Dravid,PP Chawla,Misbah-ul-Haq,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Royal Challengers Bangalore,14,3,R Dravid,PP Chawla,Misbah-ul-Haq,2,0,2,,0,0,0,0,0,False,,,,middle
+1,Royal Challengers Bangalore,14,4,R Dravid,PP Chawla,Misbah-ul-Haq,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Royal Challengers Bangalore,14,5,R Dravid,PP Chawla,Misbah-ul-Haq,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Royal Challengers Bangalore,14,6.wides,Misbah-ul-Haq,PP Chawla,R Dravid,0,5,5,wides,5,0,0,0,0,False,,,,middle
+1,Royal Challengers Bangalore,14,6,Misbah-ul-Haq,PP Chawla,R Dravid,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Royal Challengers Bangalore,15,1,R Dravid,Gagandeep Singh,Misbah-ul-Haq,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Royal Challengers Bangalore,15,2,Misbah-ul-Haq,Gagandeep Singh,R Dravid,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Royal Challengers Bangalore,15,3,R Dravid,Gagandeep Singh,Misbah-ul-Haq,4,0,4,,0,0,0,0,0,False,,,,middle
+1,Royal Challengers Bangalore,15,4,R Dravid,Gagandeep Singh,Misbah-ul-Haq,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Royal Challengers Bangalore,15,5,Misbah-ul-Haq,Gagandeep Singh,R Dravid,4,0,4,,0,0,0,0,0,False,,,,middle
+1,Royal Challengers Bangalore,15,6,Misbah-ul-Haq,Gagandeep Singh,R Dravid,2,0,2,,0,0,0,0,0,False,,,,middle
 1,Royal Challengers Bangalore,16,1,R Dravid,PP Chawla,Misbah-ul-Haq,1,0,1,,0,0,0,0,0,False,,,,death
 1,Royal Challengers Bangalore,16,2,Misbah-ul-Haq,PP Chawla,R Dravid,0,0,0,,0,0,0,0,0,False,,,,death
 1,Royal Challengers Bangalore,16,3,Misbah-ul-Haq,PP Chawla,R Dravid,0,0,0,,0,0,0,0,0,True,lbw,Misbah-ul-Haq,,death
@@ -157,9 +157,9 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Kings XI Punjab,6,1,RR Sarwan,JH Kallis,SE Marsh,4,0,4,,0,0,0,0,0,False,,,,powerplay
 2,Kings XI Punjab,6,2,RR Sarwan,JH Kallis,SE Marsh,1,0,1,,0,0,0,0,0,False,,,,powerplay
 2,Kings XI Punjab,6,3,SE Marsh,JH Kallis,RR Sarwan,1,0,1,,0,0,0,0,0,False,,,,powerplay
-2,Kings XI Punjab,6,4,RR Sarwan,JH Kallis,SE Marsh,1,0,1,,0,0,0,0,0,False,,,,middle
-2,Kings XI Punjab,6,5,SE Marsh,JH Kallis,RR Sarwan,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Kings XI Punjab,6,6,SE Marsh,JH Kallis,RR Sarwan,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,6,4,RR Sarwan,JH Kallis,SE Marsh,1,0,1,,0,0,0,0,0,False,,,,powerplay
+2,Kings XI Punjab,6,5,SE Marsh,JH Kallis,RR Sarwan,0,0,0,,0,0,0,0,0,False,,,,powerplay
+2,Kings XI Punjab,6,6,SE Marsh,JH Kallis,RR Sarwan,1,0,1,,0,0,0,0,0,False,,,,powerplay
 2,Kings XI Punjab,7,1,SE Marsh,A Kumble,RR Sarwan,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Kings XI Punjab,7,2,RR Sarwan,A Kumble,SE Marsh,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Kings XI Punjab,7,3,RR Sarwan,A Kumble,SE Marsh,0,0,0,,0,0,0,0,0,False,,,,middle
@@ -196,26 +196,26 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Kings XI Punjab,12,3,DPMD Jayawardene,A Kumble,SE Marsh,4,0,4,,0,0,0,0,0,False,,,,middle
 2,Kings XI Punjab,12,4,DPMD Jayawardene,A Kumble,SE Marsh,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Kings XI Punjab,12,5,DPMD Jayawardene,A Kumble,SE Marsh,1,0,1,,0,0,0,0,0,False,,,,middle
-2,Kings XI Punjab,12,6,SE Marsh,A Kumble,DPMD Jayawardene,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,13,1,SE Marsh,P Kumar,DPMD Jayawardene,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,13,2,SE Marsh,P Kumar,DPMD Jayawardene,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,13,3,DPMD Jayawardene,P Kumar,SE Marsh,4,0,4,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,13,4,DPMD Jayawardene,P Kumar,SE Marsh,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,13,5,DPMD Jayawardene,P Kumar,SE Marsh,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,13,6,SE Marsh,P Kumar,DPMD Jayawardene,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,14,1,DPMD Jayawardene,DW Steyn,SE Marsh,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,14,2.wides,DPMD Jayawardene,DW Steyn,SE Marsh,0,1,1,wides,1,0,0,0,0,False,,,,death
-2,Kings XI Punjab,14,2,DPMD Jayawardene,DW Steyn,SE Marsh,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,14,3,DPMD Jayawardene,DW Steyn,SE Marsh,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,14,4,DPMD Jayawardene,DW Steyn,SE Marsh,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,14,5,SE Marsh,DW Steyn,DPMD Jayawardene,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,14,6,DPMD Jayawardene,DW Steyn,SE Marsh,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,15,1,DPMD Jayawardene,Z Khan,SE Marsh,3,0,3,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,15,2,SE Marsh,Z Khan,DPMD Jayawardene,0,0,0,,0,0,0,0,0,True,bowled,SE Marsh,,death
-2,Kings XI Punjab,15,3,IK Pathan,Z Khan,DPMD Jayawardene,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,15,4,IK Pathan,Z Khan,DPMD Jayawardene,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,15,5,IK Pathan,Z Khan,DPMD Jayawardene,2,0,2,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,15,6,IK Pathan,Z Khan,DPMD Jayawardene,1,0,1,,0,0,0,0,0,False,,,,death
+2,Kings XI Punjab,12,6,SE Marsh,A Kumble,DPMD Jayawardene,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,13,1,SE Marsh,P Kumar,DPMD Jayawardene,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,13,2,SE Marsh,P Kumar,DPMD Jayawardene,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,13,3,DPMD Jayawardene,P Kumar,SE Marsh,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,13,4,DPMD Jayawardene,P Kumar,SE Marsh,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,13,5,DPMD Jayawardene,P Kumar,SE Marsh,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,13,6,SE Marsh,P Kumar,DPMD Jayawardene,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,14,1,DPMD Jayawardene,DW Steyn,SE Marsh,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,14,2.wides,DPMD Jayawardene,DW Steyn,SE Marsh,0,1,1,wides,1,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,14,2,DPMD Jayawardene,DW Steyn,SE Marsh,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,14,3,DPMD Jayawardene,DW Steyn,SE Marsh,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,14,4,DPMD Jayawardene,DW Steyn,SE Marsh,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,14,5,SE Marsh,DW Steyn,DPMD Jayawardene,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,14,6,DPMD Jayawardene,DW Steyn,SE Marsh,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,15,1,DPMD Jayawardene,Z Khan,SE Marsh,3,0,3,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,15,2,SE Marsh,Z Khan,DPMD Jayawardene,0,0,0,,0,0,0,0,0,True,bowled,SE Marsh,,middle
+2,Kings XI Punjab,15,3,IK Pathan,Z Khan,DPMD Jayawardene,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,15,4,IK Pathan,Z Khan,DPMD Jayawardene,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,15,5,IK Pathan,Z Khan,DPMD Jayawardene,2,0,2,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,15,6,IK Pathan,Z Khan,DPMD Jayawardene,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Kings XI Punjab,16,1,IK Pathan,DW Steyn,DPMD Jayawardene,0,0,0,,0,0,0,0,0,False,,,,death
 2,Kings XI Punjab,16,2,IK Pathan,DW Steyn,DPMD Jayawardene,1,0,1,,0,0,0,0,0,False,,,,death
 2,Kings XI Punjab,16,3,DPMD Jayawardene,DW Steyn,IK Pathan,0,0,0,,0,0,0,0,0,False,,,,death

@@ -34,8 +34,8 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 1,Chennai Super Kings,6,2,S Badrinath,SR Watson,SK Raina,0,0,0,,0,0,0,0,0,False,,,,powerplay
 1,Chennai Super Kings,6,3,S Badrinath,SR Watson,SK Raina,0,0,0,,0,0,0,0,0,False,,,,powerplay
 1,Chennai Super Kings,6,4,S Badrinath,SR Watson,SK Raina,4,0,4,,0,0,0,0,0,False,,,,powerplay
-1,Chennai Super Kings,6,5,S Badrinath,SR Watson,SK Raina,0,0,0,,0,0,0,0,0,True,caught and bowled,S Badrinath,,middle
-1,Chennai Super Kings,6,6,MS Dhoni,SR Watson,SK Raina,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Chennai Super Kings,6,5,S Badrinath,SR Watson,SK Raina,0,0,0,,0,0,0,0,0,True,caught and bowled,S Badrinath,,powerplay
+1,Chennai Super Kings,6,6,MS Dhoni,SR Watson,SK Raina,0,0,0,,0,0,0,0,0,False,,,,powerplay
 1,Chennai Super Kings,7,1,SK Raina,MM Patel,MS Dhoni,1,0,1,,0,0,0,0,0,False,,,,middle
 1,Chennai Super Kings,7,2,MS Dhoni,MM Patel,SK Raina,1,0,1,,0,0,0,0,0,False,,,,middle
 1,Chennai Super Kings,7,3,SK Raina,MM Patel,MS Dhoni,0,0,0,,0,0,0,0,0,False,,,,middle
@@ -74,22 +74,22 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 1,Chennai Super Kings,12,6,JA Morkel,SK Warne,SK Raina,2,0,2,,0,0,0,0,0,False,,,,middle
 1,Chennai Super Kings,13,1,SK Raina,YK Pathan,JA Morkel,1,0,1,,0,0,0,0,0,False,,,,middle
 1,Chennai Super Kings,13,2,JA Morkel,YK Pathan,SK Raina,4,0,4,,0,0,0,0,0,False,,,,middle
-1,Chennai Super Kings,13,3,JA Morkel,YK Pathan,SK Raina,1,0,1,,0,0,0,0,0,False,,,,death
-1,Chennai Super Kings,13,4,SK Raina,YK Pathan,JA Morkel,1,0,1,,0,0,0,0,0,False,,,,death
-1,Chennai Super Kings,13,5,JA Morkel,YK Pathan,SK Raina,1,0,1,,0,0,0,0,0,False,,,,death
-1,Chennai Super Kings,13,6,SK Raina,YK Pathan,JA Morkel,0,0,0,,0,0,0,0,0,False,,,,death
-1,Chennai Super Kings,14,1,JA Morkel,SK Trivedi,SK Raina,0,0,0,,0,0,0,0,0,False,,,,death
-1,Chennai Super Kings,14,2,JA Morkel,SK Trivedi,SK Raina,0,0,0,,0,0,0,0,0,False,,,,death
-1,Chennai Super Kings,14,3,JA Morkel,SK Trivedi,SK Raina,1,0,1,,0,0,0,0,0,False,,,,death
-1,Chennai Super Kings,14,4,SK Raina,SK Trivedi,JA Morkel,1,0,1,,0,0,0,0,0,False,,,,death
-1,Chennai Super Kings,14,5,JA Morkel,SK Trivedi,SK Raina,0,0,0,,0,0,0,0,0,False,,,,death
-1,Chennai Super Kings,14,6,JA Morkel,SK Trivedi,SK Raina,1,0,1,,0,0,0,0,0,False,,,,death
-1,Chennai Super Kings,15,1,JA Morkel,MM Patel,SK Raina,1,0,1,,0,0,0,0,0,False,,,,death
-1,Chennai Super Kings,15,2,SK Raina,MM Patel,JA Morkel,0,0,0,,0,0,0,0,0,True,caught,SK Raina,Sohail Tanvir,death
-1,Chennai Super Kings,15,3,JA Morkel,MM Patel,Joginder Sharma,2,0,2,,0,0,0,0,0,False,,,,death
-1,Chennai Super Kings,15,4,JA Morkel,MM Patel,Joginder Sharma,1,0,1,,0,0,0,0,0,False,,,,death
-1,Chennai Super Kings,15,5,Joginder Sharma,MM Patel,JA Morkel,0,0,0,,0,0,0,0,0,True,caught,Joginder Sharma,Sohail Tanvir,death
-1,Chennai Super Kings,15,6,MS Gony,MM Patel,JA Morkel,0,0,0,,0,0,0,0,0,False,,,,death
+1,Chennai Super Kings,13,3,JA Morkel,YK Pathan,SK Raina,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Chennai Super Kings,13,4,SK Raina,YK Pathan,JA Morkel,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Chennai Super Kings,13,5,JA Morkel,YK Pathan,SK Raina,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Chennai Super Kings,13,6,SK Raina,YK Pathan,JA Morkel,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Chennai Super Kings,14,1,JA Morkel,SK Trivedi,SK Raina,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Chennai Super Kings,14,2,JA Morkel,SK Trivedi,SK Raina,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Chennai Super Kings,14,3,JA Morkel,SK Trivedi,SK Raina,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Chennai Super Kings,14,4,SK Raina,SK Trivedi,JA Morkel,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Chennai Super Kings,14,5,JA Morkel,SK Trivedi,SK Raina,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Chennai Super Kings,14,6,JA Morkel,SK Trivedi,SK Raina,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Chennai Super Kings,15,1,JA Morkel,MM Patel,SK Raina,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Chennai Super Kings,15,2,SK Raina,MM Patel,JA Morkel,0,0,0,,0,0,0,0,0,True,caught,SK Raina,Sohail Tanvir,middle
+1,Chennai Super Kings,15,3,JA Morkel,MM Patel,Joginder Sharma,2,0,2,,0,0,0,0,0,False,,,,middle
+1,Chennai Super Kings,15,4,JA Morkel,MM Patel,Joginder Sharma,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Chennai Super Kings,15,5,Joginder Sharma,MM Patel,JA Morkel,0,0,0,,0,0,0,0,0,True,caught,Joginder Sharma,Sohail Tanvir,middle
+1,Chennai Super Kings,15,6,MS Gony,MM Patel,JA Morkel,0,0,0,,0,0,0,0,0,False,,,,middle
 1,Chennai Super Kings,16,1,JA Morkel,SR Watson,MS Gony,2,0,2,,0,0,0,0,0,False,,,,death
 1,Chennai Super Kings,16,2,JA Morkel,SR Watson,MS Gony,2,0,2,,0,0,0,0,0,False,,,,death
 1,Chennai Super Kings,16,3,JA Morkel,SR Watson,MS Gony,0,0,0,,0,0,0,0,0,False,,,,death
@@ -141,16 +141,16 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Rajasthan Royals,4,6,SA Asnodkar,MS Gony,GC Smith,4,0,4,,0,0,0,0,0,False,,,,powerplay
 2,Rajasthan Royals,5,1,GC Smith,M Ntini,SA Asnodkar,1,0,1,,0,0,0,0,0,False,,,,powerplay
 2,Rajasthan Royals,5,2,SA Asnodkar,M Ntini,GC Smith,1,0,1,,0,0,0,0,0,False,,,,powerplay
-2,Rajasthan Royals,5,3,GC Smith,M Ntini,SA Asnodkar,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Rajasthan Royals,5,4,GC Smith,M Ntini,SA Asnodkar,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Rajasthan Royals,5,5,GC Smith,M Ntini,SA Asnodkar,4,0,4,,0,0,0,0,0,False,,,,middle
-2,Rajasthan Royals,5,6,GC Smith,M Ntini,SA Asnodkar,4,0,4,,0,0,0,0,0,False,,,,middle
-2,Rajasthan Royals,6,1,SA Asnodkar,MS Gony,GC Smith,4,0,4,,0,0,0,0,0,False,,,,middle
-2,Rajasthan Royals,6,2,SA Asnodkar,MS Gony,GC Smith,1,0,1,,0,0,0,0,0,False,,,,middle
-2,Rajasthan Royals,6,3,GC Smith,MS Gony,SA Asnodkar,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Rajasthan Royals,6,4,GC Smith,MS Gony,SA Asnodkar,4,0,4,,0,0,0,0,0,False,,,,middle
-2,Rajasthan Royals,6,5,GC Smith,MS Gony,SA Asnodkar,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Rajasthan Royals,6,6,GC Smith,MS Gony,SA Asnodkar,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Rajasthan Royals,5,3,GC Smith,M Ntini,SA Asnodkar,0,0,0,,0,0,0,0,0,False,,,,powerplay
+2,Rajasthan Royals,5,4,GC Smith,M Ntini,SA Asnodkar,0,0,0,,0,0,0,0,0,False,,,,powerplay
+2,Rajasthan Royals,5,5,GC Smith,M Ntini,SA Asnodkar,4,0,4,,0,0,0,0,0,False,,,,powerplay
+2,Rajasthan Royals,5,6,GC Smith,M Ntini,SA Asnodkar,4,0,4,,0,0,0,0,0,False,,,,powerplay
+2,Rajasthan Royals,6,1,SA Asnodkar,MS Gony,GC Smith,4,0,4,,0,0,0,0,0,False,,,,powerplay
+2,Rajasthan Royals,6,2,SA Asnodkar,MS Gony,GC Smith,1,0,1,,0,0,0,0,0,False,,,,powerplay
+2,Rajasthan Royals,6,3,GC Smith,MS Gony,SA Asnodkar,0,0,0,,0,0,0,0,0,False,,,,powerplay
+2,Rajasthan Royals,6,4,GC Smith,MS Gony,SA Asnodkar,4,0,4,,0,0,0,0,0,False,,,,powerplay
+2,Rajasthan Royals,6,5,GC Smith,MS Gony,SA Asnodkar,0,0,0,,0,0,0,0,0,False,,,,powerplay
+2,Rajasthan Royals,6,6,GC Smith,MS Gony,SA Asnodkar,1,0,1,,0,0,0,0,0,False,,,,powerplay
 2,Rajasthan Royals,7,1,GC Smith,JA Morkel,SA Asnodkar,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Rajasthan Royals,7,2,GC Smith,JA Morkel,SA Asnodkar,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Rajasthan Royals,7,3.wides,SA Asnodkar,JA Morkel,GC Smith,0,1,1,wides,1,0,0,0,0,False,,,,middle
@@ -176,35 +176,35 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Rajasthan Royals,9,6,SA Asnodkar,SK Raina,GC Smith,4,0,4,,0,0,0,0,0,False,,,,middle
 2,Rajasthan Royals,10,1,GC Smith,M Muralitharan,SA Asnodkar,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Rajasthan Royals,10,2,SA Asnodkar,M Muralitharan,GC Smith,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Rajasthan Royals,10,3,SA Asnodkar,M Muralitharan,GC Smith,0,0,0,,0,0,0,0,0,False,,,,death
-2,Rajasthan Royals,10,4,SA Asnodkar,M Muralitharan,GC Smith,2,0,2,,0,0,0,0,0,False,,,,death
-2,Rajasthan Royals,10,5,SA Asnodkar,M Muralitharan,GC Smith,0,0,0,,0,0,0,0,0,False,,,,death
-2,Rajasthan Royals,10,6,SA Asnodkar,M Muralitharan,GC Smith,1,0,1,,0,0,0,0,0,False,,,,death
-2,Rajasthan Royals,11,1,SA Asnodkar,S Vidyut,GC Smith,0,0,0,,0,0,0,0,0,True,caught,SA Asnodkar,M Ntini,death
-2,Rajasthan Royals,11,2,GC Smith,S Vidyut,YK Pathan,0,0,0,,0,0,0,0,0,False,,,,death
-2,Rajasthan Royals,11,3,GC Smith,S Vidyut,YK Pathan,1,0,1,,0,0,0,0,0,False,,,,death
-2,Rajasthan Royals,11,4,YK Pathan,S Vidyut,GC Smith,0,0,0,,0,0,0,0,0,False,,,,death
-2,Rajasthan Royals,11,5,YK Pathan,S Vidyut,GC Smith,6,0,6,,0,0,0,0,0,False,,,,death
-2,Rajasthan Royals,11,6.wides,YK Pathan,S Vidyut,GC Smith,0,1,1,wides,1,0,0,0,0,False,,,,death
-2,Rajasthan Royals,11,6,YK Pathan,S Vidyut,GC Smith,2,0,2,,0,0,0,0,0,False,,,,death
-2,Rajasthan Royals,12,1,GC Smith,M Muralitharan,YK Pathan,2,0,2,,0,0,0,0,0,False,,,,death
-2,Rajasthan Royals,12,2,GC Smith,M Muralitharan,YK Pathan,0,0,0,,0,0,0,0,0,False,,,,death
-2,Rajasthan Royals,12,3,GC Smith,M Muralitharan,YK Pathan,0,0,0,,0,0,0,0,0,False,,,,death
-2,Rajasthan Royals,12,4.wides,GC Smith,M Muralitharan,YK Pathan,0,1,1,wides,1,0,0,0,0,False,,,,death
-2,Rajasthan Royals,12,4,GC Smith,M Muralitharan,YK Pathan,1,0,1,,0,0,0,0,0,False,,,,death
-2,Rajasthan Royals,12,5,YK Pathan,M Muralitharan,GC Smith,0,0,0,,0,0,0,0,0,False,,,,death
-2,Rajasthan Royals,12,6,YK Pathan,M Muralitharan,GC Smith,0,0,0,,0,0,0,0,0,True,caught,YK Pathan,SK Raina,death
-2,Rajasthan Royals,13,1,GC Smith,S Vidyut,SR Watson,1,0,1,,0,0,0,0,0,False,,,,death
-2,Rajasthan Royals,13,2,SR Watson,S Vidyut,GC Smith,0,0,0,,0,0,0,0,0,False,,,,death
-2,Rajasthan Royals,13,3,SR Watson,S Vidyut,GC Smith,0,0,0,,0,0,0,0,0,False,,,,death
-2,Rajasthan Royals,13,4,SR Watson,S Vidyut,GC Smith,6,0,6,,0,0,0,0,0,False,,,,death
-2,Rajasthan Royals,13,5,SR Watson,S Vidyut,GC Smith,4,0,4,,0,0,0,0,0,False,,,,death
-2,Rajasthan Royals,13,6,SR Watson,S Vidyut,GC Smith,1,0,1,,0,0,0,0,0,False,,,,death
-2,Rajasthan Royals,14,1,SR Watson,M Muralitharan,GC Smith,2,0,2,,0,0,0,0,0,False,,,,death
-2,Rajasthan Royals,14,2,SR Watson,M Muralitharan,GC Smith,1,0,1,,0,0,0,0,0,False,,,,death
-2,Rajasthan Royals,14,3,GC Smith,M Muralitharan,SR Watson,0,0,0,,0,0,0,0,0,False,,,,death
-2,Rajasthan Royals,14,4,GC Smith,M Muralitharan,SR Watson,0,0,0,,0,0,0,0,0,False,,,,death
-2,Rajasthan Royals,14,5,GC Smith,M Muralitharan,SR Watson,1,0,1,,0,0,0,0,0,False,,,,death
-2,Rajasthan Royals,14,6,SR Watson,M Muralitharan,GC Smith,0,0,0,,0,0,0,0,0,False,,,,death
-2,Rajasthan Royals,15,1,GC Smith,SK Raina,SR Watson,0,0,0,,0,0,0,0,0,False,,,,death
-2,Rajasthan Royals,15,2,GC Smith,SK Raina,SR Watson,2,0,2,,0,0,0,0,0,False,,,,death
+2,Rajasthan Royals,10,3,SA Asnodkar,M Muralitharan,GC Smith,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Rajasthan Royals,10,4,SA Asnodkar,M Muralitharan,GC Smith,2,0,2,,0,0,0,0,0,False,,,,middle
+2,Rajasthan Royals,10,5,SA Asnodkar,M Muralitharan,GC Smith,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Rajasthan Royals,10,6,SA Asnodkar,M Muralitharan,GC Smith,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Rajasthan Royals,11,1,SA Asnodkar,S Vidyut,GC Smith,0,0,0,,0,0,0,0,0,True,caught,SA Asnodkar,M Ntini,middle
+2,Rajasthan Royals,11,2,GC Smith,S Vidyut,YK Pathan,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Rajasthan Royals,11,3,GC Smith,S Vidyut,YK Pathan,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Rajasthan Royals,11,4,YK Pathan,S Vidyut,GC Smith,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Rajasthan Royals,11,5,YK Pathan,S Vidyut,GC Smith,6,0,6,,0,0,0,0,0,False,,,,middle
+2,Rajasthan Royals,11,6.wides,YK Pathan,S Vidyut,GC Smith,0,1,1,wides,1,0,0,0,0,False,,,,middle
+2,Rajasthan Royals,11,6,YK Pathan,S Vidyut,GC Smith,2,0,2,,0,0,0,0,0,False,,,,middle
+2,Rajasthan Royals,12,1,GC Smith,M Muralitharan,YK Pathan,2,0,2,,0,0,0,0,0,False,,,,middle
+2,Rajasthan Royals,12,2,GC Smith,M Muralitharan,YK Pathan,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Rajasthan Royals,12,3,GC Smith,M Muralitharan,YK Pathan,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Rajasthan Royals,12,4.wides,GC Smith,M Muralitharan,YK Pathan,0,1,1,wides,1,0,0,0,0,False,,,,middle
+2,Rajasthan Royals,12,4,GC Smith,M Muralitharan,YK Pathan,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Rajasthan Royals,12,5,YK Pathan,M Muralitharan,GC Smith,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Rajasthan Royals,12,6,YK Pathan,M Muralitharan,GC Smith,0,0,0,,0,0,0,0,0,True,caught,YK Pathan,SK Raina,middle
+2,Rajasthan Royals,13,1,GC Smith,S Vidyut,SR Watson,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Rajasthan Royals,13,2,SR Watson,S Vidyut,GC Smith,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Rajasthan Royals,13,3,SR Watson,S Vidyut,GC Smith,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Rajasthan Royals,13,4,SR Watson,S Vidyut,GC Smith,6,0,6,,0,0,0,0,0,False,,,,middle
+2,Rajasthan Royals,13,5,SR Watson,S Vidyut,GC Smith,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Rajasthan Royals,13,6,SR Watson,S Vidyut,GC Smith,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Rajasthan Royals,14,1,SR Watson,M Muralitharan,GC Smith,2,0,2,,0,0,0,0,0,False,,,,middle
+2,Rajasthan Royals,14,2,SR Watson,M Muralitharan,GC Smith,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Rajasthan Royals,14,3,GC Smith,M Muralitharan,SR Watson,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Rajasthan Royals,14,4,GC Smith,M Muralitharan,SR Watson,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Rajasthan Royals,14,5,GC Smith,M Muralitharan,SR Watson,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Rajasthan Royals,14,6,SR Watson,M Muralitharan,GC Smith,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Rajasthan Royals,15,1,GC Smith,SK Raina,SR Watson,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Rajasthan Royals,15,2,GC Smith,SK Raina,SR Watson,2,0,2,,0,0,0,0,0,False,,,,middle

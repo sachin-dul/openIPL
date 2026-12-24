@@ -162,10 +162,10 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Delhi Daredevils,5,6,G Gambhir,SL Malinga,V Sehwag,1,0,1,,0,0,0,0,0,False,,,,powerplay
 2,Delhi Daredevils,6,1,G Gambhir,DS Kulkarni,V Sehwag,1,0,1,,0,0,0,0,0,False,,,,powerplay
 2,Delhi Daredevils,6,2,V Sehwag,DS Kulkarni,G Gambhir,4,0,4,,0,0,0,0,0,False,,,,powerplay
-2,Delhi Daredevils,6,3,V Sehwag,DS Kulkarni,G Gambhir,4,0,4,,0,0,0,0,0,False,,,,middle
-2,Delhi Daredevils,6,4,V Sehwag,DS Kulkarni,G Gambhir,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Delhi Daredevils,6,5,V Sehwag,DS Kulkarni,G Gambhir,4,0,4,,0,0,0,0,0,False,,,,middle
-2,Delhi Daredevils,6,6,V Sehwag,DS Kulkarni,G Gambhir,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Delhi Daredevils,6,3,V Sehwag,DS Kulkarni,G Gambhir,4,0,4,,0,0,0,0,0,False,,,,powerplay
+2,Delhi Daredevils,6,4,V Sehwag,DS Kulkarni,G Gambhir,0,0,0,,0,0,0,0,0,False,,,,powerplay
+2,Delhi Daredevils,6,5,V Sehwag,DS Kulkarni,G Gambhir,4,0,4,,0,0,0,0,0,False,,,,powerplay
+2,Delhi Daredevils,6,6,V Sehwag,DS Kulkarni,G Gambhir,1,0,1,,0,0,0,0,0,False,,,,powerplay
 2,Delhi Daredevils,7,1,V Sehwag,Harbhajan Singh,G Gambhir,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Delhi Daredevils,7,2,V Sehwag,Harbhajan Singh,G Gambhir,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Delhi Daredevils,7,3,G Gambhir,Harbhajan Singh,V Sehwag,0,0,0,,0,0,0,0,0,False,,,,middle
@@ -201,29 +201,29 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Delhi Daredevils,12,1,G Gambhir,SL Malinga,V Sehwag,0,0,0,,0,0,0,0,0,True,caught,G Gambhir,Mohammad Ashraful,middle
 2,Delhi Daredevils,12,2,V Sehwag,SL Malinga,TM Dilshan,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Delhi Daredevils,12,3.wides,TM Dilshan,SL Malinga,V Sehwag,0,1,1,wides,1,0,0,0,0,False,,,,middle
-2,Delhi Daredevils,12,3,TM Dilshan,SL Malinga,V Sehwag,2,0,2,,0,0,0,0,0,False,,,,death
-2,Delhi Daredevils,12,4,TM Dilshan,SL Malinga,V Sehwag,6,0,6,,0,0,0,0,0,False,,,,death
-2,Delhi Daredevils,12,5,TM Dilshan,SL Malinga,V Sehwag,0,0,0,,0,0,0,0,0,False,,,,death
-2,Delhi Daredevils,12,6,TM Dilshan,SL Malinga,V Sehwag,0,0,0,,0,0,0,0,0,False,,,,death
-2,Delhi Daredevils,13,1,V Sehwag,ST Jayasuriya,TM Dilshan,4,0,4,,0,0,0,0,0,False,,,,death
-2,Delhi Daredevils,13,2,V Sehwag,ST Jayasuriya,TM Dilshan,1,0,1,,0,0,0,0,0,False,,,,death
-2,Delhi Daredevils,13,3,TM Dilshan,ST Jayasuriya,V Sehwag,1,0,1,,0,0,0,0,0,False,,,,death
-2,Delhi Daredevils,13,4,V Sehwag,ST Jayasuriya,TM Dilshan,6,0,6,,0,0,0,0,0,False,,,,death
-2,Delhi Daredevils,13,5,V Sehwag,ST Jayasuriya,TM Dilshan,1,0,1,,0,0,0,0,0,False,,,,death
-2,Delhi Daredevils,13,6,TM Dilshan,ST Jayasuriya,V Sehwag,1,0,1,,0,0,0,0,0,False,,,,death
-2,Delhi Daredevils,14,1,TM Dilshan,SL Malinga,V Sehwag,6,0,6,,0,0,0,0,0,False,,,,death
-2,Delhi Daredevils,14,2,TM Dilshan,SL Malinga,V Sehwag,0,0,0,,0,0,0,0,0,False,,,,death
-2,Delhi Daredevils,14,3,TM Dilshan,SL Malinga,V Sehwag,0,0,0,,0,0,0,0,0,False,,,,death
-2,Delhi Daredevils,14,4,TM Dilshan,SL Malinga,V Sehwag,0,0,0,,0,0,0,0,0,False,,,,death
-2,Delhi Daredevils,14,5.noballs,TM Dilshan,SL Malinga,V Sehwag,0,1,1,noballs,0,1,0,0,0,False,,,,death
-2,Delhi Daredevils,14,5,TM Dilshan,SL Malinga,V Sehwag,4,0,4,,0,0,0,0,0,False,,,,death
-2,Delhi Daredevils,14,6,TM Dilshan,SL Malinga,V Sehwag,4,0,4,,0,0,0,0,0,False,,,,death
-2,Delhi Daredevils,15,1,V Sehwag,Harbhajan Singh,TM Dilshan,1,0,1,,0,0,0,0,0,False,,,,death
-2,Delhi Daredevils,15,2,TM Dilshan,Harbhajan Singh,V Sehwag,0,0,0,,0,0,0,0,0,True,caught,TM Dilshan,PR Shah,death
-2,Delhi Daredevils,15,3,V Sehwag,Harbhajan Singh,R Bhatia,0,0,0,,0,0,0,0,0,True,bowled,V Sehwag,,death
-2,Delhi Daredevils,15,4,AB de Villiers,Harbhajan Singh,R Bhatia,1,0,1,,0,0,0,0,0,False,,,,death
-2,Delhi Daredevils,15,5,R Bhatia,Harbhajan Singh,AB de Villiers,0,0,0,,0,0,0,0,0,False,,,,death
-2,Delhi Daredevils,15,6,R Bhatia,Harbhajan Singh,AB de Villiers,1,0,1,,0,0,0,0,0,False,,,,death
+2,Delhi Daredevils,12,3,TM Dilshan,SL Malinga,V Sehwag,2,0,2,,0,0,0,0,0,False,,,,middle
+2,Delhi Daredevils,12,4,TM Dilshan,SL Malinga,V Sehwag,6,0,6,,0,0,0,0,0,False,,,,middle
+2,Delhi Daredevils,12,5,TM Dilshan,SL Malinga,V Sehwag,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Delhi Daredevils,12,6,TM Dilshan,SL Malinga,V Sehwag,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Delhi Daredevils,13,1,V Sehwag,ST Jayasuriya,TM Dilshan,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Delhi Daredevils,13,2,V Sehwag,ST Jayasuriya,TM Dilshan,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Delhi Daredevils,13,3,TM Dilshan,ST Jayasuriya,V Sehwag,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Delhi Daredevils,13,4,V Sehwag,ST Jayasuriya,TM Dilshan,6,0,6,,0,0,0,0,0,False,,,,middle
+2,Delhi Daredevils,13,5,V Sehwag,ST Jayasuriya,TM Dilshan,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Delhi Daredevils,13,6,TM Dilshan,ST Jayasuriya,V Sehwag,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Delhi Daredevils,14,1,TM Dilshan,SL Malinga,V Sehwag,6,0,6,,0,0,0,0,0,False,,,,middle
+2,Delhi Daredevils,14,2,TM Dilshan,SL Malinga,V Sehwag,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Delhi Daredevils,14,3,TM Dilshan,SL Malinga,V Sehwag,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Delhi Daredevils,14,4,TM Dilshan,SL Malinga,V Sehwag,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Delhi Daredevils,14,5.noballs,TM Dilshan,SL Malinga,V Sehwag,0,1,1,noballs,0,1,0,0,0,False,,,,middle
+2,Delhi Daredevils,14,5,TM Dilshan,SL Malinga,V Sehwag,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Delhi Daredevils,14,6,TM Dilshan,SL Malinga,V Sehwag,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Delhi Daredevils,15,1,V Sehwag,Harbhajan Singh,TM Dilshan,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Delhi Daredevils,15,2,TM Dilshan,Harbhajan Singh,V Sehwag,0,0,0,,0,0,0,0,0,True,caught,TM Dilshan,PR Shah,middle
+2,Delhi Daredevils,15,3,V Sehwag,Harbhajan Singh,R Bhatia,0,0,0,,0,0,0,0,0,True,bowled,V Sehwag,,middle
+2,Delhi Daredevils,15,4,AB de Villiers,Harbhajan Singh,R Bhatia,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Delhi Daredevils,15,5,R Bhatia,Harbhajan Singh,AB de Villiers,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Delhi Daredevils,15,6,R Bhatia,Harbhajan Singh,AB de Villiers,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Delhi Daredevils,16,1,R Bhatia,JP Duminy,AB de Villiers,1,0,1,,0,0,0,0,0,False,,,,death
 2,Delhi Daredevils,16,2,AB de Villiers,JP Duminy,R Bhatia,0,0,0,,0,0,0,0,0,False,,,,death
 2,Delhi Daredevils,16,3,AB de Villiers,JP Duminy,R Bhatia,1,0,1,,0,0,0,0,0,False,,,,death

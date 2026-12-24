@@ -157,8 +157,8 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Sunrisers Hyderabad,6,2,PA Patel,YK Pathan,S Dhawan,4,0,4,,0,0,0,0,0,False,,,,powerplay
 2,Sunrisers Hyderabad,6,3,PA Patel,YK Pathan,S Dhawan,0,0,0,,0,0,0,0,0,False,,,,powerplay
 2,Sunrisers Hyderabad,6,4,PA Patel,YK Pathan,S Dhawan,1,0,1,,0,0,0,0,0,False,,,,powerplay
-2,Sunrisers Hyderabad,6,5,S Dhawan,YK Pathan,PA Patel,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Sunrisers Hyderabad,6,6,S Dhawan,YK Pathan,PA Patel,6,0,6,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,6,5,S Dhawan,YK Pathan,PA Patel,0,0,0,,0,0,0,0,0,False,,,,powerplay
+2,Sunrisers Hyderabad,6,6,S Dhawan,YK Pathan,PA Patel,6,0,6,,0,0,0,0,0,False,,,,powerplay
 2,Sunrisers Hyderabad,7,1,PA Patel,Mohammed Shami,S Dhawan,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Sunrisers Hyderabad,7,2,S Dhawan,Mohammed Shami,PA Patel,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Sunrisers Hyderabad,7,3,PA Patel,Mohammed Shami,S Dhawan,1,0,1,,0,0,0,0,0,False,,,,middle
@@ -196,26 +196,26 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Sunrisers Hyderabad,12,5,GH Vihari,Iqbal Abdulla,PA Patel,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Sunrisers Hyderabad,12,6,GH Vihari,Iqbal Abdulla,PA Patel,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Sunrisers Hyderabad,13,1,GH Vihari,Mohammed Shami,PA Patel,1,0,1,,0,0,0,0,0,False,,,,middle
-2,Sunrisers Hyderabad,13,2,PA Patel,Mohammed Shami,GH Vihari,1,0,1,,0,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,13,3,GH Vihari,Mohammed Shami,PA Patel,0,0,0,,0,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,13,4.wides,GH Vihari,Mohammed Shami,PA Patel,0,1,1,wides,1,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,13,4,GH Vihari,Mohammed Shami,PA Patel,0,0,0,,0,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,13,5.wides,GH Vihari,Mohammed Shami,PA Patel,0,5,5,wides,5,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,13,5,GH Vihari,Mohammed Shami,PA Patel,0,0,0,,0,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,13,6,GH Vihari,Mohammed Shami,PA Patel,0,0,0,,0,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,14,1,PA Patel,Iqbal Abdulla,GH Vihari,1,0,1,,0,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,14,2,GH Vihari,Iqbal Abdulla,PA Patel,1,0,1,,0,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,14,3,PA Patel,Iqbal Abdulla,GH Vihari,0,0,0,,0,0,0,0,0,True,lbw,PA Patel,,death
-2,Sunrisers Hyderabad,14,4,CL White,Iqbal Abdulla,GH Vihari,1,0,1,,0,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,14,5,GH Vihari,Iqbal Abdulla,CL White,1,0,1,,0,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,14,6,CL White,Iqbal Abdulla,GH Vihari,1,0,1,,0,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,15,1,CL White,SP Narine,GH Vihari,0,0,0,,0,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,15,2,CL White,SP Narine,GH Vihari,0,0,0,,0,0,0,0,0,True,run out,CL White,"EJG Morgan, MS Bisla",death
-2,Sunrisers Hyderabad,15,3,NLTC Perera,SP Narine,GH Vihari,0,0,0,,0,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,15,4,NLTC Perera,SP Narine,GH Vihari,0,0,0,,0,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,15,5,NLTC Perera,SP Narine,GH Vihari,1,0,1,,0,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,15,6.wides,GH Vihari,SP Narine,NLTC Perera,0,1,1,wides,1,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,15,6,GH Vihari,SP Narine,NLTC Perera,1,0,1,,0,0,0,0,0,False,,,,death
+2,Sunrisers Hyderabad,13,2,PA Patel,Mohammed Shami,GH Vihari,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,13,3,GH Vihari,Mohammed Shami,PA Patel,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,13,4.wides,GH Vihari,Mohammed Shami,PA Patel,0,1,1,wides,1,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,13,4,GH Vihari,Mohammed Shami,PA Patel,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,13,5.wides,GH Vihari,Mohammed Shami,PA Patel,0,5,5,wides,5,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,13,5,GH Vihari,Mohammed Shami,PA Patel,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,13,6,GH Vihari,Mohammed Shami,PA Patel,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,14,1,PA Patel,Iqbal Abdulla,GH Vihari,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,14,2,GH Vihari,Iqbal Abdulla,PA Patel,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,14,3,PA Patel,Iqbal Abdulla,GH Vihari,0,0,0,,0,0,0,0,0,True,lbw,PA Patel,,middle
+2,Sunrisers Hyderabad,14,4,CL White,Iqbal Abdulla,GH Vihari,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,14,5,GH Vihari,Iqbal Abdulla,CL White,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,14,6,CL White,Iqbal Abdulla,GH Vihari,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,15,1,CL White,SP Narine,GH Vihari,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,15,2,CL White,SP Narine,GH Vihari,0,0,0,,0,0,0,0,0,True,run out,CL White,"EJG Morgan, MS Bisla",middle
+2,Sunrisers Hyderabad,15,3,NLTC Perera,SP Narine,GH Vihari,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,15,4,NLTC Perera,SP Narine,GH Vihari,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,15,5,NLTC Perera,SP Narine,GH Vihari,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,15,6.wides,GH Vihari,SP Narine,NLTC Perera,0,1,1,wides,1,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,15,6,GH Vihari,SP Narine,NLTC Perera,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Sunrisers Hyderabad,16,1,GH Vihari,Iqbal Abdulla,NLTC Perera,1,0,1,,0,0,0,0,0,False,,,,death
 2,Sunrisers Hyderabad,16,2,NLTC Perera,Iqbal Abdulla,GH Vihari,1,0,1,,0,0,0,0,0,False,,,,death
 2,Sunrisers Hyderabad,16,3,GH Vihari,Iqbal Abdulla,NLTC Perera,0,0,0,,0,0,0,0,0,True,caught,GH Vihari,P Dogra,death

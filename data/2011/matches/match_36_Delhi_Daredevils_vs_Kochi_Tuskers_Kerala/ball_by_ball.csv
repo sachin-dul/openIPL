@@ -93,7 +93,7 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 1,Delhi Daredevils,15,4,Y Nagar,R Vinay Kumar,V Sehwag,1,0,1,,0,0,0,0,0,True,run out,Y Nagar,"RA Jadeja, PA Patel",middle
 1,Delhi Daredevils,15,5,TR Birt,R Vinay Kumar,V Sehwag,2,0,2,,0,0,0,0,0,False,,,,middle
 1,Delhi Daredevils,15,6,TR Birt,R Vinay Kumar,V Sehwag,1,0,1,,0,0,0,0,0,False,,,,middle
-1,Delhi Daredevils,16,1.noballs,TR Birt,B Akhil,V Sehwag,0,2,2,noballs,0,2,0,0,0,False,,,,middle
+1,Delhi Daredevils,16,1.noballs,TR Birt,B Akhil,V Sehwag,0,2,2,noballs,0,2,0,0,0,False,,,,death
 1,Delhi Daredevils,16,1,V Sehwag,B Akhil,TR Birt,6,0,6,,0,0,0,0,0,False,,,,death
 1,Delhi Daredevils,16,2,V Sehwag,B Akhil,TR Birt,0,0,0,,0,0,0,0,0,False,,,,death
 1,Delhi Daredevils,16,3,V Sehwag,B Akhil,TR Birt,4,0,4,,0,0,0,0,0,False,,,,death
@@ -159,8 +159,8 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Kochi Tuskers Kerala,6,2,BJ Hodge,UT Yadav,DPMD Jayawardene,0,0,0,,0,0,0,0,0,False,,,,powerplay
 2,Kochi Tuskers Kerala,6,3,BJ Hodge,UT Yadav,DPMD Jayawardene,0,0,0,,0,0,0,0,0,False,,,,powerplay
 2,Kochi Tuskers Kerala,6,4,BJ Hodge,UT Yadav,DPMD Jayawardene,4,0,4,,0,0,0,0,0,False,,,,powerplay
-2,Kochi Tuskers Kerala,6,5,BJ Hodge,UT Yadav,DPMD Jayawardene,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Kochi Tuskers Kerala,6,6,BJ Hodge,UT Yadav,DPMD Jayawardene,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kochi Tuskers Kerala,6,5,BJ Hodge,UT Yadav,DPMD Jayawardene,0,0,0,,0,0,0,0,0,False,,,,powerplay
+2,Kochi Tuskers Kerala,6,6,BJ Hodge,UT Yadav,DPMD Jayawardene,0,0,0,,0,0,0,0,0,False,,,,powerplay
 2,Kochi Tuskers Kerala,7,1,DPMD Jayawardene,M Morkel,BJ Hodge,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Kochi Tuskers Kerala,7,2,DPMD Jayawardene,M Morkel,BJ Hodge,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Kochi Tuskers Kerala,7,3,DPMD Jayawardene,M Morkel,BJ Hodge,0,0,0,,0,0,0,0,0,False,,,,middle
@@ -198,23 +198,23 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Kochi Tuskers Kerala,12,5,RA Jadeja,AB Agarkar,BJ Hodge,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Kochi Tuskers Kerala,12,6,BJ Hodge,AB Agarkar,RA Jadeja,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Kochi Tuskers Kerala,13,1,BJ Hodge,IK Pathan,RA Jadeja,4,0,4,,0,0,0,0,0,False,,,,middle
-2,Kochi Tuskers Kerala,13,2,BJ Hodge,IK Pathan,RA Jadeja,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kochi Tuskers Kerala,13,3,RA Jadeja,IK Pathan,BJ Hodge,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kochi Tuskers Kerala,13,4,BJ Hodge,IK Pathan,RA Jadeja,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kochi Tuskers Kerala,13,5,RA Jadeja,IK Pathan,BJ Hodge,4,0,4,,0,0,0,0,0,False,,,,death
-2,Kochi Tuskers Kerala,13,6,RA Jadeja,IK Pathan,BJ Hodge,4,0,4,,0,0,0,0,0,False,,,,death
-2,Kochi Tuskers Kerala,14,1,BJ Hodge,M Morkel,RA Jadeja,0,0,0,,0,0,0,0,0,True,caught,BJ Hodge,NV Ojha,death
-2,Kochi Tuskers Kerala,14,2,B Akhil,M Morkel,RA Jadeja,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kochi Tuskers Kerala,14,3,RA Jadeja,M Morkel,B Akhil,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kochi Tuskers Kerala,14,4,RA Jadeja,M Morkel,B Akhil,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kochi Tuskers Kerala,14,5,B Akhil,M Morkel,RA Jadeja,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kochi Tuskers Kerala,14,6,B Akhil,M Morkel,RA Jadeja,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kochi Tuskers Kerala,15,1,B Akhil,UT Yadav,RA Jadeja,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kochi Tuskers Kerala,15,2,B Akhil,UT Yadav,RA Jadeja,2,0,2,,0,0,0,0,0,False,,,,death
-2,Kochi Tuskers Kerala,15,3,B Akhil,UT Yadav,RA Jadeja,6,0,6,,0,0,0,0,0,False,,,,death
-2,Kochi Tuskers Kerala,15,4,B Akhil,UT Yadav,RA Jadeja,2,0,2,,0,0,0,0,0,False,,,,death
-2,Kochi Tuskers Kerala,15,5,B Akhil,UT Yadav,RA Jadeja,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kochi Tuskers Kerala,15,6,RA Jadeja,UT Yadav,B Akhil,1,0,1,,0,0,0,0,0,False,,,,death
+2,Kochi Tuskers Kerala,13,2,BJ Hodge,IK Pathan,RA Jadeja,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kochi Tuskers Kerala,13,3,RA Jadeja,IK Pathan,BJ Hodge,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kochi Tuskers Kerala,13,4,BJ Hodge,IK Pathan,RA Jadeja,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kochi Tuskers Kerala,13,5,RA Jadeja,IK Pathan,BJ Hodge,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Kochi Tuskers Kerala,13,6,RA Jadeja,IK Pathan,BJ Hodge,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Kochi Tuskers Kerala,14,1,BJ Hodge,M Morkel,RA Jadeja,0,0,0,,0,0,0,0,0,True,caught,BJ Hodge,NV Ojha,middle
+2,Kochi Tuskers Kerala,14,2,B Akhil,M Morkel,RA Jadeja,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kochi Tuskers Kerala,14,3,RA Jadeja,M Morkel,B Akhil,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kochi Tuskers Kerala,14,4,RA Jadeja,M Morkel,B Akhil,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kochi Tuskers Kerala,14,5,B Akhil,M Morkel,RA Jadeja,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kochi Tuskers Kerala,14,6,B Akhil,M Morkel,RA Jadeja,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kochi Tuskers Kerala,15,1,B Akhil,UT Yadav,RA Jadeja,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kochi Tuskers Kerala,15,2,B Akhil,UT Yadav,RA Jadeja,2,0,2,,0,0,0,0,0,False,,,,middle
+2,Kochi Tuskers Kerala,15,3,B Akhil,UT Yadav,RA Jadeja,6,0,6,,0,0,0,0,0,False,,,,middle
+2,Kochi Tuskers Kerala,15,4,B Akhil,UT Yadav,RA Jadeja,2,0,2,,0,0,0,0,0,False,,,,middle
+2,Kochi Tuskers Kerala,15,5,B Akhil,UT Yadav,RA Jadeja,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kochi Tuskers Kerala,15,6,RA Jadeja,UT Yadav,B Akhil,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Kochi Tuskers Kerala,16,1,RA Jadeja,M Morkel,B Akhil,1,0,1,,0,0,0,0,0,False,,,,death
 2,Kochi Tuskers Kerala,16,2,B Akhil,M Morkel,RA Jadeja,0,0,0,,0,0,0,0,0,True,caught,B Akhil,NV Ojha,death
 2,Kochi Tuskers Kerala,16,3,R Vinay Kumar,M Morkel,RA Jadeja,1,0,1,,0,0,0,0,0,False,,,,death

@@ -163,7 +163,7 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Rajasthan Royals,6,3,YBK Jaiswal,HV Patel,SPD Smith,1,0,1,,0,0,0,0,0,False,,,,powerplay
 2,Rajasthan Royals,6,4,SPD Smith,HV Patel,YBK Jaiswal,1,0,1,,0,0,0,0,0,False,,,,powerplay
 2,Rajasthan Royals,6,5,YBK Jaiswal,HV Patel,SPD Smith,0,0,0,,0,0,0,0,0,False,,,,powerplay
-2,Rajasthan Royals,6,6,YBK Jaiswal,HV Patel,SPD Smith,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Rajasthan Royals,6,6,YBK Jaiswal,HV Patel,SPD Smith,0,0,0,,0,0,0,0,0,False,,,,powerplay
 2,Rajasthan Royals,7,1.wides,SPD Smith,R Ashwin,YBK Jaiswal,0,1,1,wides,1,0,0,0,0,False,,,,middle
 2,Rajasthan Royals,7,1,SPD Smith,R Ashwin,YBK Jaiswal,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Rajasthan Royals,7,2,SPD Smith,R Ashwin,YBK Jaiswal,4,0,4,,0,0,0,0,0,False,,,,middle
@@ -205,22 +205,22 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Rajasthan Royals,13,2,AJ Tye,MP Stoinis,R Tewatia,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Rajasthan Royals,13,3,AJ Tye,MP Stoinis,R Tewatia,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Rajasthan Royals,13,4,AJ Tye,MP Stoinis,R Tewatia,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Rajasthan Royals,13,5,AJ Tye,MP Stoinis,R Tewatia,6,0,6,,0,0,0,0,0,False,,,,death
-2,Rajasthan Royals,13,6.wides,AJ Tye,MP Stoinis,R Tewatia,0,1,1,wides,1,0,0,0,0,False,,,,death
-2,Rajasthan Royals,13,6,AJ Tye,MP Stoinis,R Tewatia,0,0,0,,0,0,0,0,0,False,,,,death
-2,Rajasthan Royals,14,1,R Tewatia,AR Patel,AJ Tye,0,0,0,,0,0,0,0,0,False,,,,death
-2,Rajasthan Royals,14,2,R Tewatia,AR Patel,AJ Tye,0,0,0,,0,0,0,0,0,False,,,,death
-2,Rajasthan Royals,14,3,R Tewatia,AR Patel,AJ Tye,0,0,0,,0,0,0,0,0,False,,,,death
-2,Rajasthan Royals,14,4,R Tewatia,AR Patel,AJ Tye,1,0,1,,0,0,0,0,0,False,,,,death
-2,Rajasthan Royals,14,5,AJ Tye,AR Patel,R Tewatia,0,0,0,,0,0,0,0,0,True,caught,AJ Tye,K Rabada,death
-2,Rajasthan Royals,14,6,JC Archer,AR Patel,R Tewatia,1,0,1,,0,0,0,0,0,False,,,,death
-2,Rajasthan Royals,15,1,JC Archer,K Rabada,R Tewatia,1,0,1,,0,0,0,0,0,False,,,,death
-2,Rajasthan Royals,15,2,R Tewatia,K Rabada,JC Archer,1,0,1,,0,0,0,0,0,False,,,,death
-2,Rajasthan Royals,15,"3.legbyes, noballs",JC Archer,K Rabada,R Tewatia,0,2,2,"legbyes, noballs",0,1,0,1,0,False,,,,death
-2,Rajasthan Royals,15,3,R Tewatia,K Rabada,JC Archer,4,0,4,,0,0,0,0,0,False,,,,death
-2,Rajasthan Royals,15,4,R Tewatia,K Rabada,JC Archer,1,0,1,,0,0,0,0,0,False,,,,death
-2,Rajasthan Royals,15,5,JC Archer,K Rabada,R Tewatia,0,0,0,,0,0,0,0,0,True,caught,JC Archer,SS Iyer,death
-2,Rajasthan Royals,15,6,R Tewatia,K Rabada,S Gopal,1,0,1,,0,0,0,0,0,False,,,,death
+2,Rajasthan Royals,13,5,AJ Tye,MP Stoinis,R Tewatia,6,0,6,,0,0,0,0,0,False,,,,middle
+2,Rajasthan Royals,13,6.wides,AJ Tye,MP Stoinis,R Tewatia,0,1,1,wides,1,0,0,0,0,False,,,,middle
+2,Rajasthan Royals,13,6,AJ Tye,MP Stoinis,R Tewatia,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Rajasthan Royals,14,1,R Tewatia,AR Patel,AJ Tye,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Rajasthan Royals,14,2,R Tewatia,AR Patel,AJ Tye,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Rajasthan Royals,14,3,R Tewatia,AR Patel,AJ Tye,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Rajasthan Royals,14,4,R Tewatia,AR Patel,AJ Tye,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Rajasthan Royals,14,5,AJ Tye,AR Patel,R Tewatia,0,0,0,,0,0,0,0,0,True,caught,AJ Tye,K Rabada,middle
+2,Rajasthan Royals,14,6,JC Archer,AR Patel,R Tewatia,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Rajasthan Royals,15,1,JC Archer,K Rabada,R Tewatia,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Rajasthan Royals,15,2,R Tewatia,K Rabada,JC Archer,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Rajasthan Royals,15,"3.legbyes, noballs",JC Archer,K Rabada,R Tewatia,0,2,2,"legbyes, noballs",0,1,0,1,0,False,,,,middle
+2,Rajasthan Royals,15,3,R Tewatia,K Rabada,JC Archer,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Rajasthan Royals,15,4,R Tewatia,K Rabada,JC Archer,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Rajasthan Royals,15,5,JC Archer,K Rabada,R Tewatia,0,0,0,,0,0,0,0,0,True,caught,JC Archer,SS Iyer,middle
+2,Rajasthan Royals,15,6,R Tewatia,K Rabada,S Gopal,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Rajasthan Royals,16,1,R Tewatia,HV Patel,S Gopal,0,0,0,,0,0,0,0,0,False,,,,death
 2,Rajasthan Royals,16,2,R Tewatia,HV Patel,S Gopal,1,0,1,,0,0,0,0,0,False,,,,death
 2,Rajasthan Royals,16,3.wides,S Gopal,HV Patel,R Tewatia,0,1,1,wides,1,0,0,0,0,False,,,,death

@@ -22,19 +22,19 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 1,Kolkata Knight Riders,4,3,G Gambhir,CK Langeveldt,JH Kallis,1,0,1,,0,0,0,0,0,False,,,,powerplay
 1,Kolkata Knight Riders,4,4,JH Kallis,CK Langeveldt,G Gambhir,0,0,0,,0,0,0,0,0,False,,,,powerplay
 1,Kolkata Knight Riders,4,5,JH Kallis,CK Langeveldt,G Gambhir,0,0,0,,0,0,0,0,0,True,caught,JH Kallis,KB Arun Karthik,powerplay
-1,Kolkata Knight Riders,4,6,MK Tiwary,CK Langeveldt,G Gambhir,0,1,1,legbyes,0,0,0,1,0,False,,,,middle
-1,Kolkata Knight Riders,5,1,MK Tiwary,Z Khan,G Gambhir,0,0,0,,0,0,0,0,0,False,,,,middle
-1,Kolkata Knight Riders,5,2,MK Tiwary,Z Khan,G Gambhir,1,0,1,,0,0,0,0,0,False,,,,middle
-1,Kolkata Knight Riders,5,3,G Gambhir,Z Khan,MK Tiwary,0,0,0,,0,0,0,0,0,False,,,,middle
-1,Kolkata Knight Riders,5,4,G Gambhir,Z Khan,MK Tiwary,1,0,1,,0,0,0,0,0,False,,,,middle
-1,Kolkata Knight Riders,5,5,MK Tiwary,Z Khan,G Gambhir,2,0,2,,0,0,0,0,0,False,,,,middle
-1,Kolkata Knight Riders,5,6,MK Tiwary,Z Khan,G Gambhir,0,0,0,,0,0,0,0,0,False,,,,middle
-1,Kolkata Knight Riders,6,1,G Gambhir,S Aravind,MK Tiwary,0,0,0,,0,0,0,0,0,False,,,,middle
-1,Kolkata Knight Riders,6,2,G Gambhir,S Aravind,MK Tiwary,4,0,4,,0,0,0,0,0,False,,,,middle
-1,Kolkata Knight Riders,6,3,G Gambhir,S Aravind,MK Tiwary,0,0,0,,0,0,0,0,0,True,caught,G Gambhir,AB de Villiers,middle
-1,Kolkata Knight Riders,6,4,YK Pathan,S Aravind,MK Tiwary,1,0,1,,0,0,0,0,0,False,,,,middle
-1,Kolkata Knight Riders,6,5,MK Tiwary,S Aravind,YK Pathan,0,0,0,,0,0,0,0,0,False,,,,middle
-1,Kolkata Knight Riders,6,6,MK Tiwary,S Aravind,YK Pathan,2,0,2,,0,0,0,0,0,False,,,,middle
+1,Kolkata Knight Riders,4,6,MK Tiwary,CK Langeveldt,G Gambhir,0,1,1,legbyes,0,0,0,1,0,False,,,,powerplay
+1,Kolkata Knight Riders,5,1,MK Tiwary,Z Khan,G Gambhir,0,0,0,,0,0,0,0,0,False,,,,powerplay
+1,Kolkata Knight Riders,5,2,MK Tiwary,Z Khan,G Gambhir,1,0,1,,0,0,0,0,0,False,,,,powerplay
+1,Kolkata Knight Riders,5,3,G Gambhir,Z Khan,MK Tiwary,0,0,0,,0,0,0,0,0,False,,,,powerplay
+1,Kolkata Knight Riders,5,4,G Gambhir,Z Khan,MK Tiwary,1,0,1,,0,0,0,0,0,False,,,,powerplay
+1,Kolkata Knight Riders,5,5,MK Tiwary,Z Khan,G Gambhir,2,0,2,,0,0,0,0,0,False,,,,powerplay
+1,Kolkata Knight Riders,5,6,MK Tiwary,Z Khan,G Gambhir,0,0,0,,0,0,0,0,0,False,,,,powerplay
+1,Kolkata Knight Riders,6,1,G Gambhir,S Aravind,MK Tiwary,0,0,0,,0,0,0,0,0,False,,,,powerplay
+1,Kolkata Knight Riders,6,2,G Gambhir,S Aravind,MK Tiwary,4,0,4,,0,0,0,0,0,False,,,,powerplay
+1,Kolkata Knight Riders,6,3,G Gambhir,S Aravind,MK Tiwary,0,0,0,,0,0,0,0,0,True,caught,G Gambhir,AB de Villiers,powerplay
+1,Kolkata Knight Riders,6,4,YK Pathan,S Aravind,MK Tiwary,1,0,1,,0,0,0,0,0,False,,,,powerplay
+1,Kolkata Knight Riders,6,5,MK Tiwary,S Aravind,YK Pathan,0,0,0,,0,0,0,0,0,False,,,,powerplay
+1,Kolkata Knight Riders,6,6,MK Tiwary,S Aravind,YK Pathan,2,0,2,,0,0,0,0,0,False,,,,powerplay
 1,Kolkata Knight Riders,7,1,YK Pathan,A Mithun,MK Tiwary,0,0,0,,0,0,0,0,0,False,,,,middle
 1,Kolkata Knight Riders,7,2,YK Pathan,A Mithun,MK Tiwary,0,0,0,,0,0,0,0,0,False,,,,middle
 1,Kolkata Knight Riders,7,3,YK Pathan,A Mithun,MK Tiwary,0,0,0,,0,0,0,0,0,False,,,,middle
@@ -50,35 +50,35 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 1,Kolkata Knight Riders,8,6,YK Pathan,S Aravind,MK Tiwary,0,0,0,,0,0,0,0,0,False,,,,middle
 1,Kolkata Knight Riders,9,1,MK Tiwary,A Mithun,YK Pathan,0,0,0,,0,0,0,0,0,False,,,,middle
 1,Kolkata Knight Riders,9,2,MK Tiwary,A Mithun,YK Pathan,0,0,0,,0,0,0,0,0,False,,,,middle
-1,Kolkata Knight Riders,9,3,MK Tiwary,A Mithun,YK Pathan,0,0,0,,0,0,0,0,0,False,,,,death
-1,Kolkata Knight Riders,9,4.wides,MK Tiwary,A Mithun,YK Pathan,0,1,1,wides,1,0,0,0,0,False,,,,death
-1,Kolkata Knight Riders,9,4,MK Tiwary,A Mithun,YK Pathan,0,0,0,,0,0,0,0,0,False,,,,death
-1,Kolkata Knight Riders,9,5,MK Tiwary,A Mithun,YK Pathan,1,0,1,,0,0,0,0,0,False,,,,death
-1,Kolkata Knight Riders,9,6,YK Pathan,A Mithun,MK Tiwary,6,0,6,,0,0,0,0,0,False,,,,death
-1,Kolkata Knight Riders,10,1,MK Tiwary,S Aravind,YK Pathan,1,0,1,,0,0,0,0,0,False,,,,death
-1,Kolkata Knight Riders,10,2,YK Pathan,S Aravind,MK Tiwary,1,0,1,,0,0,0,0,0,False,,,,death
-1,Kolkata Knight Riders,10,3,MK Tiwary,S Aravind,YK Pathan,1,0,1,,0,0,0,0,0,False,,,,death
-1,Kolkata Knight Riders,10,4,YK Pathan,S Aravind,MK Tiwary,4,0,4,,0,0,0,0,0,False,,,,death
-1,Kolkata Knight Riders,10,5,YK Pathan,S Aravind,MK Tiwary,1,0,1,,0,0,0,0,0,False,,,,death
-1,Kolkata Knight Riders,10,6,MK Tiwary,S Aravind,YK Pathan,1,0,1,,0,0,0,0,0,False,,,,death
-1,Kolkata Knight Riders,11,1,MK Tiwary,CH Gayle,YK Pathan,1,0,1,,0,0,0,0,0,False,,,,death
-1,Kolkata Knight Riders,11,2,YK Pathan,CH Gayle,MK Tiwary,1,0,1,,0,0,0,0,0,False,,,,death
-1,Kolkata Knight Riders,11,3,MK Tiwary,CH Gayle,YK Pathan,1,0,1,,0,0,0,0,0,False,,,,death
-1,Kolkata Knight Riders,11,4,YK Pathan,CH Gayle,MK Tiwary,2,0,2,,0,0,0,0,0,False,,,,death
-1,Kolkata Knight Riders,11,5,YK Pathan,CH Gayle,MK Tiwary,6,0,6,,0,0,0,0,0,False,,,,death
-1,Kolkata Knight Riders,11,6,YK Pathan,CH Gayle,MK Tiwary,0,0,0,,0,0,0,0,0,False,,,,death
-1,Kolkata Knight Riders,12,1,MK Tiwary,V Kohli,YK Pathan,1,0,1,,0,0,0,0,0,False,,,,death
-1,Kolkata Knight Riders,12,2,YK Pathan,V Kohli,MK Tiwary,6,0,6,,0,0,0,0,0,False,,,,death
-1,Kolkata Knight Riders,12,3,YK Pathan,V Kohli,MK Tiwary,1,0,1,,0,0,0,0,0,False,,,,death
-1,Kolkata Knight Riders,12,4,MK Tiwary,V Kohli,YK Pathan,4,0,4,,0,0,0,0,0,False,,,,death
-1,Kolkata Knight Riders,12,5,MK Tiwary,V Kohli,YK Pathan,1,0,1,,0,0,0,0,0,False,,,,death
-1,Kolkata Knight Riders,12,6,YK Pathan,V Kohli,MK Tiwary,1,0,1,,0,0,0,0,0,False,,,,death
-1,Kolkata Knight Riders,13,1,YK Pathan,CK Langeveldt,MK Tiwary,0,0,0,,0,0,0,0,0,False,,,,death
-1,Kolkata Knight Riders,13,2,YK Pathan,CK Langeveldt,MK Tiwary,0,0,0,,0,0,0,0,0,True,caught,YK Pathan,A Mithun,death
-1,Kolkata Knight Riders,13,3,MV Boucher,CK Langeveldt,MK Tiwary,1,0,1,,0,0,0,0,0,False,,,,death
-1,Kolkata Knight Riders,13,4,MK Tiwary,CK Langeveldt,MV Boucher,0,0,0,,0,0,0,0,0,False,,,,death
-1,Kolkata Knight Riders,13,5,MK Tiwary,CK Langeveldt,MV Boucher,1,0,1,,0,0,0,0,0,False,,,,death
-1,Kolkata Knight Riders,13,6,MV Boucher,CK Langeveldt,MK Tiwary,0,4,4,byes,0,0,4,0,0,False,,,,death
+1,Kolkata Knight Riders,9,3,MK Tiwary,A Mithun,YK Pathan,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Kolkata Knight Riders,9,4.wides,MK Tiwary,A Mithun,YK Pathan,0,1,1,wides,1,0,0,0,0,False,,,,middle
+1,Kolkata Knight Riders,9,4,MK Tiwary,A Mithun,YK Pathan,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Kolkata Knight Riders,9,5,MK Tiwary,A Mithun,YK Pathan,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Kolkata Knight Riders,9,6,YK Pathan,A Mithun,MK Tiwary,6,0,6,,0,0,0,0,0,False,,,,middle
+1,Kolkata Knight Riders,10,1,MK Tiwary,S Aravind,YK Pathan,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Kolkata Knight Riders,10,2,YK Pathan,S Aravind,MK Tiwary,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Kolkata Knight Riders,10,3,MK Tiwary,S Aravind,YK Pathan,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Kolkata Knight Riders,10,4,YK Pathan,S Aravind,MK Tiwary,4,0,4,,0,0,0,0,0,False,,,,middle
+1,Kolkata Knight Riders,10,5,YK Pathan,S Aravind,MK Tiwary,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Kolkata Knight Riders,10,6,MK Tiwary,S Aravind,YK Pathan,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Kolkata Knight Riders,11,1,MK Tiwary,CH Gayle,YK Pathan,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Kolkata Knight Riders,11,2,YK Pathan,CH Gayle,MK Tiwary,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Kolkata Knight Riders,11,3,MK Tiwary,CH Gayle,YK Pathan,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Kolkata Knight Riders,11,4,YK Pathan,CH Gayle,MK Tiwary,2,0,2,,0,0,0,0,0,False,,,,middle
+1,Kolkata Knight Riders,11,5,YK Pathan,CH Gayle,MK Tiwary,6,0,6,,0,0,0,0,0,False,,,,middle
+1,Kolkata Knight Riders,11,6,YK Pathan,CH Gayle,MK Tiwary,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Kolkata Knight Riders,12,1,MK Tiwary,V Kohli,YK Pathan,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Kolkata Knight Riders,12,2,YK Pathan,V Kohli,MK Tiwary,6,0,6,,0,0,0,0,0,False,,,,middle
+1,Kolkata Knight Riders,12,3,YK Pathan,V Kohli,MK Tiwary,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Kolkata Knight Riders,12,4,MK Tiwary,V Kohli,YK Pathan,4,0,4,,0,0,0,0,0,False,,,,middle
+1,Kolkata Knight Riders,12,5,MK Tiwary,V Kohli,YK Pathan,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Kolkata Knight Riders,12,6,YK Pathan,V Kohli,MK Tiwary,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Kolkata Knight Riders,13,1,YK Pathan,CK Langeveldt,MK Tiwary,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Kolkata Knight Riders,13,2,YK Pathan,CK Langeveldt,MK Tiwary,0,0,0,,0,0,0,0,0,True,caught,YK Pathan,A Mithun,middle
+1,Kolkata Knight Riders,13,3,MV Boucher,CK Langeveldt,MK Tiwary,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Kolkata Knight Riders,13,4,MK Tiwary,CK Langeveldt,MV Boucher,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Kolkata Knight Riders,13,5,MK Tiwary,CK Langeveldt,MV Boucher,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Kolkata Knight Riders,13,6,MV Boucher,CK Langeveldt,MK Tiwary,0,4,4,byes,0,0,4,0,0,False,,,,middle
 2,Royal Challengers Bangalore,1,1,CH Gayle,B Lee,LA Pomersbach,4,0,4,,0,0,0,0,0,False,,,,powerplay
 2,Royal Challengers Bangalore,1,2,CH Gayle,B Lee,LA Pomersbach,4,0,4,,0,0,0,0,0,False,,,,powerplay
 2,Royal Challengers Bangalore,1,3,CH Gayle,B Lee,LA Pomersbach,0,0,0,,0,0,0,0,0,False,,,,powerplay
@@ -102,8 +102,8 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Royal Challengers Bangalore,4,3,V Kohli,JH Kallis,LA Pomersbach,0,0,0,,0,0,0,0,0,False,,,,powerplay
 2,Royal Challengers Bangalore,4,4.wides,V Kohli,JH Kallis,LA Pomersbach,0,1,1,wides,1,0,0,0,0,False,,,,powerplay
 2,Royal Challengers Bangalore,4,4,V Kohli,JH Kallis,LA Pomersbach,1,0,1,,0,0,0,0,0,False,,,,powerplay
-2,Royal Challengers Bangalore,4,5,LA Pomersbach,JH Kallis,V Kohli,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Royal Challengers Bangalore,4,6,LA Pomersbach,JH Kallis,V Kohli,2,0,2,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,4,5,LA Pomersbach,JH Kallis,V Kohli,0,0,0,,0,0,0,0,0,False,,,,powerplay
+2,Royal Challengers Bangalore,4,6,LA Pomersbach,JH Kallis,V Kohli,2,0,2,,0,0,0,0,0,False,,,,powerplay
 2,Royal Challengers Bangalore,5,1,V Kohli,B Lee,LA Pomersbach,4,0,4,,0,0,0,0,0,False,,,,middle
 2,Royal Challengers Bangalore,5,2,V Kohli,B Lee,LA Pomersbach,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Royal Challengers Bangalore,5,3.wides,LA Pomersbach,B Lee,V Kohli,0,1,1,wides,1,0,0,0,0,False,,,,middle
@@ -129,19 +129,19 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Royal Challengers Bangalore,8,4,M Kaif,JH Kallis,AB de Villiers,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Royal Challengers Bangalore,8,5,M Kaif,JH Kallis,AB de Villiers,2,0,2,,0,0,0,0,0,False,,,,middle
 2,Royal Challengers Bangalore,8,6,M Kaif,JH Kallis,AB de Villiers,1,0,1,,0,0,0,0,0,False,,,,middle
-2,Royal Challengers Bangalore,9,1,M Kaif,Iqbal Abdulla,AB de Villiers,2,0,2,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,9,2,M Kaif,Iqbal Abdulla,AB de Villiers,2,0,2,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,9,3,M Kaif,Iqbal Abdulla,AB de Villiers,0,0,0,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,9,4,M Kaif,Iqbal Abdulla,AB de Villiers,1,0,1,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,9,5,AB de Villiers,Iqbal Abdulla,M Kaif,4,0,4,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,9,6,AB de Villiers,Iqbal Abdulla,M Kaif,1,0,1,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,10,1,AB de Villiers,L Balaji,M Kaif,1,0,1,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,10,2.wides,M Kaif,L Balaji,AB de Villiers,0,1,1,wides,1,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,10,2,M Kaif,L Balaji,AB de Villiers,0,0,0,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,10,3.wides,M Kaif,L Balaji,AB de Villiers,0,1,1,wides,1,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,10,3,M Kaif,L Balaji,AB de Villiers,1,0,1,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,10,4,AB de Villiers,L Balaji,M Kaif,0,0,0,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,10,5,AB de Villiers,L Balaji,M Kaif,0,0,0,,0,0,0,0,0,False,,,,death
+2,Royal Challengers Bangalore,9,1,M Kaif,Iqbal Abdulla,AB de Villiers,2,0,2,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,9,2,M Kaif,Iqbal Abdulla,AB de Villiers,2,0,2,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,9,3,M Kaif,Iqbal Abdulla,AB de Villiers,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,9,4,M Kaif,Iqbal Abdulla,AB de Villiers,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,9,5,AB de Villiers,Iqbal Abdulla,M Kaif,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,9,6,AB de Villiers,Iqbal Abdulla,M Kaif,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,10,1,AB de Villiers,L Balaji,M Kaif,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,10,2.wides,M Kaif,L Balaji,AB de Villiers,0,1,1,wides,1,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,10,2,M Kaif,L Balaji,AB de Villiers,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,10,3.wides,M Kaif,L Balaji,AB de Villiers,0,1,1,wides,1,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,10,3,M Kaif,L Balaji,AB de Villiers,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,10,4,AB de Villiers,L Balaji,M Kaif,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,10,5,AB de Villiers,L Balaji,M Kaif,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Royal Challengers Bangalore,11,1,M Kaif,JD Unadkat,AB de Villiers,0,0,0,,0,0,0,0,0,False,,,,death
 2,Royal Challengers Bangalore,11,2,M Kaif,JD Unadkat,AB de Villiers,4,0,4,,0,0,0,0,0,False,,,,death
 2,Royal Challengers Bangalore,11,3,M Kaif,JD Unadkat,AB de Villiers,2,0,2,,0,0,0,0,0,False,,,,death

@@ -157,10 +157,10 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Kings XI Punjab,5,6,Gurkeerat Singh,R Vinay Kumar,DJ Hussey,1,0,1,,0,0,0,0,0,False,,,,powerplay
 2,Kings XI Punjab,6,1,Gurkeerat Singh,MC Henriques,DJ Hussey,1,0,1,,0,0,0,0,0,False,,,,powerplay
 2,Kings XI Punjab,6,2,DJ Hussey,MC Henriques,Gurkeerat Singh,1,0,1,,0,0,0,0,0,False,,,,powerplay
-2,Kings XI Punjab,6,3,Gurkeerat Singh,MC Henriques,DJ Hussey,4,0,4,,0,0,0,0,0,False,,,,middle
-2,Kings XI Punjab,6,4,Gurkeerat Singh,MC Henriques,DJ Hussey,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Kings XI Punjab,6,5,Gurkeerat Singh,MC Henriques,DJ Hussey,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Kings XI Punjab,6,6,Gurkeerat Singh,MC Henriques,DJ Hussey,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,6,3,Gurkeerat Singh,MC Henriques,DJ Hussey,4,0,4,,0,0,0,0,0,False,,,,powerplay
+2,Kings XI Punjab,6,4,Gurkeerat Singh,MC Henriques,DJ Hussey,0,0,0,,0,0,0,0,0,False,,,,powerplay
+2,Kings XI Punjab,6,5,Gurkeerat Singh,MC Henriques,DJ Hussey,0,0,0,,0,0,0,0,0,False,,,,powerplay
+2,Kings XI Punjab,6,6,Gurkeerat Singh,MC Henriques,DJ Hussey,4,0,4,,0,0,0,0,0,False,,,,powerplay
 2,Kings XI Punjab,7,1,DJ Hussey,R Vinay Kumar,Gurkeerat Singh,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Kings XI Punjab,7,2,DJ Hussey,R Vinay Kumar,Gurkeerat Singh,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Kings XI Punjab,7,3,Gurkeerat Singh,R Vinay Kumar,DJ Hussey,1,0,1,,0,0,0,0,0,False,,,,middle
@@ -196,27 +196,27 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Kings XI Punjab,12,2,DA Miller,M Kartik,R Sathish,6,0,6,,0,0,0,0,0,False,,,,middle
 2,Kings XI Punjab,12,3,DA Miller,M Kartik,R Sathish,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Kings XI Punjab,12,4,R Sathish,M Kartik,DA Miller,1,0,1,,0,0,0,0,0,False,,,,middle
-2,Kings XI Punjab,12,5,DA Miller,M Kartik,R Sathish,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,12,6,R Sathish,M Kartik,DA Miller,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,13,1,DA Miller,R Rampaul,R Sathish,2,0,2,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,13,2,DA Miller,R Rampaul,R Sathish,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,13,3,DA Miller,R Rampaul,R Sathish,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,13,4,R Sathish,R Rampaul,DA Miller,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,13,5,R Sathish,R Rampaul,DA Miller,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,13,6,DA Miller,R Rampaul,R Sathish,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,14,1,DA Miller,R Vinay Kumar,R Sathish,0,1,1,legbyes,0,0,0,1,0,False,,,,death
-2,Kings XI Punjab,14,2,R Sathish,R Vinay Kumar,DA Miller,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,14,3,DA Miller,R Vinay Kumar,R Sathish,4,0,4,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,14,4,DA Miller,R Vinay Kumar,R Sathish,6,0,6,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,14,5,DA Miller,R Vinay Kumar,R Sathish,4,0,4,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,14,6,DA Miller,R Vinay Kumar,R Sathish,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,15,1,DA Miller,RP Singh,R Sathish,6,0,6,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,15,2.wides,DA Miller,RP Singh,R Sathish,0,1,1,wides,1,0,0,0,0,False,,,,death
-2,Kings XI Punjab,15,2,DA Miller,RP Singh,R Sathish,6,0,6,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,15,3,DA Miller,RP Singh,R Sathish,4,0,4,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,15,4,DA Miller,RP Singh,R Sathish,4,0,4,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,15,5,DA Miller,RP Singh,R Sathish,4,0,4,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,15,6,DA Miller,RP Singh,R Sathish,1,0,1,,0,0,0,0,0,False,,,,death
+2,Kings XI Punjab,12,5,DA Miller,M Kartik,R Sathish,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,12,6,R Sathish,M Kartik,DA Miller,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,13,1,DA Miller,R Rampaul,R Sathish,2,0,2,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,13,2,DA Miller,R Rampaul,R Sathish,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,13,3,DA Miller,R Rampaul,R Sathish,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,13,4,R Sathish,R Rampaul,DA Miller,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,13,5,R Sathish,R Rampaul,DA Miller,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,13,6,DA Miller,R Rampaul,R Sathish,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,14,1,DA Miller,R Vinay Kumar,R Sathish,0,1,1,legbyes,0,0,0,1,0,False,,,,middle
+2,Kings XI Punjab,14,2,R Sathish,R Vinay Kumar,DA Miller,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,14,3,DA Miller,R Vinay Kumar,R Sathish,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,14,4,DA Miller,R Vinay Kumar,R Sathish,6,0,6,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,14,5,DA Miller,R Vinay Kumar,R Sathish,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,14,6,DA Miller,R Vinay Kumar,R Sathish,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,15,1,DA Miller,RP Singh,R Sathish,6,0,6,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,15,2.wides,DA Miller,RP Singh,R Sathish,0,1,1,wides,1,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,15,2,DA Miller,RP Singh,R Sathish,6,0,6,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,15,3,DA Miller,RP Singh,R Sathish,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,15,4,DA Miller,RP Singh,R Sathish,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,15,5,DA Miller,RP Singh,R Sathish,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,15,6,DA Miller,RP Singh,R Sathish,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Kings XI Punjab,16,1,DA Miller,R Rampaul,R Sathish,6,0,6,,0,0,0,0,0,False,,,,death
 2,Kings XI Punjab,16,2,DA Miller,R Rampaul,R Sathish,1,0,1,,0,0,0,0,0,False,,,,death
 2,Kings XI Punjab,16,3,R Sathish,R Rampaul,DA Miller,0,1,1,legbyes,0,0,0,1,0,False,,,,death

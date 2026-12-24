@@ -160,11 +160,11 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Royal Challengers Bangalore,5,5,AB de Villiers,P Kumar,SS Tiwary,1,0,1,,0,0,0,0,0,False,,,,powerplay
 2,Royal Challengers Bangalore,5,6,SS Tiwary,P Kumar,AB de Villiers,4,0,4,,0,0,0,0,0,False,,,,powerplay
 2,Royal Challengers Bangalore,6,1,AB de Villiers,SJ Srivastava,SS Tiwary,0,0,0,,0,0,0,0,0,False,,,,powerplay
-2,Royal Challengers Bangalore,6,2,AB de Villiers,SJ Srivastava,SS Tiwary,2,0,2,,0,0,0,0,0,False,,,,middle
-2,Royal Challengers Bangalore,6,3,AB de Villiers,SJ Srivastava,SS Tiwary,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Royal Challengers Bangalore,6,4,AB de Villiers,SJ Srivastava,SS Tiwary,4,0,4,,0,0,0,0,0,False,,,,middle
-2,Royal Challengers Bangalore,6,5,AB de Villiers,SJ Srivastava,SS Tiwary,1,0,1,,0,0,0,0,0,False,,,,middle
-2,Royal Challengers Bangalore,6,6,SS Tiwary,SJ Srivastava,AB de Villiers,0,0,0,,0,0,0,0,0,True,caught,SS Tiwary,DJ Hussey,middle
+2,Royal Challengers Bangalore,6,2,AB de Villiers,SJ Srivastava,SS Tiwary,2,0,2,,0,0,0,0,0,False,,,,powerplay
+2,Royal Challengers Bangalore,6,3,AB de Villiers,SJ Srivastava,SS Tiwary,0,0,0,,0,0,0,0,0,False,,,,powerplay
+2,Royal Challengers Bangalore,6,4,AB de Villiers,SJ Srivastava,SS Tiwary,4,0,4,,0,0,0,0,0,False,,,,powerplay
+2,Royal Challengers Bangalore,6,5,AB de Villiers,SJ Srivastava,SS Tiwary,1,0,1,,0,0,0,0,0,False,,,,powerplay
+2,Royal Challengers Bangalore,6,6,SS Tiwary,SJ Srivastava,AB de Villiers,0,0,0,,0,0,0,0,0,True,caught,SS Tiwary,DJ Hussey,powerplay
 2,Royal Challengers Bangalore,7,1,AB de Villiers,PC Valthaty,AUK Pathan,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Royal Challengers Bangalore,7,2,AUK Pathan,PC Valthaty,AB de Villiers,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Royal Challengers Bangalore,7,3,AB de Villiers,PC Valthaty,AUK Pathan,1,0,1,,0,0,0,0,0,False,,,,middle
@@ -195,30 +195,30 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Royal Challengers Bangalore,11,4,M Kaif,PP Chawla,AB de Villiers,0,0,0,,0,0,0,0,0,True,stumped,M Kaif,AC Gilchrist,middle
 2,Royal Challengers Bangalore,11,5,KB Arun Karthik,PP Chawla,AB de Villiers,0,4,4,byes,0,0,4,0,0,False,,,,middle
 2,Royal Challengers Bangalore,11,6,KB Arun Karthik,PP Chawla,AB de Villiers,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Royal Challengers Bangalore,12,1,AB de Villiers,PC Valthaty,KB Arun Karthik,2,0,2,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,12,2,AB de Villiers,PC Valthaty,KB Arun Karthik,1,0,1,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,12,3,KB Arun Karthik,PC Valthaty,AB de Villiers,1,0,1,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,12,4,AB de Villiers,PC Valthaty,KB Arun Karthik,2,0,2,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,12,5,AB de Villiers,PC Valthaty,KB Arun Karthik,1,0,1,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,12,6,KB Arun Karthik,PC Valthaty,AB de Villiers,1,0,1,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,13,1,KB Arun Karthik,PP Chawla,AB de Villiers,4,0,4,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,13,2,KB Arun Karthik,PP Chawla,AB de Villiers,0,0,0,,0,0,0,0,0,True,bowled,KB Arun Karthik,,death
-2,Royal Challengers Bangalore,13,3,JJ van der Wath,PP Chawla,AB de Villiers,1,0,1,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,13,4,AB de Villiers,PP Chawla,JJ van der Wath,0,0,0,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,13,5,AB de Villiers,PP Chawla,JJ van der Wath,0,0,0,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,13,6,AB de Villiers,PP Chawla,JJ van der Wath,0,0,0,,0,0,0,0,0,True,caught,AB de Villiers,AC Gilchrist,death
-2,Royal Challengers Bangalore,14,1,A Mithun,PC Valthaty,JJ van der Wath,0,0,0,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,14,2,A Mithun,PC Valthaty,JJ van der Wath,1,0,1,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,14,3,JJ van der Wath,PC Valthaty,A Mithun,2,0,2,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,14,4,JJ van der Wath,PC Valthaty,A Mithun,0,0,0,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,14,5,JJ van der Wath,PC Valthaty,A Mithun,1,0,1,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,14,6,A Mithun,PC Valthaty,JJ van der Wath,2,0,2,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,15,1,JJ van der Wath,PP Chawla,A Mithun,0,0,0,,0,0,0,0,0,True,lbw,JJ van der Wath,,death
-2,Royal Challengers Bangalore,15,2,CK Langeveldt,PP Chawla,A Mithun,0,0,0,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,15,3,CK Langeveldt,PP Chawla,A Mithun,0,0,0,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,15,4,CK Langeveldt,PP Chawla,A Mithun,0,0,0,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,15,5,CK Langeveldt,PP Chawla,A Mithun,1,0,1,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,15,6,A Mithun,PP Chawla,CK Langeveldt,1,0,1,,0,0,0,0,0,False,,,,death
+2,Royal Challengers Bangalore,12,1,AB de Villiers,PC Valthaty,KB Arun Karthik,2,0,2,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,12,2,AB de Villiers,PC Valthaty,KB Arun Karthik,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,12,3,KB Arun Karthik,PC Valthaty,AB de Villiers,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,12,4,AB de Villiers,PC Valthaty,KB Arun Karthik,2,0,2,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,12,5,AB de Villiers,PC Valthaty,KB Arun Karthik,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,12,6,KB Arun Karthik,PC Valthaty,AB de Villiers,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,13,1,KB Arun Karthik,PP Chawla,AB de Villiers,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,13,2,KB Arun Karthik,PP Chawla,AB de Villiers,0,0,0,,0,0,0,0,0,True,bowled,KB Arun Karthik,,middle
+2,Royal Challengers Bangalore,13,3,JJ van der Wath,PP Chawla,AB de Villiers,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,13,4,AB de Villiers,PP Chawla,JJ van der Wath,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,13,5,AB de Villiers,PP Chawla,JJ van der Wath,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,13,6,AB de Villiers,PP Chawla,JJ van der Wath,0,0,0,,0,0,0,0,0,True,caught,AB de Villiers,AC Gilchrist,middle
+2,Royal Challengers Bangalore,14,1,A Mithun,PC Valthaty,JJ van der Wath,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,14,2,A Mithun,PC Valthaty,JJ van der Wath,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,14,3,JJ van der Wath,PC Valthaty,A Mithun,2,0,2,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,14,4,JJ van der Wath,PC Valthaty,A Mithun,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,14,5,JJ van der Wath,PC Valthaty,A Mithun,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,14,6,A Mithun,PC Valthaty,JJ van der Wath,2,0,2,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,15,1,JJ van der Wath,PP Chawla,A Mithun,0,0,0,,0,0,0,0,0,True,lbw,JJ van der Wath,,middle
+2,Royal Challengers Bangalore,15,2,CK Langeveldt,PP Chawla,A Mithun,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,15,3,CK Langeveldt,PP Chawla,A Mithun,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,15,4,CK Langeveldt,PP Chawla,A Mithun,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,15,5,CK Langeveldt,PP Chawla,A Mithun,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,15,6,A Mithun,PP Chawla,CK Langeveldt,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Royal Challengers Bangalore,16,1,A Mithun,RJ Harris,CK Langeveldt,6,0,6,,0,0,0,0,0,False,,,,death
 2,Royal Challengers Bangalore,16,2,A Mithun,RJ Harris,CK Langeveldt,0,0,0,,0,0,0,0,0,False,,,,death
 2,Royal Challengers Bangalore,16,3,A Mithun,RJ Harris,CK Langeveldt,0,0,0,,0,0,0,0,0,True,caught,A Mithun,DJ Hussey,death

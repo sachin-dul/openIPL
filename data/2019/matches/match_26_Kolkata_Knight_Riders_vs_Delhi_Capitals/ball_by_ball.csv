@@ -157,8 +157,8 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Delhi Capitals,6,2,S Dhawan,AD Russell,SS Iyer,0,0,0,,0,0,0,0,0,False,,,,powerplay
 2,Delhi Capitals,6,3,S Dhawan,AD Russell,SS Iyer,1,0,1,,0,0,0,0,0,False,,,,powerplay
 2,Delhi Capitals,6,4,SS Iyer,AD Russell,S Dhawan,0,0,0,,0,0,0,0,0,True,caught,SS Iyer,KD Karthik,powerplay
-2,Delhi Capitals,6,5,RR Pant,AD Russell,S Dhawan,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Delhi Capitals,6,6,RR Pant,AD Russell,S Dhawan,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Delhi Capitals,6,5,RR Pant,AD Russell,S Dhawan,0,0,0,,0,0,0,0,0,False,,,,powerplay
+2,Delhi Capitals,6,6,RR Pant,AD Russell,S Dhawan,0,0,0,,0,0,0,0,0,False,,,,powerplay
 2,Delhi Capitals,7,1,S Dhawan,Kuldeep Yadav,RR Pant,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Delhi Capitals,7,2,S Dhawan,Kuldeep Yadav,RR Pant,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Delhi Capitals,7,3,RR Pant,Kuldeep Yadav,S Dhawan,0,0,0,,0,0,0,0,0,False,,,,middle
@@ -197,24 +197,24 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Delhi Capitals,12,5,RR Pant,N Rana,S Dhawan,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Delhi Capitals,12,6,S Dhawan,N Rana,RR Pant,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Delhi Capitals,13,1,S Dhawan,LH Ferguson,RR Pant,4,0,4,,0,0,0,0,0,False,,,,middle
-2,Delhi Capitals,13,2,S Dhawan,LH Ferguson,RR Pant,2,0,2,,0,0,0,0,0,False,,,,death
-2,Delhi Capitals,13,3,S Dhawan,LH Ferguson,RR Pant,0,0,0,,0,0,0,0,0,False,,,,death
-2,Delhi Capitals,13,4.wides,S Dhawan,LH Ferguson,RR Pant,0,1,1,wides,1,0,0,0,0,False,,,,death
-2,Delhi Capitals,13,4,S Dhawan,LH Ferguson,RR Pant,4,0,4,,0,0,0,0,0,False,,,,death
-2,Delhi Capitals,13,5,S Dhawan,LH Ferguson,RR Pant,1,0,1,,0,0,0,0,0,False,,,,death
-2,Delhi Capitals,13,6,RR Pant,LH Ferguson,S Dhawan,1,0,1,,0,0,0,0,0,False,,,,death
-2,Delhi Capitals,14,1,RR Pant,PP Chawla,S Dhawan,4,0,4,,0,0,0,0,0,False,,,,death
-2,Delhi Capitals,14,2,RR Pant,PP Chawla,S Dhawan,2,0,2,,0,0,0,0,0,False,,,,death
-2,Delhi Capitals,14,3,RR Pant,PP Chawla,S Dhawan,0,0,0,,0,0,0,0,0,False,,,,death
-2,Delhi Capitals,14,4,RR Pant,PP Chawla,S Dhawan,1,0,1,,0,0,0,0,0,False,,,,death
-2,Delhi Capitals,14,5,S Dhawan,PP Chawla,RR Pant,1,0,1,,0,0,0,0,0,False,,,,death
-2,Delhi Capitals,14,6,RR Pant,PP Chawla,S Dhawan,4,0,4,,0,0,0,0,0,False,,,,death
-2,Delhi Capitals,15,1,S Dhawan,M Prasidh Krishna,RR Pant,0,0,0,,0,0,0,0,0,False,,,,death
-2,Delhi Capitals,15,2,S Dhawan,M Prasidh Krishna,RR Pant,4,0,4,,0,0,0,0,0,False,,,,death
-2,Delhi Capitals,15,3,S Dhawan,M Prasidh Krishna,RR Pant,1,0,1,,0,0,0,0,0,False,,,,death
-2,Delhi Capitals,15,4,RR Pant,M Prasidh Krishna,S Dhawan,0,1,1,legbyes,0,0,0,1,0,False,,,,death
-2,Delhi Capitals,15,5,S Dhawan,M Prasidh Krishna,RR Pant,0,0,0,,0,0,0,0,0,False,,,,death
-2,Delhi Capitals,15,6,S Dhawan,M Prasidh Krishna,RR Pant,2,0,2,,0,0,0,0,0,False,,,,death
+2,Delhi Capitals,13,2,S Dhawan,LH Ferguson,RR Pant,2,0,2,,0,0,0,0,0,False,,,,middle
+2,Delhi Capitals,13,3,S Dhawan,LH Ferguson,RR Pant,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Delhi Capitals,13,4.wides,S Dhawan,LH Ferguson,RR Pant,0,1,1,wides,1,0,0,0,0,False,,,,middle
+2,Delhi Capitals,13,4,S Dhawan,LH Ferguson,RR Pant,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Delhi Capitals,13,5,S Dhawan,LH Ferguson,RR Pant,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Delhi Capitals,13,6,RR Pant,LH Ferguson,S Dhawan,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Delhi Capitals,14,1,RR Pant,PP Chawla,S Dhawan,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Delhi Capitals,14,2,RR Pant,PP Chawla,S Dhawan,2,0,2,,0,0,0,0,0,False,,,,middle
+2,Delhi Capitals,14,3,RR Pant,PP Chawla,S Dhawan,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Delhi Capitals,14,4,RR Pant,PP Chawla,S Dhawan,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Delhi Capitals,14,5,S Dhawan,PP Chawla,RR Pant,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Delhi Capitals,14,6,RR Pant,PP Chawla,S Dhawan,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Delhi Capitals,15,1,S Dhawan,M Prasidh Krishna,RR Pant,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Delhi Capitals,15,2,S Dhawan,M Prasidh Krishna,RR Pant,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Delhi Capitals,15,3,S Dhawan,M Prasidh Krishna,RR Pant,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Delhi Capitals,15,4,RR Pant,M Prasidh Krishna,S Dhawan,0,1,1,legbyes,0,0,0,1,0,False,,,,middle
+2,Delhi Capitals,15,5,S Dhawan,M Prasidh Krishna,RR Pant,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Delhi Capitals,15,6,S Dhawan,M Prasidh Krishna,RR Pant,2,0,2,,0,0,0,0,0,False,,,,middle
 2,Delhi Capitals,16,1,RR Pant,Kuldeep Yadav,S Dhawan,1,0,1,,0,0,0,0,0,False,,,,death
 2,Delhi Capitals,16,2,S Dhawan,Kuldeep Yadav,RR Pant,1,0,1,,0,0,0,0,0,False,,,,death
 2,Delhi Capitals,16,3,RR Pant,Kuldeep Yadav,S Dhawan,1,0,1,,0,0,0,0,0,False,,,,death

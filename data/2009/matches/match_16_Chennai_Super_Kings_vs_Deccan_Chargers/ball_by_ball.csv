@@ -163,7 +163,7 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Deccan Chargers,6,3,HH Gibbs,SK Raina,AC Gilchrist,1,0,1,,0,0,0,0,0,False,,,,powerplay
 2,Deccan Chargers,6,4,AC Gilchrist,SK Raina,HH Gibbs,0,0,0,,0,0,0,0,0,True,caught,AC Gilchrist,M Muralitharan,powerplay
 2,Deccan Chargers,6,5,VVS Laxman,SK Raina,HH Gibbs,1,0,1,,0,0,0,0,0,False,,,,powerplay
-2,Deccan Chargers,6,6,HH Gibbs,SK Raina,VVS Laxman,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Deccan Chargers,6,6,HH Gibbs,SK Raina,VVS Laxman,1,0,1,,0,0,0,0,0,False,,,,powerplay
 2,Deccan Chargers,7,1,HH Gibbs,M Muralitharan,VVS Laxman,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Deccan Chargers,7,2,VVS Laxman,M Muralitharan,HH Gibbs,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Deccan Chargers,7,3,HH Gibbs,M Muralitharan,VVS Laxman,1,0,1,,0,0,0,0,0,False,,,,middle
@@ -205,20 +205,20 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Deccan Chargers,13,2,HH Gibbs,JDP Oram,RG Sharma,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Deccan Chargers,13,3,HH Gibbs,JDP Oram,RG Sharma,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Deccan Chargers,13,4,RG Sharma,JDP Oram,HH Gibbs,1,0,1,,0,0,0,0,0,False,,,,middle
-2,Deccan Chargers,13,5,HH Gibbs,JDP Oram,RG Sharma,1,0,1,,0,0,0,0,0,False,,,,death
-2,Deccan Chargers,13,6,RG Sharma,JDP Oram,HH Gibbs,2,0,2,,0,0,0,0,0,False,,,,death
-2,Deccan Chargers,14,1,HH Gibbs,L Balaji,RG Sharma,1,0,1,,0,0,0,0,0,False,,,,death
-2,Deccan Chargers,14,2,RG Sharma,L Balaji,HH Gibbs,0,0,0,,0,0,0,0,0,False,,,,death
-2,Deccan Chargers,14,3,RG Sharma,L Balaji,HH Gibbs,0,0,0,,0,0,0,0,0,False,,,,death
-2,Deccan Chargers,14,4,RG Sharma,L Balaji,HH Gibbs,0,0,0,,0,0,0,0,0,True,caught,RG Sharma,MS Dhoni,death
-2,Deccan Chargers,14,5,DR Smith,L Balaji,HH Gibbs,1,0,1,,0,0,0,0,0,False,,,,death
-2,Deccan Chargers,14,6,HH Gibbs,L Balaji,DR Smith,0,0,0,,0,0,0,0,0,False,,,,death
-2,Deccan Chargers,15,1,DR Smith,JDP Oram,HH Gibbs,4,0,4,,0,0,0,0,0,False,,,,death
-2,Deccan Chargers,15,2,DR Smith,JDP Oram,HH Gibbs,1,0,1,,0,0,0,0,0,False,,,,death
-2,Deccan Chargers,15,3,HH Gibbs,JDP Oram,DR Smith,2,0,2,,0,0,0,0,0,False,,,,death
-2,Deccan Chargers,15,4,HH Gibbs,JDP Oram,DR Smith,0,0,0,,0,0,0,0,0,False,,,,death
-2,Deccan Chargers,15,5,HH Gibbs,JDP Oram,DR Smith,1,0,1,,0,0,0,0,0,False,,,,death
-2,Deccan Chargers,15,6,DR Smith,JDP Oram,HH Gibbs,6,0,6,,0,0,0,0,0,False,,,,death
+2,Deccan Chargers,13,5,HH Gibbs,JDP Oram,RG Sharma,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Deccan Chargers,13,6,RG Sharma,JDP Oram,HH Gibbs,2,0,2,,0,0,0,0,0,False,,,,middle
+2,Deccan Chargers,14,1,HH Gibbs,L Balaji,RG Sharma,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Deccan Chargers,14,2,RG Sharma,L Balaji,HH Gibbs,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Deccan Chargers,14,3,RG Sharma,L Balaji,HH Gibbs,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Deccan Chargers,14,4,RG Sharma,L Balaji,HH Gibbs,0,0,0,,0,0,0,0,0,True,caught,RG Sharma,MS Dhoni,middle
+2,Deccan Chargers,14,5,DR Smith,L Balaji,HH Gibbs,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Deccan Chargers,14,6,HH Gibbs,L Balaji,DR Smith,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Deccan Chargers,15,1,DR Smith,JDP Oram,HH Gibbs,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Deccan Chargers,15,2,DR Smith,JDP Oram,HH Gibbs,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Deccan Chargers,15,3,HH Gibbs,JDP Oram,DR Smith,2,0,2,,0,0,0,0,0,False,,,,middle
+2,Deccan Chargers,15,4,HH Gibbs,JDP Oram,DR Smith,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Deccan Chargers,15,5,HH Gibbs,JDP Oram,DR Smith,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Deccan Chargers,15,6,DR Smith,JDP Oram,HH Gibbs,6,0,6,,0,0,0,0,0,False,,,,middle
 2,Deccan Chargers,16,1,HH Gibbs,M Muralitharan,DR Smith,1,0,1,,0,0,0,0,0,False,,,,death
 2,Deccan Chargers,16,2,DR Smith,M Muralitharan,HH Gibbs,0,0,0,,0,0,0,0,0,True,lbw,DR Smith,,death
 2,Deccan Chargers,16,3,AA Bilakhia,M Muralitharan,HH Gibbs,0,0,0,,0,0,0,0,0,False,,,,death

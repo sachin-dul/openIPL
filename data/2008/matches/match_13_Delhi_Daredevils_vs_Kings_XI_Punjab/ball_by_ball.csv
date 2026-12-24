@@ -159,7 +159,7 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Kings XI Punjab,6,3,DPMD Jayawardene,MF Maharoof,SM Katich,1,0,1,,0,0,0,0,0,False,,,,powerplay
 2,Kings XI Punjab,6,4,SM Katich,MF Maharoof,DPMD Jayawardene,1,0,1,,0,0,0,0,0,False,,,,powerplay
 2,Kings XI Punjab,6,5,DPMD Jayawardene,MF Maharoof,SM Katich,0,0,0,,0,0,0,0,0,False,,,,powerplay
-2,Kings XI Punjab,6,6,DPMD Jayawardene,MF Maharoof,SM Katich,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,6,6,DPMD Jayawardene,MF Maharoof,SM Katich,4,0,4,,0,0,0,0,0,False,,,,powerplay
 2,Kings XI Punjab,7,1,SM Katich,VY Mahesh,DPMD Jayawardene,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Kings XI Punjab,7,2,SM Katich,VY Mahesh,DPMD Jayawardene,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Kings XI Punjab,7,3,DPMD Jayawardene,VY Mahesh,SM Katich,1,0,1,,0,0,0,0,0,False,,,,middle
@@ -204,21 +204,21 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Kings XI Punjab,13,2,SM Katich,MF Maharoof,Yuvraj Singh,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Kings XI Punjab,13,3,SM Katich,MF Maharoof,Yuvraj Singh,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Kings XI Punjab,13,4,SM Katich,MF Maharoof,Yuvraj Singh,4,0,4,,0,0,0,0,0,False,,,,middle
-2,Kings XI Punjab,13,5,SM Katich,MF Maharoof,Yuvraj Singh,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,13,6,Yuvraj Singh,MF Maharoof,SM Katich,6,0,6,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,14,1,SM Katich,R Bhatia,Yuvraj Singh,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,14,2.wides,SM Katich,R Bhatia,Yuvraj Singh,0,1,1,wides,1,0,0,0,0,False,,,,death
-2,Kings XI Punjab,14,2,SM Katich,R Bhatia,Yuvraj Singh,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,14,3,Yuvraj Singh,R Bhatia,SM Katich,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,14,4,SM Katich,R Bhatia,Yuvraj Singh,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,14,5,Yuvraj Singh,R Bhatia,SM Katich,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,14,6,SM Katich,R Bhatia,Yuvraj Singh,0,0,0,,0,0,0,0,0,True,run out,SM Katich,"V Sehwag, R Bhatia",death
-2,Kings XI Punjab,15,1,TM Srivastava,VY Mahesh,Yuvraj Singh,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,15,2,TM Srivastava,VY Mahesh,Yuvraj Singh,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,15,3,Yuvraj Singh,VY Mahesh,TM Srivastava,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,15,4,TM Srivastava,VY Mahesh,Yuvraj Singh,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,15,5,TM Srivastava,VY Mahesh,Yuvraj Singh,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,15,6,Yuvraj Singh,VY Mahesh,TM Srivastava,1,0,1,,0,0,0,0,0,False,,,,death
+2,Kings XI Punjab,13,5,SM Katich,MF Maharoof,Yuvraj Singh,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,13,6,Yuvraj Singh,MF Maharoof,SM Katich,6,0,6,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,14,1,SM Katich,R Bhatia,Yuvraj Singh,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,14,2.wides,SM Katich,R Bhatia,Yuvraj Singh,0,1,1,wides,1,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,14,2,SM Katich,R Bhatia,Yuvraj Singh,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,14,3,Yuvraj Singh,R Bhatia,SM Katich,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,14,4,SM Katich,R Bhatia,Yuvraj Singh,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,14,5,Yuvraj Singh,R Bhatia,SM Katich,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,14,6,SM Katich,R Bhatia,Yuvraj Singh,0,0,0,,0,0,0,0,0,True,run out,SM Katich,"V Sehwag, R Bhatia",middle
+2,Kings XI Punjab,15,1,TM Srivastava,VY Mahesh,Yuvraj Singh,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,15,2,TM Srivastava,VY Mahesh,Yuvraj Singh,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,15,3,Yuvraj Singh,VY Mahesh,TM Srivastava,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,15,4,TM Srivastava,VY Mahesh,Yuvraj Singh,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,15,5,TM Srivastava,VY Mahesh,Yuvraj Singh,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,15,6,Yuvraj Singh,VY Mahesh,TM Srivastava,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Kings XI Punjab,16,1,Yuvraj Singh,GD McGrath,TM Srivastava,1,0,1,,0,0,0,0,0,False,,,,death
 2,Kings XI Punjab,16,2,TM Srivastava,GD McGrath,Yuvraj Singh,1,0,1,,0,0,0,0,0,False,,,,death
 2,Kings XI Punjab,16,3,Yuvraj Singh,GD McGrath,TM Srivastava,6,0,6,,0,0,0,0,0,False,,,,death

@@ -29,7 +29,7 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 1,Chennai Super Kings,5,4,BB McCullum,Shakib Al Hasan,SK Raina,0,0,0,,0,0,0,0,0,False,,,,powerplay
 1,Chennai Super Kings,5,5,BB McCullum,Shakib Al Hasan,SK Raina,1,0,1,,0,0,0,0,0,False,,,,powerplay
 1,Chennai Super Kings,5,6,SK Raina,Shakib Al Hasan,BB McCullum,1,0,1,,0,0,0,0,0,False,,,,powerplay
-1,Chennai Super Kings,6,1,SK Raina,PP Chawla,BB McCullum,4,0,4,,0,0,0,0,0,False,,,,powerplay
+1,Chennai Super Kings,6,1,SK Raina,PP Chawla,BB McCullum,4,0,4,,0,0,0,0,0,False,,,,middle
 1,Chennai Super Kings,6,2,SK Raina,PP Chawla,BB McCullum,0,0,0,,0,0,0,0,0,False,,,,middle
 1,Chennai Super Kings,6,3,SK Raina,PP Chawla,BB McCullum,4,0,4,,0,0,0,0,0,False,,,,middle
 1,Chennai Super Kings,6,4,SK Raina,PP Chawla,BB McCullum,2,0,2,,0,0,0,0,0,False,,,,middle
@@ -65,30 +65,30 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 1,Chennai Super Kings,11,4,SK Raina,Shakib Al Hasan,BB McCullum,0,0,0,,0,0,0,0,0,True,caught,SK Raina,SA Yadav,middle
 1,Chennai Super Kings,11,5,MS Dhoni,Shakib Al Hasan,BB McCullum,0,1,1,legbyes,0,0,0,1,0,False,,,,middle
 1,Chennai Super Kings,11,6,BB McCullum,Shakib Al Hasan,MS Dhoni,1,0,1,,0,0,0,0,0,False,,,,middle
-1,Chennai Super Kings,12,1,BB McCullum,JH Kallis,MS Dhoni,1,0,1,,0,0,0,0,0,False,,,,death
-1,Chennai Super Kings,12,2,MS Dhoni,JH Kallis,BB McCullum,1,0,1,,0,0,0,0,0,False,,,,death
-1,Chennai Super Kings,12,3,BB McCullum,JH Kallis,MS Dhoni,0,0,0,,0,0,0,0,0,False,,,,death
-1,Chennai Super Kings,12,4,BB McCullum,JH Kallis,MS Dhoni,6,0,6,,0,0,0,0,0,False,,,,death
-1,Chennai Super Kings,12,5,BB McCullum,JH Kallis,MS Dhoni,1,0,1,,0,0,0,0,0,False,,,,death
-1,Chennai Super Kings,12,6,MS Dhoni,JH Kallis,BB McCullum,1,0,1,,0,0,0,0,0,False,,,,death
-1,Chennai Super Kings,13,1,MS Dhoni,R Vinay Kumar,BB McCullum,1,0,1,,0,0,0,0,0,False,,,,death
-1,Chennai Super Kings,13,2,BB McCullum,R Vinay Kumar,MS Dhoni,1,0,1,,0,0,0,0,0,False,,,,death
-1,Chennai Super Kings,13,3,MS Dhoni,R Vinay Kumar,BB McCullum,2,0,2,,0,0,0,0,0,False,,,,death
-1,Chennai Super Kings,13,4,MS Dhoni,R Vinay Kumar,BB McCullum,1,0,1,,0,0,0,0,0,False,,,,death
-1,Chennai Super Kings,13,5,BB McCullum,R Vinay Kumar,MS Dhoni,0,0,0,,0,0,0,0,0,False,,,,death
-1,Chennai Super Kings,13,6,BB McCullum,R Vinay Kumar,MS Dhoni,1,0,1,,0,0,0,0,0,False,,,,death
-1,Chennai Super Kings,14,1,BB McCullum,SP Narine,MS Dhoni,1,0,1,,0,0,0,0,0,False,,,,death
-1,Chennai Super Kings,14,2,MS Dhoni,SP Narine,BB McCullum,1,0,1,,0,0,0,0,0,False,,,,death
-1,Chennai Super Kings,14,3,BB McCullum,SP Narine,MS Dhoni,1,0,1,,0,0,0,0,0,False,,,,death
-1,Chennai Super Kings,14,4,MS Dhoni,SP Narine,BB McCullum,1,0,1,,0,0,0,0,0,False,,,,death
-1,Chennai Super Kings,14,5,BB McCullum,SP Narine,MS Dhoni,1,0,1,,0,0,0,0,0,False,,,,death
-1,Chennai Super Kings,14,6,MS Dhoni,SP Narine,BB McCullum,1,0,1,,0,0,0,0,0,False,,,,death
-1,Chennai Super Kings,15,1,MS Dhoni,AD Russell,BB McCullum,4,0,4,,0,0,0,0,0,False,,,,death
-1,Chennai Super Kings,15,2,MS Dhoni,AD Russell,BB McCullum,0,1,1,legbyes,0,0,0,1,0,False,,,,death
-1,Chennai Super Kings,15,3,BB McCullum,AD Russell,MS Dhoni,0,0,0,,0,0,0,0,0,True,caught,BB McCullum,YK Pathan,death
-1,Chennai Super Kings,15,4,MS Dhoni,AD Russell,RA Jadeja,0,0,0,,0,0,0,0,0,False,,,,death
-1,Chennai Super Kings,15,5,MS Dhoni,AD Russell,RA Jadeja,1,0,1,,0,0,0,0,0,False,,,,death
-1,Chennai Super Kings,15,6,RA Jadeja,AD Russell,MS Dhoni,6,0,6,,0,0,0,0,0,False,,,,death
+1,Chennai Super Kings,12,1,BB McCullum,JH Kallis,MS Dhoni,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Chennai Super Kings,12,2,MS Dhoni,JH Kallis,BB McCullum,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Chennai Super Kings,12,3,BB McCullum,JH Kallis,MS Dhoni,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Chennai Super Kings,12,4,BB McCullum,JH Kallis,MS Dhoni,6,0,6,,0,0,0,0,0,False,,,,middle
+1,Chennai Super Kings,12,5,BB McCullum,JH Kallis,MS Dhoni,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Chennai Super Kings,12,6,MS Dhoni,JH Kallis,BB McCullum,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Chennai Super Kings,13,1,MS Dhoni,R Vinay Kumar,BB McCullum,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Chennai Super Kings,13,2,BB McCullum,R Vinay Kumar,MS Dhoni,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Chennai Super Kings,13,3,MS Dhoni,R Vinay Kumar,BB McCullum,2,0,2,,0,0,0,0,0,False,,,,middle
+1,Chennai Super Kings,13,4,MS Dhoni,R Vinay Kumar,BB McCullum,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Chennai Super Kings,13,5,BB McCullum,R Vinay Kumar,MS Dhoni,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Chennai Super Kings,13,6,BB McCullum,R Vinay Kumar,MS Dhoni,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Chennai Super Kings,14,1,BB McCullum,SP Narine,MS Dhoni,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Chennai Super Kings,14,2,MS Dhoni,SP Narine,BB McCullum,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Chennai Super Kings,14,3,BB McCullum,SP Narine,MS Dhoni,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Chennai Super Kings,14,4,MS Dhoni,SP Narine,BB McCullum,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Chennai Super Kings,14,5,BB McCullum,SP Narine,MS Dhoni,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Chennai Super Kings,14,6,MS Dhoni,SP Narine,BB McCullum,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Chennai Super Kings,15,1,MS Dhoni,AD Russell,BB McCullum,4,0,4,,0,0,0,0,0,False,,,,middle
+1,Chennai Super Kings,15,2,MS Dhoni,AD Russell,BB McCullum,0,1,1,legbyes,0,0,0,1,0,False,,,,middle
+1,Chennai Super Kings,15,3,BB McCullum,AD Russell,MS Dhoni,0,0,0,,0,0,0,0,0,True,caught,BB McCullum,YK Pathan,middle
+1,Chennai Super Kings,15,4,MS Dhoni,AD Russell,RA Jadeja,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Chennai Super Kings,15,5,MS Dhoni,AD Russell,RA Jadeja,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Chennai Super Kings,15,6,RA Jadeja,AD Russell,MS Dhoni,6,0,6,,0,0,0,0,0,False,,,,middle
 1,Chennai Super Kings,16,1,MS Dhoni,SP Narine,RA Jadeja,1,0,1,,0,0,0,0,0,False,,,,death
 1,Chennai Super Kings,16,2,RA Jadeja,SP Narine,MS Dhoni,0,0,0,,0,0,0,0,0,False,,,,death
 1,Chennai Super Kings,16,3,RA Jadeja,SP Narine,MS Dhoni,2,0,2,,0,0,0,0,0,False,,,,death
@@ -133,7 +133,7 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Kolkata Knight Riders,5,4,JH Kallis,R Ashwin,RV Uthappa,0,0,0,,0,0,0,0,0,True,caught,JH Kallis,M Manhas,powerplay
 2,Kolkata Knight Riders,5,5,RV Uthappa,R Ashwin,MK Pandey,1,0,1,,0,0,0,0,0,False,,,,powerplay
 2,Kolkata Knight Riders,5,6,MK Pandey,R Ashwin,RV Uthappa,1,0,1,,0,0,0,0,0,False,,,,powerplay
-2,Kolkata Knight Riders,6,1,MK Pandey,RA Jadeja,RV Uthappa,0,0,0,,0,0,0,0,0,True,caught,MK Pandey,BB McCullum,powerplay
+2,Kolkata Knight Riders,6,1,MK Pandey,RA Jadeja,RV Uthappa,0,0,0,,0,0,0,0,0,True,caught,MK Pandey,BB McCullum,middle
 2,Kolkata Knight Riders,6,2,Shakib Al Hasan,RA Jadeja,RV Uthappa,0,0,0,,0,0,0,0,0,True,caught,Shakib Al Hasan,MM Sharma,middle
 2,Kolkata Knight Riders,6,3,RV Uthappa,RA Jadeja,SA Yadav,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Kolkata Knight Riders,6,4,SA Yadav,RA Jadeja,RV Uthappa,0,0,0,,0,0,0,0,0,False,,,,middle
@@ -169,18 +169,18 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Kolkata Knight Riders,11,4,YK Pathan,R Ashwin,RV Uthappa,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Kolkata Knight Riders,11,5,YK Pathan,R Ashwin,RV Uthappa,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Kolkata Knight Riders,11,6,YK Pathan,R Ashwin,RV Uthappa,1,0,1,,0,0,0,0,0,False,,,,middle
-2,Kolkata Knight Riders,12,1,YK Pathan,RA Jadeja,RV Uthappa,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,12,2,YK Pathan,RA Jadeja,RV Uthappa,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,12,3,RV Uthappa,RA Jadeja,YK Pathan,2,0,2,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,12,4,RV Uthappa,RA Jadeja,YK Pathan,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,12,5,RV Uthappa,RA Jadeja,YK Pathan,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,12,6,YK Pathan,RA Jadeja,RV Uthappa,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,13,1,YK Pathan,R Ashwin,RV Uthappa,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,13,2,YK Pathan,R Ashwin,RV Uthappa,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,13,3,YK Pathan,R Ashwin,RV Uthappa,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,13,4,YK Pathan,R Ashwin,RV Uthappa,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,13,5,YK Pathan,R Ashwin,RV Uthappa,6,0,6,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,13,6,YK Pathan,R Ashwin,RV Uthappa,4,0,4,,0,0,0,0,0,False,,,,death
+2,Kolkata Knight Riders,12,1,YK Pathan,RA Jadeja,RV Uthappa,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,12,2,YK Pathan,RA Jadeja,RV Uthappa,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,12,3,RV Uthappa,RA Jadeja,YK Pathan,2,0,2,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,12,4,RV Uthappa,RA Jadeja,YK Pathan,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,12,5,RV Uthappa,RA Jadeja,YK Pathan,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,12,6,YK Pathan,RA Jadeja,RV Uthappa,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,13,1,YK Pathan,R Ashwin,RV Uthappa,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,13,2,YK Pathan,R Ashwin,RV Uthappa,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,13,3,YK Pathan,R Ashwin,RV Uthappa,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,13,4,YK Pathan,R Ashwin,RV Uthappa,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,13,5,YK Pathan,R Ashwin,RV Uthappa,6,0,6,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,13,6,YK Pathan,R Ashwin,RV Uthappa,4,0,4,,0,0,0,0,0,False,,,,middle
 2,Kolkata Knight Riders,14,1,RV Uthappa,RA Jadeja,YK Pathan,1,0,1,,0,0,0,0,0,False,,,,death
 2,Kolkata Knight Riders,14,2,YK Pathan,RA Jadeja,RV Uthappa,2,0,2,,0,0,0,0,0,False,,,,death
 2,Kolkata Knight Riders,14,3,YK Pathan,RA Jadeja,RV Uthappa,1,0,1,,0,0,0,0,0,False,,,,death

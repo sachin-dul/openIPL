@@ -158,8 +158,8 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Kings XI Punjab,6,2,M Vijay,R Ashwin,M Vohra,1,0,1,,0,0,0,0,0,False,,,,powerplay
 2,Kings XI Punjab,6,3,M Vohra,R Ashwin,M Vijay,1,0,1,,0,0,0,0,0,False,,,,powerplay
 2,Kings XI Punjab,6,4,M Vijay,R Ashwin,M Vohra,0,0,0,,0,0,0,0,0,False,,,,powerplay
-2,Kings XI Punjab,6,5,M Vijay,R Ashwin,M Vohra,4,0,4,,0,0,0,0,0,False,,,,middle
-2,Kings XI Punjab,6,6,M Vijay,R Ashwin,M Vohra,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,6,5,M Vijay,R Ashwin,M Vohra,4,0,4,,0,0,0,0,0,False,,,,powerplay
+2,Kings XI Punjab,6,6,M Vijay,R Ashwin,M Vohra,1,0,1,,0,0,0,0,0,False,,,,powerplay
 2,Kings XI Punjab,7,1,M Vijay,Ankit Sharma,M Vohra,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Kings XI Punjab,7,2,M Vohra,Ankit Sharma,M Vijay,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Kings XI Punjab,7,3,M Vohra,Ankit Sharma,M Vijay,1,0,1,,0,0,0,0,0,False,,,,middle
@@ -197,23 +197,23 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Kings XI Punjab,12,5,M Vohra,M Ashwin,M Vijay,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Kings XI Punjab,12,6,M Vijay,M Ashwin,M Vohra,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Kings XI Punjab,13,1,M Vijay,Ankit Sharma,M Vohra,1,0,1,,0,0,0,0,0,False,,,,middle
-2,Kings XI Punjab,13,2,M Vohra,Ankit Sharma,M Vijay,0,0,0,,0,0,0,0,0,True,lbw,M Vohra,,death
-2,Kings XI Punjab,13,3,SE Marsh,Ankit Sharma,M Vijay,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,13,4,M Vijay,Ankit Sharma,SE Marsh,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,13,5,SE Marsh,Ankit Sharma,M Vijay,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,13,6,SE Marsh,Ankit Sharma,M Vijay,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,14,1,SE Marsh,R Ashwin,M Vijay,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,14,2,M Vijay,R Ashwin,SE Marsh,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,14,3,M Vijay,R Ashwin,SE Marsh,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,14,4,SE Marsh,R Ashwin,M Vijay,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,14,5,M Vijay,R Ashwin,SE Marsh,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,14,6,M Vijay,R Ashwin,SE Marsh,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,15,1,SE Marsh,M Ashwin,M Vijay,0,0,0,,0,0,0,0,0,True,bowled,SE Marsh,,death
-2,Kings XI Punjab,15,2,DA Miller,M Ashwin,M Vijay,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,15,3,M Vijay,M Ashwin,DA Miller,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,15,4,DA Miller,M Ashwin,M Vijay,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,15,5,M Vijay,M Ashwin,DA Miller,6,0,6,,0,0,0,0,0,False,,,,death
-2,Kings XI Punjab,15,6,M Vijay,M Ashwin,DA Miller,0,0,0,,0,0,0,0,0,True,caught,M Vijay,MS Dhoni,death
+2,Kings XI Punjab,13,2,M Vohra,Ankit Sharma,M Vijay,0,0,0,,0,0,0,0,0,True,lbw,M Vohra,,middle
+2,Kings XI Punjab,13,3,SE Marsh,Ankit Sharma,M Vijay,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,13,4,M Vijay,Ankit Sharma,SE Marsh,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,13,5,SE Marsh,Ankit Sharma,M Vijay,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,13,6,SE Marsh,Ankit Sharma,M Vijay,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,14,1,SE Marsh,R Ashwin,M Vijay,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,14,2,M Vijay,R Ashwin,SE Marsh,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,14,3,M Vijay,R Ashwin,SE Marsh,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,14,4,SE Marsh,R Ashwin,M Vijay,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,14,5,M Vijay,R Ashwin,SE Marsh,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,14,6,M Vijay,R Ashwin,SE Marsh,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,15,1,SE Marsh,M Ashwin,M Vijay,0,0,0,,0,0,0,0,0,True,bowled,SE Marsh,,middle
+2,Kings XI Punjab,15,2,DA Miller,M Ashwin,M Vijay,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,15,3,M Vijay,M Ashwin,DA Miller,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,15,4,DA Miller,M Ashwin,M Vijay,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,15,5,M Vijay,M Ashwin,DA Miller,6,0,6,,0,0,0,0,0,False,,,,middle
+2,Kings XI Punjab,15,6,M Vijay,M Ashwin,DA Miller,0,0,0,,0,0,0,0,0,True,caught,M Vijay,MS Dhoni,middle
 2,Kings XI Punjab,16,1,DA Miller,NLTC Perera,GJ Maxwell,1,0,1,,0,0,0,0,0,False,,,,death
 2,Kings XI Punjab,16,2,GJ Maxwell,NLTC Perera,DA Miller,0,0,0,,0,0,0,0,0,False,,,,death
 2,Kings XI Punjab,16,3,GJ Maxwell,NLTC Perera,DA Miller,0,0,0,,0,0,0,0,0,False,,,,death

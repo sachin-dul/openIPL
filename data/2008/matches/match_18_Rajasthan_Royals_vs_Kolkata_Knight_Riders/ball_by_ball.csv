@@ -165,8 +165,8 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Kolkata Knight Riders,6,3.wides,SC Ganguly,SK Trivedi,BJ Hodge,0,1,1,wides,1,0,0,0,0,False,,,,powerplay
 2,Kolkata Knight Riders,6,3,SC Ganguly,SK Trivedi,BJ Hodge,1,0,1,,0,0,0,0,0,False,,,,powerplay
 2,Kolkata Knight Riders,6,4,BJ Hodge,SK Trivedi,SC Ganguly,0,0,0,,0,0,0,0,0,False,,,,powerplay
-2,Kolkata Knight Riders,6,5,BJ Hodge,SK Trivedi,SC Ganguly,1,0,1,,0,0,0,0,0,False,,,,middle
-2,Kolkata Knight Riders,6,6,SC Ganguly,SK Trivedi,BJ Hodge,0,0,0,,0,0,0,0,0,True,run out,BJ Hodge,SK Trivedi,middle
+2,Kolkata Knight Riders,6,5,BJ Hodge,SK Trivedi,SC Ganguly,1,0,1,,0,0,0,0,0,False,,,,powerplay
+2,Kolkata Knight Riders,6,6,SC Ganguly,SK Trivedi,BJ Hodge,0,0,0,,0,0,0,0,0,True,run out,BJ Hodge,SK Trivedi,powerplay
 2,Kolkata Knight Riders,7,1,DJ Hussey,MM Patel,SC Ganguly,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Kolkata Knight Riders,7,2,DJ Hussey,MM Patel,SC Ganguly,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Kolkata Knight Riders,7,3,SC Ganguly,MM Patel,DJ Hussey,0,0,0,,0,0,0,0,0,False,,,,middle
@@ -207,22 +207,22 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Kolkata Knight Riders,12,6,SC Ganguly,SK Warne,DJ Hussey,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Kolkata Knight Riders,13,1,SC Ganguly,YK Pathan,DJ Hussey,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Kolkata Knight Riders,13,2,DJ Hussey,YK Pathan,SC Ganguly,1,0,1,,0,0,0,0,0,False,,,,middle
-2,Kolkata Knight Riders,13,3,SC Ganguly,YK Pathan,DJ Hussey,3,0,3,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,13,4,DJ Hussey,YK Pathan,SC Ganguly,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,13,5,SC Ganguly,YK Pathan,DJ Hussey,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,13,6,SC Ganguly,YK Pathan,DJ Hussey,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,14,1,SC Ganguly,SK Warne,DJ Hussey,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,14,2,DJ Hussey,SK Warne,SC Ganguly,6,0,6,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,14,3,DJ Hussey,SK Warne,SC Ganguly,4,0,4,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,14,4,DJ Hussey,SK Warne,SC Ganguly,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,14,5,SC Ganguly,SK Warne,DJ Hussey,0,0,0,,0,0,0,0,0,True,caught,SC Ganguly,M Kaif,death
-2,Kolkata Knight Riders,14,6,LR Shukla,SK Warne,DJ Hussey,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,15,1,LR Shukla,YK Pathan,DJ Hussey,1,0,1,,0,0,0,0,0,True,run out,LR Shukla,"RA Jadeja, M Rawat",death
-2,Kolkata Knight Riders,15,2,DB Das,YK Pathan,DJ Hussey,4,0,4,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,15,3,DB Das,YK Pathan,DJ Hussey,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,15,4,DB Das,YK Pathan,DJ Hussey,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,15,5,DB Das,YK Pathan,DJ Hussey,0,1,1,legbyes,0,0,0,1,0,False,,,,death
-2,Kolkata Knight Riders,15,6,DJ Hussey,YK Pathan,DB Das,2,0,2,,0,0,0,0,0,False,,,,death
+2,Kolkata Knight Riders,13,3,SC Ganguly,YK Pathan,DJ Hussey,3,0,3,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,13,4,DJ Hussey,YK Pathan,SC Ganguly,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,13,5,SC Ganguly,YK Pathan,DJ Hussey,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,13,6,SC Ganguly,YK Pathan,DJ Hussey,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,14,1,SC Ganguly,SK Warne,DJ Hussey,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,14,2,DJ Hussey,SK Warne,SC Ganguly,6,0,6,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,14,3,DJ Hussey,SK Warne,SC Ganguly,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,14,4,DJ Hussey,SK Warne,SC Ganguly,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,14,5,SC Ganguly,SK Warne,DJ Hussey,0,0,0,,0,0,0,0,0,True,caught,SC Ganguly,M Kaif,middle
+2,Kolkata Knight Riders,14,6,LR Shukla,SK Warne,DJ Hussey,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,15,1,LR Shukla,YK Pathan,DJ Hussey,1,0,1,,0,0,0,0,0,True,run out,LR Shukla,"RA Jadeja, M Rawat",middle
+2,Kolkata Knight Riders,15,2,DB Das,YK Pathan,DJ Hussey,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,15,3,DB Das,YK Pathan,DJ Hussey,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,15,4,DB Das,YK Pathan,DJ Hussey,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,15,5,DB Das,YK Pathan,DJ Hussey,0,1,1,legbyes,0,0,0,1,0,False,,,,middle
+2,Kolkata Knight Riders,15,6,DJ Hussey,YK Pathan,DB Das,2,0,2,,0,0,0,0,0,False,,,,middle
 2,Kolkata Knight Riders,16,1,DB Das,MM Patel,DJ Hussey,2,0,2,,0,0,0,0,0,False,,,,death
 2,Kolkata Knight Riders,16,2,DB Das,MM Patel,DJ Hussey,1,0,1,,0,0,0,0,0,False,,,,death
 2,Kolkata Knight Riders,16,3,DJ Hussey,MM Patel,DB Das,2,0,2,,0,0,0,0,0,False,,,,death

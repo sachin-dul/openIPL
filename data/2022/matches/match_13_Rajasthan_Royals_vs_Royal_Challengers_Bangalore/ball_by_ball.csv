@@ -159,8 +159,8 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Royal Challengers Bangalore,6,2,F du Plessis,R Ashwin,Anuj Rawat,4,0,4,,0,0,0,0,0,False,,,,powerplay
 2,Royal Challengers Bangalore,6,3,F du Plessis,R Ashwin,Anuj Rawat,1,0,1,,0,0,0,0,0,False,,,,powerplay
 2,Royal Challengers Bangalore,6,4,Anuj Rawat,R Ashwin,F du Plessis,1,0,1,,0,0,0,0,0,False,,,,powerplay
-2,Royal Challengers Bangalore,6,5,F du Plessis,R Ashwin,Anuj Rawat,1,0,1,,0,0,0,0,0,False,,,,middle
-2,Royal Challengers Bangalore,6,6,Anuj Rawat,R Ashwin,F du Plessis,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,6,5,F du Plessis,R Ashwin,Anuj Rawat,1,0,1,,0,0,0,0,0,False,,,,powerplay
+2,Royal Challengers Bangalore,6,6,Anuj Rawat,R Ashwin,F du Plessis,1,0,1,,0,0,0,0,0,False,,,,powerplay
 2,Royal Challengers Bangalore,7,1,Anuj Rawat,YS Chahal,F du Plessis,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Royal Challengers Bangalore,7,2,F du Plessis,YS Chahal,Anuj Rawat,4,0,4,,0,0,0,0,0,False,,,,middle
 2,Royal Challengers Bangalore,7,3,F du Plessis,YS Chahal,Anuj Rawat,0,0,0,,0,0,0,0,0,False,,,,middle
@@ -203,23 +203,23 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Royal Challengers Bangalore,12,6,Shahbaz Ahmed,Navdeep Saini,SE Rutherford,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Royal Challengers Bangalore,13,1,Shahbaz Ahmed,TA Boult,SE Rutherford,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Royal Challengers Bangalore,13,2,Shahbaz Ahmed,TA Boult,SE Rutherford,1,0,1,,0,0,0,0,0,False,,,,middle
-2,Royal Challengers Bangalore,13,3,SE Rutherford,TA Boult,Shahbaz Ahmed,0,0,0,,0,0,0,0,0,True,caught,SE Rutherford,Navdeep Saini,death
-2,Royal Challengers Bangalore,13,4,KD Karthik,TA Boult,Shahbaz Ahmed,0,0,0,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,13,5,KD Karthik,TA Boult,Shahbaz Ahmed,0,0,0,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,13,6,KD Karthik,TA Boult,Shahbaz Ahmed,1,0,1,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,14,1,KD Karthik,R Ashwin,Shahbaz Ahmed,1,0,1,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,14,2,Shahbaz Ahmed,R Ashwin,KD Karthik,1,0,1,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,14,3.noballs,KD Karthik,R Ashwin,Shahbaz Ahmed,4,1,5,noballs,0,1,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,14,3,KD Karthik,R Ashwin,Shahbaz Ahmed,6,0,6,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,14,4,KD Karthik,R Ashwin,Shahbaz Ahmed,4,0,4,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,14,5,KD Karthik,R Ashwin,Shahbaz Ahmed,0,0,0,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,14,6,KD Karthik,R Ashwin,Shahbaz Ahmed,4,0,4,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,15,1,Shahbaz Ahmed,Navdeep Saini,KD Karthik,1,0,1,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,15,2,KD Karthik,Navdeep Saini,Shahbaz Ahmed,4,0,4,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,15,3,KD Karthik,Navdeep Saini,Shahbaz Ahmed,4,0,4,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,15,4,KD Karthik,Navdeep Saini,Shahbaz Ahmed,2,0,2,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,15,5,KD Karthik,Navdeep Saini,Shahbaz Ahmed,1,0,1,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,15,6,Shahbaz Ahmed,Navdeep Saini,KD Karthik,4,0,4,,0,0,0,0,0,False,,,,death
+2,Royal Challengers Bangalore,13,3,SE Rutherford,TA Boult,Shahbaz Ahmed,0,0,0,,0,0,0,0,0,True,caught,SE Rutherford,Navdeep Saini,middle
+2,Royal Challengers Bangalore,13,4,KD Karthik,TA Boult,Shahbaz Ahmed,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,13,5,KD Karthik,TA Boult,Shahbaz Ahmed,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,13,6,KD Karthik,TA Boult,Shahbaz Ahmed,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,14,1,KD Karthik,R Ashwin,Shahbaz Ahmed,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,14,2,Shahbaz Ahmed,R Ashwin,KD Karthik,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,14,3.noballs,KD Karthik,R Ashwin,Shahbaz Ahmed,4,1,5,noballs,0,1,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,14,3,KD Karthik,R Ashwin,Shahbaz Ahmed,6,0,6,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,14,4,KD Karthik,R Ashwin,Shahbaz Ahmed,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,14,5,KD Karthik,R Ashwin,Shahbaz Ahmed,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,14,6,KD Karthik,R Ashwin,Shahbaz Ahmed,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,15,1,Shahbaz Ahmed,Navdeep Saini,KD Karthik,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,15,2,KD Karthik,Navdeep Saini,Shahbaz Ahmed,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,15,3,KD Karthik,Navdeep Saini,Shahbaz Ahmed,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,15,4,KD Karthik,Navdeep Saini,Shahbaz Ahmed,2,0,2,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,15,5,KD Karthik,Navdeep Saini,Shahbaz Ahmed,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Royal Challengers Bangalore,15,6,Shahbaz Ahmed,Navdeep Saini,KD Karthik,4,0,4,,0,0,0,0,0,False,,,,middle
 2,Royal Challengers Bangalore,16,1,KD Karthik,M Prasidh Krishna,Shahbaz Ahmed,1,0,1,,0,0,0,0,0,False,,,,death
 2,Royal Challengers Bangalore,16,2,Shahbaz Ahmed,M Prasidh Krishna,KD Karthik,4,0,4,,0,0,0,0,0,False,,,,death
 2,Royal Challengers Bangalore,16,3,Shahbaz Ahmed,M Prasidh Krishna,KD Karthik,1,0,1,,0,0,0,0,0,False,,,,death

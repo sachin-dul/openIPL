@@ -154,7 +154,7 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Rajasthan Royals,6,3,AM Rahane,PP Ojha,OA Shah,1,0,1,,0,0,0,0,0,False,,,,powerplay
 2,Rajasthan Royals,6,4,OA Shah,PP Ojha,AM Rahane,6,0,6,,0,0,0,0,0,False,,,,powerplay
 2,Rajasthan Royals,6,5,OA Shah,PP Ojha,AM Rahane,0,0,0,,0,0,0,0,0,False,,,,powerplay
-2,Rajasthan Royals,6,6,OA Shah,PP Ojha,AM Rahane,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Rajasthan Royals,6,6,OA Shah,PP Ojha,AM Rahane,1,0,1,,0,0,0,0,0,False,,,,powerplay
 2,Rajasthan Royals,7,1,OA Shah,JEC Franklin,AM Rahane,4,0,4,,0,0,0,0,0,False,,,,middle
 2,Rajasthan Royals,7,2,OA Shah,JEC Franklin,AM Rahane,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Rajasthan Royals,7,3.wides,OA Shah,JEC Franklin,AM Rahane,0,1,1,wides,1,0,0,0,0,False,,,,middle
@@ -196,20 +196,20 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Rajasthan Royals,13,2,AL Menaria,Harbhajan Singh,OA Shah,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Rajasthan Royals,13,3,OA Shah,Harbhajan Singh,AL Menaria,4,0,4,,0,0,0,0,0,False,,,,middle
 2,Rajasthan Royals,13,4,OA Shah,Harbhajan Singh,AL Menaria,6,0,6,,0,0,0,0,0,False,,,,middle
-2,Rajasthan Royals,13,5,OA Shah,Harbhajan Singh,AL Menaria,1,0,1,,0,0,0,0,0,False,,,,death
-2,Rajasthan Royals,13,6,AL Menaria,Harbhajan Singh,OA Shah,4,0,4,,0,0,0,0,0,False,,,,death
-2,Rajasthan Royals,14,1,OA Shah,KA Pollard,AL Menaria,4,0,4,,0,0,0,0,0,False,,,,death
-2,Rajasthan Royals,14,2,OA Shah,KA Pollard,AL Menaria,6,0,6,,0,0,0,0,0,False,,,,death
-2,Rajasthan Royals,14,3,OA Shah,KA Pollard,AL Menaria,0,0,0,,0,0,0,0,0,False,,,,death
-2,Rajasthan Royals,14,4,OA Shah,KA Pollard,AL Menaria,2,0,2,,0,0,0,0,0,False,,,,death
-2,Rajasthan Royals,14,5,OA Shah,KA Pollard,AL Menaria,1,0,1,,0,0,0,0,0,False,,,,death
-2,Rajasthan Royals,14,6,AL Menaria,KA Pollard,OA Shah,6,0,6,,0,0,0,0,0,False,,,,death
-2,Rajasthan Royals,15,1,OA Shah,SL Malinga,AL Menaria,0,0,0,,0,0,0,0,0,True,bowled,OA Shah,,death
-2,Rajasthan Royals,15,2,J Botha,SL Malinga,AL Menaria,0,0,0,,0,0,0,0,0,False,,,,death
-2,Rajasthan Royals,15,3,J Botha,SL Malinga,AL Menaria,2,0,2,,0,0,0,0,0,False,,,,death
-2,Rajasthan Royals,15,4,J Botha,SL Malinga,AL Menaria,0,0,0,,0,0,0,0,0,True,caught,J Botha,KA Pollard,death
-2,Rajasthan Royals,15,5,AL Menaria,SL Malinga,KK Cooper,0,0,0,,0,0,0,0,0,False,,,,death
-2,Rajasthan Royals,15,6,AL Menaria,SL Malinga,KK Cooper,0,0,0,,0,0,0,0,0,False,,,,death
+2,Rajasthan Royals,13,5,OA Shah,Harbhajan Singh,AL Menaria,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Rajasthan Royals,13,6,AL Menaria,Harbhajan Singh,OA Shah,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Rajasthan Royals,14,1,OA Shah,KA Pollard,AL Menaria,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Rajasthan Royals,14,2,OA Shah,KA Pollard,AL Menaria,6,0,6,,0,0,0,0,0,False,,,,middle
+2,Rajasthan Royals,14,3,OA Shah,KA Pollard,AL Menaria,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Rajasthan Royals,14,4,OA Shah,KA Pollard,AL Menaria,2,0,2,,0,0,0,0,0,False,,,,middle
+2,Rajasthan Royals,14,5,OA Shah,KA Pollard,AL Menaria,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Rajasthan Royals,14,6,AL Menaria,KA Pollard,OA Shah,6,0,6,,0,0,0,0,0,False,,,,middle
+2,Rajasthan Royals,15,1,OA Shah,SL Malinga,AL Menaria,0,0,0,,0,0,0,0,0,True,bowled,OA Shah,,middle
+2,Rajasthan Royals,15,2,J Botha,SL Malinga,AL Menaria,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Rajasthan Royals,15,3,J Botha,SL Malinga,AL Menaria,2,0,2,,0,0,0,0,0,False,,,,middle
+2,Rajasthan Royals,15,4,J Botha,SL Malinga,AL Menaria,0,0,0,,0,0,0,0,0,True,caught,J Botha,KA Pollard,middle
+2,Rajasthan Royals,15,5,AL Menaria,SL Malinga,KK Cooper,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Rajasthan Royals,15,6,AL Menaria,SL Malinga,KK Cooper,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Rajasthan Royals,16,1,KK Cooper,Harbhajan Singh,AL Menaria,1,0,1,,0,0,0,0,0,False,,,,death
 2,Rajasthan Royals,16,2,AL Menaria,Harbhajan Singh,KK Cooper,1,0,1,,0,0,0,0,0,False,,,,death
 2,Rajasthan Royals,16,3,KK Cooper,Harbhajan Singh,AL Menaria,1,0,1,,0,0,0,0,0,False,,,,death

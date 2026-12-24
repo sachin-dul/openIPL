@@ -162,8 +162,8 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Punjab Kings,6,2,S Dhawan,Shahbaz Ahmed,MA Agarwal,4,0,4,,0,0,0,0,0,False,,,,powerplay
 2,Punjab Kings,6,3,S Dhawan,Shahbaz Ahmed,MA Agarwal,0,0,0,,0,0,0,0,0,False,,,,powerplay
 2,Punjab Kings,6,4,S Dhawan,Shahbaz Ahmed,MA Agarwal,1,0,1,,0,0,0,0,0,False,,,,powerplay
-2,Punjab Kings,6,5,MA Agarwal,Shahbaz Ahmed,S Dhawan,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Punjab Kings,6,6,MA Agarwal,Shahbaz Ahmed,S Dhawan,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Punjab Kings,6,5,MA Agarwal,Shahbaz Ahmed,S Dhawan,0,0,0,,0,0,0,0,0,False,,,,powerplay
+2,Punjab Kings,6,6,MA Agarwal,Shahbaz Ahmed,S Dhawan,0,0,0,,0,0,0,0,0,False,,,,powerplay
 2,Punjab Kings,7,1,S Dhawan,Akash Deep,MA Agarwal,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Punjab Kings,7,2,S Dhawan,Akash Deep,MA Agarwal,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Punjab Kings,7,3,MA Agarwal,Akash Deep,S Dhawan,1,0,1,,0,0,0,0,0,False,,,,middle
@@ -203,26 +203,26 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Punjab Kings,12,6,PBB Rajapaksa,HV Patel,LS Livingstone,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Punjab Kings,13,1,LS Livingstone,PWH de Silva,PBB Rajapaksa,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Punjab Kings,13,2,PBB Rajapaksa,PWH de Silva,LS Livingstone,1,0,1,,0,0,0,0,0,False,,,,middle
-2,Punjab Kings,13,3,LS Livingstone,PWH de Silva,PBB Rajapaksa,6,0,6,,0,0,0,0,0,False,,,,death
-2,Punjab Kings,13,4,LS Livingstone,PWH de Silva,PBB Rajapaksa,0,0,0,,0,0,0,0,0,False,,,,death
-2,Punjab Kings,13,5.wides,LS Livingstone,PWH de Silva,PBB Rajapaksa,0,2,2,wides,2,0,0,0,0,False,,,,death
-2,Punjab Kings,13,5,PBB Rajapaksa,PWH de Silva,LS Livingstone,6,0,6,,0,0,0,0,0,False,,,,death
-2,Punjab Kings,13,6,PBB Rajapaksa,PWH de Silva,LS Livingstone,1,0,1,,0,0,0,0,0,False,,,,death
-2,Punjab Kings,14,1,PBB Rajapaksa,Mohammed Siraj,LS Livingstone,0,0,0,,0,0,0,0,0,True,caught,PBB Rajapaksa,Shahbaz Ahmed,death
-2,Punjab Kings,14,2,RA Bawa,Mohammed Siraj,LS Livingstone,0,0,0,,0,0,0,0,0,True,lbw,RA Bawa,,death
-2,Punjab Kings,14,3.wides,M Shahrukh Khan,Mohammed Siraj,LS Livingstone,0,1,1,wides,1,0,0,0,0,False,,,,death
-2,Punjab Kings,14,3.wides,M Shahrukh Khan,Mohammed Siraj,LS Livingstone,0,1,1,wides,1,0,0,0,0,False,,,,death
-2,Punjab Kings,14,3,M Shahrukh Khan,Mohammed Siraj,LS Livingstone,1,0,1,,0,0,0,0,0,False,,,,death
-2,Punjab Kings,14,4,LS Livingstone,Mohammed Siraj,M Shahrukh Khan,0,0,0,,0,0,0,0,0,False,,,,death
-2,Punjab Kings,14,5.wides,LS Livingstone,Mohammed Siraj,M Shahrukh Khan,0,1,1,wides,1,0,0,0,0,False,,,,death
-2,Punjab Kings,14,5,LS Livingstone,Mohammed Siraj,M Shahrukh Khan,1,0,1,,0,0,0,0,0,False,,,,death
-2,Punjab Kings,14,6,M Shahrukh Khan,Mohammed Siraj,LS Livingstone,1,0,1,,0,0,0,0,0,False,,,,death
-2,Punjab Kings,15,1,M Shahrukh Khan,Akash Deep,LS Livingstone,1,0,1,,0,0,0,0,0,False,,,,death
-2,Punjab Kings,15,2,LS Livingstone,Akash Deep,M Shahrukh Khan,2,0,2,,0,0,0,0,0,False,,,,death
-2,Punjab Kings,15,3,LS Livingstone,Akash Deep,M Shahrukh Khan,6,0,6,,0,0,0,0,0,False,,,,death
-2,Punjab Kings,15,4,LS Livingstone,Akash Deep,M Shahrukh Khan,2,0,2,,0,0,0,0,0,False,,,,death
-2,Punjab Kings,15,5,LS Livingstone,Akash Deep,M Shahrukh Khan,0,0,0,,0,0,0,0,0,True,caught,LS Livingstone,Anuj Rawat,death
-2,Punjab Kings,15,6,OF Smith,Akash Deep,M Shahrukh Khan,0,0,0,,0,0,0,0,0,False,,,,death
+2,Punjab Kings,13,3,LS Livingstone,PWH de Silva,PBB Rajapaksa,6,0,6,,0,0,0,0,0,False,,,,middle
+2,Punjab Kings,13,4,LS Livingstone,PWH de Silva,PBB Rajapaksa,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Punjab Kings,13,5.wides,LS Livingstone,PWH de Silva,PBB Rajapaksa,0,2,2,wides,2,0,0,0,0,False,,,,middle
+2,Punjab Kings,13,5,PBB Rajapaksa,PWH de Silva,LS Livingstone,6,0,6,,0,0,0,0,0,False,,,,middle
+2,Punjab Kings,13,6,PBB Rajapaksa,PWH de Silva,LS Livingstone,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Punjab Kings,14,1,PBB Rajapaksa,Mohammed Siraj,LS Livingstone,0,0,0,,0,0,0,0,0,True,caught,PBB Rajapaksa,Shahbaz Ahmed,middle
+2,Punjab Kings,14,2,RA Bawa,Mohammed Siraj,LS Livingstone,0,0,0,,0,0,0,0,0,True,lbw,RA Bawa,,middle
+2,Punjab Kings,14,3.wides,M Shahrukh Khan,Mohammed Siraj,LS Livingstone,0,1,1,wides,1,0,0,0,0,False,,,,middle
+2,Punjab Kings,14,3.wides,M Shahrukh Khan,Mohammed Siraj,LS Livingstone,0,1,1,wides,1,0,0,0,0,False,,,,middle
+2,Punjab Kings,14,3,M Shahrukh Khan,Mohammed Siraj,LS Livingstone,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Punjab Kings,14,4,LS Livingstone,Mohammed Siraj,M Shahrukh Khan,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Punjab Kings,14,5.wides,LS Livingstone,Mohammed Siraj,M Shahrukh Khan,0,1,1,wides,1,0,0,0,0,False,,,,middle
+2,Punjab Kings,14,5,LS Livingstone,Mohammed Siraj,M Shahrukh Khan,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Punjab Kings,14,6,M Shahrukh Khan,Mohammed Siraj,LS Livingstone,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Punjab Kings,15,1,M Shahrukh Khan,Akash Deep,LS Livingstone,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Punjab Kings,15,2,LS Livingstone,Akash Deep,M Shahrukh Khan,2,0,2,,0,0,0,0,0,False,,,,middle
+2,Punjab Kings,15,3,LS Livingstone,Akash Deep,M Shahrukh Khan,6,0,6,,0,0,0,0,0,False,,,,middle
+2,Punjab Kings,15,4,LS Livingstone,Akash Deep,M Shahrukh Khan,2,0,2,,0,0,0,0,0,False,,,,middle
+2,Punjab Kings,15,5,LS Livingstone,Akash Deep,M Shahrukh Khan,0,0,0,,0,0,0,0,0,True,caught,LS Livingstone,Anuj Rawat,middle
+2,Punjab Kings,15,6,OF Smith,Akash Deep,M Shahrukh Khan,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Punjab Kings,16,1,M Shahrukh Khan,PWH de Silva,OF Smith,0,0,0,,0,0,0,0,0,False,,,,death
 2,Punjab Kings,16,2,M Shahrukh Khan,PWH de Silva,OF Smith,0,0,0,,0,0,0,0,0,False,,,,death
 2,Punjab Kings,16,3,M Shahrukh Khan,PWH de Silva,OF Smith,0,0,0,,0,0,0,0,0,False,,,,death

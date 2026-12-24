@@ -92,7 +92,7 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 1,Delhi Capitals,15,4,SS Iyer,KH Pandya,S Dhawan,0,0,0,,0,0,0,0,0,True,caught,SS Iyer,TA Boult,middle
 1,Delhi Capitals,15,5,MP Stoinis,KH Pandya,S Dhawan,2,0,2,,0,0,0,0,0,False,,,,middle
 1,Delhi Capitals,15,6,MP Stoinis,KH Pandya,S Dhawan,0,0,0,,0,0,0,0,0,False,,,,middle
-1,Delhi Capitals,16,1.wides,S Dhawan,TA Boult,MP Stoinis,0,1,1,wides,1,0,0,0,0,False,,,,middle
+1,Delhi Capitals,16,1.wides,S Dhawan,TA Boult,MP Stoinis,0,1,1,wides,1,0,0,0,0,False,,,,death
 1,Delhi Capitals,16,1,S Dhawan,TA Boult,MP Stoinis,4,0,4,,0,0,0,0,0,False,,,,death
 1,Delhi Capitals,16,2,S Dhawan,TA Boult,MP Stoinis,1,0,1,,0,0,0,0,0,False,,,,death
 1,Delhi Capitals,16,3,MP Stoinis,TA Boult,S Dhawan,0,0,0,,0,0,0,0,0,False,,,,death
@@ -160,7 +160,7 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Mumbai Indians,6,3,Q de Kock,A Nortje,SA Yadav,6,0,6,,0,0,0,0,0,False,,,,powerplay
 2,Mumbai Indians,6,4,Q de Kock,A Nortje,SA Yadav,0,0,0,,0,0,0,0,0,False,,,,powerplay
 2,Mumbai Indians,6,5,Q de Kock,A Nortje,SA Yadav,6,0,6,,0,0,0,0,0,False,,,,powerplay
-2,Mumbai Indians,6,6,Q de Kock,A Nortje,SA Yadav,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,6,6,Q de Kock,A Nortje,SA Yadav,1,0,1,,0,0,0,0,0,False,,,,powerplay
 2,Mumbai Indians,7,1,Q de Kock,HV Patel,SA Yadav,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Mumbai Indians,7,2,Q de Kock,HV Patel,SA Yadav,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Mumbai Indians,7,3,SA Yadav,HV Patel,Q de Kock,4,0,4,,0,0,0,0,0,False,,,,middle
@@ -203,20 +203,20 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Mumbai Indians,13,2,SA Yadav,AR Patel,Ishan Kishan,4,0,4,,0,0,0,0,0,False,,,,middle
 2,Mumbai Indians,13,3,SA Yadav,AR Patel,Ishan Kishan,4,0,4,,0,0,0,0,0,False,,,,middle
 2,Mumbai Indians,13,4,SA Yadav,AR Patel,Ishan Kishan,1,0,1,,0,0,0,0,0,False,,,,middle
-2,Mumbai Indians,13,5,Ishan Kishan,AR Patel,SA Yadav,1,0,1,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,13,6,SA Yadav,AR Patel,Ishan Kishan,2,0,2,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,14,1,Ishan Kishan,MP Stoinis,SA Yadav,1,0,1,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,14,2,SA Yadav,MP Stoinis,Ishan Kishan,1,0,1,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,14,3,Ishan Kishan,MP Stoinis,SA Yadav,6,0,6,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,14,4,Ishan Kishan,MP Stoinis,SA Yadav,1,0,1,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,14,5,SA Yadav,MP Stoinis,Ishan Kishan,1,0,1,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,14,6,Ishan Kishan,MP Stoinis,SA Yadav,4,0,4,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,15,1,SA Yadav,K Rabada,Ishan Kishan,4,0,4,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,15,2,SA Yadav,K Rabada,Ishan Kishan,2,0,2,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,15,3,SA Yadav,K Rabada,Ishan Kishan,6,0,6,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,15,4,SA Yadav,K Rabada,Ishan Kishan,1,0,1,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,15,5,Ishan Kishan,K Rabada,SA Yadav,1,0,1,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,15,6,SA Yadav,K Rabada,Ishan Kishan,0,0,0,,0,0,0,0,0,True,caught,SA Yadav,SS Iyer,death
+2,Mumbai Indians,13,5,Ishan Kishan,AR Patel,SA Yadav,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,13,6,SA Yadav,AR Patel,Ishan Kishan,2,0,2,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,14,1,Ishan Kishan,MP Stoinis,SA Yadav,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,14,2,SA Yadav,MP Stoinis,Ishan Kishan,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,14,3,Ishan Kishan,MP Stoinis,SA Yadav,6,0,6,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,14,4,Ishan Kishan,MP Stoinis,SA Yadav,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,14,5,SA Yadav,MP Stoinis,Ishan Kishan,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,14,6,Ishan Kishan,MP Stoinis,SA Yadav,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,15,1,SA Yadav,K Rabada,Ishan Kishan,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,15,2,SA Yadav,K Rabada,Ishan Kishan,2,0,2,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,15,3,SA Yadav,K Rabada,Ishan Kishan,6,0,6,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,15,4,SA Yadav,K Rabada,Ishan Kishan,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,15,5,Ishan Kishan,K Rabada,SA Yadav,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,15,6,SA Yadav,K Rabada,Ishan Kishan,0,0,0,,0,0,0,0,0,True,caught,SA Yadav,SS Iyer,middle
 2,Mumbai Indians,16,1,HH Pandya,MP Stoinis,Ishan Kishan,0,0,0,,0,0,0,0,0,False,,,,death
 2,Mumbai Indians,16,2,HH Pandya,MP Stoinis,Ishan Kishan,0,0,0,,0,0,0,0,0,True,caught,HH Pandya,AT Carey,death
 2,Mumbai Indians,16,3,KA Pollard,MP Stoinis,Ishan Kishan,1,0,1,,0,0,0,0,0,False,,,,death

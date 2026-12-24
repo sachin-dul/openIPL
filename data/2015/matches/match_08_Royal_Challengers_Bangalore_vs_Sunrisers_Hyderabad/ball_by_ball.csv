@@ -39,7 +39,7 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 1,Royal Challengers Bangalore,6,4,KD Karthik,P Kumar,V Kohli,0,0,0,,0,0,0,0,0,False,,,,powerplay
 1,Royal Challengers Bangalore,6,5,KD Karthik,P Kumar,V Kohli,0,0,0,,0,0,0,0,0,False,,,,powerplay
 1,Royal Challengers Bangalore,6,6,KD Karthik,P Kumar,V Kohli,4,0,4,,0,0,0,0,0,False,,,,powerplay
-1,Royal Challengers Bangalore,7,1.wides,V Kohli,RS Bopara,KD Karthik,0,5,5,wides,5,0,0,0,0,False,,,,powerplay
+1,Royal Challengers Bangalore,7,1.wides,V Kohli,RS Bopara,KD Karthik,0,5,5,wides,5,0,0,0,0,False,,,,middle
 1,Royal Challengers Bangalore,7,1,V Kohli,RS Bopara,KD Karthik,1,0,1,,0,0,0,0,0,False,,,,middle
 1,Royal Challengers Bangalore,7,2,KD Karthik,RS Bopara,V Kohli,1,0,1,,0,0,0,0,0,False,,,,middle
 1,Royal Challengers Bangalore,7,3,V Kohli,RS Bopara,KD Karthik,0,0,0,,0,0,0,0,0,False,,,,middle
@@ -81,19 +81,19 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 1,Royal Challengers Bangalore,13,3,DJG Sammy,KV Sharma,AB de Villiers,1,0,1,,0,0,0,0,0,False,,,,middle
 1,Royal Challengers Bangalore,13,4,AB de Villiers,KV Sharma,DJG Sammy,0,0,0,,0,0,0,0,0,False,,,,middle
 1,Royal Challengers Bangalore,13,5,AB de Villiers,KV Sharma,DJG Sammy,1,0,1,,0,0,0,0,0,False,,,,middle
-1,Royal Challengers Bangalore,13,6,DJG Sammy,KV Sharma,AB de Villiers,1,0,1,,0,0,0,0,0,False,,,,death
-1,Royal Challengers Bangalore,14,1,DJG Sammy,RS Bopara,AB de Villiers,1,0,1,,0,0,0,0,0,False,,,,death
-1,Royal Challengers Bangalore,14,2,AB de Villiers,RS Bopara,DJG Sammy,0,0,0,,0,0,0,0,0,False,,,,death
-1,Royal Challengers Bangalore,14,3,AB de Villiers,RS Bopara,DJG Sammy,4,0,4,,0,0,0,0,0,False,,,,death
-1,Royal Challengers Bangalore,14,4,AB de Villiers,RS Bopara,DJG Sammy,1,0,1,,0,0,0,0,0,False,,,,death
-1,Royal Challengers Bangalore,14,5,DJG Sammy,RS Bopara,AB de Villiers,1,0,1,,0,0,0,0,0,False,,,,death
-1,Royal Challengers Bangalore,14,6,AB de Villiers,RS Bopara,DJG Sammy,6,0,6,,0,0,0,0,0,False,,,,death
-1,Royal Challengers Bangalore,15,1,DJG Sammy,KV Sharma,AB de Villiers,1,0,1,,0,0,0,0,0,False,,,,death
-1,Royal Challengers Bangalore,15,2,AB de Villiers,KV Sharma,DJG Sammy,1,0,1,,0,0,0,0,0,False,,,,death
-1,Royal Challengers Bangalore,15,3,DJG Sammy,KV Sharma,AB de Villiers,0,0,0,,0,0,0,0,0,False,,,,death
-1,Royal Challengers Bangalore,15,4,DJG Sammy,KV Sharma,AB de Villiers,1,0,1,,0,0,0,0,0,False,,,,death
-1,Royal Challengers Bangalore,15,5,AB de Villiers,KV Sharma,DJG Sammy,0,0,0,,0,0,0,0,0,False,,,,death
-1,Royal Challengers Bangalore,15,6,AB de Villiers,KV Sharma,DJG Sammy,0,1,1,legbyes,0,0,0,1,0,False,,,,death
+1,Royal Challengers Bangalore,13,6,DJG Sammy,KV Sharma,AB de Villiers,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Royal Challengers Bangalore,14,1,DJG Sammy,RS Bopara,AB de Villiers,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Royal Challengers Bangalore,14,2,AB de Villiers,RS Bopara,DJG Sammy,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Royal Challengers Bangalore,14,3,AB de Villiers,RS Bopara,DJG Sammy,4,0,4,,0,0,0,0,0,False,,,,middle
+1,Royal Challengers Bangalore,14,4,AB de Villiers,RS Bopara,DJG Sammy,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Royal Challengers Bangalore,14,5,DJG Sammy,RS Bopara,AB de Villiers,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Royal Challengers Bangalore,14,6,AB de Villiers,RS Bopara,DJG Sammy,6,0,6,,0,0,0,0,0,False,,,,middle
+1,Royal Challengers Bangalore,15,1,DJG Sammy,KV Sharma,AB de Villiers,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Royal Challengers Bangalore,15,2,AB de Villiers,KV Sharma,DJG Sammy,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Royal Challengers Bangalore,15,3,DJG Sammy,KV Sharma,AB de Villiers,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Royal Challengers Bangalore,15,4,DJG Sammy,KV Sharma,AB de Villiers,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Royal Challengers Bangalore,15,5,AB de Villiers,KV Sharma,DJG Sammy,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Royal Challengers Bangalore,15,6,AB de Villiers,KV Sharma,DJG Sammy,0,1,1,legbyes,0,0,0,1,0,False,,,,middle
 1,Royal Challengers Bangalore,16,1,AB de Villiers,A Ashish Reddy,DJG Sammy,2,0,2,,0,0,0,0,0,False,,,,death
 1,Royal Challengers Bangalore,16,2,AB de Villiers,A Ashish Reddy,DJG Sammy,2,0,2,,0,0,0,0,0,False,,,,death
 1,Royal Challengers Bangalore,16,3,AB de Villiers,A Ashish Reddy,DJG Sammy,6,0,6,,0,0,0,0,0,False,,,,death
@@ -157,11 +157,11 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Sunrisers Hyderabad,5,5,DA Warner,VR Aaron,S Dhawan,1,0,1,,0,0,0,0,0,False,,,,powerplay
 2,Sunrisers Hyderabad,5,6,S Dhawan,VR Aaron,DA Warner,0,0,0,,0,0,0,0,0,False,,,,powerplay
 2,Sunrisers Hyderabad,6,1,DA Warner,AN Ahmed,S Dhawan,0,0,0,,0,0,0,0,0,False,,,,powerplay
-2,Sunrisers Hyderabad,6,2,DA Warner,AN Ahmed,S Dhawan,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Sunrisers Hyderabad,6,3,DA Warner,AN Ahmed,S Dhawan,6,0,6,,0,0,0,0,0,False,,,,middle
-2,Sunrisers Hyderabad,6,4,DA Warner,AN Ahmed,S Dhawan,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Sunrisers Hyderabad,6,5,DA Warner,AN Ahmed,S Dhawan,1,0,1,,0,0,0,0,0,False,,,,middle
-2,Sunrisers Hyderabad,6,6,S Dhawan,AN Ahmed,DA Warner,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,6,2,DA Warner,AN Ahmed,S Dhawan,0,0,0,,0,0,0,0,0,False,,,,powerplay
+2,Sunrisers Hyderabad,6,3,DA Warner,AN Ahmed,S Dhawan,6,0,6,,0,0,0,0,0,False,,,,powerplay
+2,Sunrisers Hyderabad,6,4,DA Warner,AN Ahmed,S Dhawan,0,0,0,,0,0,0,0,0,False,,,,powerplay
+2,Sunrisers Hyderabad,6,5,DA Warner,AN Ahmed,S Dhawan,1,0,1,,0,0,0,0,0,False,,,,powerplay
+2,Sunrisers Hyderabad,6,6,S Dhawan,AN Ahmed,DA Warner,0,0,0,,0,0,0,0,0,False,,,,powerplay
 2,Sunrisers Hyderabad,7,1,DA Warner,DJG Sammy,S Dhawan,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Sunrisers Hyderabad,7,2,S Dhawan,DJG Sammy,DA Warner,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Sunrisers Hyderabad,7,3,S Dhawan,DJG Sammy,DA Warner,1,0,1,,0,0,0,0,0,False,,,,middle
@@ -193,32 +193,32 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Sunrisers Hyderabad,11,5,S Dhawan,DJG Sammy,KL Rahul,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Sunrisers Hyderabad,11,6,KL Rahul,DJG Sammy,S Dhawan,4,0,4,,0,0,0,0,0,False,,,,middle
 2,Sunrisers Hyderabad,12,1,S Dhawan,YS Chahal,KL Rahul,1,0,1,,0,0,0,0,0,False,,,,middle
-2,Sunrisers Hyderabad,12,2,KL Rahul,YS Chahal,S Dhawan,4,0,4,,0,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,12,3,KL Rahul,YS Chahal,S Dhawan,0,0,0,,0,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,12,4,KL Rahul,YS Chahal,S Dhawan,1,0,1,,0,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,12,5,S Dhawan,YS Chahal,KL Rahul,1,0,1,,0,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,12,6,KL Rahul,YS Chahal,S Dhawan,1,0,1,,0,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,13,1,KL Rahul,VR Aaron,S Dhawan,1,0,1,,0,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,13,2,S Dhawan,VR Aaron,KL Rahul,1,0,1,,0,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,13,3.wides,KL Rahul,VR Aaron,S Dhawan,0,1,1,wides,1,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,13,3,KL Rahul,VR Aaron,S Dhawan,1,0,1,,0,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,13,4,S Dhawan,VR Aaron,KL Rahul,0,0,0,,0,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,13,5,S Dhawan,VR Aaron,KL Rahul,1,0,1,,0,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,13,6,KL Rahul,VR Aaron,S Dhawan,1,0,1,,0,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,14,1,KL Rahul,SA Abbott,S Dhawan,0,0,0,,0,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,14,2.wides,KL Rahul,SA Abbott,S Dhawan,0,1,1,wides,1,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,14,2.wides,KL Rahul,SA Abbott,S Dhawan,0,1,1,wides,1,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,14,2,KL Rahul,SA Abbott,S Dhawan,1,0,1,,0,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,14,3,S Dhawan,SA Abbott,KL Rahul,0,0,0,,0,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,14,4,S Dhawan,SA Abbott,KL Rahul,1,0,1,,0,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,14,5,KL Rahul,SA Abbott,S Dhawan,1,0,1,,0,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,14,6,S Dhawan,SA Abbott,KL Rahul,0,0,0,,0,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,15,1,KL Rahul,AN Ahmed,S Dhawan,2,0,2,,0,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,15,2,KL Rahul,AN Ahmed,S Dhawan,4,0,4,,0,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,15,3,KL Rahul,AN Ahmed,S Dhawan,0,1,1,legbyes,0,0,0,1,0,False,,,,death
-2,Sunrisers Hyderabad,15,4,S Dhawan,AN Ahmed,KL Rahul,0,0,0,,0,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,15,5,S Dhawan,AN Ahmed,KL Rahul,6,0,6,,0,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,15,6,S Dhawan,AN Ahmed,KL Rahul,0,0,0,,0,0,0,0,0,False,,,,death
+2,Sunrisers Hyderabad,12,2,KL Rahul,YS Chahal,S Dhawan,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,12,3,KL Rahul,YS Chahal,S Dhawan,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,12,4,KL Rahul,YS Chahal,S Dhawan,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,12,5,S Dhawan,YS Chahal,KL Rahul,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,12,6,KL Rahul,YS Chahal,S Dhawan,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,13,1,KL Rahul,VR Aaron,S Dhawan,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,13,2,S Dhawan,VR Aaron,KL Rahul,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,13,3.wides,KL Rahul,VR Aaron,S Dhawan,0,1,1,wides,1,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,13,3,KL Rahul,VR Aaron,S Dhawan,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,13,4,S Dhawan,VR Aaron,KL Rahul,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,13,5,S Dhawan,VR Aaron,KL Rahul,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,13,6,KL Rahul,VR Aaron,S Dhawan,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,14,1,KL Rahul,SA Abbott,S Dhawan,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,14,2.wides,KL Rahul,SA Abbott,S Dhawan,0,1,1,wides,1,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,14,2.wides,KL Rahul,SA Abbott,S Dhawan,0,1,1,wides,1,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,14,2,KL Rahul,SA Abbott,S Dhawan,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,14,3,S Dhawan,SA Abbott,KL Rahul,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,14,4,S Dhawan,SA Abbott,KL Rahul,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,14,5,KL Rahul,SA Abbott,S Dhawan,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,14,6,S Dhawan,SA Abbott,KL Rahul,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,15,1,KL Rahul,AN Ahmed,S Dhawan,2,0,2,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,15,2,KL Rahul,AN Ahmed,S Dhawan,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,15,3,KL Rahul,AN Ahmed,S Dhawan,0,1,1,legbyes,0,0,0,1,0,False,,,,middle
+2,Sunrisers Hyderabad,15,4,S Dhawan,AN Ahmed,KL Rahul,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,15,5,S Dhawan,AN Ahmed,KL Rahul,6,0,6,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,15,6,S Dhawan,AN Ahmed,KL Rahul,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Sunrisers Hyderabad,16,1,KL Rahul,YS Chahal,S Dhawan,0,0,0,,0,0,0,0,0,False,,,,death
 2,Sunrisers Hyderabad,16,2,KL Rahul,YS Chahal,S Dhawan,1,0,1,,0,0,0,0,0,False,,,,death
 2,Sunrisers Hyderabad,16,3,S Dhawan,YS Chahal,KL Rahul,1,0,1,,0,0,0,0,0,False,,,,death

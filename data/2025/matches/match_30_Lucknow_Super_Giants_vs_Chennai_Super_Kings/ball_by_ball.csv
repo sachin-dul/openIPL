@@ -164,7 +164,7 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Chennai Super Kings,6,3,RA Tripathi,DS Rathi,R Ravindra,4,0,4,,0,0,0,0,0,False,,,,powerplay
 2,Chennai Super Kings,6,4,RA Tripathi,DS Rathi,R Ravindra,0,0,0,,0,0,0,0,0,False,,,,powerplay
 2,Chennai Super Kings,6,5,RA Tripathi,DS Rathi,R Ravindra,1,0,1,,0,0,0,0,0,False,,,,powerplay
-2,Chennai Super Kings,6,6,R Ravindra,DS Rathi,RA Tripathi,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Chennai Super Kings,6,6,R Ravindra,DS Rathi,RA Tripathi,1,0,1,,0,0,0,0,0,False,,,,powerplay
 2,Chennai Super Kings,7,1,R Ravindra,Ravi Bishnoi,RA Tripathi,4,0,4,,0,0,0,0,0,False,,,,middle
 2,Chennai Super Kings,7,2,R Ravindra,Ravi Bishnoi,RA Tripathi,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Chennai Super Kings,7,3,RA Tripathi,Ravi Bishnoi,R Ravindra,1,0,1,,0,0,0,0,0,False,,,,middle
@@ -206,21 +206,21 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Chennai Super Kings,13,2,RA Jadeja,Ravi Bishnoi,S Dube,0,0,0,,0,0,0,0,0,True,caught,RA Jadeja,AK Markram,middle
 2,Chennai Super Kings,13,3,V Shankar,Ravi Bishnoi,S Dube,4,0,4,,0,0,0,0,0,False,,,,middle
 2,Chennai Super Kings,13,4,V Shankar,Ravi Bishnoi,S Dube,1,0,1,,0,0,0,0,0,False,,,,middle
-2,Chennai Super Kings,13,5,S Dube,Ravi Bishnoi,V Shankar,1,0,1,,0,0,0,0,0,False,,,,death
-2,Chennai Super Kings,13,6.wides,V Shankar,Ravi Bishnoi,S Dube,0,1,1,wides,1,0,0,0,0,False,,,,death
-2,Chennai Super Kings,13,6,V Shankar,Ravi Bishnoi,S Dube,0,1,1,legbyes,0,0,0,1,0,False,,,,death
-2,Chennai Super Kings,14,1,V Shankar,AK Markram,S Dube,1,0,1,,0,0,0,0,0,False,,,,death
-2,Chennai Super Kings,14,2,S Dube,AK Markram,V Shankar,1,0,1,,0,0,0,0,0,False,,,,death
-2,Chennai Super Kings,14,3,V Shankar,AK Markram,S Dube,1,0,1,,0,0,0,0,0,False,,,,death
-2,Chennai Super Kings,14,4,S Dube,AK Markram,V Shankar,1,0,1,,0,0,0,0,0,False,,,,death
-2,Chennai Super Kings,14,5,V Shankar,AK Markram,S Dube,1,0,1,,0,0,0,0,0,False,,,,death
-2,Chennai Super Kings,14,6,S Dube,AK Markram,V Shankar,0,0,0,,0,0,0,0,0,False,,,,death
-2,Chennai Super Kings,15,1,V Shankar,DS Rathi,S Dube,1,0,1,,0,0,0,0,0,False,,,,death
-2,Chennai Super Kings,15,2,S Dube,DS Rathi,V Shankar,0,0,0,,0,0,0,0,0,False,,,,death
-2,Chennai Super Kings,15,3,S Dube,DS Rathi,V Shankar,0,0,0,,0,0,0,0,0,False,,,,death
-2,Chennai Super Kings,15,4,S Dube,DS Rathi,V Shankar,0,0,0,,0,0,0,0,0,False,,,,death
-2,Chennai Super Kings,15,5,S Dube,DS Rathi,V Shankar,1,0,1,,0,0,0,0,0,False,,,,death
-2,Chennai Super Kings,15,6,V Shankar,DS Rathi,S Dube,0,0,0,,0,0,0,0,0,True,caught,V Shankar,Avesh Khan,death
+2,Chennai Super Kings,13,5,S Dube,Ravi Bishnoi,V Shankar,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Chennai Super Kings,13,6.wides,V Shankar,Ravi Bishnoi,S Dube,0,1,1,wides,1,0,0,0,0,False,,,,middle
+2,Chennai Super Kings,13,6,V Shankar,Ravi Bishnoi,S Dube,0,1,1,legbyes,0,0,0,1,0,False,,,,middle
+2,Chennai Super Kings,14,1,V Shankar,AK Markram,S Dube,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Chennai Super Kings,14,2,S Dube,AK Markram,V Shankar,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Chennai Super Kings,14,3,V Shankar,AK Markram,S Dube,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Chennai Super Kings,14,4,S Dube,AK Markram,V Shankar,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Chennai Super Kings,14,5,V Shankar,AK Markram,S Dube,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Chennai Super Kings,14,6,S Dube,AK Markram,V Shankar,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Chennai Super Kings,15,1,V Shankar,DS Rathi,S Dube,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Chennai Super Kings,15,2,S Dube,DS Rathi,V Shankar,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Chennai Super Kings,15,3,S Dube,DS Rathi,V Shankar,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Chennai Super Kings,15,4,S Dube,DS Rathi,V Shankar,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Chennai Super Kings,15,5,S Dube,DS Rathi,V Shankar,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Chennai Super Kings,15,6,V Shankar,DS Rathi,S Dube,0,0,0,,0,0,0,0,0,True,caught,V Shankar,Avesh Khan,middle
 2,Chennai Super Kings,16,1.wides,S Dube,Avesh Khan,MS Dhoni,0,1,1,wides,1,0,0,0,0,False,,,,death
 2,Chennai Super Kings,16,1,S Dube,Avesh Khan,MS Dhoni,1,0,1,,0,0,0,0,0,False,,,,death
 2,Chennai Super Kings,16,2,MS Dhoni,Avesh Khan,S Dube,1,0,1,,0,0,0,0,0,False,,,,death

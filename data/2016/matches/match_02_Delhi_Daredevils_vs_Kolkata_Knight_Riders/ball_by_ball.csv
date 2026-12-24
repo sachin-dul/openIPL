@@ -33,10 +33,10 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 1,Delhi Daredevils,5,6,SV Samson,AD Russell,KK Nair,4,0,4,,0,0,0,0,0,False,,,,powerplay
 1,Delhi Daredevils,6,1,KK Nair,JW Hastings,SV Samson,0,0,0,,0,0,0,0,0,False,,,,powerplay
 1,Delhi Daredevils,6,2,KK Nair,JW Hastings,SV Samson,0,0,0,,0,0,0,0,0,False,,,,powerplay
-1,Delhi Daredevils,6,3,KK Nair,JW Hastings,SV Samson,0,0,0,,0,0,0,0,0,True,caught,KK Nair,MK Pandey,middle
-1,Delhi Daredevils,6,4,P Negi,JW Hastings,SV Samson,0,0,0,,0,0,0,0,0,False,,,,middle
-1,Delhi Daredevils,6,5,P Negi,JW Hastings,SV Samson,0,0,0,,0,0,0,0,0,False,,,,middle
-1,Delhi Daredevils,6,6,P Negi,JW Hastings,SV Samson,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Delhi Daredevils,6,3,KK Nair,JW Hastings,SV Samson,0,0,0,,0,0,0,0,0,True,caught,KK Nair,MK Pandey,powerplay
+1,Delhi Daredevils,6,4,P Negi,JW Hastings,SV Samson,0,0,0,,0,0,0,0,0,False,,,,powerplay
+1,Delhi Daredevils,6,5,P Negi,JW Hastings,SV Samson,0,0,0,,0,0,0,0,0,False,,,,powerplay
+1,Delhi Daredevils,6,6,P Negi,JW Hastings,SV Samson,0,0,0,,0,0,0,0,0,False,,,,powerplay
 1,Delhi Daredevils,7,1,SV Samson,UT Yadav,P Negi,4,0,4,,0,0,0,0,0,False,,,,middle
 1,Delhi Daredevils,7,2,SV Samson,UT Yadav,P Negi,1,0,1,,0,0,0,0,0,False,,,,middle
 1,Delhi Daredevils,7,3,P Negi,UT Yadav,SV Samson,0,0,0,,0,0,0,0,0,False,,,,middle
@@ -71,28 +71,28 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 1,Delhi Daredevils,12,1,CH Morris,GB Hogg,SV Samson,4,0,4,,0,0,0,0,0,False,,,,middle
 1,Delhi Daredevils,12,2,CH Morris,GB Hogg,SV Samson,0,0,0,,0,0,0,0,0,False,,,,middle
 1,Delhi Daredevils,12,3,CH Morris,GB Hogg,SV Samson,1,0,1,,0,0,0,0,0,False,,,,middle
-1,Delhi Daredevils,12,4,SV Samson,GB Hogg,CH Morris,0,0,0,,0,0,0,0,0,False,,,,death
-1,Delhi Daredevils,12,5,SV Samson,GB Hogg,CH Morris,1,0,1,,0,0,0,0,0,False,,,,death
-1,Delhi Daredevils,12,6.wides,CH Morris,GB Hogg,SV Samson,0,5,5,wides,5,0,0,0,0,False,,,,death
-1,Delhi Daredevils,12,6,CH Morris,GB Hogg,SV Samson,1,0,1,,0,0,0,0,0,False,,,,death
-1,Delhi Daredevils,13,1,CH Morris,PP Chawla,SV Samson,0,0,0,,0,0,0,0,0,False,,,,death
-1,Delhi Daredevils,13,2,CH Morris,PP Chawla,SV Samson,0,0,0,,0,0,0,0,0,False,,,,death
-1,Delhi Daredevils,13,3,CH Morris,PP Chawla,SV Samson,4,0,4,,0,0,0,0,0,False,,,,death
-1,Delhi Daredevils,13,4,CH Morris,PP Chawla,SV Samson,0,0,0,,0,0,0,0,0,True,bowled,CH Morris,,death
-1,Delhi Daredevils,13,5,NM Coulter-Nile,PP Chawla,SV Samson,0,0,0,,0,0,0,0,0,False,,,,death
-1,Delhi Daredevils,13,6,NM Coulter-Nile,PP Chawla,SV Samson,0,0,0,,0,0,0,0,0,False,,,,death
-1,Delhi Daredevils,14,1,SV Samson,GB Hogg,NM Coulter-Nile,0,0,0,,0,0,0,0,0,True,caught,SV Samson,RV Uthappa,death
-1,Delhi Daredevils,14,2,A Mishra,GB Hogg,NM Coulter-Nile,0,0,0,,0,0,0,0,0,False,,,,death
-1,Delhi Daredevils,14,3,A Mishra,GB Hogg,NM Coulter-Nile,1,0,1,,0,0,0,0,0,False,,,,death
-1,Delhi Daredevils,14,4,NM Coulter-Nile,GB Hogg,A Mishra,0,0,0,,0,0,0,0,0,False,,,,death
-1,Delhi Daredevils,14,5,NM Coulter-Nile,GB Hogg,A Mishra,4,0,4,,0,0,0,0,0,False,,,,death
-1,Delhi Daredevils,14,6,NM Coulter-Nile,GB Hogg,A Mishra,0,0,0,,0,0,0,0,0,False,,,,death
-1,Delhi Daredevils,15,1,A Mishra,PP Chawla,NM Coulter-Nile,0,0,0,,0,0,0,0,0,False,,,,death
-1,Delhi Daredevils,15,2,A Mishra,PP Chawla,NM Coulter-Nile,1,0,1,,0,0,0,0,0,False,,,,death
-1,Delhi Daredevils,15,3,NM Coulter-Nile,PP Chawla,A Mishra,0,0,0,,0,0,0,0,0,False,,,,death
-1,Delhi Daredevils,15,4,NM Coulter-Nile,PP Chawla,A Mishra,1,0,1,,0,0,0,0,0,False,,,,death
-1,Delhi Daredevils,15,5,A Mishra,PP Chawla,NM Coulter-Nile,1,0,1,,0,0,0,0,0,False,,,,death
-1,Delhi Daredevils,15,6,NM Coulter-Nile,PP Chawla,A Mishra,0,0,0,,0,0,0,0,0,False,,,,death
+1,Delhi Daredevils,12,4,SV Samson,GB Hogg,CH Morris,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Delhi Daredevils,12,5,SV Samson,GB Hogg,CH Morris,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Delhi Daredevils,12,6.wides,CH Morris,GB Hogg,SV Samson,0,5,5,wides,5,0,0,0,0,False,,,,middle
+1,Delhi Daredevils,12,6,CH Morris,GB Hogg,SV Samson,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Delhi Daredevils,13,1,CH Morris,PP Chawla,SV Samson,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Delhi Daredevils,13,2,CH Morris,PP Chawla,SV Samson,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Delhi Daredevils,13,3,CH Morris,PP Chawla,SV Samson,4,0,4,,0,0,0,0,0,False,,,,middle
+1,Delhi Daredevils,13,4,CH Morris,PP Chawla,SV Samson,0,0,0,,0,0,0,0,0,True,bowled,CH Morris,,middle
+1,Delhi Daredevils,13,5,NM Coulter-Nile,PP Chawla,SV Samson,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Delhi Daredevils,13,6,NM Coulter-Nile,PP Chawla,SV Samson,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Delhi Daredevils,14,1,SV Samson,GB Hogg,NM Coulter-Nile,0,0,0,,0,0,0,0,0,True,caught,SV Samson,RV Uthappa,middle
+1,Delhi Daredevils,14,2,A Mishra,GB Hogg,NM Coulter-Nile,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Delhi Daredevils,14,3,A Mishra,GB Hogg,NM Coulter-Nile,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Delhi Daredevils,14,4,NM Coulter-Nile,GB Hogg,A Mishra,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Delhi Daredevils,14,5,NM Coulter-Nile,GB Hogg,A Mishra,4,0,4,,0,0,0,0,0,False,,,,middle
+1,Delhi Daredevils,14,6,NM Coulter-Nile,GB Hogg,A Mishra,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Delhi Daredevils,15,1,A Mishra,PP Chawla,NM Coulter-Nile,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Delhi Daredevils,15,2,A Mishra,PP Chawla,NM Coulter-Nile,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Delhi Daredevils,15,3,NM Coulter-Nile,PP Chawla,A Mishra,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Delhi Daredevils,15,4,NM Coulter-Nile,PP Chawla,A Mishra,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Delhi Daredevils,15,5,A Mishra,PP Chawla,NM Coulter-Nile,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Delhi Daredevils,15,6,NM Coulter-Nile,PP Chawla,A Mishra,0,0,0,,0,0,0,0,0,False,,,,middle
 1,Delhi Daredevils,16,1,A Mishra,GB Hogg,NM Coulter-Nile,0,0,0,,0,0,0,0,0,False,,,,death
 1,Delhi Daredevils,16,2,A Mishra,GB Hogg,NM Coulter-Nile,0,0,0,,0,0,0,0,0,False,,,,death
 1,Delhi Daredevils,16,3,A Mishra,GB Hogg,NM Coulter-Nile,0,0,0,,0,0,0,0,0,False,,,,death
@@ -137,16 +137,16 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Kolkata Knight Riders,4,6,RV Uthappa,CH Morris,G Gambhir,1,0,1,,0,0,0,0,0,False,,,,powerplay
 2,Kolkata Knight Riders,5,1,RV Uthappa,Z Khan,G Gambhir,0,0,0,,0,0,0,0,0,False,,,,powerplay
 2,Kolkata Knight Riders,5,2,RV Uthappa,Z Khan,G Gambhir,1,0,1,,0,0,0,0,0,False,,,,powerplay
-2,Kolkata Knight Riders,5,3,G Gambhir,Z Khan,RV Uthappa,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Kolkata Knight Riders,5,4,G Gambhir,Z Khan,RV Uthappa,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Kolkata Knight Riders,5,5,G Gambhir,Z Khan,RV Uthappa,1,0,1,,0,0,0,0,0,False,,,,middle
-2,Kolkata Knight Riders,5,6,RV Uthappa,Z Khan,G Gambhir,4,0,4,,0,0,0,0,0,False,,,,middle
-2,Kolkata Knight Riders,6,1,G Gambhir,CH Morris,RV Uthappa,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Kolkata Knight Riders,6,2,G Gambhir,CH Morris,RV Uthappa,1,0,1,,0,0,0,0,0,False,,,,middle
-2,Kolkata Knight Riders,6,3,RV Uthappa,CH Morris,G Gambhir,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Kolkata Knight Riders,6,4,RV Uthappa,CH Morris,G Gambhir,4,0,4,,0,0,0,0,0,False,,,,middle
-2,Kolkata Knight Riders,6,5,RV Uthappa,CH Morris,G Gambhir,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Kolkata Knight Riders,6,6,RV Uthappa,CH Morris,G Gambhir,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,5,3,G Gambhir,Z Khan,RV Uthappa,0,0,0,,0,0,0,0,0,False,,,,powerplay
+2,Kolkata Knight Riders,5,4,G Gambhir,Z Khan,RV Uthappa,0,0,0,,0,0,0,0,0,False,,,,powerplay
+2,Kolkata Knight Riders,5,5,G Gambhir,Z Khan,RV Uthappa,1,0,1,,0,0,0,0,0,False,,,,powerplay
+2,Kolkata Knight Riders,5,6,RV Uthappa,Z Khan,G Gambhir,4,0,4,,0,0,0,0,0,False,,,,powerplay
+2,Kolkata Knight Riders,6,1,G Gambhir,CH Morris,RV Uthappa,0,0,0,,0,0,0,0,0,False,,,,powerplay
+2,Kolkata Knight Riders,6,2,G Gambhir,CH Morris,RV Uthappa,1,0,1,,0,0,0,0,0,False,,,,powerplay
+2,Kolkata Knight Riders,6,3,RV Uthappa,CH Morris,G Gambhir,0,0,0,,0,0,0,0,0,False,,,,powerplay
+2,Kolkata Knight Riders,6,4,RV Uthappa,CH Morris,G Gambhir,4,0,4,,0,0,0,0,0,False,,,,powerplay
+2,Kolkata Knight Riders,6,5,RV Uthappa,CH Morris,G Gambhir,0,0,0,,0,0,0,0,0,False,,,,powerplay
+2,Kolkata Knight Riders,6,6,RV Uthappa,CH Morris,G Gambhir,0,0,0,,0,0,0,0,0,False,,,,powerplay
 2,Kolkata Knight Riders,7,1,G Gambhir,CR Brathwaite,RV Uthappa,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Kolkata Knight Riders,7,2,G Gambhir,CR Brathwaite,RV Uthappa,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Kolkata Knight Riders,7,3,RV Uthappa,CR Brathwaite,G Gambhir,1,0,1,,0,0,0,0,0,False,,,,middle
@@ -168,34 +168,34 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Kolkata Knight Riders,9,6,G Gambhir,CR Brathwaite,RV Uthappa,4,0,4,,0,0,0,0,0,False,,,,middle
 2,Kolkata Knight Riders,10,1.wides,RV Uthappa,A Mishra,G Gambhir,0,5,5,wides,5,0,0,0,0,False,,,,middle
 2,Kolkata Knight Riders,10,1,RV Uthappa,A Mishra,G Gambhir,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Kolkata Knight Riders,10,2,RV Uthappa,A Mishra,G Gambhir,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,10,3,G Gambhir,A Mishra,RV Uthappa,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,10,4,RV Uthappa,A Mishra,G Gambhir,0,0,0,,0,0,0,0,0,True,caught,RV Uthappa,CH Morris,death
-2,Kolkata Knight Riders,10,5,MK Pandey,A Mishra,G Gambhir,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,10,6,MK Pandey,A Mishra,G Gambhir,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,11,1,G Gambhir,CH Morris,MK Pandey,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,11,2,G Gambhir,CH Morris,MK Pandey,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,11,3,MK Pandey,CH Morris,G Gambhir,4,0,4,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,11,4,MK Pandey,CH Morris,G Gambhir,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,11,5,G Gambhir,CH Morris,MK Pandey,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,11,6,G Gambhir,CH Morris,MK Pandey,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,12,1,G Gambhir,NM Coulter-Nile,MK Pandey,4,0,4,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,12,2,G Gambhir,NM Coulter-Nile,MK Pandey,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,12,3,MK Pandey,NM Coulter-Nile,G Gambhir,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,12,4,G Gambhir,NM Coulter-Nile,MK Pandey,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,12,5,G Gambhir,NM Coulter-Nile,MK Pandey,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,12,6,G Gambhir,NM Coulter-Nile,MK Pandey,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,13,1,MK Pandey,CH Morris,G Gambhir,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,13,2,MK Pandey,CH Morris,G Gambhir,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,13,3,MK Pandey,CH Morris,G Gambhir,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,13,4,MK Pandey,CH Morris,G Gambhir,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,13,5,G Gambhir,CH Morris,MK Pandey,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,13,6,MK Pandey,CH Morris,G Gambhir,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,14,1,G Gambhir,NM Coulter-Nile,MK Pandey,4,0,4,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,14,2,G Gambhir,NM Coulter-Nile,MK Pandey,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,14,3,G Gambhir,NM Coulter-Nile,MK Pandey,0,0,0,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,14,4,G Gambhir,NM Coulter-Nile,MK Pandey,1,0,1,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,14,5,MK Pandey,NM Coulter-Nile,G Gambhir,4,0,4,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,14,6,MK Pandey,NM Coulter-Nile,G Gambhir,4,0,4,,0,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,15,1.wides,G Gambhir,Z Khan,MK Pandey,0,1,1,wides,1,0,0,0,0,False,,,,death
-2,Kolkata Knight Riders,15,1,G Gambhir,Z Khan,MK Pandey,1,0,1,,0,0,0,0,0,False,,,,death
+2,Kolkata Knight Riders,10,2,RV Uthappa,A Mishra,G Gambhir,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,10,3,G Gambhir,A Mishra,RV Uthappa,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,10,4,RV Uthappa,A Mishra,G Gambhir,0,0,0,,0,0,0,0,0,True,caught,RV Uthappa,CH Morris,middle
+2,Kolkata Knight Riders,10,5,MK Pandey,A Mishra,G Gambhir,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,10,6,MK Pandey,A Mishra,G Gambhir,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,11,1,G Gambhir,CH Morris,MK Pandey,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,11,2,G Gambhir,CH Morris,MK Pandey,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,11,3,MK Pandey,CH Morris,G Gambhir,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,11,4,MK Pandey,CH Morris,G Gambhir,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,11,5,G Gambhir,CH Morris,MK Pandey,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,11,6,G Gambhir,CH Morris,MK Pandey,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,12,1,G Gambhir,NM Coulter-Nile,MK Pandey,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,12,2,G Gambhir,NM Coulter-Nile,MK Pandey,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,12,3,MK Pandey,NM Coulter-Nile,G Gambhir,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,12,4,G Gambhir,NM Coulter-Nile,MK Pandey,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,12,5,G Gambhir,NM Coulter-Nile,MK Pandey,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,12,6,G Gambhir,NM Coulter-Nile,MK Pandey,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,13,1,MK Pandey,CH Morris,G Gambhir,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,13,2,MK Pandey,CH Morris,G Gambhir,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,13,3,MK Pandey,CH Morris,G Gambhir,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,13,4,MK Pandey,CH Morris,G Gambhir,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,13,5,G Gambhir,CH Morris,MK Pandey,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,13,6,MK Pandey,CH Morris,G Gambhir,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,14,1,G Gambhir,NM Coulter-Nile,MK Pandey,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,14,2,G Gambhir,NM Coulter-Nile,MK Pandey,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,14,3,G Gambhir,NM Coulter-Nile,MK Pandey,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,14,4,G Gambhir,NM Coulter-Nile,MK Pandey,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,14,5,MK Pandey,NM Coulter-Nile,G Gambhir,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,14,6,MK Pandey,NM Coulter-Nile,G Gambhir,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,15,1.wides,G Gambhir,Z Khan,MK Pandey,0,1,1,wides,1,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,15,1,G Gambhir,Z Khan,MK Pandey,1,0,1,,0,0,0,0,0,False,,,,middle

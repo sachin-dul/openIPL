@@ -158,9 +158,9 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Mumbai Indians,6,2,SA Yadav,Mujeeb Ur Rahman,E Lewis,1,0,1,,0,0,0,0,0,False,,,,powerplay
 2,Mumbai Indians,6,3,E Lewis,Mujeeb Ur Rahman,SA Yadav,0,0,0,,0,0,0,0,0,False,,,,powerplay
 2,Mumbai Indians,6,4,E Lewis,Mujeeb Ur Rahman,SA Yadav,0,0,0,,0,0,0,0,0,True,caught,E Lewis,KL Rahul,powerplay
-2,Mumbai Indians,6,5,Ishan Kishan,Mujeeb Ur Rahman,SA Yadav,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Mumbai Indians,6,6.wides,Ishan Kishan,Mujeeb Ur Rahman,SA Yadav,0,1,1,wides,1,0,0,0,0,False,,,,middle
-2,Mumbai Indians,6,6,Ishan Kishan,Mujeeb Ur Rahman,SA Yadav,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,6,5,Ishan Kishan,Mujeeb Ur Rahman,SA Yadav,0,0,0,,0,0,0,0,0,False,,,,powerplay
+2,Mumbai Indians,6,6.wides,Ishan Kishan,Mujeeb Ur Rahman,SA Yadav,0,1,1,wides,1,0,0,0,0,False,,,,powerplay
+2,Mumbai Indians,6,6,Ishan Kishan,Mujeeb Ur Rahman,SA Yadav,0,0,0,,0,0,0,0,0,False,,,,powerplay
 2,Mumbai Indians,7,1,SA Yadav,R Ashwin,Ishan Kishan,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Mumbai Indians,7,2,SA Yadav,R Ashwin,Ishan Kishan,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Mumbai Indians,7,3,SA Yadav,R Ashwin,Ishan Kishan,1,0,1,,0,0,0,0,0,False,,,,middle
@@ -199,22 +199,22 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Mumbai Indians,12,6,Ishan Kishan,MP Stoinis,HH Pandya,6,0,6,,0,0,0,0,0,False,,,,middle
 2,Mumbai Indians,13,1,HH Pandya,Mujeeb Ur Rahman,Ishan Kishan,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Mumbai Indians,13,2,Ishan Kishan,Mujeeb Ur Rahman,HH Pandya,1,0,1,,0,0,0,0,0,False,,,,middle
-2,Mumbai Indians,13,3,HH Pandya,Mujeeb Ur Rahman,Ishan Kishan,4,0,4,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,13,4,HH Pandya,Mujeeb Ur Rahman,Ishan Kishan,1,0,1,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,13,5,Ishan Kishan,Mujeeb Ur Rahman,HH Pandya,6,0,6,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,13,6,Ishan Kishan,Mujeeb Ur Rahman,HH Pandya,0,0,0,,0,0,0,0,0,True,bowled,Ishan Kishan,,death
-2,Mumbai Indians,14,1,HH Pandya,AJ Tye,RG Sharma,1,0,1,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,14,2,RG Sharma,AJ Tye,HH Pandya,1,0,1,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,14,3,HH Pandya,AJ Tye,RG Sharma,4,0,4,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,14,4,HH Pandya,AJ Tye,RG Sharma,2,0,2,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,14,5,HH Pandya,AJ Tye,RG Sharma,1,0,1,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,14,6,RG Sharma,AJ Tye,HH Pandya,1,0,1,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,15,1,RG Sharma,Mujeeb Ur Rahman,HH Pandya,1,0,1,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,15,2,HH Pandya,Mujeeb Ur Rahman,RG Sharma,6,0,6,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,15,3,HH Pandya,Mujeeb Ur Rahman,RG Sharma,0,0,0,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,15,4,HH Pandya,Mujeeb Ur Rahman,RG Sharma,1,0,1,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,15,5,RG Sharma,Mujeeb Ur Rahman,HH Pandya,0,0,0,,0,0,0,0,0,False,,,,death
-2,Mumbai Indians,15,6,RG Sharma,Mujeeb Ur Rahman,HH Pandya,0,0,0,,0,0,0,0,0,False,,,,death
+2,Mumbai Indians,13,3,HH Pandya,Mujeeb Ur Rahman,Ishan Kishan,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,13,4,HH Pandya,Mujeeb Ur Rahman,Ishan Kishan,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,13,5,Ishan Kishan,Mujeeb Ur Rahman,HH Pandya,6,0,6,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,13,6,Ishan Kishan,Mujeeb Ur Rahman,HH Pandya,0,0,0,,0,0,0,0,0,True,bowled,Ishan Kishan,,middle
+2,Mumbai Indians,14,1,HH Pandya,AJ Tye,RG Sharma,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,14,2,RG Sharma,AJ Tye,HH Pandya,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,14,3,HH Pandya,AJ Tye,RG Sharma,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,14,4,HH Pandya,AJ Tye,RG Sharma,2,0,2,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,14,5,HH Pandya,AJ Tye,RG Sharma,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,14,6,RG Sharma,AJ Tye,HH Pandya,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,15,1,RG Sharma,Mujeeb Ur Rahman,HH Pandya,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,15,2,HH Pandya,Mujeeb Ur Rahman,RG Sharma,6,0,6,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,15,3,HH Pandya,Mujeeb Ur Rahman,RG Sharma,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,15,4,HH Pandya,Mujeeb Ur Rahman,RG Sharma,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,15,5,RG Sharma,Mujeeb Ur Rahman,HH Pandya,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Mumbai Indians,15,6,RG Sharma,Mujeeb Ur Rahman,HH Pandya,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Mumbai Indians,16,1,HH Pandya,AJ Tye,RG Sharma,1,0,1,,0,0,0,0,0,False,,,,death
 2,Mumbai Indians,16,2,RG Sharma,AJ Tye,HH Pandya,1,0,1,,0,0,0,0,0,False,,,,death
 2,Mumbai Indians,16,3,HH Pandya,AJ Tye,RG Sharma,0,0,0,,0,0,0,0,0,True,bowled,HH Pandya,,death

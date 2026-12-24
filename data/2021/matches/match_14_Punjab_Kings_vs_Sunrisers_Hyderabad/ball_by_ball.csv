@@ -34,7 +34,7 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 1,Punjab Kings,6,3,MA Agarwal,B Kumar,CH Gayle,2,0,2,,0,0,0,0,0,False,,,,powerplay
 1,Punjab Kings,6,4,MA Agarwal,B Kumar,CH Gayle,0,0,0,,0,0,0,0,0,False,,,,powerplay
 1,Punjab Kings,6,5,MA Agarwal,B Kumar,CH Gayle,0,0,0,,0,0,0,0,0,False,,,,powerplay
-1,Punjab Kings,6,6,MA Agarwal,B Kumar,CH Gayle,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Punjab Kings,6,6,MA Agarwal,B Kumar,CH Gayle,0,0,0,,0,0,0,0,0,False,,,,powerplay
 1,Punjab Kings,7,1,CH Gayle,KK Ahmed,MA Agarwal,0,0,0,,0,0,0,0,0,False,,,,middle
 1,Punjab Kings,7,2,CH Gayle,KK Ahmed,MA Agarwal,1,0,1,,0,0,0,0,0,False,,,,middle
 1,Punjab Kings,7,3,MA Agarwal,KK Ahmed,CH Gayle,1,0,1,,0,0,0,0,0,False,,,,middle
@@ -75,22 +75,22 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 1,Punjab Kings,13,2,MC Henriques,Rashid Khan,M Shahrukh Khan,0,0,0,,0,0,0,0,0,False,,,,middle
 1,Punjab Kings,13,3,MC Henriques,Rashid Khan,M Shahrukh Khan,1,0,1,,0,0,0,0,0,False,,,,middle
 1,Punjab Kings,13,4,M Shahrukh Khan,Rashid Khan,MC Henriques,0,1,1,byes,0,0,1,0,0,False,,,,middle
-1,Punjab Kings,13,5,MC Henriques,Rashid Khan,M Shahrukh Khan,2,0,2,,0,0,0,0,0,False,,,,death
-1,Punjab Kings,13,6,MC Henriques,Rashid Khan,M Shahrukh Khan,0,4,4,byes,0,0,4,0,0,False,,,,death
-1,Punjab Kings,14,1,M Shahrukh Khan,Abhishek Sharma,MC Henriques,0,0,0,,0,0,0,0,0,False,,,,death
-1,Punjab Kings,14,2,M Shahrukh Khan,Abhishek Sharma,MC Henriques,6,0,6,,0,0,0,0,0,False,,,,death
-1,Punjab Kings,14,3,M Shahrukh Khan,Abhishek Sharma,MC Henriques,1,0,1,,0,0,0,0,0,False,,,,death
-1,Punjab Kings,14,4,MC Henriques,Abhishek Sharma,M Shahrukh Khan,0,0,0,,0,0,0,0,0,True,stumped,MC Henriques,JM Bairstow,death
-1,Punjab Kings,14,5,FA Allen,Abhishek Sharma,M Shahrukh Khan,1,0,1,,0,0,0,0,0,False,,,,death
-1,Punjab Kings,14,6.wides,M Shahrukh Khan,Abhishek Sharma,FA Allen,0,1,1,wides,1,0,0,0,0,False,,,,death
-1,Punjab Kings,14,6,M Shahrukh Khan,Abhishek Sharma,FA Allen,0,0,0,,0,0,0,0,0,False,,,,death
-1,Punjab Kings,15,1,FA Allen,S Kaul,M Shahrukh Khan,0,0,0,,0,0,0,0,0,False,,,,death
-1,Punjab Kings,15,2,FA Allen,S Kaul,M Shahrukh Khan,0,0,0,,0,0,0,0,0,False,,,,death
-1,Punjab Kings,15,3,FA Allen,S Kaul,M Shahrukh Khan,0,0,0,,0,0,0,0,0,False,,,,death
-1,Punjab Kings,15,4.noballs,FA Allen,S Kaul,M Shahrukh Khan,1,1,2,noballs,0,1,0,0,0,False,,,,death
-1,Punjab Kings,15,4,M Shahrukh Khan,S Kaul,FA Allen,6,0,6,,0,0,0,0,0,False,,,,death
-1,Punjab Kings,15,5,M Shahrukh Khan,S Kaul,FA Allen,1,0,1,,0,0,0,0,0,False,,,,death
-1,Punjab Kings,15,6,FA Allen,S Kaul,M Shahrukh Khan,1,0,1,,0,0,0,0,0,False,,,,death
+1,Punjab Kings,13,5,MC Henriques,Rashid Khan,M Shahrukh Khan,2,0,2,,0,0,0,0,0,False,,,,middle
+1,Punjab Kings,13,6,MC Henriques,Rashid Khan,M Shahrukh Khan,0,4,4,byes,0,0,4,0,0,False,,,,middle
+1,Punjab Kings,14,1,M Shahrukh Khan,Abhishek Sharma,MC Henriques,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Punjab Kings,14,2,M Shahrukh Khan,Abhishek Sharma,MC Henriques,6,0,6,,0,0,0,0,0,False,,,,middle
+1,Punjab Kings,14,3,M Shahrukh Khan,Abhishek Sharma,MC Henriques,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Punjab Kings,14,4,MC Henriques,Abhishek Sharma,M Shahrukh Khan,0,0,0,,0,0,0,0,0,True,stumped,MC Henriques,JM Bairstow,middle
+1,Punjab Kings,14,5,FA Allen,Abhishek Sharma,M Shahrukh Khan,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Punjab Kings,14,6.wides,M Shahrukh Khan,Abhishek Sharma,FA Allen,0,1,1,wides,1,0,0,0,0,False,,,,middle
+1,Punjab Kings,14,6,M Shahrukh Khan,Abhishek Sharma,FA Allen,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Punjab Kings,15,1,FA Allen,S Kaul,M Shahrukh Khan,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Punjab Kings,15,2,FA Allen,S Kaul,M Shahrukh Khan,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Punjab Kings,15,3,FA Allen,S Kaul,M Shahrukh Khan,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Punjab Kings,15,4.noballs,FA Allen,S Kaul,M Shahrukh Khan,1,1,2,noballs,0,1,0,0,0,False,,,,middle
+1,Punjab Kings,15,4,M Shahrukh Khan,S Kaul,FA Allen,6,0,6,,0,0,0,0,0,False,,,,middle
+1,Punjab Kings,15,5,M Shahrukh Khan,S Kaul,FA Allen,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Punjab Kings,15,6,FA Allen,S Kaul,M Shahrukh Khan,1,0,1,,0,0,0,0,0,False,,,,middle
 1,Punjab Kings,16,1,FA Allen,Rashid Khan,M Shahrukh Khan,0,0,0,,0,0,0,0,0,False,,,,death
 1,Punjab Kings,16,2,FA Allen,Rashid Khan,M Shahrukh Khan,1,0,1,,0,0,0,0,0,False,,,,death
 1,Punjab Kings,16,3,M Shahrukh Khan,Rashid Khan,FA Allen,1,0,1,,0,0,0,0,0,False,,,,death
@@ -155,8 +155,8 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Sunrisers Hyderabad,6,3,DA Warner,Arshdeep Singh,JM Bairstow,2,0,2,,0,0,0,0,0,False,,,,powerplay
 2,Sunrisers Hyderabad,6,4.wides,DA Warner,Arshdeep Singh,JM Bairstow,0,1,1,wides,1,0,0,0,0,False,,,,powerplay
 2,Sunrisers Hyderabad,6,4,DA Warner,Arshdeep Singh,JM Bairstow,0,0,0,,0,0,0,0,0,False,,,,powerplay
-2,Sunrisers Hyderabad,6,5,DA Warner,Arshdeep Singh,JM Bairstow,2,0,2,,0,0,0,0,0,False,,,,middle
-2,Sunrisers Hyderabad,6,6,DA Warner,Arshdeep Singh,JM Bairstow,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,6,5,DA Warner,Arshdeep Singh,JM Bairstow,2,0,2,,0,0,0,0,0,False,,,,powerplay
+2,Sunrisers Hyderabad,6,6,DA Warner,Arshdeep Singh,JM Bairstow,1,0,1,,0,0,0,0,0,False,,,,powerplay
 2,Sunrisers Hyderabad,7,1,DA Warner,M Ashwin,JM Bairstow,0,1,1,legbyes,0,0,0,1,0,False,,,,middle
 2,Sunrisers Hyderabad,7,2,JM Bairstow,M Ashwin,DA Warner,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Sunrisers Hyderabad,7,3,JM Bairstow,M Ashwin,DA Warner,1,0,1,,0,0,0,0,0,False,,,,middle
@@ -195,23 +195,23 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Sunrisers Hyderabad,12,5,JM Bairstow,M Ashwin,KS Williamson,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Sunrisers Hyderabad,12,6,JM Bairstow,M Ashwin,KS Williamson,2,0,2,,0,0,0,0,0,False,,,,middle
 2,Sunrisers Hyderabad,13,1,KS Williamson,FA Allen,JM Bairstow,1,0,1,,0,0,0,0,0,False,,,,middle
-2,Sunrisers Hyderabad,13,2,JM Bairstow,FA Allen,KS Williamson,1,0,1,,0,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,13,3,KS Williamson,FA Allen,JM Bairstow,3,0,3,,0,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,13,4,JM Bairstow,FA Allen,KS Williamson,0,0,0,,0,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,13,5,JM Bairstow,FA Allen,KS Williamson,1,0,1,,0,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,13,6,KS Williamson,FA Allen,JM Bairstow,1,0,1,,0,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,14,1,KS Williamson,DJ Hooda,JM Bairstow,0,0,0,,0,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,14,2,KS Williamson,DJ Hooda,JM Bairstow,1,0,1,,0,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,14,3,JM Bairstow,DJ Hooda,KS Williamson,1,0,1,,0,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,14,4,KS Williamson,DJ Hooda,JM Bairstow,1,0,1,,0,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,14,5,JM Bairstow,DJ Hooda,KS Williamson,1,0,1,,0,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,14,6,KS Williamson,DJ Hooda,JM Bairstow,0,0,0,,0,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,15,1,JM Bairstow,FA Allen,KS Williamson,1,0,1,,0,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,15,2,KS Williamson,FA Allen,JM Bairstow,0,0,0,,0,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,15,3,KS Williamson,FA Allen,JM Bairstow,1,0,1,,0,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,15,4,JM Bairstow,FA Allen,KS Williamson,0,0,0,,0,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,15,5,JM Bairstow,FA Allen,KS Williamson,1,0,1,,0,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,15,6,KS Williamson,FA Allen,JM Bairstow,1,0,1,,0,0,0,0,0,False,,,,death
+2,Sunrisers Hyderabad,13,2,JM Bairstow,FA Allen,KS Williamson,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,13,3,KS Williamson,FA Allen,JM Bairstow,3,0,3,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,13,4,JM Bairstow,FA Allen,KS Williamson,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,13,5,JM Bairstow,FA Allen,KS Williamson,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,13,6,KS Williamson,FA Allen,JM Bairstow,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,14,1,KS Williamson,DJ Hooda,JM Bairstow,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,14,2,KS Williamson,DJ Hooda,JM Bairstow,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,14,3,JM Bairstow,DJ Hooda,KS Williamson,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,14,4,KS Williamson,DJ Hooda,JM Bairstow,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,14,5,JM Bairstow,DJ Hooda,KS Williamson,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,14,6,KS Williamson,DJ Hooda,JM Bairstow,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,15,1,JM Bairstow,FA Allen,KS Williamson,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,15,2,KS Williamson,FA Allen,JM Bairstow,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,15,3,KS Williamson,FA Allen,JM Bairstow,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,15,4,JM Bairstow,FA Allen,KS Williamson,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,15,5,JM Bairstow,FA Allen,KS Williamson,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,15,6,KS Williamson,FA Allen,JM Bairstow,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Sunrisers Hyderabad,16,1,KS Williamson,Arshdeep Singh,JM Bairstow,1,0,1,,0,0,0,0,0,False,,,,death
 2,Sunrisers Hyderabad,16,2,JM Bairstow,Arshdeep Singh,KS Williamson,0,0,0,,0,0,0,0,0,False,,,,death
 2,Sunrisers Hyderabad,16,3,JM Bairstow,Arshdeep Singh,KS Williamson,1,0,1,,0,0,0,0,0,False,,,,death

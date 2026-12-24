@@ -34,8 +34,8 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 1,Delhi Daredevils,6,2,UBT Chand,I Sharma,V Sehwag,0,0,0,,0,0,0,0,0,False,,,,powerplay
 1,Delhi Daredevils,6,3,UBT Chand,I Sharma,V Sehwag,0,0,0,,0,0,0,0,0,False,,,,powerplay
 1,Delhi Daredevils,6,4,UBT Chand,I Sharma,V Sehwag,1,0,1,,0,0,0,0,0,False,,,,powerplay
-1,Delhi Daredevils,6,5,V Sehwag,I Sharma,UBT Chand,1,0,1,,0,0,0,0,0,False,,,,middle
-1,Delhi Daredevils,6,6,UBT Chand,I Sharma,V Sehwag,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Delhi Daredevils,6,5,V Sehwag,I Sharma,UBT Chand,1,0,1,,0,0,0,0,0,False,,,,powerplay
+1,Delhi Daredevils,6,6,UBT Chand,I Sharma,V Sehwag,0,0,0,,0,0,0,0,0,False,,,,powerplay
 1,Delhi Daredevils,7,1,V Sehwag,NLTC Perera,UBT Chand,0,0,0,,0,0,0,0,0,False,,,,middle
 1,Delhi Daredevils,7,2,V Sehwag,NLTC Perera,UBT Chand,1,0,1,,0,0,0,0,0,False,,,,middle
 1,Delhi Daredevils,7,3,UBT Chand,NLTC Perera,V Sehwag,0,0,0,,0,0,0,0,0,False,,,,middle
@@ -75,22 +75,22 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 1,Delhi Daredevils,12,6,BMAJ Mendis,A Mishra,KM Jadhav,1,0,1,,0,0,0,0,0,False,,,,middle
 1,Delhi Daredevils,13,1,BMAJ Mendis,KV Sharma,KM Jadhav,1,0,1,,0,0,0,0,0,False,,,,middle
 1,Delhi Daredevils,13,2,KM Jadhav,KV Sharma,BMAJ Mendis,0,0,0,,0,0,0,0,0,True,caught and bowled,KM Jadhav,,middle
-1,Delhi Daredevils,13,3,IK Pathan,KV Sharma,BMAJ Mendis,1,0,1,,0,0,0,0,0,False,,,,death
-1,Delhi Daredevils,13,4,BMAJ Mendis,KV Sharma,IK Pathan,1,0,1,,0,0,0,0,0,False,,,,death
-1,Delhi Daredevils,13,5,IK Pathan,KV Sharma,BMAJ Mendis,2,0,2,,0,0,0,0,0,False,,,,death
-1,Delhi Daredevils,13,6,IK Pathan,KV Sharma,BMAJ Mendis,0,0,0,,0,0,0,0,0,False,,,,death
-1,Delhi Daredevils,14,1,BMAJ Mendis,A Mishra,IK Pathan,2,0,2,,0,0,0,0,0,False,,,,death
-1,Delhi Daredevils,14,2,BMAJ Mendis,A Mishra,IK Pathan,1,0,1,,0,0,0,0,0,False,,,,death
-1,Delhi Daredevils,14,3,IK Pathan,A Mishra,BMAJ Mendis,0,0,0,,0,0,0,0,0,False,,,,death
-1,Delhi Daredevils,14,4,IK Pathan,A Mishra,BMAJ Mendis,0,0,0,,0,0,0,0,0,False,,,,death
-1,Delhi Daredevils,14,5,IK Pathan,A Mishra,BMAJ Mendis,0,0,0,,0,0,0,0,0,False,,,,death
-1,Delhi Daredevils,14,6,IK Pathan,A Mishra,BMAJ Mendis,2,0,2,,0,0,0,0,0,False,,,,death
-1,Delhi Daredevils,15,1,BMAJ Mendis,DJG Sammy,IK Pathan,1,0,1,,0,0,0,0,0,False,,,,death
-1,Delhi Daredevils,15,2,IK Pathan,DJG Sammy,BMAJ Mendis,0,0,0,,0,0,0,0,0,False,,,,death
-1,Delhi Daredevils,15,3,IK Pathan,DJG Sammy,BMAJ Mendis,1,0,1,,0,0,0,0,0,False,,,,death
-1,Delhi Daredevils,15,4,BMAJ Mendis,DJG Sammy,IK Pathan,2,0,2,,0,0,0,0,0,False,,,,death
-1,Delhi Daredevils,15,5,BMAJ Mendis,DJG Sammy,IK Pathan,0,0,0,,0,0,0,0,0,True,caught,BMAJ Mendis,I Sharma,death
-1,Delhi Daredevils,15,6,IK Pathan,DJG Sammy,J Botha,0,0,0,,0,0,0,0,0,False,,,,death
+1,Delhi Daredevils,13,3,IK Pathan,KV Sharma,BMAJ Mendis,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Delhi Daredevils,13,4,BMAJ Mendis,KV Sharma,IK Pathan,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Delhi Daredevils,13,5,IK Pathan,KV Sharma,BMAJ Mendis,2,0,2,,0,0,0,0,0,False,,,,middle
+1,Delhi Daredevils,13,6,IK Pathan,KV Sharma,BMAJ Mendis,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Delhi Daredevils,14,1,BMAJ Mendis,A Mishra,IK Pathan,2,0,2,,0,0,0,0,0,False,,,,middle
+1,Delhi Daredevils,14,2,BMAJ Mendis,A Mishra,IK Pathan,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Delhi Daredevils,14,3,IK Pathan,A Mishra,BMAJ Mendis,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Delhi Daredevils,14,4,IK Pathan,A Mishra,BMAJ Mendis,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Delhi Daredevils,14,5,IK Pathan,A Mishra,BMAJ Mendis,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Delhi Daredevils,14,6,IK Pathan,A Mishra,BMAJ Mendis,2,0,2,,0,0,0,0,0,False,,,,middle
+1,Delhi Daredevils,15,1,BMAJ Mendis,DJG Sammy,IK Pathan,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Delhi Daredevils,15,2,IK Pathan,DJG Sammy,BMAJ Mendis,0,0,0,,0,0,0,0,0,False,,,,middle
+1,Delhi Daredevils,15,3,IK Pathan,DJG Sammy,BMAJ Mendis,1,0,1,,0,0,0,0,0,False,,,,middle
+1,Delhi Daredevils,15,4,BMAJ Mendis,DJG Sammy,IK Pathan,2,0,2,,0,0,0,0,0,False,,,,middle
+1,Delhi Daredevils,15,5,BMAJ Mendis,DJG Sammy,IK Pathan,0,0,0,,0,0,0,0,0,True,caught,BMAJ Mendis,I Sharma,middle
+1,Delhi Daredevils,15,6,IK Pathan,DJG Sammy,J Botha,0,0,0,,0,0,0,0,0,False,,,,middle
 1,Delhi Daredevils,16,1,J Botha,A Mishra,IK Pathan,0,0,0,,0,0,0,0,0,False,,,,death
 1,Delhi Daredevils,16,2,J Botha,A Mishra,IK Pathan,0,0,0,,0,0,0,0,0,False,,,,death
 1,Delhi Daredevils,16,3,J Botha,A Mishra,IK Pathan,0,0,0,,0,0,0,0,0,False,,,,death
@@ -141,18 +141,18 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Sunrisers Hyderabad,4,5,S Dhawan,UT Yadav,PA Patel,0,0,0,,0,0,0,0,0,False,,,,powerplay
 2,Sunrisers Hyderabad,4,6,S Dhawan,UT Yadav,PA Patel,4,0,4,,0,0,0,0,0,False,,,,powerplay
 2,Sunrisers Hyderabad,5,1,PA Patel,J Botha,S Dhawan,0,0,0,,0,0,0,0,0,False,,,,powerplay
-2,Sunrisers Hyderabad,5,2,PA Patel,J Botha,S Dhawan,2,0,2,,0,0,0,0,0,False,,,,middle
-2,Sunrisers Hyderabad,5,3,PA Patel,J Botha,S Dhawan,1,0,1,,0,0,0,0,0,False,,,,middle
-2,Sunrisers Hyderabad,5,4,S Dhawan,J Botha,PA Patel,0,0,0,,0,0,0,0,0,True,lbw,S Dhawan,,middle
-2,Sunrisers Hyderabad,5,5,A Ashish Reddy,J Botha,PA Patel,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Sunrisers Hyderabad,5,6,A Ashish Reddy,J Botha,PA Patel,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Sunrisers Hyderabad,6,1,PA Patel,A Nehra,A Ashish Reddy,1,0,1,,0,0,0,0,0,False,,,,middle
-2,Sunrisers Hyderabad,6,2,A Ashish Reddy,A Nehra,PA Patel,4,0,4,,0,0,0,0,0,False,,,,middle
-2,Sunrisers Hyderabad,6,3,A Ashish Reddy,A Nehra,PA Patel,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Sunrisers Hyderabad,6,4.wides,A Ashish Reddy,A Nehra,PA Patel,0,1,1,wides,1,0,0,0,0,False,,,,middle
-2,Sunrisers Hyderabad,6,4,A Ashish Reddy,A Nehra,PA Patel,1,0,1,,0,0,0,0,0,False,,,,middle
-2,Sunrisers Hyderabad,6,5,PA Patel,A Nehra,A Ashish Reddy,1,0,1,,0,0,0,0,0,False,,,,middle
-2,Sunrisers Hyderabad,6,6,A Ashish Reddy,A Nehra,PA Patel,0,0,0,,0,0,0,0,0,True,caught,A Ashish Reddy,KM Jadhav,middle
+2,Sunrisers Hyderabad,5,2,PA Patel,J Botha,S Dhawan,2,0,2,,0,0,0,0,0,False,,,,powerplay
+2,Sunrisers Hyderabad,5,3,PA Patel,J Botha,S Dhawan,1,0,1,,0,0,0,0,0,False,,,,powerplay
+2,Sunrisers Hyderabad,5,4,S Dhawan,J Botha,PA Patel,0,0,0,,0,0,0,0,0,True,lbw,S Dhawan,,powerplay
+2,Sunrisers Hyderabad,5,5,A Ashish Reddy,J Botha,PA Patel,0,0,0,,0,0,0,0,0,False,,,,powerplay
+2,Sunrisers Hyderabad,5,6,A Ashish Reddy,J Botha,PA Patel,0,0,0,,0,0,0,0,0,False,,,,powerplay
+2,Sunrisers Hyderabad,6,1,PA Patel,A Nehra,A Ashish Reddy,1,0,1,,0,0,0,0,0,False,,,,powerplay
+2,Sunrisers Hyderabad,6,2,A Ashish Reddy,A Nehra,PA Patel,4,0,4,,0,0,0,0,0,False,,,,powerplay
+2,Sunrisers Hyderabad,6,3,A Ashish Reddy,A Nehra,PA Patel,0,0,0,,0,0,0,0,0,False,,,,powerplay
+2,Sunrisers Hyderabad,6,4.wides,A Ashish Reddy,A Nehra,PA Patel,0,1,1,wides,1,0,0,0,0,False,,,,powerplay
+2,Sunrisers Hyderabad,6,4,A Ashish Reddy,A Nehra,PA Patel,1,0,1,,0,0,0,0,0,False,,,,powerplay
+2,Sunrisers Hyderabad,6,5,PA Patel,A Nehra,A Ashish Reddy,1,0,1,,0,0,0,0,0,False,,,,powerplay
+2,Sunrisers Hyderabad,6,6,A Ashish Reddy,A Nehra,PA Patel,0,0,0,,0,0,0,0,0,True,caught,A Ashish Reddy,KM Jadhav,powerplay
 2,Sunrisers Hyderabad,7,1,PA Patel,BMAJ Mendis,DJG Sammy,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Sunrisers Hyderabad,7,2,PA Patel,BMAJ Mendis,DJG Sammy,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Sunrisers Hyderabad,7,3,PA Patel,BMAJ Mendis,DJG Sammy,1,0,1,,0,0,0,0,0,False,,,,middle
@@ -171,34 +171,34 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Sunrisers Hyderabad,9,4,DJG Sammy,BMAJ Mendis,KC Sangakkara,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Sunrisers Hyderabad,9,5,KC Sangakkara,BMAJ Mendis,DJG Sammy,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Sunrisers Hyderabad,9,6,KC Sangakkara,BMAJ Mendis,DJG Sammy,1,0,1,,0,0,0,0,0,False,,,,middle
-2,Sunrisers Hyderabad,10,1,KC Sangakkara,J Botha,DJG Sammy,0,0,0,,0,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,10,2,KC Sangakkara,J Botha,DJG Sammy,1,0,1,,0,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,10,3,DJG Sammy,J Botha,KC Sangakkara,0,0,0,,0,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,10,4,DJG Sammy,J Botha,KC Sangakkara,1,0,1,,0,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,10,5,KC Sangakkara,J Botha,DJG Sammy,1,0,1,,0,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,10,6,DJG Sammy,J Botha,KC Sangakkara,0,0,0,,0,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,11,1,KC Sangakkara,S Nadeem,DJG Sammy,0,0,0,,0,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,11,2,KC Sangakkara,S Nadeem,DJG Sammy,1,0,1,,0,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,11,3,DJG Sammy,S Nadeem,KC Sangakkara,0,0,0,,0,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,11,4,DJG Sammy,S Nadeem,KC Sangakkara,1,0,1,,0,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,11,5,KC Sangakkara,S Nadeem,DJG Sammy,2,0,2,,0,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,11,6,KC Sangakkara,S Nadeem,DJG Sammy,0,0,0,,0,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,12,1,DJG Sammy,J Botha,KC Sangakkara,1,0,1,,0,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,12,2,KC Sangakkara,J Botha,DJG Sammy,0,0,0,,0,0,0,0,0,True,caught,KC Sangakkara,UT Yadav,death
-2,Sunrisers Hyderabad,12,3,DJG Sammy,J Botha,GH Vihari,0,0,0,,0,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,12,4,DJG Sammy,J Botha,GH Vihari,1,0,1,,0,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,12,5.wides,GH Vihari,J Botha,DJG Sammy,0,1,1,wides,1,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,12,5,GH Vihari,J Botha,DJG Sammy,0,0,0,,0,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,12,6,GH Vihari,J Botha,DJG Sammy,2,0,2,,0,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,13,1,DJG Sammy,BMAJ Mendis,GH Vihari,1,0,1,,0,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,13,2,GH Vihari,BMAJ Mendis,DJG Sammy,0,0,0,,0,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,13,3,GH Vihari,BMAJ Mendis,DJG Sammy,1,0,1,,0,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,13,4,DJG Sammy,BMAJ Mendis,GH Vihari,0,0,0,,0,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,13,5,DJG Sammy,BMAJ Mendis,GH Vihari,6,0,6,,0,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,13,6,DJG Sammy,BMAJ Mendis,GH Vihari,0,0,0,,0,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,14,1,GH Vihari,UT Yadav,DJG Sammy,0,0,0,,0,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,14,2,GH Vihari,UT Yadav,DJG Sammy,4,0,4,,0,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,14,3.wides,GH Vihari,UT Yadav,DJG Sammy,0,1,1,wides,1,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,14,3,GH Vihari,UT Yadav,DJG Sammy,0,0,0,,0,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,14,4,GH Vihari,UT Yadav,DJG Sammy,0,0,0,,0,0,0,0,0,False,,,,death
-2,Sunrisers Hyderabad,14,5,GH Vihari,UT Yadav,DJG Sammy,4,0,4,,0,0,0,0,0,False,,,,death
+2,Sunrisers Hyderabad,10,1,KC Sangakkara,J Botha,DJG Sammy,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,10,2,KC Sangakkara,J Botha,DJG Sammy,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,10,3,DJG Sammy,J Botha,KC Sangakkara,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,10,4,DJG Sammy,J Botha,KC Sangakkara,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,10,5,KC Sangakkara,J Botha,DJG Sammy,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,10,6,DJG Sammy,J Botha,KC Sangakkara,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,11,1,KC Sangakkara,S Nadeem,DJG Sammy,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,11,2,KC Sangakkara,S Nadeem,DJG Sammy,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,11,3,DJG Sammy,S Nadeem,KC Sangakkara,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,11,4,DJG Sammy,S Nadeem,KC Sangakkara,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,11,5,KC Sangakkara,S Nadeem,DJG Sammy,2,0,2,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,11,6,KC Sangakkara,S Nadeem,DJG Sammy,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,12,1,DJG Sammy,J Botha,KC Sangakkara,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,12,2,KC Sangakkara,J Botha,DJG Sammy,0,0,0,,0,0,0,0,0,True,caught,KC Sangakkara,UT Yadav,middle
+2,Sunrisers Hyderabad,12,3,DJG Sammy,J Botha,GH Vihari,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,12,4,DJG Sammy,J Botha,GH Vihari,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,12,5.wides,GH Vihari,J Botha,DJG Sammy,0,1,1,wides,1,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,12,5,GH Vihari,J Botha,DJG Sammy,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,12,6,GH Vihari,J Botha,DJG Sammy,2,0,2,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,13,1,DJG Sammy,BMAJ Mendis,GH Vihari,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,13,2,GH Vihari,BMAJ Mendis,DJG Sammy,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,13,3,GH Vihari,BMAJ Mendis,DJG Sammy,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,13,4,DJG Sammy,BMAJ Mendis,GH Vihari,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,13,5,DJG Sammy,BMAJ Mendis,GH Vihari,6,0,6,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,13,6,DJG Sammy,BMAJ Mendis,GH Vihari,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,14,1,GH Vihari,UT Yadav,DJG Sammy,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,14,2,GH Vihari,UT Yadav,DJG Sammy,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,14,3.wides,GH Vihari,UT Yadav,DJG Sammy,0,1,1,wides,1,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,14,3,GH Vihari,UT Yadav,DJG Sammy,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,14,4,GH Vihari,UT Yadav,DJG Sammy,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Sunrisers Hyderabad,14,5,GH Vihari,UT Yadav,DJG Sammy,4,0,4,,0,0,0,0,0,False,,,,middle
