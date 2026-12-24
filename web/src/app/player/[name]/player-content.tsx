@@ -711,6 +711,13 @@ export function PlayerContent({ name }: { name: string }) {
     role === "Player" ||
     hasCareerBatted;
 
+  // Tail-enders often haven't faced any bowler long enough to fill a single
+  // row of the batting matchup card. Hide it once the data confirms that; while
+  // the query is loading it stays, so the layout doesn't jump for everyone else.
+  const showsBatMatchups =
+    matchupsQ.status !== "success" ||
+    matchups.some((r) => r.balls >= matchupMinBalls || r.outs > 0);
+
   const windowLabel = filterLabel(filter);
   // Bowlers and all-rounders get "Decoded" right under their stats. Batters who
   // bowled a fair amount (50+ career overs) get it at the end of the page.
@@ -852,8 +859,8 @@ export function PlayerContent({ name }: { name: string }) {
             </Card>
           </PairedRow>
 
-          <PairedRow show={[showsBatting, showsBowling]}>
-            {showsBatting && (
+          <PairedRow show={[showsBatting && showsBatMatchups, showsBowling]}>
+            {showsBatting && showsBatMatchups && (
               <Card kicker="MATCHUPS · CAREER" title="Best & worst vs bowlers" padded>
                 <MatchupsTable rows={matchups} minBalls={matchupMinBalls} batter={name} />
               </Card>
@@ -921,9 +928,13 @@ export function PlayerContent({ name }: { name: string }) {
 
           <div
             className="grid gap-3.5 mt-4"
-            style={{ gridTemplateColumns: "1fr 1.6fr" }}
+            style={{ gridTemplateColumns: showsBatMatchups ? "1fr 1.6fr" : "1fr" }}
           >
-            <div className="flex flex-col gap-3.5">
+            <div
+              className={
+                showsBatMatchups ? "flex flex-col gap-3.5" : "grid grid-cols-2 gap-3.5"
+              }
+            >
               <Card kicker="FINGERPRINT" title="Skill profile" padded>
                 <SkillRadar rows={skills} color={color} name={displayName} minBalls={radarMinBalls} />
               </Card>
@@ -931,9 +942,11 @@ export function PlayerContent({ name }: { name: string }) {
                 <VenuesList rows={venues} color={color} />
               </Card>
             </div>
-            <Card kicker="MATCHUPS · CAREER" title="Best & worst vs bowlers" padded>
-              <MatchupsTable rows={matchups} minBalls={matchupMinBalls} batter={name} />
-            </Card>
+            {showsBatMatchups && (
+              <Card kicker="MATCHUPS · CAREER" title="Best & worst vs bowlers" padded>
+                <MatchupsTable rows={matchups} minBalls={matchupMinBalls} batter={name} />
+              </Card>
+            )}
           </div>
 
           <div className="grid gap-3.5 mt-3.5 grid-cols-2">
