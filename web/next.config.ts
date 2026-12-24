@@ -3,6 +3,7 @@ import type { NextConfig } from "next";
 const isDev = process.env.NODE_ENV !== "production";
 
 const nextConfig: NextConfig = {
+  allowedDevOrigins: ["192.168.2.27"],
   async headers() {
     return [
       {
