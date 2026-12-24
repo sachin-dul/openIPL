@@ -677,7 +677,7 @@ function formatMargin(m: MatchRow): string {
   if ((m.win_by_runs ?? 0) > 0)
     return `${m.win_by_runs} run${m.win_by_runs === 1 ? "" : "s"}`;
   if ((m.win_by_wickets ?? 0) > 0)
-    return `${m.win_by_wickets} wkts`;
+    return `${m.win_by_wickets} wkt${m.win_by_wickets === 1 ? "" : "s"}`;
   return "";
 }
 

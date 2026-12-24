@@ -387,7 +387,7 @@ function ScorePanel({
       <div className="flex items-baseline justify-between gap-2">
         <span className="text-[13px] font-semibold text-ipl-ink">{label}</span>
         <span className="text-[10px] font-mono text-ipl-sub whitespace-nowrap">
-          {row ? `${row.balls} balls · ${row.wickets} wkts` : "0 balls"}
+          {row ? `${row.balls} ball${row.balls === 1 ? "" : "s"} · ${row.wickets} wkt${row.wickets === 1 ? "" : "s"}` : "0 balls"}
         </span>
       </div>
       {scored ? (
