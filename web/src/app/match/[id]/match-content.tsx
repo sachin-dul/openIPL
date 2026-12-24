@@ -22,7 +22,7 @@ import {
 /* ── Types ─────────────────────────────────────────────────────────────── */
 
 type MatchInfo = {
-  cricsheet_match_id: number;
+  cricsheet_match_id: number | null; // null when the match was washed out
   match_number: number;
   season: number;
   date: string;
@@ -209,12 +209,22 @@ export function MatchContent({ rawId }: { rawId: string }) {
   // cricsheet_match_id is stored as BIGINT in the parquet, but the URL slug
   // arrives as a string. Reject anything that isn't a clean integer up-front
   // so we don't blow up DuckDB with a CAST error on stale links like "2025-74".
+  // The one exception is a washout, which has no id and is addressed as
+  // season-match_number; that form only ever resolves to a washout.
   const idNum = /^\d+$/.test(rawId) ? Number(rawId) : null;
+  const washoutSlug = /^(\d{4})-(\d{1,3})$/.exec(rawId);
+  const validId = idNum != null || washoutSlug != null;
 
   const matchQ = useDuckQuery<MatchInfo>(
     idNum != null
       ? `SELECT * FROM matches WHERE cricsheet_match_id = ${idNum} LIMIT 1`
-      : `SELECT * FROM matches WHERE FALSE`,
+      : washoutSlug
+        ? `SELECT * FROM matches
+            WHERE season = ${Number(washoutSlug[1])}
+              AND match_number = ${Number(washoutSlug[2])}
+              AND cricsheet_match_id IS NULL
+            LIMIT 1`
+        : `SELECT * FROM matches WHERE FALSE`,
   );
 
   const m =
@@ -226,11 +236,12 @@ export function MatchContent({ rawId }: { rawId: string }) {
   const mn = m?.match_number ?? 0;
   const matchKey = ready ? `season = ${season} AND match_number = ${mn}` : "1=0";
 
-  if (idNum == null) return <NotFound id={rawId} />;
+  if (!validId) return <NotFound id={rawId} />;
   if (matchQ.status === "loading") return <PageLoader />;
   if (matchQ.status === "error")
     return <ErrorBlock message={matchQ.error.message} />;
   if (!m) return <NotFound id={rawId} />;
+  if (m.cricsheet_match_id == null) return <WashedOut m={m} />;
 
   return (
     <SeasonProvider season={m.season}>
@@ -278,6 +289,51 @@ export function MatchContent({ rawId }: { rawId: string }) {
         <PartnershipsCard m={m} matchKey={matchKey} />
       </div>
     </SeasonProvider>
+  );
+}
+
+/* ── Washout ───────────────────────────────────────────────────────────── */
+
+function WashedOut({ m }: { m: MatchInfo }) {
+  return (
+    <SeasonProvider season={m.season}>
+      <div className="flex flex-col gap-3.5">
+        <MatchIdentity m={m} />
+        <div className="border border-ipl-line rounded-[14px] overflow-hidden bg-ipl-surface">
+          <div className="grid grid-cols-2">
+            <WashedOutSide team={m.team_1} />
+            <WashedOutSide team={m.team_2} right />
+          </div>
+          <div className="px-6 py-10 text-center">
+            <h1 className="text-2xl font-bold text-ipl-ink">Match washed out</h1>
+            <p className="text-ipl-sub text-sm mt-2">
+              {m.method ?? "Abandoned without a ball bowled"}. Both teams got 1 point.
+            </p>
+            <Link
+              href={`/season/${m.season}/matches`}
+              className="inline-block mt-4 text-[12px] font-semibold text-ipl-accent underline-offset-2 hover:underline"
+            >
+              All IPL {m.season} matches
+            </Link>
+          </div>
+        </div>
+      </div>
+    </SeasonProvider>
+  );
+}
+
+function WashedOutSide({ team, right }: { team: string; right?: boolean }) {
+  const info = teamInfo(team);
+  return (
+    <div
+      className={"flex flex-col gap-2 p-4 sm:p-6 " + (right ? "items-end text-right" : "items-start")}
+      style={{ background: info.color, color: info.ink }}
+    >
+      <TeamBadge team={team} size={28} />
+      <div className="text-[16px] sm:text-[22px] font-bold leading-tight tracking-[-0.4px]">
+        {team}
+      </div>
+    </div>
   );
 }
 
@@ -1726,11 +1782,14 @@ function ErrorBlock({ message }: { message: string }) {
 function formatDate(s: string): string {
   if (!s) return "";
   try {
+    // A bare "2024-05-26" parses as UTC midnight, so format it in UTC too;
+    // otherwise viewers west of Greenwich see the day before.
     const d = new Date(s);
     return d.toLocaleDateString("en-US", {
       day: "numeric",
       month: "short",
       year: "numeric",
+      timeZone: "UTC",
     });
   } catch {
     return s;

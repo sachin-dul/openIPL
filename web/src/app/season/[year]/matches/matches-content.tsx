@@ -5,11 +5,13 @@ import { Fragment, useMemo, useState } from "react";
 import { useDuckQuery } from "@/lib/use-duck-query";
 import { usePlayerNames } from "@/lib/player-names";
 import { canonicalTeam, teamShort } from "@/lib/teams";
+import { matchHref } from "@/lib/match-href";
 import { TeamBadge } from "@/components/team-badge";
 import { Card } from "@/components/card";
 import { PageHead } from "@/components/page-head";
 
 type MatchRow = {
+  season: number;
   match_number: number;
   cricsheet_match_id: number | null;
   date: string;
@@ -82,6 +84,7 @@ const STAGE_LABEL: Record<StageKind, string> = {
 export function MatchesContent({ year }: { year: number }) {
   const q = useDuckQuery<MatchRow>(
     `SELECT
+        CAST(season AS BIGINT)              AS season,
         CAST(match_number AS BIGINT)        AS match_number,
         CAST(cricsheet_match_id AS BIGINT)  AS cricsheet_match_id,
         CAST(date AS VARCHAR)               AS date,
@@ -392,14 +395,11 @@ function MatchRowItem({ m }: { m: MatchRow }) {
     </div>
   );
 
-  if (m.cricsheet_match_id != null) {
-    return (
-      <Link href={`/match/${m.cricsheet_match_id}`} className="block">
-        {inner}
-      </Link>
-    );
-  }
-  return inner;
+  return (
+    <Link href={matchHref(m)} className="block">
+      {inner}
+    </Link>
+  );
 }
 
 function TeamScoreCell({

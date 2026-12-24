@@ -724,7 +724,9 @@ function HeadToHeadMatrixCard({ year }: { year: number }) {
   // Every match in the season — the matrix component sorts league vs playoff
   // and infers home/away from venues itself.
   const matchesQ = useDuckQuery<HeadToHeadMatchRow>(
-    `SELECT team_1, team_2, venue,
+    `SELECT CAST(season AS BIGINT) AS season,
+            CAST(match_number AS BIGINT) AS match_number,
+            team_1, team_2, venue,
             winner,
             CAST(COALESCE(win_by_runs, 0)    AS BIGINT) AS win_by_runs,
             CAST(COALESCE(win_by_wickets, 0) AS BIGINT) AS win_by_wickets,

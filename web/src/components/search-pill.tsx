@@ -5,6 +5,7 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import { useRouter } from "next/navigation";
 import { useDuckQuery } from "@/lib/use-duck-query";
 import { FRANCHISES, franchiseColor } from "@/lib/franchises";
+import { matchHref } from "@/lib/match-href";
 import { TeamBadge } from "./team-badge";
 
 /**
@@ -58,8 +59,9 @@ type PlayerHit = { kind: "player"; key: string; label: string; sub: string };
 type MatchHit = {
   kind: "match";
   key: string;
-  cricsheet_match_id: number;
+  cricsheet_match_id: number | null;
   season: number;
+  match_number: number;
   date: string;
   team_1: string;
   team_2: string;
@@ -96,8 +98,9 @@ function Palette({ onClose }: { onClose: () => void }) {
 
   // Matches — the whole index. ~1,200 rows, fine to ship to the client.
   const matchesQ = useDuckQuery<{
-    cricsheet_match_id: number;
+    cricsheet_match_id: number | null;
     season: number;
+    match_number: number;
     date: string;
     team_1: string;
     team_2: string;
@@ -106,6 +109,7 @@ function Palette({ onClose }: { onClose: () => void }) {
   }>(
     `SELECT CAST(cricsheet_match_id AS BIGINT) AS cricsheet_match_id,
             CAST(season AS BIGINT) AS season,
+            CAST(match_number AS BIGINT) AS match_number,
             date, team_1, team_2, match_stage, venue
        FROM matches`,
   );
@@ -167,9 +171,10 @@ function Palette({ onClose }: { onClose: () => void }) {
           out.push({
             hit: {
               kind: "match",
-              key: `match-${m.cricsheet_match_id}`,
+              key: `match-${m.season}-${m.match_number}`,
               cricsheet_match_id: m.cricsheet_match_id,
               season: m.season,
+              match_number: m.match_number,
               date: m.date,
               team_1: m.team_1,
               team_2: m.team_2,
@@ -357,7 +362,7 @@ function Kind({ hit }: { hit: Hit }) {
 
 function hrefFor(h: Hit): string {
   if (h.kind === "team") return `/team/${h.code}`;
-  if (h.kind === "match") return `/match/${h.cricsheet_match_id}`;
+  if (h.kind === "match") return matchHref(h);
   return `/player/${encodeURIComponent(h.key.replace(/^player-/, ""))}`;
 }
 

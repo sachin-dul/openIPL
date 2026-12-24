@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { teamShort } from "@/lib/teams";
+import { matchHref } from "@/lib/match-href";
 import { TeamBadge } from "@/components/team-badge";
 
 // All matrix cells share these dimensions — including the top-left and the
@@ -24,6 +25,8 @@ const CELL_H = 56;
  */
 
 export type MatchRow = {
+  season: number;
+  match_number: number;
   team_1: string;
   team_2: string;
   venue: string;
@@ -51,7 +54,7 @@ type Cell =
       winnerShort: string | null; // null when abandoned
       margin: string;
       homeWon: boolean | null; // null when abandoned/tie-unresolved
-      cricsheetId: number | null;
+      href: string;
     };
 
 export function HeadToHeadMatrix({ teams, matches }: Props) {
@@ -206,17 +209,14 @@ function CellRender({ cell }: { cell: Cell }) {
       </div>
     </div>
   );
-  if (cell.cricsheetId != null) {
-    return (
-      <Link
-        href={`/match/${cell.cricsheetId}`}
-        className="block w-full h-full hover:brightness-95 transition"
-      >
-        {inner}
-      </Link>
-    );
-  }
-  return inner;
+  return (
+    <Link
+      href={cell.href}
+      className="block w-full h-full hover:brightness-95 transition"
+    >
+      {inner}
+    </Link>
+  );
 }
 
 // Shared cell tints so the legend and the matrix stay in sync. Blue + orange
@@ -704,7 +704,7 @@ function buildResultCell(m: MatchRow, home: string, visitor: string): Cell {
       winnerShort: null,
       margin: "Match abandoned",
       homeWon: null,
-      cricsheetId: m.cricsheet_match_id,
+      href: matchHref(m),
     };
   }
   const winner = m.winner ?? "";
@@ -714,7 +714,7 @@ function buildResultCell(m: MatchRow, home: string, visitor: string): Cell {
     winnerShort: winner ? teamShort(winner) : null,
     margin: formatMargin(m),
     homeWon,
-    cricsheetId: m.cricsheet_match_id,
+    href: matchHref(m),
   };
 }
 
