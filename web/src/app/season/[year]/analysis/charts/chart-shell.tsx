@@ -57,8 +57,8 @@ export function Card({
   // unovis canvases that rely on `flex-1` still size correctly inside.
   return (
     <div className="bg-ipl-surface border border-ipl-line rounded-[10px] overflow-hidden flex flex-col h-full animate-fade-in">
-      <div className="flex items-baseline justify-between gap-3 px-3.5 pt-2.5 pb-2 border-b border-ipl-line2">
-        <div className="text-[14px] font-semibold tracking-[-0.01em] text-ipl-ink">
+      <div className="flex flex-col gap-2 sm:flex-row sm:items-baseline sm:justify-between sm:gap-3 px-3.5 pt-2.5 pb-2 border-b border-ipl-line2">
+        <div className="text-[14px] font-semibold tracking-[-0.01em] text-ipl-ink min-w-0">
           {title}
         </div>
         {right && <div className="text-[11px] text-ipl-sub">{right}</div>}

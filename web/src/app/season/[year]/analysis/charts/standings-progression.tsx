@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useId, useMemo, useRef, useState } from "react";
+import { useId, useMemo, useRef, useState } from "react";
 import { useDuckQuery } from "@/lib/use-duck-query";
 import { teamColor, teamLogo, teamShort } from "@/lib/teams";
 import { Card, Loading, Empty, ErrorBox } from "./chart-shell";
@@ -41,9 +41,9 @@ type TeamPoint = {
   played: number;
 };
 
-const WIDTH = 1600;
-const HEIGHT = 640;
-const MARGIN = { top: 24, right: 140, bottom: 54, left: 44 };
+const WIDTH = 900;
+const HEIGHT = 720;
+const MARGIN = { top: 24, right: 50, bottom: 54, left: 44 };
 const PLOT_W = WIDTH - MARGIN.left - MARGIN.right;
 const PLOT_H = HEIGHT - MARGIN.top - MARGIN.bottom;
 const REST_OPACITY = 1;
@@ -96,73 +96,11 @@ export function StandingsProgression({ year }: { year: number }) {
         : null;
 
   const totalMatches = built.totalMatches;
-  const [playhead, setPlayhead] = useState(0);
-  const [isPlaying, setIsPlaying] = useState(false);
-  const animRef = useRef<number | null>(null);
-  const lastTickRef = useRef<number | null>(null);
-  const lastAutoplayYear = useRef<number | null>(null);
-
-  // Autoplay once per season as soon as data lands.
-  useEffect(() => {
-    if (totalMatches > 0 && lastAutoplayYear.current !== year) {
-      lastAutoplayYear.current = year;
-      setPlayhead(0);
-      setIsPlaying(true);
-    }
-  }, [year, totalMatches]);
-
-  // Animation loop: advance a float playhead every frame, so the lines grow
-  // smoothly instead of jumping one match at a time. Pace ~8 matches/sec.
-  useEffect(() => {
-    if (!isPlaying || totalMatches === 0) return;
-    const MATCHES_PER_SEC = 5;
-    const tick = (ts: number) => {
-      if (lastTickRef.current == null) lastTickRef.current = ts;
-      const dt = ts - lastTickRef.current;
-      lastTickRef.current = ts;
-      setPlayhead((p) => {
-        const next = p + (dt / 1000) * MATCHES_PER_SEC;
-        if (next >= totalMatches) {
-          setIsPlaying(false);
-          return totalMatches;
-        }
-        return next;
-      });
-      animRef.current = requestAnimationFrame(tick);
-    };
-    animRef.current = requestAnimationFrame(tick);
-    return () => {
-      if (animRef.current) cancelAnimationFrame(animRef.current);
-      animRef.current = null;
-      lastTickRef.current = null;
-    };
-  }, [isPlaying, totalMatches]);
-
-  function handlePlayClick() {
-    if (isPlaying) {
-      setIsPlaying(false);
-      return;
-    }
-    if (playhead >= totalMatches) setPlayhead(0);
-    setIsPlaying(true);
-  }
-
-  const playLabel = isPlaying ? "Pause" : playhead >= totalMatches ? "Replay" : "Play";
-  const controls =
-    totalMatches > 0 ? (
-      <button
-        type="button"
-        onClick={handlePlayClick}
-        className="inline-flex items-center gap-1.5 rounded-md border border-ipl-line bg-ipl-surface px-2.5 py-1 text-xs text-ipl-ink hover:bg-ipl-line2/30 transition-colors"
-        aria-label={playLabel}
-      >
-        <PlayPauseIcon mode={isPlaying ? "pause" : playhead >= totalMatches ? "replay" : "play"} />
-        <span>{playLabel}</span>
-      </button>
-    ) : undefined;
+  // Animation + play/pause disabled — render fully-drawn final standings.
+  const playhead = totalMatches;
 
   return (
-    <Card title="Standings Progression" right={controls}>
+    <Card title="Standings Progression">
           {loading && <Loading />}
           {errMsg && <ErrorBox message={errMsg} />}
           {!loading && !errMsg && built.snapshots.length === 0 && <Empty />}
@@ -300,7 +238,16 @@ function BumpSvg({
   const xTicks: number[] = [];
   for (let r = xTickStep; r <= totalMatches; r += xTickStep) xTicks.push(r);
 
-  const hoverSnap = hover !== null ? snapshots[hover - 1] : null;
+  // Snapshots are sampled (every 2 matches), so find the nearest one to hover.
+  const hoverSnap =
+    hover !== null
+      ? (snapshots.reduce<MatchSnapshot | null>((best, s) => {
+          if (!best) return s;
+          return Math.abs(s.matchIdx - hover) < Math.abs(best.matchIdx - hover)
+            ? s
+            : best;
+        }, null))
+      : null;
 
   function handleMove(e: React.MouseEvent<SVGSVGElement>) {
     const svg = svgRef.current;
@@ -432,7 +379,7 @@ function BumpSvg({
             const isActive = hoverTeam === team;
             const isDimmed = hoverTeam !== null && !isActive;
             const opacity = isActive ? 1 : isDimmed ? HOVER_DIM_OPACITY : REST_OPACITY;
-            const width = isActive ? 4.5 : 3.25;
+            const width = isActive ? 5 : 3.5;
             return (
               <g key={`line-${team}`}>
                 <path
@@ -643,30 +590,6 @@ function bumpCurveY(prevPos: number, nextPos: number, t: number): number {
   return (1 - t) ** 2 * (1 + 2 * t) * prevPos + t ** 2 * (3 - 2 * t) * nextPos;
 }
 
-function PlayPauseIcon({ mode }: { mode: "play" | "pause" | "replay" }) {
-  if (mode === "pause") {
-    return (
-      <svg width="10" height="10" viewBox="0 0 10 10" aria-hidden="true">
-        <rect x="1.5" y="1" width="2.5" height="8" fill="currentColor" />
-        <rect x="6" y="1" width="2.5" height="8" fill="currentColor" />
-      </svg>
-    );
-  }
-  if (mode === "replay") {
-    return (
-      <svg width="10" height="10" viewBox="0 0 10 10" aria-hidden="true" fill="none" stroke="currentColor" strokeWidth="1.4" strokeLinecap="round" strokeLinejoin="round">
-        <path d="M2 5a3 3 0 1 0 0.8 -2.1" />
-        <polyline points="1.5 1 1.5 3 3.5 3" />
-      </svg>
-    );
-  }
-  return (
-    <svg width="10" height="10" viewBox="0 0 10 10" aria-hidden="true">
-      <polygon points="2,1 9,5 2,9" fill="currentColor" />
-    </svg>
-  );
-}
-
 function bumpPath(
   arr: TeamPoint[],
   xScale: (x: number) => number,
@@ -693,8 +616,8 @@ function bumpPath(
     const y0 = yScale(prev.position);
     const x1 = xScale(cur.matchIdx);
     const y1 = yScale(cur.position);
-    const cx1 = x0 + (x1 - x0) * 0.5;
-    const cx2 = x1 - (x1 - x0) * 0.5;
+    const cx1 = x0 + (x1 - x0) * 0.35;
+    const cx2 = x1 - (x1 - x0) * 0.35;
     d += ` C${cx1},${y0} ${cx2},${y1} ${x1},${y1}`;
   }
   return d;
@@ -795,9 +718,15 @@ function buildPerMatch(
       }
     }
 
+    // Sample every 2 matches (plus always the last one) to reduce visual
+    // congestion in the bump chart.
+    const matchIdx = idx + 1;
+    const isLast = idx === sorted.length - 1;
+    if (matchIdx % 2 !== 0 && !isLast) return;
+
     const ranking = computeRanking(stats, played);
     snapshots.push({
-      matchIdx: idx + 1,
+      matchIdx,
       matchNumber: m.match_number,
       ranking,
     });
@@ -805,7 +734,7 @@ function buildPerMatch(
     for (const r of ranking) {
       if (!teamSeries.has(r.team)) teamSeries.set(r.team, []);
       teamSeries.get(r.team)!.push({
-        matchIdx: idx + 1,
+        matchIdx,
         position: r.position,
         points: r.points,
         nrr: r.nrr,

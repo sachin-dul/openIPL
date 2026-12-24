@@ -251,7 +251,8 @@ function VenueTable({ venues }: { venues: Venue[] }) {
   };
 
   return (
-    <table className="w-full text-[12px] border-collapse">
+    <div className="w-full overflow-x-auto sleek-scroll">
+    <table className="w-full text-[12px] border-collapse min-w-[720px]">
       <thead>
         <tr className="text-ipl-sub">
           <th className="px-2.5 py-2.5 text-[10px] uppercase tracking-[0.06em] font-medium border-b border-ipl-line text-left">
@@ -362,6 +363,7 @@ function VenueTable({ venues }: { venues: Venue[] }) {
         })}
       </tbody>
     </table>
+    </div>
   );
 }
 

@@ -28,6 +28,8 @@ export function RunsPerOverInnings({ year }: { year: number }) {
     [rows]
   );
   const [team, setTeam] = useState<string>(ALL);
+  const [show1, setShow1] = useState(true);
+  const [show2, setShow2] = useState(true);
 
   const filtered = useMemo(
     () => (team === ALL ? rows : rows.filter((r) => r.team === team)),
@@ -63,12 +65,24 @@ export function RunsPerOverInnings({ year }: { year: number }) {
       )}
       {state.status === "success" && filtered.length > 0 && (
         <>
-          <div className="flex items-center gap-6 text-xs mb-2">
-            <LegendDot color={C_1ST} label="1st innings" count={stats.n1} />
-            <LegendDot color={C_2ND} label="2nd innings" count={stats.n2} />
+          <div className="flex items-center gap-3 sm:gap-6 text-xs mb-2">
+            <LegendToggle
+              color={C_1ST}
+              label="1st innings"
+              count={stats.n1}
+              active={show1}
+              onToggle={() => setShow1((v) => !v)}
+            />
+            <LegendToggle
+              color={C_2ND}
+              label="2nd innings"
+              count={stats.n2}
+              active={show2}
+              onToggle={() => setShow2((v) => !v)}
+            />
           </div>
-          <div className="w-full h-[360px]">
-            <HistogramSvg stats={stats} />
+          <div className="w-full aspect-[2/1] sm:aspect-auto sm:h-[360px]">
+            <HistogramSvg stats={stats} show1={show1} show2={show2} />
           </div>
           <StatsPanel stats={stats} />
           <p className="text-xs text-ipl-sub mt-3">
@@ -171,7 +185,15 @@ function buildHistogram(rows: Row[]): Stats {
   };
 }
 
-function HistogramSvg({ stats }: { stats: Stats }) {
+function HistogramSvg({
+  stats,
+  show1,
+  show2,
+}: {
+  stats: Stats;
+  show1: boolean;
+  show2: boolean;
+}) {
   const { bins, max, mean1, mean2 } = stats;
   const w = 720;
   const h = 360;
@@ -190,7 +212,7 @@ function HistogramSvg({ stats }: { stats: Stats }) {
   const yTicks = niceTicks(max, 5);
 
   return (
-    <svg viewBox={`0 0 ${w} ${h}`} className="w-full h-full" preserveAspectRatio="none">
+    <svg viewBox={`0 0 ${w} ${h}`} className="w-full h-full" preserveAspectRatio="xMidYMid meet">
       {yTicks.map((t) => (
         <g key={`y-${t}`}>
           <line
@@ -213,42 +235,42 @@ function HistogramSvg({ stats }: { stats: Stats }) {
         </g>
       ))}
 
-      {/* 1st-innings bars (drawn first so 2nd-innings strokes sit on top) */}
-      {bins.map((b, i) =>
-        b.c1 > 0 ? (
-          <rect
-            key={`b1-${i}`}
-            x={xBar(i)}
-            y={yScale(b.c1)}
-            width={barW}
-            height={Math.max(0, baseY - yScale(b.c1))}
-            fill={C_1ST}
-            fillOpacity={0.35}
-            stroke={C_1ST}
-            strokeWidth={1.25}
-            shapeRendering="crispEdges"
-          />
-        ) : null
-      )}
-      {/* 2nd-innings bars overlaid */}
-      {bins.map((b, i) =>
-        b.c2 > 0 ? (
-          <rect
-            key={`b2-${i}`}
-            x={xBar(i)}
-            y={yScale(b.c2)}
-            width={barW}
-            height={Math.max(0, baseY - yScale(b.c2))}
-            fill={C_2ND}
-            fillOpacity={0.35}
-            stroke={C_2ND}
-            strokeWidth={1.25}
-            shapeRendering="crispEdges"
-          />
-        ) : null
-      )}
+      {show1 &&
+        bins.map((b, i) =>
+          b.c1 > 0 ? (
+            <rect
+              key={`b1-${i}`}
+              x={xBar(i)}
+              y={yScale(b.c1)}
+              width={barW}
+              height={Math.max(0, baseY - yScale(b.c1))}
+              fill={C_1ST}
+              fillOpacity={0.35}
+              stroke={C_1ST}
+              strokeWidth={1.25}
+              shapeRendering="crispEdges"
+            />
+          ) : null
+        )}
+      {show2 &&
+        bins.map((b, i) =>
+          b.c2 > 0 ? (
+            <rect
+              key={`b2-${i}`}
+              x={xBar(i)}
+              y={yScale(b.c2)}
+              width={barW}
+              height={Math.max(0, baseY - yScale(b.c2))}
+              fill={C_2ND}
+              fillOpacity={0.35}
+              stroke={C_2ND}
+              strokeWidth={1.25}
+              shapeRendering="crispEdges"
+            />
+          ) : null
+        )}
 
-      {mean1 > 0 && (
+      {show1 && mean1 > 0 && (
         <MeanLine
           x={meanX(mean1)}
           top={pad.t}
@@ -256,7 +278,7 @@ function HistogramSvg({ stats }: { stats: Stats }) {
           color={C_1ST}
         />
       )}
-      {mean2 > 0 && (
+      {show2 && mean2 > 0 && (
         <MeanLine
           x={meanX(mean2)}
           top={pad.t}
@@ -311,7 +333,7 @@ function StatsPanel({ stats }: { stats: Stats }) {
 
   return (
     <div className="mt-3 rounded-lg border border-ipl-line bg-ipl-line2/30 px-4 py-3">
-      <div className="grid grid-cols-3 gap-6">
+      <div className="grid grid-cols-3 gap-3 sm:gap-6">
         <StatBlock
           title="Mean rpo (dashed)"
           color1={C_1ST}
@@ -354,18 +376,38 @@ function StatBlock({
 }) {
   return (
     <div>
-      <div className="text-[10px] font-semibold uppercase tracking-wider text-ipl-sub mb-1">
+      <div className="text-[10px] font-semibold uppercase tracking-wider text-ipl-sub mb-1.5 min-h-[2.4em] leading-tight">
         {title}
       </div>
-      <div className="flex items-baseline gap-3 tabular-nums">
-        <span style={{ color: color1 }} className="text-base font-semibold">
-          {v1}
-        </span>
-        <span className="text-ipl-line2 text-xs">vs</span>
-        <span style={{ color: color2 }} className="text-base font-semibold">
-          {v2}
-        </span>
+      <div className="flex flex-col gap-1 tabular-nums">
+        <StatRow color={color1} innings="1st" value={v1} />
+        <StatRow color={color2} innings="2nd" value={v2} />
       </div>
+    </div>
+  );
+}
+
+function StatRow({
+  color,
+  innings,
+  value,
+}: {
+  color: string;
+  innings: string;
+  value: string;
+}) {
+  return (
+    <div className="flex items-baseline gap-2">
+      <span
+        className="inline-block w-2.5 h-2.5 rounded-sm shrink-0 translate-y-[1px]"
+        style={{ background: color }}
+      />
+      <span className="text-[10px] uppercase tracking-wider text-ipl-sub font-semibold w-7">
+        {innings}
+      </span>
+      <span style={{ color }} className="text-base font-semibold">
+        {value}
+      </span>
     </div>
   );
 }
@@ -400,13 +442,39 @@ function MeanLine({
   );
 }
 
-function LegendDot({ color, label, count }: { color: string; label: string; count: number }) {
+function LegendToggle({
+  color,
+  label,
+  count,
+  active,
+  onToggle,
+}: {
+  color: string;
+  label: string;
+  count: number;
+  active: boolean;
+  onToggle: () => void;
+}) {
   return (
-    <span className="inline-flex items-center gap-1.5">
-      <span className="w-3 h-3 rounded-sm" style={{ background: color }} />
+    <button
+      type="button"
+      onClick={onToggle}
+      aria-pressed={active}
+      className={
+        "inline-flex items-center gap-1.5 rounded-md px-1.5 py-0.5 transition-opacity cursor-pointer " +
+        (active ? "" : "opacity-40")
+      }
+    >
+      <span
+        className="w-3 h-3 rounded-sm border"
+        style={{
+          background: active ? color : "transparent",
+          borderColor: color,
+        }}
+      />
       <span className="text-ipl-ink">{label}</span>
       <span className="text-ipl-soft tabular-nums">({count})</span>
-    </span>
+    </button>
   );
 }
 

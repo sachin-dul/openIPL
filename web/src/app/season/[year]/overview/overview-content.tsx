@@ -180,8 +180,7 @@ function PointsTable({
   formMap: Map<string, string>;
 }) {
   // Column visibility scales with breakpoint:
-  //   phone (<sm) : #, Team (short), P, W, NRR, Pts
-  //   tablet (sm) : add Form
+  //   phone (<sm) : #, Team (short), P, W, NRR, Pts, Form (scrolls horizontally)
   //   md          : add L
   //   lg          : add NR (full table)
   // Each <th>/<td> uses the same class so headers and body stay aligned.
@@ -189,11 +188,11 @@ function PointsTable({
     nr: "hidden lg:table-cell",
     nrr: "",
     l: "hidden md:table-cell",
-    form: "hidden sm:table-cell",
+    form: "",
   };
   return (
     <div className="w-full overflow-x-auto sleek-scroll">
-      <table className="w-full text-[12px] border-collapse min-w-[340px]">
+      <table className="w-full text-[12px] border-collapse min-w-[460px]">
         <thead>
           <tr className="text-ipl-sub">
             <th className="px-2 sm:px-3 py-2.5 text-[10px] uppercase tracking-[0.06em] font-medium border-b border-ipl-line text-left">#</th>
@@ -874,6 +873,20 @@ function DonutChart({
     cumStarts.push(acc);
     return acc + s.value / total;
   }, 0);
+
+  // Largest-remainder rounding so displayed percentages always sum to 100%.
+  const rawPcts = segments.map((s) => (s.value / total) * 100);
+  const floored = rawPcts.map(Math.floor);
+  let remainder = 100 - floored.reduce((a, b) => a + b, 0);
+  const remainders = rawPcts.map((v, i) => ({ i, r: v - floored[i] }));
+  remainders.sort((a, b) => b.r - a.r);
+  for (const { i } of remainders) {
+    if (remainder <= 0) break;
+    floored[i] += 1;
+    remainder -= 1;
+  }
+  const roundedPcts = floored;
+
   return (
     <svg
       width={size}
@@ -891,14 +904,15 @@ function DonutChart({
         />
         {segments.map((s, i) => {
           const pct = s.value / total;
-          const dash = pct * circ;
+          // Tiny overlap (+0.5px) eliminates anti-aliasing gap between segments
+          const dash = pct * circ + 0.5;
           const offset = -cumStarts[i] * circ;
           // <title> renders a native hover tooltip on the arc — no JS needed.
           // Must be the FIRST child of the hovered element to register.
           const labelText = s.label ?? "";
           const tip = `${labelText ? `${labelText} — ` : ""}${s.value} match${
             s.value === 1 ? "" : "es"
-          } (${Math.round(pct * 100)}%)`;
+          } (${roundedPcts[i]}%)`;
           return (
             <circle
               key={i}
@@ -956,7 +970,7 @@ function DonutChart({
                 fontFeatureSettings: '"tnum", "zero"',
               }}
             >
-              {Math.round(frac * 100)}%
+              {roundedPcts[i]}%
             </text>
           </g>
         );

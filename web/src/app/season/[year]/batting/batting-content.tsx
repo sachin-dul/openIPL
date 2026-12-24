@@ -135,7 +135,7 @@ export function BattingContent({ year }: { year: number }) {
     <div>
       <PageHead title={`IPL ${year}`} />
 
-      <div className="grid grid-cols-[1fr_1.6fr] gap-3.5">
+      <div className="grid grid-cols-1 lg:grid-cols-[1fr_1.6fr] gap-3.5">
         <OrangeCapHero year={year} top={top} loading={leaderboard.status === "loading"} />
         <Card
           kicker="LEADERBOARD"
@@ -152,12 +152,12 @@ export function BattingContent({ year }: { year: number }) {
         </Card>
       </div>
 
-      <div className="mt-3.5 grid grid-cols-[1fr_1.6fr] gap-3.5">
+      <div className="mt-3.5 grid grid-cols-1 lg:grid-cols-[1fr_1.6fr] gap-3.5">
         <BattingByPhaseCard year={year} />
         <ScatterCardShell year={year} />
       </div>
 
-      <div className="mt-3.5 grid grid-cols-2 gap-3.5">
+      <div className="mt-3.5 grid grid-cols-1 md:grid-cols-2 gap-3.5">
         <BestInningsCard year={year} />
         <StrikeRateCard year={year} />
       </div>
@@ -666,7 +666,8 @@ function BatterTable({
   };
 
   return (
-    <table className="w-full text-[12px] border-collapse">
+    <div className="w-full overflow-x-auto sleek-scroll">
+    <table className="w-full text-[12px] border-collapse min-w-[640px]">
       <thead>
         <tr className="text-ipl-sub">
           <th className="px-2.5 py-2.5 text-[10px] uppercase tracking-[0.06em] font-medium border-b border-ipl-line text-left">
@@ -754,6 +755,7 @@ function BatterTable({
         })}
       </tbody>
     </table>
+    </div>
   );
 }
 
@@ -1532,9 +1534,9 @@ function BestInningsCard({ year }: { year: number }) {
         <div className="text-ipl-sub text-sm">No innings yet.</div>
       )}
       {top.status === "success" && top.data.length > 0 && (
-        <div className="flex flex-col gap-2.5">
+        <div className="flex flex-col gap-2.5 overflow-x-auto sleek-scroll">
           <SparkLegend />
-          <div className="flex flex-col gap-2">
+          <div className="flex flex-col gap-2 min-w-[420px]">
             {top.data.map((r, i) => {
               const key = `${r.batter}|${r.match_number}`;
               return (
@@ -1714,7 +1716,8 @@ function StrikeRateCard({ year }: { year: number }) {
         </div>
       )}
       {q.status === "success" && q.data.length > 0 && (
-        <table className="w-full text-[12px] border-collapse">
+        <div className="w-full overflow-x-auto sleek-scroll">
+        <table className="w-full text-[12px] border-collapse min-w-[520px]">
           <thead>
             <tr className="text-ipl-sub">
               <th className="px-2.5 py-2.5 text-[10px] uppercase tracking-[0.06em] font-medium border-b border-ipl-line text-left">
@@ -1785,6 +1788,7 @@ function StrikeRateCard({ year }: { year: number }) {
             ))}
           </tbody>
         </table>
+        </div>
       )}
     </Card>
   );

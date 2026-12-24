@@ -2,7 +2,7 @@
 
 import { useMemo, useState } from "react";
 import { useDuckQuery } from "@/lib/use-duck-query";
-import { teamShort, teamColor } from "@/lib/teams";
+import { teamShort } from "@/lib/teams";
 import {
   BarChart,
   Bar,
@@ -21,6 +21,12 @@ import {
   PHASE_ORDER,
   type Phase,
 } from "./chart-shell";
+
+const PHASE_BAR_COLORS: Record<Phase, string> = {
+  powerplay: "#2563eb",
+  middle: "#ca8a04",
+  death: "#dc2626",
+};
 
 type Row = {
   team: string;
@@ -144,41 +150,45 @@ export function TeamPhaseComparison({ year }: { year: number }) {
       {state.status === "success" && teams.length === 0 && <Empty />}
       {state.status === "success" && teams.length > 0 && (
         <div>
-          <div className="w-full h-[400px]">
+          <div className="w-full" style={{ height: 56 * teams.length + 60 }}>
             <ResponsiveContainer width="100%" height="100%">
               <BarChart
                 data={chartData}
-                margin={{ top: 16, right: 16, bottom: 24, left: 0 }}
+                layout="vertical"
+                margin={{ top: 8, right: 24, bottom: 24, left: 0 }}
                 barGap={2}
-                barCategoryGap={24}
+                barCategoryGap={14}
               >
-                <CartesianGrid stroke="#e4e4e7" strokeDasharray="3 3" vertical={false} />
+                <CartesianGrid stroke="#e4e4e7" strokeDasharray="3 3" horizontal={false} />
                 <XAxis
-                  dataKey="phase"
-                  tick={{ fontSize: 12, fill: "#52525b" }}
-                />
-                <YAxis
+                  type="number"
                   domain={[0, yMax]}
                   tick={{ fontSize: 11, fill: "#52525b" }}
                   label={{
                     value: yLabel,
-                    angle: -90,
-                    position: "insideLeft",
+                    position: "insideBottom",
+                    offset: -8,
                     fontSize: 12,
                     fill: "#52525b",
                   }}
+                />
+                <YAxis
+                  type="category"
+                  dataKey="team"
+                  tick={{ fontSize: 11, fill: "#52525b", fontWeight: 600 }}
+                  width={42}
                 />
                 <Tooltip
                   content={<PhaseTooltip metric={metric} yLabel={yLabel} />}
                   wrapperStyle={{ outline: "none" }}
                 />
-                {teams.map((t) => (
+                {PHASE_ORDER.map((p) => (
                   <Bar
-                    key={t}
-                    dataKey={t}
-                    fill={teamColor(t)}
-                    name={teamShort(t)}
-                    radius={[3, 3, 0, 0]}
+                    key={p}
+                    dataKey={p}
+                    fill={PHASE_BAR_COLORS[p]}
+                    name={PHASE_LABELS[p]}
+                    radius={[0, 3, 3, 0]}
                     isAnimationActive={false}
                   />
                 ))}
@@ -187,13 +197,13 @@ export function TeamPhaseComparison({ year }: { year: number }) {
           </div>
 
           <ul className="flex flex-wrap gap-x-3 gap-y-1.5 justify-center mt-3 text-xs">
-            {teams.map((t) => (
-              <li key={t} className="flex items-center gap-1.5">
+            {PHASE_ORDER.map((p) => (
+              <li key={p} className="flex items-center gap-1.5">
                 <span
                   className="w-3 h-3 rounded-sm"
-                  style={{ background: teamColor(t) }}
+                  style={{ background: PHASE_BAR_COLORS[p] }}
                 />
-                <span className="text-ipl-ink">{teamShort(t)}</span>
+                <span className="text-ipl-ink">{PHASE_LABELS[p]}</span>
               </li>
             ))}
           </ul>
@@ -230,20 +240,22 @@ function buildPhaseData(rows: Row[], metric: Metric): {
     } else {
       v = r[metric];
     }
-    if (!lookup[r.phase]) lookup[r.phase] = {};
-    lookup[r.phase][r.team] = v;
+    if (!lookup[r.team]) lookup[r.team] = {};
+    lookup[r.team][r.phase] = v;
   }
 
-  const chartData: ChartRow[] = PHASE_ORDER.map((p) => {
-    const row: ChartRow = { phase: PHASE_LABELS[p] };
-    for (const t of teams) row[t] = lookup[p]?.[t] ?? 0;
+  // Rows are teams; one bar per phase per row → horizontal layout reads
+  // cleanly on mobile where 30 vertical micro-bars used to be illegible.
+  const chartData: ChartRow[] = teams.map((t) => {
+    const row: ChartRow = { team: teamShort(t) };
+    for (const p of PHASE_ORDER) row[p] = lookup[t]?.[p] ?? 0;
     return row;
   });
 
   let yMax = 0;
   for (const row of chartData) {
-    for (const t of teams) {
-      const v = Number(row[t]) || 0;
+    for (const p of PHASE_ORDER) {
+      const v = Number(row[p]) || 0;
       if (v > yMax) yMax = v;
     }
   }

@@ -271,15 +271,7 @@ export function MatchContent({ rawId }: { rawId: string }) {
           <div className="flex flex-col gap-3.5 min-w-0">
             <div className="grid grid-cols-2 gap-3.5 items-stretch">
               <PomCard m={m} matchKey={matchKey} />
-              {/* DRS lives inside a position:absolute wrapper so its content
-                  no longer contributes to the row's intrinsic height — POM
-                  alone anchors the row height. The absolute child then
-                  stretches to fill, and the card clips any DRS overflow. */}
-              <div className="relative min-w-0">
-                <div className="absolute inset-0 flex">
-                  <DrsCard m={m} matchKey={matchKey} />
-                </div>
-              </div>
+              <DrsCard m={m} matchKey={matchKey} />
             </div>
             <ImpactSubsCard m={m} />
           </div>
@@ -1077,17 +1069,7 @@ function DrsCard({ m, matchKey }: { m: MatchInfo; matchKey: string }) {
                         innings: innings as number | null,
                         tally,
                       }))
-                  : [
-                      {
-                        innings: null,
-                        tally: {
-                          overturned: 0,
-                          umpires_call: 0,
-                          stood: 0,
-                          total: 0,
-                        },
-                      },
-                    ];
+                  : [];
               return (
                 <div key={team} className="min-w-0 flex flex-col border-l first:border-l-0 border-ipl-line2 first:pl-0 pl-3">
                   <div className="flex items-center gap-2 mb-2.5">
@@ -1097,6 +1079,9 @@ function DrsCard({ m, matchKey }: { m: MatchInfo; matchKey: string }) {
                     </span>
                   </div>
                   <div className="flex flex-col gap-2 flex-1">
+                    {rows.length === 0 && (
+                      <span className="text-[10px] text-ipl-sub italic">No reviews</span>
+                    )}
                     {rows.map((row, rowIdx) => {
                       const cells: DrsOutcome[] = [
                         ...Array(row.tally.overturned).fill("overturned"),

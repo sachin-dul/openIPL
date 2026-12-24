@@ -29,8 +29,8 @@ export function Card({ kicker, title, action, padded = true, className, children
       }
     >
       {hasHeader && (
-        <div className="flex items-baseline justify-between gap-3 px-3.5 pt-2.5 pb-2 border-b border-ipl-line2">
-          <div>
+        <div className="flex flex-col gap-2 sm:flex-row sm:items-baseline sm:justify-between sm:gap-3 px-3.5 pt-2.5 pb-2 border-b border-ipl-line2">
+          <div className="min-w-0">
             {kicker && (
               <div className="text-[10px] uppercase font-semibold tracking-[0.08em] text-ipl-sub">
                 {kicker}

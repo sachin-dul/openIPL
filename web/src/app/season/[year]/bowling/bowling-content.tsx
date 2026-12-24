@@ -171,7 +171,7 @@ export function BowlingContent({ year }: { year: number }) {
     <div>
       <PageHead title={`IPL ${year}`} />
 
-      <div className="grid grid-cols-[1fr_1.6fr] gap-3.5">
+      <div className="grid grid-cols-1 lg:grid-cols-[1fr_1.6fr] gap-3.5">
         <PurpleCapHero
           year={year}
           top={top}
@@ -192,12 +192,12 @@ export function BowlingContent({ year }: { year: number }) {
         </Card>
       </div>
 
-      <div className="mt-3.5 grid grid-cols-[1fr_1.6fr] gap-3.5">
+      <div className="mt-3.5 grid grid-cols-1 lg:grid-cols-[1fr_1.6fr] gap-3.5">
         <BowlingByPhaseCard year={year} />
         <ScatterCardShell year={year} />
       </div>
 
-      <div className="mt-3.5 grid grid-cols-2 gap-3.5 items-start">
+      <div className="mt-3.5 grid grid-cols-1 md:grid-cols-2 gap-3.5 items-start">
         <BestBowlingCard year={year} />
         <EconomyCard year={year} />
       </div>
@@ -681,7 +681,8 @@ function BowlerTable({
   };
 
   return (
-    <table className="w-full text-[12px] border-collapse">
+    <div className="w-full overflow-x-auto sleek-scroll">
+    <table className="w-full text-[12px] border-collapse min-w-[640px]">
       <thead>
         <tr className="text-ipl-sub">
           <th className="px-2.5 py-2.5 text-[10px] uppercase tracking-[0.06em] font-medium border-b border-ipl-line text-left">
@@ -787,6 +788,7 @@ function BowlerTable({
         })}
       </tbody>
     </table>
+    </div>
   );
 }
 
@@ -1540,7 +1542,8 @@ function BestBowlingCard({ year }: { year: number }) {
               <SparkLegend />
             </div>
           )}
-          <table className="w-full text-[12px] border-collapse">
+          <div className="w-full overflow-x-auto sleek-scroll">
+          <table className="w-full text-[12px] border-collapse min-w-[560px]">
             <thead>
               <tr className="text-ipl-sub">
                 <th className="px-2.5 py-2.5 text-[10px] uppercase tracking-[0.06em] font-medium border-b border-ipl-line text-left">
@@ -1655,6 +1658,7 @@ function BestBowlingCard({ year }: { year: number }) {
               })}
             </tbody>
           </table>
+          </div>
         </>
       )}
     </Card>
@@ -1795,7 +1799,8 @@ function EconomyCard({ year }: { year: number }) {
         </div>
       )}
       {q.status === "success" && q.data.length > 0 && (
-        <table className="w-full text-[12px] border-collapse">
+        <div className="w-full overflow-x-auto sleek-scroll">
+        <table className="w-full text-[12px] border-collapse min-w-[560px]">
           <thead>
             <tr className="text-ipl-sub">
               <th className="px-2.5 py-2.5 text-[10px] uppercase tracking-[0.06em] font-medium border-b border-ipl-line text-left">
@@ -1866,6 +1871,7 @@ function EconomyCard({ year }: { year: number }) {
             ))}
           </tbody>
         </table>
+        </div>
       )}
     </Card>
   );

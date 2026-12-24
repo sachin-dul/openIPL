@@ -6,8 +6,8 @@ import { TeamBadge } from "@/components/team-badge";
 // All matrix cells share these dimensions — including the top-left and the
 // header rows/columns — so the grid stays a clean square regardless of which
 // season is rendered.
-const CELL_W = 78;
-const CELL_H = 56;
+const CELL_W = 60;
+const CELL_H = 60;
 
 /**
  * Head-to-head matrix: rows are home teams, columns are visiting teams. Each
@@ -115,7 +115,10 @@ function MatrixTable({
   // body cells match exactly even when team short codes are different widths.
   return (
     <div className="overflow-x-auto sleek-scroll w-full min-w-0">
-      <table className="text-[11px] border-collapse" style={{ tableLayout: "fixed" }}>
+      <table
+        className="text-[11px] border-collapse mx-auto"
+        style={{ tableLayout: "fixed", width: (teams.length + 1) * CELL_W }}
+      >
         <colgroup>
           <col style={{ width: CELL_W }} />
           {teams.map((t) => (
@@ -171,9 +174,9 @@ function MatrixTable({
 
 function HeaderCellContent({ team }: { team: string }) {
   return (
-    <div className="flex items-center justify-center gap-1.5 px-1">
+    <div className="flex flex-col items-center justify-center gap-0.5 px-1">
       <TeamBadge team={team} size={20} />
-      <span className="font-mono font-semibold text-[10px] text-ipl-ink">
+      <span className="font-mono font-semibold text-[9px] text-ipl-ink leading-none">
         {teamShort(team)}
       </span>
     </div>
@@ -283,8 +286,7 @@ function PlayoffBracket({ playoffs }: { playoffs: MatchRow[] }) {
 
   return (
     <div className="w-full min-w-0">
-      <div className="flex items-center gap-2 mb-4">
-        <RoadIcon />
+      <div className="mb-4">
         <span className="text-[11px] uppercase tracking-[0.1em] font-bold text-ipl-ink">
           Road to the Final
         </span>
@@ -305,15 +307,6 @@ function PlayoffBracket({ playoffs }: { playoffs: MatchRow[] }) {
         </div>
       )}
     </div>
-  );
-}
-
-function RoadIcon() {
-  return (
-    <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden>
-      <path d="M3 14 L8 2 L13 14" stroke="var(--color-ipl-orange)" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
-      <path d="M5 10 H11" stroke="var(--color-ipl-orange)" strokeWidth="1.5" strokeLinecap="round" />
-    </svg>
   );
 }
 
@@ -341,22 +334,12 @@ function ModernBracket({
 
   return (
     <>
-      {/* Mobile: vertical list */}
-      <MobileBracketList
-        stages={[
-          { m: q1, stage: "Qualifier 1" },
-          { m: elim, stage: "Eliminator" },
-          { m: q2, stage: "Qualifier 2", pending: q2Pending },
-          { m: fin, stage: "Final", pending: finalPending },
-        ]}
-        winner={fin?.winner ?? null}
-      />
-      {/* Desktop: horizontal bracket */}
-      <div className="hidden md:block overflow-x-auto sleek-scroll -mx-1 px-1">
+      {/* Horizontal bracket (scrolls on small screens) */}
+      <div className="overflow-x-auto sleek-scroll -mx-1 px-1">
         <div
           className="grid items-center"
           style={{
-            gridTemplateColumns: "minmax(200px,1fr) 36px minmax(200px,1fr) 36px minmax(200px,1fr) 36px auto",
+            gridTemplateColumns: "minmax(200px,1fr) 48px minmax(200px,1fr) 48px minmax(200px,1fr) 48px auto",
             gridTemplateRows: "auto 28px auto",
             gap: "0",
           }}
@@ -369,7 +352,7 @@ function ModernBracket({
           <div style={{ gridColumn: 1, gridRow: 3 }}>
             <RoadMatchCard m={elim} stage="Eliminator" />
           </div>
-          {/* Q2 spans row 2 of col 3 but we center it vertically across rows */}
+          {/* Q2 at col 3, centered vertically across rows */}
           <div style={{ gridColumn: 3, gridRow: "1 / 4" }} className="flex items-center">
             <RoadMatchCard m={q2} stage="Qualifier 2" pending={q2Pending} />
           </div>
@@ -385,13 +368,13 @@ function ModernBracket({
           {/* Connectors: Q1 + Elim → Q2 (Y-bracket) */}
           <svg style={{ gridColumn: 2, gridRow: "1 / 4" }} className="w-full h-full" preserveAspectRatio="none">
             {/* Horizontal from Q1 */}
-            <line x1="0%" y1="25%" x2="100%" y2="25%" stroke="var(--color-ipl-line)" strokeWidth="1" />
+            <line x1="0%" y1="25%" x2="50%" y2="25%" stroke="var(--color-ipl-line)" strokeWidth="1" />
             {/* Horizontal from Elim */}
-            <line x1="0%" y1="75%" x2="100%" y2="75%" stroke="var(--color-ipl-line)" strokeWidth="1" />
+            <line x1="0%" y1="75%" x2="50%" y2="75%" stroke="var(--color-ipl-line)" strokeWidth="1" />
             {/* Vertical joining Q1 and Elim lines */}
-            <line x1="100%" y1="25%" x2="100%" y2="75%" stroke="var(--color-ipl-line)" strokeWidth="1" />
-            {/* Horizontal stub to Q2 at midpoint */}
-            <line x1="100%" y1="50%" x2="100%" y2="50%" stroke="var(--color-ipl-line)" strokeWidth="1" />
+            <line x1="50%" y1="25%" x2="50%" y2="75%" stroke="var(--color-ipl-line)" strokeWidth="1" />
+            {/* Horizontal stub from join to Q2 */}
+            <line x1="50%" y1="50%" x2="100%" y2="50%" stroke="var(--color-ipl-line)" strokeWidth="1" />
           </svg>
 
           {/* Connector Q2 → Final */}
@@ -423,15 +406,7 @@ function ClassicBracket({
     : undefined;
   return (
     <>
-      <MobileBracketList
-        stages={[
-          { m: sf1, stage: "Semi Final 1" },
-          { m: sf2, stage: "Semi Final 2" },
-          { m: fin, stage: "Final", pending: finalPending },
-        ]}
-        winner={fin?.winner ?? null}
-      />
-      <div className="hidden md:block overflow-x-auto sleek-scroll -mx-1 px-1">
+      <div className="overflow-x-auto sleek-scroll -mx-1 px-1">
         <div
           className="grid items-center"
           style={{
@@ -469,30 +444,6 @@ function ClassicBracket({
 }
 
 type PendingTeams = { team_1: string | null; team_2: string | null };
-
-function MobileBracketList({
-  stages,
-  winner,
-}: {
-  stages: { m?: MatchRow; stage: string; pending?: PendingTeams }[];
-  winner: string | null;
-}) {
-  return (
-    <div className="md:hidden flex flex-col gap-3">
-      {stages.map(({ m, stage, pending }, i) => {
-        if (m) return <RoadMatchCard key={i} m={m} stage={stage} />;
-        if (pending && (pending.team_1 || pending.team_2))
-          return <RoadMatchCard key={i} stage={stage} pending={pending} />;
-        return null;
-      })}
-      {winner && (
-        <div className="self-start mt-1">
-          <Champion winner={winner} />
-        </div>
-      )}
-    </div>
-  );
-}
 
 /**
  * "Road to the Final" style match card. Shows stage label, two team rows with
@@ -702,7 +653,7 @@ function buildResultCell(m: MatchRow, home: string, visitor: string): Cell {
     return {
       kind: "result",
       winnerShort: null,
-      margin: "Match abandoned",
+      margin: "Abandoned",
       homeWon: null,
       href: matchHref(m),
     };
@@ -720,13 +671,13 @@ function buildResultCell(m: MatchRow, home: string, visitor: string): Cell {
 
 function formatMargin(m: MatchRow): string {
   const result = (m.result ?? "").toLowerCase();
-  if (result === "no result") return "Match abandoned";
+  if (result === "no result") return "Abandoned";
   if (result === "tie" && !m.winner) return "Tied";
   if (result === "tie" && m.winner) return "Super Over";
   if ((m.win_by_runs ?? 0) > 0)
     return `${m.win_by_runs} run${m.win_by_runs === 1 ? "" : "s"}`;
   if ((m.win_by_wickets ?? 0) > 0)
-    return `${m.win_by_wickets} wicket${m.win_by_wickets === 1 ? "" : "s"}`;
+    return `${m.win_by_wickets} wkts`;
   return "";
 }
 

@@ -58,7 +58,7 @@ export function HomeAdvantageByTeam({ year }: { year: number }) {
             const awayWinPct =
               r.away_played > 0 ? (r.away_won / r.away_played) * 100 : 0;
             return (
-              <li key={r.team} className="grid grid-cols-[minmax(0,1fr)_1fr_1fr] items-center gap-4">
+              <li key={r.team} className="grid grid-cols-1 sm:grid-cols-[minmax(0,1fr)_1fr_1fr] items-center gap-2 sm:gap-4">
                 <div className="flex items-center gap-2 text-sm font-medium text-ipl-ink">
                   <TeamBadge team={r.team} size="sm" />
                   <span className="truncate">{teamShort(r.team)}</span>

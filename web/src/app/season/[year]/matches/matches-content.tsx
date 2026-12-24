@@ -187,7 +187,7 @@ export function MatchesContent({ year }: { year: number }) {
         padded={false}
         action={
           teams.length > 0 || venues.length > 0 ? (
-            <div className="flex items-center gap-4">
+            <div className="flex flex-wrap items-center gap-3 sm:gap-4 w-full sm:w-auto">
               {teams.length > 0 && (
                 <TeamFilter
                   teams={teams}
@@ -259,7 +259,7 @@ export function MatchesContent({ year }: { year: number }) {
 // Single source of truth for the row grid template — ColumnHeader and
 // MatchRowItem must stay in lockstep, so they share this string.
 const ROW_GRID =
-  "grid grid-cols-[34px_150px_24px_minmax(150px,1.2fr)_minmax(170px,1fr)_minmax(140px,1.6fr)] items-center gap-2.5 px-3.5";
+  "grid grid-cols-[28px_minmax(0,1fr)_18px_minmax(0,1.1fr)] sm:grid-cols-[34px_150px_24px_minmax(150px,1.2fr)_minmax(170px,1fr)_minmax(140px,1.6fr)] items-center gap-2.5 px-3.5";
 
 /* --------------------------------------------------------------------------
    COLUMN HEADER
@@ -277,8 +277,8 @@ function ColumnHeader() {
       <span>Score</span>
       <span />
       <span>Result</span>
-      <span>Player of the match</span>
-      <span>Venue</span>
+      <span className="hidden sm:block">Player of the match</span>
+      <span className="hidden sm:block">Venue</span>
     </div>
   );
 }
@@ -384,12 +384,12 @@ function MatchRowItem({ m }: { m: MatchRow }) {
           <span className="text-ipl-soft">—</span>
         )}
       </span>
-      <span className="text-[12px] font-medium text-ipl-ink/90 truncate">
+      <span className="hidden sm:block text-[12px] font-medium text-ipl-ink/90 truncate">
         {m.player_of_match ? resolve(m.player_of_match) : (
           <span className="text-ipl-soft">—</span>
         )}
       </span>
-      <span className="text-[11px] text-ipl-sub truncate" title={m.venue ?? ""}>
+      <span className="hidden sm:block text-[11px] text-ipl-sub truncate" title={m.venue ?? ""}>
         {m.venue ?? "—"}
       </span>
     </div>
@@ -478,14 +478,14 @@ function VenueFilter({
   onChange: (v: string) => void;
 }) {
   return (
-    <label className="inline-flex items-center gap-1.5">
-      <span className="text-[10px] uppercase tracking-[0.08em] text-ipl-sub font-semibold">
+    <label className="flex flex-1 sm:inline-flex sm:flex-initial items-center gap-1.5 min-w-0">
+      <span className="text-[10px] uppercase tracking-[0.08em] text-ipl-sub font-semibold shrink-0">
         Venue
       </span>
       <select
         value={value}
         onChange={(e) => onChange(e.target.value)}
-        className="bg-ipl-surface border border-ipl-line rounded-md px-2 py-1 text-[11px] text-ipl-ink font-medium focus:outline-none focus:border-ipl-accent max-w-[240px]"
+        className="bg-ipl-surface border border-ipl-line rounded-md px-2 py-1 text-[11px] text-ipl-ink font-medium focus:outline-none focus:border-ipl-accent min-w-0 flex-1 sm:flex-initial sm:max-w-[240px]"
       >
         <option value="">All</option>
         {venues.map((v) => (
