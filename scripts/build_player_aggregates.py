@@ -28,6 +28,9 @@ Outputs:
   player_batter_matchups.parquet    per (bowler × batter) totals
   player_skill_profile.parquet      pace/spin/pp/mid/death sr per batter
   player_bowl_skill_profile.parquet lhb/rhb/pp/mid/death econ per bowler
+  player_bowl_decoded.parquet       actual vs expected per (bowler × season × split)
+  player_bowl_overs.parquet         actual vs expected runs per (bowler × season × over)
+  player_bowl_starts.parquet        bad-start overs per (bowler × season)
 
 NOTE: web/src/lib/db.ts holds the TABLES allow-list of parquets registered as
 DuckDB-WASM views. New outputs here must also be added there or the React
@@ -523,6 +526,203 @@ def build_bowl_venues(con):
     )
 
 
+def create_decoded_views(con):
+    """Temp tables shared by the three "Decoded" builders.
+
+    `decoded_balls` is one row per delivery with bowler-side flags.
+    `decoded_kinds` lists the baseline groups: a pacer is measured against
+    pacers and a spinner against spinners. Bowlers with no known type are
+    measured against everyone, so 'unknown' maps to every bowler.
+    """
+    con.execute(
+        f"""
+        CREATE OR REPLACE TEMP TABLE decoded_balls AS
+        WITH pm AS (
+          SELECT unique_name,
+                 ANY_VALUE(bowling_kind) AS bowling_kind,
+                 ANY_VALUE(batting_hand) AS batting_hand
+          FROM '{_src("players_meta")}'
+          WHERE unique_name IS NOT NULL
+          GROUP BY unique_name
+        )
+        SELECT
+          b.file_row_number AS row_id,
+          b.season, b.match_number, b.innings, b."over" AS over_no,
+          b.phase, b.bowler,
+          COALESCE(bw.bowling_kind, 'unknown') AS kind,
+          CASE bt.batting_hand WHEN 'LHB' THEN 'lhb' WHEN 'RHB' THEN 'rhb' END AS hand,
+          m.venue,
+          (b.batter_runs + COALESCE(b.wides, 0) + COALESCE(b.noballs, 0)) AS conceded,
+          (COALESCE(b.wides, 0) = 0 AND COALESCE(b.noballs, 0) = 0)::INT AS legal,
+          (b.is_wicket AND {WICKET_EXCLUDE})::INT AS wicket,
+          (b.total_runs = 0 AND COALESCE(b.wides, 0) = 0 AND COALESCE(b.noballs, 0) = 0)::INT AS dot,
+          (b.batter_runs IN (4, 6))::INT AS boundary
+        FROM read_parquet('{_src("ball_by_ball")}', file_row_number = true) b
+        LEFT JOIN pm bw ON bw.unique_name = b.bowler
+        LEFT JOIN pm bt ON bt.unique_name = b.batter
+        LEFT JOIN '{_src("matches")}' m
+          ON m.season = b.season AND m.match_number = b.match_number
+        WHERE b.bowler IS NOT NULL
+        """
+    )
+    con.execute(
+        """
+        CREATE OR REPLACE TEMP TABLE decoded_kinds AS
+        SELECT * FROM (VALUES
+          ('pace', 'pace'), ('spin', 'spin'),
+          ('unknown', 'pace'), ('unknown', 'spin'), ('unknown', 'unknown')
+        ) t(kind, member)
+        """
+    )
+
+
+def decoded_split_sql(dim: str, key: str, baseline_key: bool) -> str:
+    """Actual vs expected totals for one split (phase, hand, innings, venue).
+
+    Expected = the bowler's own legal balls × the per-ball rate of same-type
+    bowlers in the same season and phase. With `baseline_key` the comparison is
+    also limited to the same split value (e.g. other pacers vs left-handers).
+    All columns are plain sums, so the page can add up any set of seasons.
+    """
+    base_col = f", CAST(b.{key} AS VARCHAR) AS key" if baseline_key else ""
+    base_grp = ", 4" if baseline_key else ""
+    base_join = "AND base.key = own.key" if baseline_key else ""
+    return f"""
+        SELECT own.player, own.kind, own.season, '{dim}' AS dim, own.key,
+               SUM(own.balls)      AS balls,
+               SUM(own.runs)       AS runs,
+               SUM(own.wickets)    AS wickets,
+               SUM(own.dots)       AS dots,
+               SUM(own.boundaries) AS boundaries,
+               SUM(own.balls * base.run_rate)      AS x_runs,
+               SUM(own.balls * base.wicket_rate)   AS x_wickets,
+               SUM(own.balls * base.dot_rate)      AS x_dots,
+               SUM(own.balls * base.boundary_rate) AS x_boundaries
+        FROM (
+          SELECT bowler AS player, kind, season, phase, CAST({key} AS VARCHAR) AS key,
+                 SUM(legal) AS balls, SUM(conceded) AS runs, SUM(wicket) AS wickets,
+                 SUM(dot) AS dots, SUM(boundary) AS boundaries
+          FROM decoded_balls
+          WHERE {key} IS NOT NULL
+          GROUP BY ALL
+        ) own
+        JOIN (
+          SELECT k.kind, b.season, b.phase{base_col},
+                 SUM(conceded) * 1.0 / NULLIF(SUM(legal), 0) AS run_rate,
+                 SUM(wicket)   * 1.0 / NULLIF(SUM(legal), 0) AS wicket_rate,
+                 SUM(dot)      * 1.0 / NULLIF(SUM(legal), 0) AS dot_rate,
+                 SUM(boundary) * 1.0 / NULLIF(SUM(legal), 0) AS boundary_rate
+          FROM decoded_balls b JOIN decoded_kinds k ON k.member = b.kind
+          WHERE b.{key} IS NOT NULL
+          GROUP BY 1, 2, 3{base_grp}
+        ) base
+          ON base.kind = own.kind AND base.season = own.season
+         AND base.phase = own.phase {base_join}
+        GROUP BY own.player, own.kind, own.season, own.key
+    """
+
+
+def build_bowl_decoded(con):
+    # Drives the combined score on the player page's "Decoded" section:
+    # the mean % better/worse than expected on runs, wickets, dots, boundaries.
+    # Venue scores use the plain season + phase baseline, so they are not
+    # adjusted for how high-scoring a ground is.
+    create_decoded_views(con)
+    splits = " UNION ALL ".join([
+        decoded_split_sql("phase", "phase", False),
+        decoded_split_sql("hand", "hand", True),
+        decoded_split_sql("innings", "innings", True),
+        decoded_split_sql("venue", "venue", False),
+    ])
+    return write_table(
+        con,
+        "player_bowl_decoded",
+        f"""
+        SELECT player, kind, CAST(season AS SMALLINT) AS season, dim, key,
+               CAST(balls AS INTEGER) AS balls, CAST(runs AS INTEGER) AS runs,
+               CAST(wickets AS INTEGER) AS wickets, CAST(dots AS INTEGER) AS dots,
+               CAST(boundaries AS INTEGER) AS boundaries,
+               CAST(x_runs AS FLOAT) AS x_runs, CAST(x_wickets AS FLOAT) AS x_wickets,
+               CAST(x_dots AS FLOAT) AS x_dots, CAST(x_boundaries AS FLOAT) AS x_boundaries
+        FROM ({splits})
+        ORDER BY dim, player, season, key
+        """,
+    )
+
+
+def build_bowl_overs(con):
+    # Over-by-over strip. Expected runs = same-type bowlers, same season, same over.
+    create_decoded_views(con)
+    return write_table(
+        con,
+        "player_bowl_overs",
+        """
+        WITH own AS (
+          SELECT bowler AS player, kind, season, over_no,
+                 SUM(legal) AS balls, SUM(conceded) AS runs, SUM(wicket) AS wickets
+          FROM decoded_balls GROUP BY ALL
+        ),
+        base AS (
+          SELECT k.kind, b.season, b.over_no,
+                 SUM(conceded) * 1.0 / NULLIF(SUM(legal), 0) AS run_rate
+          FROM decoded_balls b JOIN decoded_kinds k ON k.member = b.kind
+          GROUP BY ALL
+        )
+        SELECT own.player, own.kind, CAST(own.season AS SMALLINT) AS season,
+               CAST(own.over_no AS TINYINT) AS over_no,
+               CAST(own.balls AS INTEGER) AS balls, CAST(own.runs AS INTEGER) AS runs,
+               CAST(own.wickets AS INTEGER) AS wickets,
+               CAST(own.balls * base.run_rate AS FLOAT) AS x_runs
+        FROM own JOIN base USING (kind, season, over_no)
+        ORDER BY player, season, over_no
+        """,
+    )
+
+
+def build_bowl_starts(con):
+    # A "bad start" is an over that concedes 6+ runs in its first 3 deliveries.
+    # `leaked` counts bad starts that gave up another boundary later in the over.
+    create_decoded_views(con)
+    return write_table(
+        con,
+        "player_bowl_starts",
+        """
+        WITH numbered AS (
+          SELECT *, ROW_NUMBER() OVER (
+                      PARTITION BY season, match_number, innings, over_no, bowler
+                      ORDER BY row_id) AS delivery
+          FROM decoded_balls
+        ),
+        overs AS (
+          SELECT bowler AS player, kind, season, match_number, innings, over_no,
+                 (SUM(CASE WHEN delivery <= 3 THEN conceded ELSE 0 END) >= 6)::INT AS bad,
+                 MAX(CASE WHEN delivery > 3 THEN boundary ELSE 0 END) AS later_boundary
+          FROM numbered GROUP BY ALL
+        ),
+        own AS (
+          SELECT player, kind, season, COUNT(*) AS overs, SUM(bad) AS bad_starts,
+                 SUM(bad * later_boundary) AS leaked
+          FROM overs GROUP BY ALL
+        ),
+        base AS (
+          SELECT k.kind, o.season,
+                 SUM(bad) * 1.0 / COUNT(*) AS bad_rate,
+                 SUM(bad * later_boundary) * 1.0 / NULLIF(SUM(bad), 0) AS leak_rate
+          FROM overs o JOIN decoded_kinds k ON k.member = o.kind
+          GROUP BY ALL
+        )
+        SELECT own.player, own.kind, CAST(own.season AS SMALLINT) AS season,
+               CAST(own.overs AS INTEGER) AS overs,
+               CAST(own.bad_starts AS INTEGER) AS bad_starts,
+               CAST(own.leaked AS INTEGER) AS leaked,
+               CAST(own.overs * base.bad_rate AS FLOAT) AS x_bad_starts,
+               CAST(own.bad_starts * COALESCE(base.leak_rate, 0) AS FLOAT) AS x_leaked
+        FROM own JOIN base USING (kind, season)
+        ORDER BY player, season
+        """,
+    )
+
+
 def main():
     if not AGG_DIR.exists():
         print(f"ERROR: aggregated dir missing: {AGG_DIR}", file=sys.stderr)
@@ -546,6 +746,9 @@ def main():
         ("player_batter_matchups",  build_batter_matchups),
         ("player_skill_profile",    build_skill_profile),
         ("player_bowl_skill_profile", build_bowl_skill_profile),
+        ("player_bowl_decoded",     build_bowl_decoded),
+        ("player_bowl_overs",       build_bowl_overs),
+        ("player_bowl_starts",      build_bowl_starts),
     ]
 
     print(f"{'table':<28} {'rows':>8}  {'size':>10}")

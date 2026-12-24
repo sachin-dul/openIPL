@@ -46,6 +46,9 @@ const TABLES = [
   "player_batter_matchups",
   "player_skill_profile",
   "player_bowl_skill_profile",
+  "player_bowl_decoded",
+  "player_bowl_overs",
+  "player_bowl_starts",
 ] as const;
 
 export type TableName = (typeof TABLES)[number];

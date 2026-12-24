@@ -14,6 +14,7 @@ import {
   DismissalBar,
   type DismissalRow,
 } from "@/components/charts/dismissal-bar";
+import { DecodedSection } from "./decoded-section";
 
 type Profile = {
   team: string | null;
@@ -275,8 +276,8 @@ export function PlayerContent({ name }: { name: string }) {
      the header's bowling-style chip and the layout decision of whether to
      render the bowling stats card. Keeps the player's identity stable when
      filters narrow into windows where they bowled little or not at all. */
-  const careerBowlQ = useDuckQuery<{ wickets: number }>(
-    `SELECT CAST(wickets AS BIGINT) AS wickets
+  const careerBowlQ = useDuckQuery<{ wickets: number; overs: number }>(
+    `SELECT CAST(wickets AS BIGINT) AS wickets, overs
        FROM player_career_bowl WHERE player = '${escaped}'`,
   );
 
@@ -711,6 +712,20 @@ export function PlayerContent({ name }: { name: string }) {
     hasCareerBatted;
 
   const windowLabel = filterLabel(filter);
+  // Bowlers and all-rounders get "Decoded" right under their stats. Batters who
+  // bowled a fair amount (50+ career overs) get it at the end of the page.
+  const mainlyBowls = role === "Bowler" || role === "All-rounder";
+  const careerOvers =
+    careerBowlQ.status === "success" ? (careerBowlQ.data[0]?.overs ?? 0) : 0;
+  const decoded = careerOvers >= (mainlyBowls ? 10 : 50) && (
+    <DecodedSection
+      escapedName={escaped}
+      seasonWhere={wfNoTeam}
+      singleSeason={filter.year !== null}
+      windowLabel={windowLabel}
+      color={color}
+    />
+  );
   const cardKickerBat = `BATTING · ${windowLabel}`;
   const cardKickerBowl = `BOWLING · ${windowLabel}`;
 
@@ -788,6 +803,8 @@ export function PlayerContent({ name }: { name: string }) {
           </Card>
         )}
       </div>
+
+      {mainlyBowls && decoded}
 
       {showsBowling ? (
         /* Paired side-by-side rows — bowling visible, so every batting card
@@ -929,6 +946,8 @@ export function PlayerContent({ name }: { name: string }) {
           </div>
         </>
       )}
+
+      {!mainlyBowls && decoded}
     </div>
   );
 }
