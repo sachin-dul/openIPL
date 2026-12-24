@@ -20,6 +20,13 @@ import os
 import csv
 
 
+# Dismissals that never count as the bowler's wicket. Keep in sync with
+# WICKET_EXCLUDE in build_player_aggregates.py and web/src/lib/cricket-sql.ts.
+NOT_BOWLER_WICKETS = (
+    "run out", "retired hurt", "retired out", "obstructing the field", "timed out",
+)
+
+
 def get_powerplay_end(innings):
     """Extract PP end as (over_0idx, ball_1idx_within_over) from cricsheet block.
 
@@ -382,8 +389,8 @@ def parse_match(json_path, match_number_override=None):
                         else:
                             batting_stats[(inn_num, player_out)]["dismissal"] = wicket_kind
 
-                        # Bowling wickets (exclude run outs, retired)
-                        if wicket_kind not in ("run out", "retired hurt", "retired out"):
+                        # Bowling wickets (only dismissals the bowler is credited with)
+                        if wicket_kind not in NOT_BOWLER_WICKETS:
                             bowling_stats[(inn_num, bowler)]["wickets"] += 1
 
                         # Fielding stats
