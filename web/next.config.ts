@@ -3,7 +3,8 @@ import type { NextConfig } from "next";
 const isDev = process.env.NODE_ENV !== "production";
 
 const nextConfig: NextConfig = {
-  allowedDevOrigins: ["192.168.2.27"],
+  // Any address on the home network, so a new DHCP lease doesn't break phones.
+  allowedDevOrigins: ["192.168.2.*"],
   async headers() {
     return [
       {
