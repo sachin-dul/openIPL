@@ -8,7 +8,9 @@ with 1 point and 1 NR per ICC rules.
 
 When a missing match's official match_number collides with the auto-renumbered
 playoff stages already in matches.csv (e.g. 2024 #70 vs the current Q1@70),
-the playoffs are bumped up to make room.
+the playoffs are bumped up to make room. Their match folders and the
+match_number column in the player and team CSVs move with them, because the
+aggregator takes each match's number from its folder name.
 
 Usage:
     python scripts/patch_washouts.py            # apply all patches
@@ -16,6 +18,7 @@ Usage:
 """
 import argparse
 import csv
+import re
 import sys
 from pathlib import Path
 
@@ -69,14 +72,13 @@ WASHOUTS = [
     (2024, 70, "2024-05-19", "Barsapara Cricket Stadium, Guwahati",
      "Rajasthan Royals", "Kolkata Knight Riders",
      "Abandoned without a ball due to rain"),
-    # IPL 2025: RCB-KKR (originally May 17, Bengaluru) cancelled outright after
-    # the Pahalgam-attack pause; no replay was scheduled. Per official records
-    # it still counts as a no-result for both teams. There is no in-sequence
-    # gap because BCCI's post-pause schedule renumbered around it — placing it
-    # at #71 lets the playoff renumberer push Q1 onward.
+    # IPL 2025: RCB-KKR on May 17, the first match after the mid-season pause,
+    # was rained off without a toss. It is officially match 58, but that number
+    # is taken by the abandoned PBKS-DC attempt here, so it sits at #71 and the
+    # playoff renumberer pushes Q1 onward.
     (2025, 71, "2025-05-17", "M Chinnaswamy Stadium, Bengaluru",
      "Royal Challengers Bengaluru", "Kolkata Knight Riders",
-     "Cancelled after the IPL 2025 mid-season pause; no replay scheduled"),
+     "Abandoned without a ball due to rain"),
 ]
 
 
@@ -107,6 +109,44 @@ def build_washout_row(date, venue, team_1, team_2, match_number, reason):
     # cluttering the visible columns. Empty otherwise.
     row["method"] = reason
     return row
+
+
+def renumber_playoff_files(season, new_numbers):
+    """Move match folders and player/team CSV rows to their new match numbers.
+
+    `new_numbers` maps old match_number -> new match_number. Without this the
+    scorecards and ball-by-ball data stay attached to the old numbers.
+    """
+    season_dir = DATA / str(season)
+    moves = []
+    for d in (season_dir / "matches").iterdir():
+        m = re.match(r"match_(\d+)_(.+)$", d.name)
+        if m and int(m[1]) in new_numbers:
+            new = new_numbers[int(m[1])]
+            moves.append((new, d, d.with_name(f"match_{new:02d}_{m[2]}")))
+    # Highest first, so a folder never lands on one that hasn't moved yet.
+    for _, src, dst in sorted(moves, reverse=True):
+        if dst.exists():
+            raise FileExistsError(dst)
+        src.rename(dst)
+
+    files_changed = 0
+    for path in sorted([*season_dir.glob("players/*/*.csv"), *season_dir.glob("teams/*/*.csv")]):
+        with open(path, newline="") as f:
+            rows = list(csv.reader(f))
+        if not rows or "match_number" not in rows[0]:
+            continue
+        col = rows[0].index("match_number")
+        changed = False
+        for r in rows[1:]:
+            if r and r[col].isdigit() and int(r[col]) in new_numbers:
+                r[col] = str(new_numbers[int(r[col])])
+                changed = True
+        if changed:
+            with open(path, "w", newline="") as f:
+                csv.writer(f).writerows(rows)
+            files_changed += 1
+    print(f"    ~ moved {len(moves)} match folders, updated {files_changed} player/team files")
 
 
 def patch_season(season, fixtures, dry_run=False):
@@ -175,6 +215,9 @@ def patch_season(season, fixtures, dry_run=False):
         for stage, old, new in bumped:
             print(f"    ~ {stage}: m{old} → m{new}")
         return
+
+    if bumped:
+        renumber_playoff_files(season, {old: new for _, old, new in bumped})
 
     with open(path, "w", newline="") as f:
         w = csv.DictWriter(f, fieldnames=FIELDS)
