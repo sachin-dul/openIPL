@@ -1,14 +1,12 @@
-import { SiteHeader } from "@/components/site-header";
+import type { Metadata } from "next";
+import type { ReactNode } from "react";
+import { SiteShell } from "@/components/site-shell";
 
-export default function PlayersLayout({
-  children,
-}: {
-  children: React.ReactNode;
-}) {
-  return (
-    <>
-      <SiteHeader />
-      <main className="max-w-[1320px] mx-auto px-6 py-5 w-full">{children}</main>
-    </>
-  );
+export const metadata: Metadata = {
+  title: "Players",
+  description: "Every player in the IPL since 2008, sorted by runs, wickets, strike rate or economy.",
+};
+
+export default function Layout({ children }: { children: ReactNode }) {
+  return <SiteShell>{children}</SiteShell>;
 }

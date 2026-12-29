@@ -1,531 +1,280 @@
 "use client";
 
-import Link from "next/link";
-import { Fragment, useMemo, useState } from "react";
-import { useDuckQuery } from "@/lib/use-duck-query";
-import { usePlayerNames } from "@/lib/player-names";
-import { canonicalTeam, teamShort } from "@/lib/teams";
+import { useMemo, useState } from "react";
+import { usePathname, useRouter, useSearchParams } from "next/navigation";
+import {
+  Band,
+  Button,
+  Door,
+  Doors,
+  Dropdown,
+  EmptyLine,
+  ErrorStrip,
+  Headline,
+  LoadingFigure,
+  LoadingStrips,
+  PageBody,
+  Wide,
+} from "@/components/poster";
+import { numberWord } from "@/lib/format";
 import { matchHref } from "@/lib/match-href";
-import { TeamBadge } from "@/components/team-badge";
-import { Card } from "@/components/card";
-import { PageHead } from "@/components/page-head";
+import { PAINT, PAPER, readablePaint } from "@/lib/palette";
+import { usePlayerNames } from "@/lib/player-names";
+import { useSuperOverWinners } from "@/lib/results";
+import { SEASONS } from "@/lib/seasons";
+import { canonicalTeam, teamCity, teamShort } from "@/lib/teams";
+import { useDuckQuery } from "@/lib/use-duck-query";
+import { useLine } from "@/lib/use-line";
+import { usePhone } from "@/lib/use-phone";
+import { canonicalVenue, groundName, venueCity } from "@/lib/venues";
+import { ALL_TEAMS, TeamFilter } from "../components/team-filter";
+import { finalOf, MATCHES_SQL, played, type SeasonMatch } from "../overview/season-data";
+import { calledOffLine, finalLine, marginFinding, matchNotes } from "./findings";
+import { MarginsChart } from "./margins-chart";
+import { MatchList, type OverRuns } from "./match-list";
 
-type MatchRow = {
-  season: number;
-  match_number: number;
-  cricsheet_match_id: number | null;
-  date: string;
-  team_1: string;
-  team_2: string;
-  team_1_score: string | null;
-  team_2_score: string | null;
-  winner: string | null;
-  result: string | null;
-  win_by_runs: number;
-  win_by_wickets: number;
-  player_of_match: string | null;
-  venue: string | null;
-  match_stage: string | null;
-};
+const ALL_VENUES = "all";
+/** A long season is a very long page on a phone, so it starts with these. */
+const PHONE_ROWS = 24;
 
-type StageKind =
-  | "league"
-  | "semi_final"
-  | "qualifier_1"
-  | "eliminator"
-  | "qualifier_2"
-  | "third_place"
-  | "final"
-  | "other";
+type OverRow = { match_number: number; innings: number; over: number; runs: number };
 
-// Raw match_stage values across IPL history:
-//   2008-2009 → "Semi Final" × 2, "Final"
-//   2010      → "Semi Final" × 2, "3rd Place Play-Off", "Final"
-//   2011-2012 → "Qualifier 1", "Qualifier 2", "Elimination Final", "Final"
-//   2013+     → "Qualifier 1", "Qualifier 2", "Eliminator", "Final"
-// Also tolerates legacy underscore forms like "qualifier_1".
-function stageKind(raw: string | null | undefined): StageKind {
-  const n = (raw ?? "").trim().toLowerCase();
-  if (!n || n === "league") return "league";
-  if (n.startsWith("qualifier 1") || n.startsWith("qualifier_1")) return "qualifier_1";
-  if (n.startsWith("qualifier 2") || n.startsWith("qualifier_2")) return "qualifier_2";
-  if (n.startsWith("elimin")) return "eliminator";
-  if (n.startsWith("semi")) return "semi_final";
-  if (n.includes("3rd") || n.includes("third place")) return "third_place";
-  if (n === "final") return "final";
-  return "other";
-}
+const oversSql = (year: number) => `
+  SELECT CAST(match_number AS BIGINT) AS match_number, CAST(innings AS BIGINT) AS innings,
+         CAST(over AS BIGINT) AS over, CAST(SUM(total_runs) AS BIGINT) AS runs
+    FROM ball_by_ball WHERE season = ${year} AND innings <= 2
+   GROUP BY ALL`;
 
-// Chronological order within a season. Final lives in its own section, so its
-// rank only matters as a tiebreak. Playoffs render in descending order, so
-// higher numbers appear first.
-const STAGE_ORDER: Record<StageKind, number> = {
-  league: 0,
-  semi_final: 1,
-  qualifier_1: 2,
-  eliminator: 3,
-  qualifier_2: 4,
-  third_place: 5,
-  final: 6,
-  other: 0,
-};
+type FeatRow = { kind: "fastest" | "sixes" | "super"; match_number: number; runs: number | null; balls: number | null };
 
-const STAGE_LABEL: Record<StageKind, string> = {
-  league: "",
-  semi_final: "Semi Final",
-  qualifier_1: "Qualifier 1",
-  eliminator: "Eliminator",
-  qualifier_2: "Qualifier 2",
-  third_place: "3rd Place Play-Off",
-  final: "Final",
-  other: "",
-};
+/**
+ * The fastest innings of 75 or more, the first five sixes in six balls, and how
+ * long each super over was. Wides and no-balls don't count as balls of an over.
+ */
+const featsSql = (year: number) => `
+  WITH faced AS (
+    SELECT match_number, innings, batter, batter_runs,
+           ROW_NUMBER() OVER (PARTITION BY match_number, innings, batter ORDER BY over, ball) AS n
+      FROM ball_by_ball WHERE season = ${year} AND innings <= 2 AND COALESCE(wides, 0) = 0
+  ), sixes AS (
+    SELECT match_number, LEAD(n, 4) OVER (PARTITION BY match_number, innings, batter ORDER BY n) - n AS gap
+      FROM faced WHERE batter_runs = 6
+  ), quick AS (
+    SELECT match_number, runs, balls FROM batting_scorecard
+     WHERE season = ${year} AND runs >= 75 AND balls > 0
+   QUALIFY RANK() OVER (ORDER BY 1.0 * runs / balls DESC) = 1
+  )
+  SELECT 'fastest' AS kind, CAST(match_number AS BIGINT) AS match_number,
+         CAST(runs AS BIGINT) AS runs, CAST(balls AS BIGINT) AS balls
+    FROM quick
+   UNION ALL
+  SELECT 'sixes', CAST(MIN(match_number) AS BIGINT), NULL, NULL FROM sixes WHERE gap <= 5 HAVING COUNT(*) > 0
+   UNION ALL
+  SELECT 'super', CAST(match_number AS BIGINT), NULL,
+         CAST(COUNT(*) FILTER (WHERE COALESCE(extra_type, '') NOT LIKE '%wides%'
+                                 AND COALESCE(extra_type, '') NOT LIKE '%noballs%') AS BIGINT)
+    FROM super_over WHERE season = ${year} GROUP BY match_number`;
 
 export function MatchesContent({ year }: { year: number }) {
-  const q = useDuckQuery<MatchRow>(
-    `SELECT
-        CAST(season AS BIGINT)              AS season,
-        CAST(match_number AS BIGINT)        AS match_number,
-        CAST(cricsheet_match_id AS BIGINT)  AS cricsheet_match_id,
-        CAST(date AS VARCHAR)               AS date,
-        team_1, team_2,
-        team_1_score, team_2_score,
-        winner, result,
-        CAST(COALESCE(win_by_runs, 0)    AS BIGINT) AS win_by_runs,
-        CAST(COALESCE(win_by_wickets, 0) AS BIGINT) AS win_by_wickets,
-        player_of_match, venue, match_stage
-     FROM matches
-     WHERE season = ${year}
-     ORDER BY match_number DESC`,
+  // Asked for first, since the results below read "won the super over" from it.
+  const superOver = useSuperOverWinners();
+  const matchesQ = useDuckQuery<SeasonMatch>(MATCHES_SQL);
+  const oversQ = useDuckQuery<OverRow>(oversSql(year));
+  const featsQ = useDuckQuery<FeatRow>(featsSql(year));
+  const stored = useLine("Season results", String(year));
+  const { resolve } = usePlayerNames();
+  const phone = usePhone();
+  const [all, setAll] = useState(false);
+
+  const router = useRouter();
+  const pathname = usePathname();
+  const params = useSearchParams();
+
+  const everyMatch = useMemo(() => (matchesQ.status === "success" ? matchesQ.data : []), [matchesQ]);
+  const matches = useMemo(() => everyMatch.filter((m) => m.season === year), [everyMatch, year]);
+  const teams = useMemo(
+    () =>
+      [...new Set(matches.flatMap((m) => [m.team_1, m.team_2]).map(canonicalTeam))].sort((a, b) => a.localeCompare(b)),
+    [matches],
   );
-
-  const rows = q.status === "success" ? q.data : [];
-
-  // Team + venue lists for the filter dropdowns — teams are canonicalised + sorted
-  // by short code, venues are unique + alpha-sorted.
-  const teams = useMemo(() => {
-    const set = new Set<string>();
-    for (const r of rows) {
-      set.add(canonicalTeam(r.team_1));
-      set.add(canonicalTeam(r.team_2));
+  const venues = useMemo(
+    () =>
+      [...new Set(matches.map((m) => canonicalVenue(m.venue)))].sort((a, b) =>
+        groundName(a).localeCompare(groundName(b)),
+      ),
+    [matches],
+  );
+  const overs = useMemo<OverRuns | null>(() => {
+    if (oversQ.status !== "success") return null;
+    const map: OverRuns = new Map();
+    for (const r of oversQ.data) {
+      const both = map.get(r.match_number) ?? [[], []];
+      const side = both[r.innings - 1];
+      while (side.length < r.over) side.push(0);
+      side[r.over - 1] = r.runs;
+      map.set(r.match_number, both);
     }
-    return Array.from(set).sort((a, b) => teamShort(a).localeCompare(teamShort(b)));
-  }, [rows]);
+    return map;
+  }, [oversQ]);
 
-  const venues = useMemo(() => {
-    const set = new Set<string>();
-    for (const r of rows) if (r.venue) set.add(r.venue);
-    return Array.from(set).sort((a, b) => a.localeCompare(b));
-  }, [rows]);
+  const found = featsQ.status === "success" ? featsQ.data : [];
+  const notes = matchNotes(everyMatch, year, {
+    fastest: found.flatMap((r) =>
+      r.kind === "fastest" ? [{ match_number: r.match_number, runs: r.runs ?? 0, balls: r.balls ?? 0 }] : [],
+    ),
+    sixes: found.flatMap((r) => (r.kind === "sixes" ? [r.match_number] : [])),
+    superOvers: found.flatMap((r) => (r.kind === "super" ? [{ match_number: r.match_number, balls: r.balls ?? 0 }] : [])),
+  });
 
-  const [teamFilter, setTeamFilter] = useState<string>("");
-  const [venueFilter, setVenueFilter] = useState<string>("");
+  // Short codes keep the address readable: ?team=RCB
+  const team = teams.find((t) => teamShort(t) === params.get("team")) ?? ALL_TEAMS;
+  const venue = venues.find((v) => v === params.get("venue")) ?? ALL_VENUES;
+  const setParam = (key: string, value: string | null) => {
+    const next = new URLSearchParams(params.toString());
+    if (value == null) next.delete(key);
+    else next.set(key, value);
+    const query = next.toString();
+    router.replace(query ? `${pathname}?${query}` : pathname, { scroll: false });
+    setAll(false);
+  };
 
-  const filtered = useMemo(() => {
-    return rows.filter((r) => {
-      if (
-        teamFilter &&
-        canonicalTeam(r.team_1) !== teamFilter &&
-        canonicalTeam(r.team_2) !== teamFilter
-      )
-        return false;
-      if (venueFilter && r.venue !== venueFilter) return false;
-      return true;
-    });
-  }, [rows, teamFilter, venueFilter]);
+  const wanted = matches.filter(
+    (m) => (team === ALL_TEAMS || played(m, team)) && (venue === ALL_VENUES || canonicalVenue(m.venue) === venue),
+  );
+  const filtered = team !== ALL_TEAMS || venue !== ALL_VENUES;
+  const cut = phone && !all && wanted.length > PHONE_ROWS;
+  const shown = cut ? wanted.slice(-PHONE_ROWS) : wanted;
 
-  // Buckets:
-  //   Final           — its own section at the top
-  //   Playoffs        — Q1/Eliminator/Q2 in tournament-descending order
-  //   League by date  — Map<date, rows[]>, dates descending, rows within a date
-  //                     ordered by match_number descending
-  // This gives the page a reverse-chronological read: Final → Playoffs → today's
-  // league fixtures → earlier ones.
-  const sections = useMemo(() => {
-    const finalRows: MatchRow[] = [];
-    const playoffRows: MatchRow[] = [];
-    const leagueByDate = new Map<string, MatchRow[]>();
-    for (const r of filtered) {
-      const k = stageKind(r.match_stage);
-      if (k === "final") {
-        finalRows.push(r);
-      } else if (k === "league" || k === "other") {
-        const arr = leagueByDate.get(r.date) ?? [];
-        arr.push(r);
-        leagueByDate.set(r.date, arr);
-      } else {
-        // semi_final | qualifier_1 | eliminator | qualifier_2 | third_place
-        playoffRows.push(r);
-      }
-    }
-    // Descending stage order, then descending match_number to disambiguate
-    // duplicates (e.g. the two Semi Finals in 2008-2010 share a stage value).
-    playoffRows.sort((a, b) => {
-      const diff =
-        STAGE_ORDER[stageKind(b.match_stage)] - STAGE_ORDER[stageKind(a.match_stage)];
-      return diff !== 0 ? diff : b.match_number - a.match_number;
-    });
-    const leagueDates = Array.from(leagueByDate.keys()).sort((a, b) =>
-      b.localeCompare(a),
-    );
-    for (const d of leagueDates) {
-      leagueByDate.get(d)!.sort((a, b) => b.match_number - a.match_number);
-    }
-    return { finalRows, playoffRows, leagueDates, leagueByDate };
-  }, [filtered]);
-
-  const hasPlayoffsAbove =
-    sections.finalRows.length > 0 || sections.playoffRows.length > 0;
+  const loading = matchesQ.status === "loading";
+  const finding = matches.length > 0 ? marginFinding(matches) : null;
+  // Nothing until the matches are here: only then is it known which line is right.
+  const results = matches.length > 0 ? (calledOffLine(matches) ?? stored) : null;
+  const final = finalOf(everyMatch, year);
+  const fiveSixes = everyMatch.find((m) => m.season === 2023 && m.match_number === 13);
 
   return (
-    <div>
-      <PageHead title={`IPL ${year} — Matches`} />
+    <>
+      <Band under={PAPER.white} at="82% 120%">
+        <div className="flex flex-wrap items-center gap-x-10 gap-y-[18px]">
+          <h1 className="min-w-0 shrink-0">
+            <span className="font-display block text-[30px] leading-none md:text-[38px]">IPL {year}</span>{" "}
+            <span className="flex flex-wrap items-baseline gap-x-5">
+              <Headline size="clamp(96px, 13vw, 160px)" className="leading-[0.9]!">
+                {loading ? <LoadingFigure width="1.3ch" /> : matches.length || "No"}
+              </Headline>{" "}
+              <span className="font-display text-[44px] leading-none md:text-[66px]">
+                {matches.length === 1 ? "match" : "matches"}
+              </span>
+            </span>
+          </h1>
+          <div className="min-w-0 flex-[1_1_300px]">
+            {finding && (
+              <p className="font-display text-[30px] leading-[1.06] text-balance md:text-[42px]">{finding}</p>
+            )}
+            {results && <p className="mt-2 max-w-[760px] text-base leading-[1.4] font-semibold md:text-[19px]">{results}</p>}
+          </div>
+        </div>
+      </Band>
 
-      <Card
-        kicker={`${filtered.length} match${filtered.length === 1 ? "" : "es"}`}
-        title="Season schedule"
-        padded={false}
-        action={
-          teams.length > 0 || venues.length > 0 ? (
-            <div className="flex flex-wrap items-center gap-3 sm:gap-4 w-full sm:w-auto">
-              {teams.length > 0 && (
+      <Wide label="Winning margins" className="max-md:pt-[26px]! max-md:pb-6! md:pt-[34px]! md:pb-8!">
+        {matchesQ.status === "error" ? (
+          <ErrorStrip />
+        ) : loading ? (
+          <LoadingStrips rows={6} />
+        ) : matches.length === 0 ? (
+          <EmptyLine>No matches have been played yet.</EmptyLine>
+        ) : (
+          <MarginsChart matches={matches} season={year} superOver={superOver} />
+        )}
+      </Wide>
+
+      <PageBody>
+        {matches.length > 0 && (
+          <>
+            <div className="flex flex-wrap items-center justify-between gap-x-6 gap-y-3 px-4 md:px-0">
+              <p className="max-w-[720px] text-base leading-[1.4] font-bold" aria-live="polite">
+                {filtered
+                  ? `Showing ${wanted.length} of ${matches.length} matches. `
+                  : ""}
+                The spikes are runs in each over. The team batting first points up and the chasing team points down.
+              </p>
+              <div className="flex flex-wrap gap-2.5">
                 <TeamFilter
                   teams={teams}
-                  value={teamFilter}
-                  onChange={setTeamFilter}
+                  value={team}
+                  onChange={(t) => setParam("team", t === ALL_TEAMS ? null : teamShort(t))}
+                  label="Team"
+                  align={phone ? "left" : "right"}
                 />
-              )}
-              {venues.length > 0 && (
-                <VenueFilter
-                  venues={venues}
-                  value={venueFilter}
-                  onChange={setVenueFilter}
+                <Dropdown
+                  label="Venue"
+                  value={venue}
+                  align={phone ? "left" : "right"}
+                  searchable={venues.length > 8}
+                  onChange={(v) => setParam("venue", v === ALL_VENUES ? null : v)}
+                  options={[
+                    { value: ALL_VENUES, label: "All venues" },
+                    ...venues.map((v) => ({ value: v, label: groundName(v), detail: venueCity(v) })),
+                  ]}
                 />
-              )}
+              </div>
             </div>
-          ) : null
-        }
-      >
-        {q.status === "loading" && <LoadingCell />}
-        {q.status === "error" && <ErrorCell message={q.error.message} />}
-        {q.status === "success" && filtered.length === 0 && (
-          <div className="p-6 text-center text-ipl-sub text-sm">
-            No matches{teamFilter ? " for this team" : ""} yet.
-          </div>
-        )}
-        {q.status === "success" && filtered.length > 0 && (
-          <div>
-            <ColumnHeader />
-            {sections.finalRows.length > 0 && (
-              <>
-                <SectionHeader label="Final" tone="accent" />
-                {sections.finalRows.map((m) => (
-                  <Fragment key={m.match_number}>
-                    <DateHeader date={m.date} />
-                    <MatchRowItem m={m} />
-                  </Fragment>
-                ))}
-              </>
+            {wanted.length === 0 ? (
+              <div className="bg-white p-5">
+                <EmptyLine
+                  action={
+                    <Button
+                      solid
+                      onClick={() => {
+                        router.replace(pathname, { scroll: false });
+                      }}
+                    >
+                      Show every match
+                    </Button>
+                  }
+                >
+                  {teamCity(team)} didn&apos;t play there in {year}.
+                </EmptyLine>
+              </div>
+            ) : (
+              <div>
+                <MatchList matches={shown} overs={overs} notes={notes} superOver={superOver} name={resolve} />
+                {cut && (
+                  <div className="bg-white p-3.5 text-center">
+                    <Button solid onClick={() => setAll(true)}>
+                      Show the other {wanted.length - PHONE_ROWS} matches
+                    </Button>
+                  </div>
+                )}
+              </div>
             )}
-            {sections.playoffRows.length > 0 && (
-              <>
-                <SectionHeader label="Playoffs" tone="accent" />
-                {sections.playoffRows.map((m) => (
-                  <Fragment key={m.match_number}>
-                    <StageHeader kind={stageKind(m.match_stage)} date={m.date} />
-                    <MatchRowItem m={m} />
-                  </Fragment>
-                ))}
-              </>
-            )}
-            {hasPlayoffsAbove && sections.leagueDates.length > 0 && (
-              <SectionHeader label="League" tone="muted" />
-            )}
-            {sections.leagueDates.map((d) => (
-              <Fragment key={d}>
-                <DateHeader date={d} />
-                {sections.leagueByDate.get(d)!.map((m) => (
-                  <MatchRowItem key={m.match_number} m={m} />
-                ))}
-              </Fragment>
-            ))}
-          </div>
-        )}
-      </Card>
-    </div>
-  );
-}
-
-// Single source of truth for the row grid template — ColumnHeader and
-// MatchRowItem must stay in lockstep, so they share this string.
-const ROW_GRID =
-  "grid grid-cols-[28px_minmax(0,1fr)_18px_minmax(0,1.1fr)] sm:grid-cols-[34px_150px_24px_minmax(150px,1.2fr)_minmax(170px,1fr)_minmax(140px,1.6fr)] items-center gap-2.5 px-3.5";
-
-/* --------------------------------------------------------------------------
-   COLUMN HEADER
-   -------------------------------------------------------------------------- */
-
-function ColumnHeader() {
-  return (
-    <div
-      className={
-        ROW_GRID +
-        " py-1.5 border-b border-ipl-line bg-ipl-bg/40 text-[10px] uppercase tracking-[0.08em] font-semibold text-ipl-sub"
-      }
-    >
-      <span />
-      <span>Score</span>
-      <span />
-      <span>Result</span>
-      <span className="hidden sm:block">Player of the match</span>
-      <span className="hidden sm:block">Venue</span>
-    </div>
-  );
-}
-
-/* --------------------------------------------------------------------------
-   SECTION HEADERS
-   -------------------------------------------------------------------------- */
-
-function SectionHeader({
-  label,
-  tone,
-}: {
-  label: string;
-  tone: "accent" | "muted";
-}) {
-  const color = tone === "accent" ? "text-ipl-accent" : "text-ipl-sub";
-  return (
-    <div
-      className={
-        "px-3.5 pt-2.5 pb-1.5 border-t border-ipl-line bg-ipl-bg/60 text-[10px] uppercase tracking-[0.1em] font-bold " +
-        color
-      }
-    >
-      {label}
-    </div>
-  );
-}
-
-function DateHeader({ date }: { date: string }) {
-  // "2026-03-21" → "Sat · Mar 21, 2026" — keeps the day-of-week as a quick scan
-  // anchor so matchdays and rest days are visually obvious.
-  return (
-    <div className="px-3.5 py-1 border-t border-ipl-line2 bg-ipl-bg/30 text-[11px] font-mono text-ipl-sub">
-      {formatLongDate(date)}
-    </div>
-  );
-}
-
-function StageHeader({ kind, date }: { kind: StageKind; date?: string }) {
-  const label = STAGE_LABEL[kind];
-  if (!label) return null;
-  return (
-    <div className="px-3.5 py-1 border-t border-ipl-line2 bg-ipl-bg/30 text-[11px] uppercase tracking-[0.08em] font-semibold text-ipl-accent">
-      {label}
-      {date && (
-        <span className="ml-2 font-mono normal-case tracking-normal text-ipl-sub">
-          · {formatLongDate(date)}
-        </span>
-      )}
-    </div>
-  );
-}
-
-/* --------------------------------------------------------------------------
-   ROW
-   -------------------------------------------------------------------------- */
-
-function MatchRowItem({ m }: { m: MatchRow }) {
-  const { resolve } = usePlayerNames();
-  const winnerCanon = m.winner ? canonicalTeam(m.winner) : null;
-  const t1Canon = canonicalTeam(m.team_1);
-  const t2Canon = canonicalTeam(m.team_2);
-
-  const isNoResult = (m.result ?? "").toLowerCase() === "no result";
-  const hasResult = !isNoResult && !!m.winner;
-
-  const margin = hasResult
-    ? m.win_by_runs > 0
-      ? `${m.win_by_runs} run${m.win_by_runs === 1 ? "" : "s"}`
-      : `${m.win_by_wickets} wkt${m.win_by_wickets === 1 ? "" : "s"}`
-    : null;
-
-  const inner = (
-    <div
-      className={
-        ROW_GRID +
-        " py-2.5 border-b border-ipl-line2 last:border-b-0 hover:bg-ipl-bg/60 transition-colors"
-      }
-    >
-      <span className="font-mono text-[11px] text-ipl-sub">M{m.match_number}</span>
-      <div className="flex flex-col gap-1 min-w-0">
-        <TeamScoreCell
-          team={m.team_1}
-          score={m.team_1_score}
-          winner={winnerCanon === t1Canon}
-        />
-        <TeamScoreCell
-          team={m.team_2}
-          score={m.team_2_score}
-          winner={winnerCanon === t2Canon}
-        />
-      </div>
-      <span />
-      <span className="text-[12px]">
-        {hasResult && m.winner ? (
-          <>
-            <span className="font-semibold text-ipl-ink">{teamShort(m.winner)}</span>
-            <span className="text-ipl-sub"> won by {margin}</span>
           </>
-        ) : isNoResult ? (
-          <span className="text-ipl-sub italic">No result</span>
-        ) : (
-          <span className="text-ipl-soft">—</span>
         )}
-      </span>
-      <span className="hidden sm:block text-[12px] font-medium text-ipl-ink/90 truncate">
-        {m.player_of_match ? resolve(m.player_of_match) : (
-          <span className="text-ipl-soft">—</span>
+        {(loading || matchesQ.status === "error") && (
+          <div className="bg-white p-5">{loading ? <LoadingStrips rows={12} /> : <ErrorStrip />}</div>
         )}
-      </span>
-      <span className="hidden sm:block text-[11px] text-ipl-sub truncate" title={m.venue ?? ""}>
-        {m.venue ?? "—"}
-      </span>
-    </div>
-  );
 
-  return (
-    <Link href={matchHref(m)} className="block">
-      {inner}
-    </Link>
-  );
-}
-
-function TeamScoreCell({
-  team,
-  score,
-  winner,
-}: {
-  team: string;
-  score: string | null;
-  winner: boolean;
-}) {
-  return (
-    <span className="flex items-center gap-2 min-w-0">
-      <TeamBadge team={team} size={20} />
-      <span
-        className={
-          "text-[12px] truncate " +
-          (winner ? "font-bold text-ipl-ink" : "font-semibold text-ipl-sub")
-        }
-      >
-        {teamShort(team)}
-      </span>
-      <span
-        className={
-          "ml-auto font-mono text-[12px] " +
-          (winner ? "text-ipl-ink font-semibold" : "text-ipl-sub")
-        }
-      >
-        {score ?? "—"}
-      </span>
-    </span>
-  );
-}
-
-/* --------------------------------------------------------------------------
-   TEAM FILTER
-   -------------------------------------------------------------------------- */
-
-function TeamFilter({
-  teams,
-  value,
-  onChange,
-}: {
-  teams: string[];
-  value: string;
-  onChange: (v: string) => void;
-}) {
-  return (
-    <label className="inline-flex items-center gap-1.5">
-      <span className="text-[10px] uppercase tracking-[0.08em] text-ipl-sub font-semibold">
-        Team
-      </span>
-      <select
-        value={value}
-        onChange={(e) => onChange(e.target.value)}
-        className="bg-ipl-surface border border-ipl-line rounded-md px-2 py-1 text-[11px] text-ipl-ink font-medium focus:outline-none focus:border-ipl-accent"
-      >
-        <option value="">All</option>
-        {teams.map((t) => (
-          <option key={t} value={t}>
-            {teamShort(t)}
-          </option>
-        ))}
-      </select>
-    </label>
-  );
-}
-
-function VenueFilter({
-  venues,
-  value,
-  onChange,
-}: {
-  venues: string[];
-  value: string;
-  onChange: (v: string) => void;
-}) {
-  return (
-    <label className="flex flex-1 sm:inline-flex sm:flex-initial items-center gap-1.5 min-w-0">
-      <span className="text-[10px] uppercase tracking-[0.08em] text-ipl-sub font-semibold shrink-0">
-        Venue
-      </span>
-      <select
-        value={value}
-        onChange={(e) => onChange(e.target.value)}
-        className="bg-ipl-surface border border-ipl-line rounded-md px-2 py-1 text-[11px] text-ipl-ink font-medium focus:outline-none focus:border-ipl-accent min-w-0 flex-1 sm:flex-initial sm:max-w-[240px]"
-      >
-        <option value="">All</option>
-        {venues.map((v) => (
-          <option key={v} value={v}>
-            {v}
-          </option>
-        ))}
-      </select>
-    </label>
-  );
-}
-
-/* --------------------------------------------------------------------------
-   HELPERS
-   -------------------------------------------------------------------------- */
-
-const MONTHS_SHORT = [
-  "Jan", "Feb", "Mar", "Apr", "May", "Jun",
-  "Jul", "Aug", "Sep", "Oct", "Nov", "Dec",
-];
-const DAYS_SHORT = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"];
-
-function formatLongDate(iso: string): string {
-  // "2026-03-21" → "Sat · Mar 21, 2026" for the date-group header.
-  const m = /^(\d{4})-(\d{2})-(\d{2})/.exec(iso);
-  if (!m) return iso;
-  const year = Number(m[1]);
-  const month = Number(m[2]);
-  const day = Number(m[3]);
-  // Date.UTC avoids local-tz drift that could shift the weekday.
-  const dow = DAYS_SHORT[new Date(Date.UTC(year, month - 1, day)).getUTCDay()];
-  return `${dow} · ${MONTHS_SHORT[month - 1]} ${day}, ${year}`;
-}
-
-function LoadingCell() {
-  return <div className="p-6 text-center text-ipl-sub text-sm">Loading…</div>;
-}
-
-function ErrorCell({ message }: { message: string }) {
-  return (
-    <pre className="p-4 text-ipl-neg text-xs whitespace-pre-wrap">{message}</pre>
+        <Doors>
+          {fiveSixes && (
+            <Door
+              title="Kolkata, five sixes, 2023"
+              line="Rinku Singh's last over against Gujarat."
+              href={matchHref(fiveSixes)}
+              {...readablePaint("Kolkata Knight Riders")}
+            />
+          )}
+          {final?.winner && (
+            <Door title="The final" line={finalLine(final)} href={matchHref(final)} {...readablePaint(final.winner)} />
+          )}
+          <Door
+            title="Every season"
+            line={`Results from all ${numberWord(SEASONS.length)} seasons.`}
+            href="/"
+            background={PAINT.marigold}
+            color={PAINT.ink}
+          />
+        </Doors>
+      </PageBody>
+    </>
   );
 }

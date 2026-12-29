@@ -1,14 +1,12 @@
-import { SiteHeader } from "@/components/site-header";
+import type { Metadata } from "next";
+import type { ReactNode } from "react";
+import { SiteShell } from "@/components/site-shell";
 
-export default function H2HLayout({
-  children,
-}: {
-  children: React.ReactNode;
-}) {
-  return (
-    <>
-      <SiteHeader />
-      <main className="max-w-[1320px] mx-auto px-6 py-5 w-full">{children}</main>
-    </>
-  );
+export const metadata: Metadata = {
+  title: "Head to head",
+  description: "Two IPL teams compared: who has won more, where, and in which finals.",
+};
+
+export default function Layout({ children }: { children: ReactNode }) {
+  return <SiteShell>{children}</SiteShell>;
 }

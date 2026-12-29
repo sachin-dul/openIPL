@@ -1,794 +1,243 @@
 "use client";
 
-import { useId, useMemo, useRef, useState } from "react";
-import { useDuckQuery } from "@/lib/use-duck-query";
-import { teamColor, teamLogo, teamShort } from "@/lib/teams";
-import { Card, Loading, Empty, ErrorBox } from "./chart-shell";
+import { useMemo, useState } from "react";
+import { AXIS, Note } from "@/components/poster";
+import { signed } from "@/lib/format";
+import { CHART, PAPER } from "@/lib/palette";
+import { logoForSeason, teamCity, teamColor, teamShort } from "@/lib/teams";
+import type { Standings, Table } from "../analysis-data";
+import { standingsFinding } from "../findings";
+import { ChartSheet, ChartTip, pointIn, useActive, useScroller, useWidth, type ChartProps } from "./chart-shell";
 
-type MatchRow = {
-  match_number: number;
-  team_1: string;
-  team_2: string;
-  team_1_score: string | null;
-  team_2_score: string | null;
-  winner: string | null;
-  result: string | null;
-};
-
-type BallsRow = { match_number: number; team: string; balls: number };
-
-type TeamStats = { points: number; rs: number; bf: number; rc: number; bb: number };
-
-type RankRow = {
-  team: string;
-  position: number;
-  points: number;
-  nrr: number;
-  played: number;
-};
-
-type MatchSnapshot = {
-  matchIdx: number;
-  matchNumber: number;
-  ranking: RankRow[];
-};
-
-type TeamPoint = {
-  matchIdx: number;
-  position: number;
-  points: number;
-  nrr: number;
-  played: number;
-};
-
-const WIDTH = 900;
-const HEIGHT = 720;
-const MARGIN = { top: 24, right: 50, bottom: 54, left: 44 };
-const PLOT_W = WIDTH - MARGIN.left - MARGIN.right;
-const PLOT_H = HEIGHT - MARGIN.top - MARGIN.bottom;
-const REST_OPACITY = 1;
-const HOVER_DIM_OPACITY = 0.18;
-
-export function StandingsProgression({ year }: { year: number }) {
-  const matchesState = useDuckQuery<MatchRow>(
-    `SELECT
-       CAST(match_number AS BIGINT) AS match_number,
-       team_1, team_2, team_1_score, team_2_score, winner, result
-     FROM matches WHERE season = ${year} AND match_stage = 'league'
-     ORDER BY match_number`
-  );
-
-  const ballsState = useDuckQuery<BallsRow>(
-    `SELECT
-       CAST(bb.match_number AS BIGINT) AS match_number,
-       bb.team,
-       CAST(COUNT(*) AS BIGINT) AS balls
-     FROM ball_by_ball bb
-     JOIN matches m ON m.season = bb.season AND m.match_number = bb.match_number
-     WHERE bb.season = ${year}
-       AND m.match_stage = 'league'
-       AND COALESCE(bb.extra_type, '') NOT IN ('wides', 'noballs')
-     GROUP BY bb.match_number, bb.team`
-  );
-
-  const matchesReady = matchesState.status === "success";
-  const ballsReady = ballsState.status === "success";
-
-  const built = useMemo(() => {
-    if (!matchesReady || !ballsReady) {
-      return {
-        snapshots: [] as MatchSnapshot[],
-        teamSeries: new Map<string, TeamPoint[]>(),
-        teamsOrdered: [] as string[],
-        numTeams: 0,
-        totalMatches: 0,
-      };
-    }
-    return buildPerMatch(matchesState.data, ballsState.data);
-  }, [matchesReady, ballsReady, matchesState, ballsState]);
-
-  const loading = matchesState.status === "loading" || ballsState.status === "loading";
-  const errMsg =
-    matchesState.status === "error"
-      ? matchesState.error.message
-      : ballsState.status === "error"
-        ? ballsState.error.message
-        : null;
-
-  const totalMatches = built.totalMatches;
-  // Animation + play/pause disabled — render fully-drawn final standings.
-  const playhead = totalMatches;
-
+export function StandingsProgression({ id, year, state }: ChartProps<Standings>) {
   return (
-    <Card title="Standings Progression">
-          {loading && <Loading />}
-          {errMsg && <ErrorBox message={errMsg} />}
-          {!loading && !errMsg && built.snapshots.length === 0 && <Empty />}
-          {!loading && !errMsg && built.snapshots.length > 0 && (
-            <>
-              <BumpSvg
-                snapshots={built.snapshots}
-                teamSeries={built.teamSeries}
-                teamsOrdered={built.teamsOrdered}
-                numTeams={built.numTeams}
-                totalMatches={built.totalMatches}
-                playhead={playhead}
-              />
-              <p
-                className="mt-2"
-                style={{
-                  fontSize: "11px",
-                  color: "#6b7280",
-                  paddingTop: "6px",
-                  borderTop: "1px solid #e5e7eb",
-                }}
-              >
-                Standings update after every match. Position is determined by points, with NRR as the tiebreaker.
-              </p>
-            </>
-          )}
-    </Card>
-  );
-}
-
-function BumpSvg({
-  snapshots,
-  teamSeries,
-  teamsOrdered,
-  numTeams,
-  totalMatches,
-  playhead,
-}: {
-  snapshots: MatchSnapshot[];
-  teamSeries: Map<string, TeamPoint[]>;
-  teamsOrdered: string[];
-  numTeams: number;
-  totalMatches: number;
-  playhead: number;
-}) {
-  const svgRef = useRef<SVGSVGElement | null>(null);
-  const [hover, setHover] = useState<number | null>(null);
-  const [hoverTeam, setHoverTeam] = useState<string | null>(null);
-
-  const xMin = 0.5;
-  const xMax = totalMatches + 3.5;
-  const yMin = 0.5;
-  const yMax = numTeams + 0.5;
-
-  const xScale = (x: number) =>
-    MARGIN.left + ((x - xMin) / (xMax - xMin)) * PLOT_W;
-  const yScale = (y: number) =>
-    MARGIN.top + ((y - yMin) / (yMax - yMin)) * PLOT_H;
-
-  const atEnd = playhead >= totalMatches;
-  const labelX = totalMatches + 1.4;
-  // While playing, end-of-line markers sit on the playhead so the team logo
-  // travels with the line tip; once the animation finishes, they snap out to
-  // the right-edge label column.
-  const endLabelX = atEnd ? labelX : Math.max(0.1, playhead);
-
-  const clipId = useId();
-
-  // Precompute each team's full-season path once. Stays stable across frames
-  // — only the clip-rect width changes during playback, so per-frame React
-  // re-renders are essentially free.
-  const fullPaths = useMemo(() => {
-    const out = new Map<string, string>();
-    for (const team of teamsOrdered) {
-      const arr = teamSeries.get(team);
-      if (!arr || arr.length === 0) continue;
-      const last = arr[arr.length - 1];
-      const extended: TeamPoint[] = [
-        ...arr,
-        { ...last, matchIdx: labelX - 0.25 },
-      ];
-      out.set(team, bumpPath(extended, xScale, yScale));
-    }
-    return out;
-  }, [teamSeries, teamsOrdered, labelX, xScale, yScale]);
-
-  // Each team's current y at the playhead. Mirrors bumpPath exactly: the
-  // line stays flat at prev.position for the first half of the segment, then
-  // S-curves to the next position over the second half. Anything else and
-  // the logo drifts off its line during pause.
-  const playheadY = useMemo(() => {
-    const out = new Map<string, number>();
-    for (const team of teamsOrdered) {
-      const arr = teamSeries.get(team);
-      if (!arr || arr.length === 0) continue;
-      if (atEnd) {
-        out.set(team, arr[arr.length - 1].position);
-        continue;
-      }
-      const floor = Math.floor(playhead);
-      const t = playhead - floor;
-      const prev = arr.find((p) => p.matchIdx === floor);
-      const next = arr.find((p) => p.matchIdx === floor + 1);
-      if (prev && next) {
-        out.set(team, bumpCurveY(prev.position, next.position, t));
-      } else if (prev) {
-        out.set(team, prev.position);
-      } else {
-        out.set(team, arr[0].position);
-      }
-    }
-    return out;
-  }, [teamSeries, teamsOrdered, playhead, atEnd]);
-
-  type EndPoint = { team: string; y: number };
-  // No anti-overlap cascade — every logo sits on its exact line tip, even
-  // when two teams share a position (their logos will overlap; that is the
-  // accurate read of "they are tied").
-  const endPoints: EndPoint[] = [];
-  for (const t of teamsOrdered) {
-    const y = playheadY.get(t);
-    if (y == null) continue;
-    endPoints.push({ team: t, y });
-  }
-  endPoints.sort((a, b) => a.y - b.y);
-
-  const positionLines: number[] = [];
-  for (let p = 1; p <= numTeams; p += 1) positionLines.push(p);
-
-  const desiredTicks = 8;
-  const rawStep = totalMatches / desiredTicks;
-  const niceSteps = [5, 10, 20, 25];
-  const xTickStep =
-    niceSteps.find((s) => s >= rawStep) ?? Math.max(1, Math.ceil(rawStep));
-  const xTicks: number[] = [];
-  for (let r = xTickStep; r <= totalMatches; r += xTickStep) xTicks.push(r);
-
-  // Snapshots are sampled (every 2 matches), so find the nearest one to hover.
-  const hoverSnap =
-    hover !== null
-      ? (snapshots.reduce<MatchSnapshot | null>((best, s) => {
-          if (!best) return s;
-          return Math.abs(s.matchIdx - hover) < Math.abs(best.matchIdx - hover)
-            ? s
-            : best;
-        }, null))
-      : null;
-
-  function handleMove(e: React.MouseEvent<SVGSVGElement>) {
-    const svg = svgRef.current;
-    if (!svg) return;
-    const rect = svg.getBoundingClientRect();
-    const svgX = ((e.clientX - rect.left) / rect.width) * WIDTH;
-    const dataX = xMin + ((svgX - MARGIN.left) / PLOT_W) * (xMax - xMin);
-    const idx = Math.round(dataX);
-    if (idx >= 1 && idx <= totalMatches) {
-      setHover(idx);
-    } else {
-      setHover(null);
-    }
-  }
-
-  function handleLeave() {
-    setHover(null);
-    setHoverTeam(null);
-  }
-
-  return (
-    <div className="w-full relative">
-      <svg
-        ref={svgRef}
-        viewBox={`0 0 ${WIDTH} ${HEIGHT}`}
-        preserveAspectRatio="xMidYMid meet"
-        className="w-full h-auto"
-        style={{ background: "#fff" }}
-        onMouseMove={handleMove}
-        onMouseLeave={handleLeave}
-      >
-        {positionLines.map((p) => (
-          <line
-            key={`pos-${p}`}
-            x1={xScale(xMin)}
-            x2={xScale(xMax)}
-            y1={yScale(p)}
-            y2={yScale(p)}
-            stroke="rgba(0,0,0,0.045)"
-            strokeWidth={1}
-          />
-        ))}
-
-        {numTeams > 4 && (
-          <>
-            <line
-              x1={xScale(xMin)}
-              x2={xScale(xMax)}
-              y1={yScale(4.5)}
-              y2={yScale(4.5)}
-              stroke="#dc2626"
-              strokeWidth={1.5}
-              strokeDasharray="6 4"
-              opacity={0.7}
-            />
-            <text
-              x={xScale(xMax) - 4}
-              y={yScale(4.5) - 4}
-              fontSize={10}
-              fill="#dc2626"
-              textAnchor="end"
-            >
-              Playoff cutoff
-            </text>
-          </>
-        )}
-
-        {xTicks.map((r) => (
-          <g key={`x-${r}`}>
-            <line
-              x1={xScale(r)}
-              x2={xScale(r)}
-              y1={yScale(yMax) - 4}
-              y2={yScale(yMax)}
-              stroke="#9ca3af"
-              strokeWidth={1}
-            />
-            <text
-              x={xScale(r)}
-              y={yScale(yMax) + 14}
-              fontSize={11}
-              fill="#6b7280"
-              textAnchor="middle"
-            >
-              {r}
-            </text>
-          </g>
-        ))}
-        <text
-          x={MARGIN.left + PLOT_W / 2}
-          y={HEIGHT - 8}
-          fontSize={12}
-          fill="#374151"
-          textAnchor="middle"
-          fontWeight={500}
-        >
-          Match
-        </text>
-
-        {positionLines.map((p) => (
-          <text
-            key={`y-${p}`}
-            x={MARGIN.left - 8}
-            y={yScale(p)}
-            fontSize={12}
-            fill="#9ca3af"
-            textAnchor="end"
-            dominantBaseline="middle"
-          >
-            {p}
-          </text>
-        ))}
-
-        <defs>
-          <clipPath id={clipId}>
-            <rect
-              x={xScale(xMin)}
-              y={0}
-              width={Math.max(0, xScale(endLabelX) - xScale(xMin))}
-              height={HEIGHT}
-            />
-          </clipPath>
-        </defs>
-
-        <g clipPath={`url(#${clipId})`}>
-          {teamsOrdered.map((team) => {
-            const d = fullPaths.get(team);
-            if (!d) return null;
-            const isActive = hoverTeam === team;
-            const isDimmed = hoverTeam !== null && !isActive;
-            const opacity = isActive ? 1 : isDimmed ? HOVER_DIM_OPACITY : REST_OPACITY;
-            const width = isActive ? 5 : 3.5;
-            return (
-              <g key={`line-${team}`}>
-                <path
-                  d={d}
-                  fill="none"
-                  stroke="transparent"
-                  strokeWidth={14}
-                  style={{ cursor: "pointer" }}
-                  onMouseEnter={() => setHoverTeam(team)}
-                  onMouseLeave={() => setHoverTeam(null)}
-                />
-                <path
-                  d={d}
-                  fill="none"
-                  stroke={teamColor(team)}
-                  strokeWidth={width}
-                  strokeLinecap="round"
-                  strokeLinejoin="round"
-                  opacity={opacity}
-                  style={{
-                    transition: "opacity 140ms, stroke-width 140ms",
-                    pointerEvents: "none",
-                  }}
-                >
-                  <title>{team}</title>
-                </path>
-              </g>
-            );
-          })}
-        </g>
-
-        {hoverSnap && (
-          <line
-            x1={xScale(hoverSnap.matchIdx)}
-            x2={xScale(hoverSnap.matchIdx)}
-            y1={yScale(yMin)}
-            y2={yScale(yMax)}
-            stroke="#9ca3af"
-            strokeWidth={1}
-            strokeDasharray="3 3"
-            pointerEvents="none"
-          />
-        )}
-
-        {hoverSnap &&
-          hoverSnap.ranking.map((r) => (
-            <circle
-              key={`hp-${r.team}`}
-              cx={xScale(hoverSnap.matchIdx)}
-              cy={yScale(r.position)}
-              r={hoverTeam === r.team ? 5 : 3.5}
-              fill={teamColor(r.team)}
-              stroke="#fff"
-              strokeWidth={1.5}
-              pointerEvents="none"
-            />
-          ))}
-
-        {endPoints.map((ep) => {
-          const logo = teamLogo(ep.team);
-          const cx = xScale(endLabelX);
-          const cy = yScale(ep.y);
-          const size = 26;
-          const isDimmed = hoverTeam !== null && hoverTeam !== ep.team;
-          if (logo) {
-            return (
-              <image
-                key={`lg-${ep.team}`}
-                href={`/${logo}`}
-                x={cx}
-                y={cy - size / 2}
-                width={size}
-                height={size}
-                preserveAspectRatio="xMidYMid meet"
-                opacity={isDimmed ? 0.3 : 1}
-                style={{ cursor: "pointer", transition: "opacity 120ms" }}
-                onMouseEnter={() => setHoverTeam(ep.team)}
-                onMouseLeave={() => setHoverTeam(null)}
-              >
-                <title>{ep.team}</title>
-              </image>
-            );
-          }
-          return (
-            <g
-              key={`lg-${ep.team}`}
-              opacity={isDimmed ? 0.3 : 1}
-              style={{ cursor: "pointer", transition: "opacity 120ms" }}
-              onMouseEnter={() => setHoverTeam(ep.team)}
-              onMouseLeave={() => setHoverTeam(null)}
-            >
-              <rect
-                x={cx}
-                y={cy - size / 2}
-                width={size + 4}
-                height={size}
-                rx={4}
-                ry={4}
-                fill={teamColor(ep.team)}
-              />
-              <text
-                x={cx + (size + 4) / 2}
-                y={cy}
-                fontSize={10}
-                fontWeight={700}
-                fill="#fff"
-                textAnchor="middle"
-                dominantBaseline="middle"
-              >
-                {teamShort(ep.team)}
-              </text>
-            </g>
-          );
-        })}
-      </svg>
-
-      {hoverSnap && (
-        <HoverTooltip
-          snap={hoverSnap}
-          plotXFrac={(xScale(hoverSnap.matchIdx) - MARGIN.left) / PLOT_W}
-          highlightTeam={hoverTeam}
-        />
+    <ChartSheet
+      id={id}
+      name="Standings after every match"
+      title={state.status === "success" ? standingsFinding(state.data) : null}
+      state={state}
+      empty={{ when: (s) => s.drawn.length === 0, line: "There are no league matches to show yet." }}
+      strips={14}
+    >
+      {(s) => (
+        <>
+          <Bump standings={s} year={year} />
+          <Note>
+            The top four, above the dashed line, make the playoffs. Teams level on points are split by{" "}
+            {s.splitByWins ? "wins, then by net run rate" : "net run rate"}.
+          </Note>
+        </>
       )}
-    </div>
+    </ChartSheet>
   );
 }
 
-function HoverTooltip({
-  snap,
-  plotXFrac,
-  highlightTeam,
-}: {
-  snap: MatchSnapshot;
-  plotXFrac: number;
-  highlightTeam: string | null;
-}) {
-  const placeRight = plotXFrac < 0.55;
+const FADE = 0.18;
+/** The chart is drawn 900 units wide and grows with the sheet. */
+const WIDE = 900;
+const LEFT = 44;
+const RIGHT = 850;
+const FIRST = 49.5;
+const LAST = 811.35;
+/** The lines run on a little after the last match. */
+const TAIL = 12.7;
+const TOP = 56.1;
+const ROW = 64.2;
+/** Empty space above the first line that the sheet's own padding covers. */
+const LIFT = 26;
+
+function Bump({ standings, year }: { standings: Standings; year: number }) {
+  const [frameRef, view] = useWidth();
+  const [ref, width] = useWidth();
+  const { teams, drawn: tables } = standings;
+  const { active, setActive, frame } = useActive(tables.length);
+  const [team, setTeam] = useState<string | null>(null);
+  const picked = active == null ? null : team;
+
+  const k = width / WIDE;
+  const last = tables[tables.length - 1].match;
+  const x = (match: number) => (FIRST + ((match - 1) / Math.max(1, last - 1)) * (LAST - FIRST)) * k;
+  const y = (position: number) => (TOP + ROW * (position - 1)) * k - LIFT;
+  const foot = y(teams.length) + 28 * k;
+  const height = y(teams.length) + 86 * k;
+  const text = (size: number) => Math.max(13, Math.round(size * k));
+
+  const lines = useMemo(() => {
+    const map = new Map<string, { match: number; position: number }[]>();
+    for (const t of tables) {
+      for (const r of t.ranking) map.set(r.team, [...(map.get(r.team) ?? []), { match: t.match, position: r.position }]);
+    }
+    return map;
+  }, [tables]);
+
+  const point = (at: { x: number; y: number }) => {
+    let best = 0;
+    tables.forEach((t, i) => {
+      if (Math.abs(x(t.match) - at.x) < Math.abs(x(tables[best].match) - at.x)) best = i;
+    });
+    setActive(best);
+    const near = tables[best].ranking.find((r) => Math.abs(y(r.position) - at.y) < ROW * k * 0.32);
+    setTeam(near?.team ?? null);
+  };
+  const open: Table | null = active == null ? null : tables[active];
+  const { shift, scroller } = useScroller(open && x(open.match));
+
   return (
     <div
-      className="absolute pointer-events-none"
-      style={{
-        top: "8%",
-        left: placeRight ? `${(MARGIN.left / WIDTH + plotXFrac * (PLOT_W / WIDTH)) * 100 + 1.5}%` : undefined,
-        right: !placeRight ? `${(1 - (MARGIN.left / WIDTH + plotXFrac * (PLOT_W / WIDTH))) * 100 + 1.5}%` : undefined,
-        background: "#fff",
-        border: "1px solid #e5e7eb",
-        borderRadius: 6,
-        padding: "6px 8px",
-        fontSize: 11,
-        boxShadow: "0 2px 8px rgba(0,0,0,0.08)",
-        minWidth: 200,
-      }}
+      {...frame}
+      ref={frameRef}
+      aria-label="Each team's place in the table through the league. Use the arrow keys to go through the matches."
+      className="relative"
     >
-      <div style={{ fontWeight: 600, marginBottom: 4, color: "#111827" }}>
-        After Match {snap.matchNumber}
-      </div>
-      <table style={{ borderCollapse: "collapse" }}>
-        <tbody>
-          {snap.ranking.map((r) => {
-            const isHi = highlightTeam === r.team;
-            return (
-              <tr key={r.team} style={{ background: isHi ? "#f3f4f6" : undefined }}>
-                <td style={{ padding: "1px 6px 1px 0", color: "#9ca3af", textAlign: "right" }}>
-                  {r.position}
-                </td>
-                <td style={{ padding: "1px 6px 1px 0" }}>
-                  <span
-                    style={{
-                      display: "inline-block",
-                      width: 8,
-                      height: 8,
-                      borderRadius: 2,
-                      background: teamColor(r.team),
-                      marginRight: 5,
-                      verticalAlign: "middle",
-                    }}
+      <div {...scroller}>
+        <div ref={ref} className="max-md:w-[760px]" style={{ minHeight: height }}>
+          {width > 0 && (
+            <svg
+              aria-hidden
+              width={width}
+              height={height}
+              className="block"
+              onPointerMove={(e) => point(pointIn(e))}
+              onPointerDown={(e) => point(pointIn(e))}
+            >
+              <rect width={width} height={height} fill="transparent" />
+              {teams.map((_, i) => (
+                <g key={i}>
+                  <line x1={LEFT * k} x2={RIGHT * k} y1={y(i + 1)} y2={y(i + 1)} stroke={PAPER.light} />
+                  <text {...AXIS} x={36 * k} y={y(i + 1) + 5 * k} textAnchor="end" fontSize={text(14)} fontWeight={500}>
+                    {i + 1}
+                  </text>
+                </g>
+              ))}
+              {teams.length > 4 && (
+                <line
+                  x1={LEFT * k}
+                  x2={RIGHT * k}
+                  y1={y(4.5)}
+                  y2={y(4.5)}
+                  stroke={CHART.red}
+                  strokeWidth={1.5 * k}
+                  strokeDasharray={`${6 * k} ${4 * k}`}
+                  opacity={0.7}
+                />
+              )}
+              {Array.from({ length: Math.floor(last / 10) }, (_, i) => (i + 1) * 10).map((m) => (
+                <g key={m}>
+                  <line x1={x(m)} x2={x(m)} y1={foot} y2={foot + 4 * k} stroke={PAPER.faint} />
+                  <text {...AXIS} x={x(m)} y={foot + 18 * k} textAnchor="middle" fontSize={text(13)} fontWeight={500}>
+                    {m}
+                  </text>
+                </g>
+              ))}
+              <text
+                {...AXIS}
+                x={((LEFT + RIGHT) / 2) * k}
+                y={foot + 48 * k}
+                textAnchor="middle"
+                fontSize={text(13)}
+                fontWeight={700}
+                fill={CHART.label}
+              >
+                Match
+              </text>
+              {[...teams].reverse().map((t) => {
+                const run = lines.get(t)!.map((p) => ({ x: x(p.match), y: y(p.position) }));
+                const end = run[run.length - 1];
+                return (
+                  <path
+                    key={t}
+                    d={`${bumpPath(run)}L${(end.x + TAIL * k).toFixed(1)},${end.y}`}
+                    fill="none"
+                    stroke={teamColor(t)}
+                    strokeWidth={(picked === t ? 5 : 3.5) * k}
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                    opacity={picked && picked !== t ? FADE : 1}
+                    className="transition-opacity motion-reduce:transition-none"
                   />
-                  <span style={{ fontWeight: isHi ? 600 : 500, color: "#374151" }}>
-                    {teamShort(r.team)}
-                  </span>
-                </td>
-                <td style={{ padding: "1px 6px 1px 0", textAlign: "right", color: "#111827", fontVariantNumeric: "tabular-nums" }}>
-                  {r.points} pts
-                </td>
-                <td style={{ padding: "1px 0", textAlign: "right", color: "#6b7280", fontVariantNumeric: "tabular-nums" }}>
-                  {r.nrr >= 0 ? "+" : ""}
-                  {r.nrr.toFixed(3)}
-                </td>
-              </tr>
-            );
-          })}
-        </tbody>
-      </table>
+                );
+              })}
+              {teams.map((t, i) => (
+                <image
+                  key={t}
+                  href={`/${logoForSeason(t, year)}`}
+                  x={829 * k}
+                  y={y(i + 1) - 13 * k}
+                  width={26 * k}
+                  height={26 * k}
+                  opacity={picked && picked !== t ? 0.3 : 1}
+                >
+                  <title>{teamCity(t)}</title>
+                </image>
+              ))}
+              {open && (
+                <g pointerEvents="none">
+                  <line x1={x(open.match)} x2={x(open.match)} y1={y(1)} y2={foot} stroke={CHART.axis} strokeDasharray="3 3" />
+                  {open.ranking.map((r) => (
+                    <circle
+                      key={r.team}
+                      cx={x(open.match)}
+                      cy={y(r.position)}
+                      r={picked === r.team ? 7 : 5}
+                      fill={teamColor(r.team)}
+                      stroke={PAPER.white}
+                      strokeWidth={2}
+                    />
+                  ))}
+                </g>
+              )}
+            </svg>
+          )}
+        </div>
+      </div>
+      {open && <TableTip table={open} x={x(open.match) - shift} width={view} height={height} picked={picked} />}
     </div>
   );
 }
 
-/**
- * y on the bump line at fractional progress `t` (0..1) through the segment
- * from match N to match N+1. Smooth-step cubic spanning the full segment so
- * the transition reads as a gentle sine-like wave instead of snapping near
- * the new column. Same curve `bumpPath` draws.
- */
-function bumpCurveY(prevPos: number, nextPos: number, t: number): number {
-  if (prevPos === nextPos) return prevPos;
-  // Cubic Bezier with horizontal-tangent handles at both endpoints,
-  // y(t) = (1-t)^2 (1 + 2t) * prev + t^2 (3 - 2t) * next, t ∈ [0,1].
-  return (1 - t) ** 2 * (1 + 2 * t) * prevPos + t ** 2 * (3 - 2 * t) * nextPos;
+/** The whole table after one match, beside the line rather than over it. */
+function TableTip({
+  table,
+  x,
+  width,
+  height,
+  picked,
+}: {
+  table: Table;
+  x: number;
+  width: number;
+  height: number;
+  picked: string | null;
+}) {
+  const wide = 196;
+  const side = x < width / 2 ? x + 14 + wide / 2 : x - 14 - wide / 2;
+  return (
+    <ChartTip x={side} y={0} width={width} height={height} wide={wide} title={`After match ${table.match}`}>
+      <table className="w-full text-sm leading-[1.45] tabular-nums">
+        <tbody>
+          {table.ranking.map((r) => (
+            <tr key={r.team} className={picked === r.team ? "font-extrabold text-marigold" : "font-semibold"}>
+              <td className="w-6">{r.position}</td>
+              <td>{teamShort(r.team)}</td>
+              <td className="text-right">{r.points}</td>
+              <td className="pl-2 text-right">{signed(r.rate)}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </ChartTip>
+  );
 }
 
-function bumpPath(
-  arr: TeamPoint[],
-  xScale: (x: number) => number,
-  yScale: (y: number) => number
-): string {
-  if (arr.length === 0) return "";
-  const start = arr[0];
-  let d = `M${xScale(start.matchIdx)},${yScale(start.position)}`;
-  if (arr.length === 1) return d;
-  for (let i = 1; i < arr.length; i += 1) {
-    const prev = arr[i - 1];
-    const cur = arr[i];
-    if (cur.position === prev.position) {
-      d += ` L${xScale(cur.matchIdx)},${yScale(cur.position)}`;
-      continue;
-    }
-    // Cubic Bezier spanning the entire segment with horizontal-tangent
-    // handles at both endpoints — reads as a smooth sine-like wave between
-    // the two positions. The line stays flat on the column it belongs to,
-    // wave-shaped in the gap between columns. When two teams swap places
-    // the curves cross at the midpoint with a gentle slope, leaving visible
-    // separation around the crossing instead of a hard X.
-    const x0 = xScale(prev.matchIdx);
-    const y0 = yScale(prev.position);
-    const x1 = xScale(cur.matchIdx);
-    const y1 = yScale(cur.position);
-    const cx1 = x0 + (x1 - x0) * 0.35;
-    const cx2 = x1 - (x1 - x0) * 0.35;
-    d += ` C${cx1},${y0} ${cx2},${y1} ${x1},${y1}`;
-  }
-  return d;
-}
-
-function parseScore(s: string | null): { runs: number; wickets: number } | null {
-  if (!s) return null;
-  const str = String(s);
-  if (!str.includes("/")) return null;
-  const [r, w] = str.split("/");
-  const runs = parseInt(r, 10);
-  const wickets = parseInt(w, 10);
-  if (Number.isNaN(runs) || Number.isNaN(wickets)) return null;
-  return { runs, wickets };
-}
-
-function buildPerMatch(
-  matches: MatchRow[],
-  balls: BallsRow[]
-): {
-  snapshots: MatchSnapshot[];
-  teamSeries: Map<string, TeamPoint[]>;
-  teamsOrdered: string[];
-  numTeams: number;
-  totalMatches: number;
-} {
-  if (matches.length === 0) {
-    return {
-      snapshots: [],
-      teamSeries: new Map(),
-      teamsOrdered: [],
-      numTeams: 0,
-      totalMatches: 0,
-    };
-  }
-
-  const seasonTeams = new Set<string>();
-  for (const m of matches) {
-    if (m.team_1) seasonTeams.add(m.team_1);
-    if (m.team_2) seasonTeams.add(m.team_2);
-  }
-  const numTeams = seasonTeams.size;
-
-  const ballsLookup = new Map<string, number>();
-  for (const b of balls) {
-    ballsLookup.set(`${b.match_number}|${b.team}`, b.balls);
-  }
-
-  const stats = new Map<string, TeamStats>();
-  const played = new Map<string, number>();
-
-  const ensureTeam = (t: string) => {
-    if (!stats.has(t)) {
-      stats.set(t, { points: 0, rs: 0, bf: 0, rc: 0, bb: 0 });
-      played.set(t, 0);
-    }
-  };
-
-  const sorted = [...matches].sort((a, b) => a.match_number - b.match_number);
-  const snapshots: MatchSnapshot[] = [];
-  const teamSeries = new Map<string, TeamPoint[]>();
-
-  sorted.forEach((m, idx) => {
-    const result = (m.result ?? "").toLowerCase();
-    const noResult = result === "no result";
-
-    for (const [self, opp, selfScore, oppScore] of [
-      [m.team_1, m.team_2, m.team_1_score, m.team_2_score] as const,
-      [m.team_2, m.team_1, m.team_2_score, m.team_1_score] as const,
-    ]) {
-      ensureTeam(self);
-      played.set(self, (played.get(self) ?? 0) + 1);
-
-      const s = stats.get(self)!;
-      if (noResult) {
-        s.points += 1;
-      } else if (m.winner && m.winner === self) {
-        s.points += 2;
-      }
-
-      if (!noResult) {
-        const my = parseScore(selfScore);
-        const op = parseScore(oppScore);
-        if (my && op) {
-          const myBalls =
-            my.wickets >= 10
-              ? 120
-              : (ballsLookup.get(`${m.match_number}|${self}`) ?? 0);
-          const opBalls =
-            op.wickets >= 10
-              ? 120
-              : (ballsLookup.get(`${m.match_number}|${opp}`) ?? 0);
-          s.rs += my.runs;
-          s.bf += myBalls;
-          s.rc += op.runs;
-          s.bb += opBalls;
-        }
-      }
-    }
-
-    // Sample every 2 matches (plus always the last one) to reduce visual
-    // congestion in the bump chart.
-    const matchIdx = idx + 1;
-    const isLast = idx === sorted.length - 1;
-    if (matchIdx % 2 !== 0 && !isLast) return;
-
-    const ranking = computeRanking(stats, played);
-    snapshots.push({
-      matchIdx,
-      matchNumber: m.match_number,
-      ranking,
-    });
-
-    for (const r of ranking) {
-      if (!teamSeries.has(r.team)) teamSeries.set(r.team, []);
-      teamSeries.get(r.team)!.push({
-        matchIdx,
-        position: r.position,
-        points: r.points,
-        nrr: r.nrr,
-        played: r.played,
-      });
-    }
-  });
-
-  // Keep the full per-match series so callers can look up a team's position
-  // at any integer matchIdx. Compressing to position-change events broke the
-  // playhead's `arr.find(p => p.matchIdx === floor)` lookup, which then
-  // stacked multiple logos on the same default y. bumpPath handles long
-  // flat runs fine either way; the few extra path segments are cheap.
-  const lastByTeam = new Map<string, TeamPoint>();
-  for (const [t, arr] of teamSeries) {
-    if (arr.length > 0) lastByTeam.set(t, arr[arr.length - 1]);
-  }
-  const teamsOrdered = [...lastByTeam.keys()].sort((a, b) => {
-    return lastByTeam.get(a)!.position - lastByTeam.get(b)!.position;
-  });
-
-  return {
-    snapshots,
-    teamSeries,
-    teamsOrdered,
-    numTeams,
-    totalMatches: sorted.length,
-  };
-}
-
-function computeRanking(
-  stats: Map<string, TeamStats>,
-  played: Map<string, number>
-): RankRow[] {
-  const rows: RankRow[] = [];
-  for (const [team, s] of stats) {
-    const games = played.get(team) ?? 0;
-    if (games === 0) continue;
-    const nrr =
-      s.bf > 0 && s.bb > 0 ? s.rs / (s.bf / 6) - s.rc / (s.bb / 6) : 0;
-    rows.push({
-      team,
-      position: 0,
-      points: s.points,
-      nrr: Math.round(nrr * 1000) / 1000,
-      played: games,
-    });
-  }
-  rows.sort((a, b) => {
-    if (b.points !== a.points) return b.points - a.points;
-    return b.nrr - a.nrr;
-  });
-  rows.forEach((r, i) => {
-    r.position = i + 1;
-  });
-  return rows;
+/** A smooth wave between places, flat where a team keeps its place. */
+function bumpPath(points: { x: number; y: number }[]): string {
+  return points
+    .map((p, i) => {
+      if (i === 0) return `M${p.x.toFixed(1)},${p.y}`;
+      const q = points[i - 1];
+      if (q.y === p.y) return `L${p.x.toFixed(1)},${p.y}`;
+      const bend = (p.x - q.x) * 0.35;
+      return `C${(q.x + bend).toFixed(1)},${q.y} ${(p.x - bend).toFixed(1)},${p.y} ${p.x.toFixed(1)},${p.y}`;
+    })
+    .join("");
 }

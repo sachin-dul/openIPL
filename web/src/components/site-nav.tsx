@@ -4,25 +4,21 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { navItemsFor } from "./nav-items";
 
-/**
- * Inline desktop nav row. Hidden below `md`; the hamburger panel in
- * <MobileMenu> takes over at smaller widths.
- */
+/** Links along the header. Below `md` the full-screen <MobileMenu> takes over. */
 export function SiteNav() {
   const pathname = usePathname();
-  const items = navItemsFor(pathname);
   return (
-    <nav className="hidden md:flex items-center gap-1">
-      {items.map((it) => (
+    <nav aria-label="Main" className="hidden md:flex md:gap-x-3.5 lg:gap-x-[26px]">
+      {navItemsFor(pathname).map((it) => (
         <Link
           key={it.label}
           href={it.href}
-          className={
-            "px-2.5 py-1.5 rounded-md text-[13px] transition-colors " +
-            (it.active
-              ? "text-ipl-ink font-semibold bg-ipl-line2"
-              : "text-ipl-sub font-medium hover:text-ipl-ink hover:bg-ipl-line2/60")
-          }
+          aria-current={it.active ? "page" : undefined}
+          className={`border-b-[5px] pt-3 pb-2.5 text-base font-bold whitespace-nowrap lg:text-[17px] ${
+            it.active
+              ? "border-marigold text-white"
+              : "border-transparent text-white hover:text-marigold"
+          }`}
         >
           {it.label}
         </Link>

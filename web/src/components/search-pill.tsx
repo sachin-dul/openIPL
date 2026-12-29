@@ -1,61 +1,79 @@
 "use client";
 
 import Link from "next/link";
-import { useEffect, useMemo, useRef, useState } from "react";
 import { useRouter } from "next/navigation";
-import { useDuckQuery } from "@/lib/use-duck-query";
-import { FRANCHISES, franchiseColor } from "@/lib/franchises";
+import { useEffect, useMemo, useRef, useState, useSyncExternalStore } from "react";
+import { createPortal } from "react-dom";
+import { FRANCHISES, franchiseByName } from "@/lib/franchises";
+import { formatDate, listWords, numberWord, plural } from "@/lib/format";
 import { matchHref } from "@/lib/match-href";
+import { mix, PAINT, teamPaint } from "@/lib/palette";
+import { useFinals } from "@/lib/results";
+import { SEASONS } from "@/lib/seasons";
+import { teamCity, teamColor } from "@/lib/teams";
+import { useDuckQuery } from "@/lib/use-duck-query";
+import { canonicalVenue, venueStadium } from "@/lib/venues";
+import { Arrow } from "./poster/arrow";
+import { rays } from "./poster/band";
+import { Button } from "./poster/controls";
+import { Disc } from "./poster/marks";
 import { TeamBadge } from "./team-badge";
 
+const noSubscribe = () => () => {};
+
 /**
- * Top-bar search trigger + ⌘K command palette.
- *
- * The pill itself is just a button; clicking it (or pressing ⌘K / Ctrl+K
- * anywhere on the page) opens a fixed-position dialog with three indexes:
- * players, matches, and franchises. Match data is loaded lazily on first open
- * via DuckDB-WASM and then cached for the rest of the session.
+ * The search button in the header and the window it opens. Cmd K or Ctrl K
+ * opens it from anywhere. It finds players, matches and teams; the lists load
+ * the first time it opens and stay in memory after that.
  */
 export function SearchPill() {
   const [open, setOpen] = useState(false);
+  const button = useRef<HTMLButtonElement>(null);
+  const mac = useSyncExternalStore(
+    noSubscribe,
+    () => /Mac|iPhone|iPad/.test(navigator.platform),
+    () => false,
+  );
 
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
       if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === "k") {
         e.preventDefault();
         setOpen((v) => !v);
-      } else if (e.key === "Escape") {
-        setOpen(false);
       }
     };
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
   }, []);
 
+  const close = () => {
+    setOpen(false);
+    button.current?.focus();
+  };
+
   return (
     <>
       <button
+        ref={button}
         type="button"
         onClick={() => setOpen(true)}
         aria-label="Search"
-        className="flex items-center justify-center lg:justify-start gap-1.5 border border-ipl-line rounded-[7px] w-9 h-9 lg:w-auto lg:h-auto lg:px-2.5 lg:py-[5px] text-[12px] text-ipl-sub bg-ipl-bg lg:min-w-[220px] cursor-text hover:border-ipl-line2"
+        className="flex size-11 cursor-pointer items-center justify-center gap-2.5 text-base font-bold text-white md:size-auto md:min-h-11 md:rounded-[22px] md:bg-white md:px-3 md:text-ink lg:px-[18px]"
       >
-        <SearchIcon />
-        <span className="hidden lg:inline flex-1 min-w-0 truncate text-left">
-          Search players, matches, teams…
-        </span>
-        <span className="hidden lg:inline-block font-mono text-[10px] text-ipl-soft border border-ipl-line px-1 rounded-[3px] leading-[1.4]">
-          ⌘K
+        <SearchIcon size={20} />
+        <span className="hidden lg:inline">Search</span>
+        <span className="hidden text-sm font-semibold text-quiet xl:inline">
+          {mac ? "Cmd K" : "Ctrl K"}
         </span>
       </button>
-      {open && <Palette onClose={() => setOpen(false)} />}
+      {open && createPortal(<Palette onClose={close} />, document.body)}
     </>
   );
 }
 
-/* ── Palette ────────────────────────────────────────────────────────── */
+/* ── The window ─────────────────────────────────────────────────────── */
 
-type PlayerHit = { kind: "player"; key: string; label: string; sub: string };
+type PlayerHit = { kind: "player"; key: string; label: string; sub: string; team: string };
 type MatchHit = {
   kind: "match";
   key: string;
@@ -77,6 +95,8 @@ function Palette({ onClose }: { onClose: () => void }) {
   const [cursor, setCursor] = useState(0);
   const [lastQuery, setLastQuery] = useState("");
   const inputRef = useRef<HTMLInputElement>(null);
+  const panel = useRef<HTMLDivElement>(null);
+  const list = useRef<HTMLDivElement>(null);
 
   // Reset the cursor when the query changes. React's blessed pattern for
   // "reset state when a prop/state changes" — setting state during render
@@ -90,13 +110,24 @@ function Palette({ onClose }: { onClose: () => void }) {
     inputRef.current?.focus();
   }, []);
 
-  // Players — keyed on `unique_name` since that's what /player/[name] expects.
-  const playersQ = useDuckQuery<{ unique_name: string; display_name: string; first_season: number; last_season: number }>(
-    `SELECT unique_name, display_name, CAST(first_season AS BIGINT) AS first_season, CAST(last_season AS BIGINT) AS last_season
-       FROM players_meta WHERE unique_name IS NOT NULL`,
+  // Keyed on `unique_name`, which is what /player/[name] expects. The badge is
+  // the last team they were with.
+  const playersQ = useDuckQuery<{
+    unique_name: string;
+    display_name: string;
+    first_season: number;
+    last_season: number;
+    team: string | null;
+  }>(
+    `SELECT m.unique_name, m.display_name, CAST(m.first_season AS BIGINT) AS first_season,
+            CAST(m.last_season AS BIGINT) AS last_season, p.team
+       FROM players_meta m
+       LEFT JOIN (SELECT player, arg_max(team, season) AS team FROM players GROUP BY player) p
+         ON p.player = m.cricsheet_name
+      WHERE m.unique_name IS NOT NULL`,
   );
 
-  // Matches — the whole index. ~1,200 rows, fine to ship to the client.
+  // The whole list, about 1,250 rows, so typing never waits on a query.
   const matchesQ = useDuckQuery<{
     cricsheet_match_id: number | null;
     season: number;
@@ -117,7 +148,7 @@ function Palette({ onClose }: { onClose: () => void }) {
   const hits = useMemo(() => {
     const q = query.trim().toLowerCase();
     // Empty query is handled at the render layer — return no rows so the
-    // dialog can show a "what you can search" hint instead.
+    // window can show questions and examples instead.
     if (!q) return [] as Hit[];
 
     const out: { hit: Hit; score: number }[] = [];
@@ -145,7 +176,8 @@ function Palette({ onClose }: { onClose: () => void }) {
               kind: "player",
               key: `player-${p.unique_name}`,
               label: p.display_name,
-              sub: `${p.first_season}–${p.last_season}`,
+              sub: yearsText(p.first_season, p.last_season),
+              team: p.team ?? "",
             },
             score,
           });
@@ -192,6 +224,12 @@ function Palette({ onClose }: { onClose: () => void }) {
     return out.slice(0, 40).map((x) => x.hit);
   }, [query, playersQ, matchesQ]);
 
+  const go = (h: Hit | undefined) => {
+    if (!h) return;
+    router.push(hrefFor(h));
+    onClose();
+  };
+
   const onKeyDown = (e: React.KeyboardEvent<HTMLInputElement>) => {
     if (e.key === "ArrowDown") {
       e.preventDefault();
@@ -200,163 +238,288 @@ function Palette({ onClose }: { onClose: () => void }) {
       e.preventDefault();
       setCursor((c) => Math.max(c - 1, 0));
     } else if (e.key === "Enter") {
-      const h = hits[cursor];
-      if (h) {
-        router.push(hrefFor(h));
-        onClose();
-      }
+      go(hits[cursor]);
     }
   };
 
+  // Keep the row picked with the arrow keys in view.
+  useEffect(() => {
+    list.current?.querySelector(`[data-index="${cursor}"]`)?.scrollIntoView({ block: "nearest" });
+  }, [cursor]);
+
+  // Keep the page behind still, close on Escape, and keep Tab inside.
+  useEffect(() => {
+    const overflow = document.body.style.overflow;
+    document.body.style.overflow = "hidden";
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === "Escape") onClose();
+      if (e.key !== "Tab" || !panel.current) return;
+      const stops = [...panel.current.querySelectorAll<HTMLElement>("a, button, input")];
+      const edge = e.shiftKey ? stops[0] : stops[stops.length - 1];
+      if (document.activeElement === edge) {
+        e.preventDefault();
+        (e.shiftKey ? stops[stops.length - 1] : stops[0]).focus();
+      }
+    };
+    document.addEventListener("keydown", onKey);
+    return () => {
+      document.body.style.overflow = overflow;
+      document.removeEventListener("keydown", onKey);
+    };
+  }, [onClose]);
+
+  const asked = query.trim();
+  const waiting = playersQ.status === "loading" || matchesQ.status === "loading";
   return (
     <div
-      className="fixed inset-0 z-50 flex items-start justify-center pt-[12vh] bg-black/30"
+      className="fixed inset-0 z-[60] flex items-start justify-center bg-ink/70 p-1 md:pt-[102px]"
       onClick={onClose}
     >
       <div
-        className="w-[640px] max-w-[92vw] rounded-[10px] bg-ipl-surface border border-ipl-line shadow-2xl overflow-hidden flex flex-col"
+        ref={panel}
+        role="dialog"
+        aria-modal
+        aria-label="Search"
         onClick={(e) => e.stopPropagation()}
+        className="flex max-h-[calc(100dvh-8px)] w-full max-w-[768px] flex-col border-4 border-ink bg-white text-ink md:max-h-[calc(100dvh-140px)]"
       >
-        <div className="flex items-center gap-2 px-3 py-2.5 border-b border-ipl-line2">
-          <SearchIcon />
+        <div className="flex shrink-0 items-center gap-3 border-b-4 border-ink px-3.5 md:px-5">
+          <SearchIcon size={24} />
           <input
             ref={inputRef}
+            role="combobox"
+            aria-expanded={hits.length > 0}
+            aria-controls="search-results"
+            aria-activedescendant={hits[cursor] ? `search-hit-${cursor}` : undefined}
+            aria-label="Search"
             value={query}
             onChange={(e) => setQuery(e.target.value)}
             onKeyDown={onKeyDown}
-            placeholder="Players · matches · teams"
-            className="flex-1 bg-transparent text-[14px] text-ipl-ink placeholder-ipl-sub focus:outline-none"
+            placeholder="Players, matches or teams"
+            className="min-h-[60px] min-w-0 flex-1 text-xl font-bold placeholder:font-semibold placeholder:text-quiet focus-visible:-outline-offset-4"
           />
-          <span className="font-mono text-[10px] text-ipl-soft border border-ipl-line px-1 rounded-[3px] leading-[1.4]">
-            ESC
-          </span>
+          <button
+            type="button"
+            onClick={onClose}
+            className="min-h-11 cursor-pointer text-base font-extrabold text-red hover:underline"
+          >
+            Close
+          </button>
         </div>
-        <div className="max-h-[60vh] overflow-y-auto">
-          {query.trim() === "" ? (
-            <EmptyHint />
+        <div ref={list} className="sleek-scroll min-h-0 flex-1 overflow-y-auto">
+          {asked === "" ? (
+            <>
+              <Questions onClose={onClose} />
+              <Hints onPick={setQuery} />
+            </>
           ) : hits.length === 0 ? (
-            <div className="px-3.5 py-6 text-center text-[12px] text-ipl-sub">No matches.</div>
+            waiting ? (
+              <p role="status" className="px-3.5 py-5 text-lg font-bold md:px-5">
+                Loading the players and matches.
+              </p>
+            ) : (
+              <>
+                <div className="px-3.5 pt-5 md:px-5">
+                  <p className="text-lg font-extrabold">Nothing found for &quot;{asked}&quot;.</p>
+                  <p className="mt-0.5">Check the spelling, or try one of these.</p>
+                </div>
+                <Hints onPick={setQuery} />
+              </>
+            )
           ) : (
-            hits.map((h, i) => (
-              <ResultRow
-                key={h.key}
-                hit={h}
-                selected={i === cursor}
-                onHover={() => setCursor(i)}
-                onClose={onClose}
-              />
-            ))
+            <ul id="search-results" role="listbox" aria-label="Results" className="pb-2">
+              {hits.map((h, i) => (
+                <li
+                  key={h.key}
+                  id={`search-hit-${i}`}
+                  data-index={i}
+                  role="option"
+                  aria-selected={i === cursor}
+                  onPointerMove={() => setCursor(i)}
+                >
+                  {h.kind === "team" && i === 0 ? (
+                    <TeamAnswer hit={h} selected={i === cursor} onClose={onClose} />
+                  ) : (
+                    <ResultRow hit={h} selected={i === cursor} onClose={onClose} />
+                  )}
+                </li>
+              ))}
+            </ul>
           )}
         </div>
-        <div className="flex items-center justify-between border-t border-ipl-line2 px-3 py-1.5 text-[10px] text-ipl-sub font-mono">
-          <span>↑↓ navigate · ↵ open</span>
-          <span>
-            {playersQ.status === "success" ? playersQ.data.length : "…"} players ·{" "}
-            {matchesQ.status === "success" ? matchesQ.data.length : "…"} matches ·{" "}
-            {FRANCHISES.length} teams
+        <div className="hidden shrink-0 flex-wrap gap-x-[22px] gap-y-1.5 bg-ink px-5 py-[11px] text-[15px] font-semibold text-white md:flex">
+          <span className="inline-flex items-center gap-[7px]">
+            <Arrow to="up" />
+            <Arrow to="down" /> to move
           </span>
+          <span>Enter to open</span>
+          <span>Esc to close</span>
         </div>
       </div>
     </div>
   );
 }
 
-function EmptyHint() {
-  const hints: { kind: "Players" | "Matches" | "Teams"; what: string; examples: string[] }[] = [
-    { kind: "Players", what: "by name", examples: ["dhoni", "kohli", "bumrah"] },
-    {
-      kind: "Matches",
-      what: "by team, season, venue, or stage",
-      examples: ["csk vs mi 2010", "final 2016", "wankhede"],
-    },
-    { kind: "Teams", what: "by name or short code", examples: ["csk", "rcb", "deccan"] },
-  ];
+const QUESTIONS = [
+  { text: "Who has never made 26?", href: "/player/V%20Kohli", background: teamColor("Royal Challengers Bengaluru") },
+  { text: "Which chase had nobody won before?", href: "/match/1359487", background: teamColor("Kolkata Knight Riders") },
+  { text: "Who has played for the most teams?", href: "/players?ask=most-teams", background: PAINT.ink },
+  { text: "Which teams have never won it?", href: "/teams", background: PAINT.teal },
+];
+
+function Questions({ onClose }: { onClose: () => void }) {
   return (
-    <div className="px-3.5 py-4 flex flex-col gap-3">
-      <div className="text-[10px] uppercase font-semibold tracking-[0.08em] text-ipl-sub">
-        Start typing to search
+    <div className="px-3.5 pt-3.5 md:px-5 md:pt-5">
+      <p className="mb-2.5 text-lg font-extrabold">Try a question</p>
+      <div className="on-dark grid grid-cols-2 gap-2.5">
+        {QUESTIONS.map((q) => (
+          <Link
+            key={q.text}
+            href={q.href}
+            onClick={onClose}
+            className="bill font-display flex min-h-[76px] items-end px-4 pt-3.5 pb-4 text-xl leading-[1.12] text-white md:min-h-24 md:text-[25px]"
+            style={{ background: q.background }}
+          >
+            {q.text}
+          </Link>
+        ))}
       </div>
-      {hints.map((h) => (
-        <div key={h.kind} className="grid gap-2 items-baseline" style={{ gridTemplateColumns: "70px 1fr" }}>
-          <div className="text-[11px] font-semibold text-ipl-ink">{h.kind}</div>
-          <div className="text-[11px] text-ipl-sub">
-            {h.what}
-            <div className="mt-1 flex flex-wrap gap-1">
-              {h.examples.map((ex) => (
-                <span
-                  key={ex}
-                  className="font-mono text-[10px] text-ipl-sub border border-ipl-line rounded-[3px] px-1 py-[1px]"
-                >
-                  {ex}
-                </span>
-              ))}
-            </div>
-          </div>
+    </div>
+  );
+}
+
+const HINTS = [
+  { title: "Players", how: "By name", examples: ["Dhoni", "Kohli", "Bumrah"] },
+  {
+    title: "Matches",
+    how: "By team, season, ground or stage",
+    examples: ["CSK v MI 2010", "Final 2016", "Wankhede"],
+  },
+  { title: "Teams", how: "By name or short code", examples: ["CSK", "RCB", "Deccan"] },
+];
+
+function Hints({ onPick }: { onPick: (text: string) => void }) {
+  return (
+    <div className="grid gap-[18px] px-3.5 pt-4 pb-5 md:px-5 md:pt-5 md:pb-6">
+      {HINTS.map((h) => (
+        <div key={h.title} className="grid items-center gap-x-[18px] gap-y-1.5 md:grid-cols-[190px_1fr]">
+          <span className="leading-tight">
+            <span className="block text-lg font-extrabold">{h.title}</span>
+            <span className="text-sm text-quiet">{h.how}</span>
+          </span>
+          <span className="flex flex-wrap gap-2">
+            {h.examples.map((ex) => (
+              <Button key={ex} onClick={() => onPick(ex)}>
+                {ex}
+              </Button>
+            ))}
+          </span>
         </div>
       ))}
     </div>
   );
 }
 
-function ResultRow({
+/** When the best answer is a team, it gets a poster with its titles. */
+function TeamAnswer({
   hit,
   selected,
-  onHover,
   onClose,
 }: {
-  hit: Hit;
+  hit: TeamHit;
   selected: boolean;
-  onHover: () => void;
   onClose: () => void;
 }) {
-  const href = hrefFor(hit);
-  const base =
-    "flex items-center gap-3 px-3.5 py-2 border-l-2 cursor-pointer " +
-    (selected ? "bg-ipl-line2/70 border-ipl-accent" : "border-transparent hover:bg-ipl-line2/40");
+  const finals = useFinals();
+  const paint = teamPaint(hit.name);
+  const won = SEASONS.filter((y) => {
+    const winner = finals.get(y)?.winner;
+    return winner != null && franchiseByName(winner)?.code === hit.code;
+  });
+  const f = FRANCHISES.find((x) => x.code === hit.code);
+  const played = (y: number) => f != null && y >= f.firstSeason && y <= f.lastSeason && !f.gaps?.includes(y);
+  const line =
+    finals.size === 0
+      ? ""
+      : won.length === 0
+        ? `No titles in ${plural(SEASONS.filter(played).length, "season")}`
+        : won.length <= 3
+          ? `${numberWord(won.length, true)} ${won.length === 1 ? "title" : "titles"}, in ${listWords(won.map(String))}`
+          : `${numberWord(won.length, true)} titles, between ${won[0]} and ${won[won.length - 1]}`;
+  const box = mix(paint.background, paint.ink, 0.35);
   return (
-    <Link href={href} className={base} onMouseEnter={onHover} onClick={onClose}>
-      <Icon hit={hit} />
-      <div className="flex-1 min-w-0">
-        <div className="text-[13px] text-ipl-ink truncate">{primaryLabel(hit)}</div>
-        <div className="text-[10px] text-ipl-sub truncate">{secondaryLabel(hit)}</div>
-      </div>
-      <Kind hit={hit} />
+    <Link
+      href={`/team/${hit.code}`}
+      onClick={onClose}
+      tabIndex={-1}
+      className={`block border-4 px-3.5 pt-3.5 pb-4 md:px-4 md:pt-[18px] ${selected ? "border-marigold" : "border-transparent"}`}
+      style={{ ...rays(paint.background, paint.ray, "88% 120%"), color: paint.ink }}
+    >
+      <span className="flex items-center gap-4">
+        <span className="hidden md:block">
+          <Disc team={hit.name} size={104} />
+        </span>
+        <span className="md:hidden">
+          <Disc team={hit.name} size={72} />
+        </span>
+        <span className="min-w-0 flex-1">
+          <span className="font-display block text-[30px] leading-[1.02] md:text-[46px]">{hit.name}</span>
+          <span className="mt-1.5 block text-base font-bold md:text-[19px]">{line}</span>
+        </span>
+      </span>
+      <span className="mt-4 flex gap-[3px]" role="img" aria-label={line}>
+        {SEASONS.map((y) => (
+          <span
+            key={y}
+            className="h-[26px] flex-1"
+            style={{
+              background: won.includes(y) ? PAINT.marigold : played(y) ? box : "transparent",
+              boxShadow: won.includes(y) ? `inset 0 0 0 1.5px ${PAINT.ink}` : `inset 0 0 0 1.5px ${box}`,
+            }}
+          />
+        ))}
+      </span>
+      <span className="mt-1 flex justify-between text-sm font-bold">
+        <span>{SEASONS[0]}</span>
+        {won.length > 0 && <span>Yellow means they won the title</span>}
+        <span>{SEASONS[SEASONS.length - 1]}</span>
+      </span>
     </Link>
   );
 }
 
-function Icon({ hit }: { hit: Hit }) {
-  if (hit.kind === "team") {
-    return <TeamBadge team={hit.name} size={22} />;
-  }
-  if (hit.kind === "match") {
-    return (
-      <div className="flex items-center gap-0.5 shrink-0">
-        <TeamBadge team={hit.team_1} size={18} season={hit.season} />
-        <TeamBadge team={hit.team_2} size={18} season={hit.season} />
-      </div>
-    );
-  }
+function ResultRow({
+  hit,
+  selected,
+  onClose,
+}: {
+  hit: Hit;
+  selected: boolean;
+  onClose: () => void;
+}) {
   return (
-    <div className="w-[22px] h-[22px] rounded-full bg-ipl-line2 flex items-center justify-center font-mono text-[10px] text-ipl-sub shrink-0">
-      {initials(hit.label)}
-    </div>
-  );
-}
-
-function Kind({ hit }: { hit: Hit }) {
-  if (hit.kind === "team") {
-    const color = franchiseColor({ ...FRANCHISES.find((f) => f.code === hit.code)! });
-    return (
-      <span className="text-[10px] uppercase font-semibold tracking-[0.08em] shrink-0" style={{ color }}>
-        Team
+    <Link
+      href={hrefFor(hit)}
+      onClick={onClose}
+      tabIndex={-1}
+      className={`flex min-h-14 items-center gap-3.5 px-3.5 py-[7px] md:px-5 ${selected ? "bg-pale" : ""}`}
+    >
+      <span className="flex w-[60px] shrink-0 items-center gap-0.5">
+        {hit.kind === "match" ? (
+          <>
+            <TeamBadge team={hit.team_1} size={28} season={hit.season} />
+            <TeamBadge team={hit.team_2} size={28} season={hit.season} />
+          </>
+        ) : (
+          <TeamBadge team={hit.kind === "team" ? hit.name : hit.team} size={38} />
+        )}
       </span>
-    );
-  }
-  return (
-    <span className="text-[10px] uppercase font-semibold tracking-[0.08em] text-ipl-sub shrink-0">
-      {hit.kind}
-    </span>
+      <span className="min-w-0 flex-1 leading-tight">
+        <span className="block text-[17px] font-extrabold">{primaryLabel(hit)}</span>
+        <span className="block text-sm text-quiet">{secondaryLabel(hit)}</span>
+      </span>
+      <span className="text-sm font-bold">{{ player: "Player", match: "Match", team: "Team" }[hit.kind]}</span>
+    </Link>
   );
 }
 
@@ -368,18 +531,26 @@ function hrefFor(h: Hit): string {
 
 function primaryLabel(h: Hit): string {
   if (h.kind === "team") return h.name;
-  if (h.kind === "match") return `${h.team_1} vs ${h.team_2}`;
+  if (h.kind === "match") return `${teamCity(h.team_1)} v ${teamCity(h.team_2)}`;
   return h.label;
+}
+
+function yearsText(first: number, last: number): string {
+  return first === last ? String(first) : `${first} to ${last}`;
 }
 
 function secondaryLabel(h: Hit): string {
   if (h.kind === "team") {
     const f = FRANCHISES.find((fr) => fr.code === h.code);
-    return f ? `${f.code} · ${f.firstSeason}–${f.lastSeason}` : h.code;
+    return f ? `${f.code}, ${yearsText(f.firstSeason, f.lastSeason)}` : h.code;
   }
   if (h.kind === "match") {
-    const parts = [String(h.season), h.match_stage, h.venue].filter(Boolean);
-    return parts.join(" · ");
+    const stage = h.match_stage?.toLowerCase().startsWith("league")
+      ? `Match ${h.match_number}`
+      : h.match_stage;
+    return [stage, formatDate(h.date), h.venue ? venueStadium(canonicalVenue(h.venue)) : ""]
+      .filter(Boolean)
+      .join(", ");
   }
   return h.sub;
 }
@@ -392,7 +563,8 @@ function secondaryLabel(h: Hit): string {
  * queries — every token must match somewhere.
  */
 function bestScore(haystacks: string[], q: string): number {
-  const tokens = q.split(/\s+/).filter(Boolean);
+  // "CSK v MI" and "CSK vs MI" mean the same two teams.
+  const tokens = q.split(/\s+/).filter((t) => t && t !== "v" && t !== "vs");
   if (tokens.length === 0) return 0;
   let total = 0;
   for (const tok of tokens) {
@@ -415,20 +587,20 @@ function franchiseShortFor(name: string): string | null {
   return null;
 }
 
-function initials(name: string): string {
-  return name
-    .split(/\s+/)
-    .map((w) => w[0] ?? "")
-    .join("")
-    .slice(0, 2)
-    .toUpperCase();
-}
-
-function SearchIcon() {
+function SearchIcon({ size }: { size: number }) {
   return (
-    <svg width="12" height="12" viewBox="0 0 16 16" fill="none" aria-hidden>
-      <circle cx="7" cy="7" r="4.5" stroke="currentColor" strokeWidth="1.4" />
-      <path d="M10.5 10.5 L14 14" stroke="currentColor" strokeWidth="1.4" strokeLinecap="round" />
+    <svg
+      aria-hidden
+      width={size}
+      height={size}
+      viewBox="0 0 20 20"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="2.6"
+      className="shrink-0"
+    >
+      <circle cx="8.5" cy="8.5" r="6" />
+      <path d="M13 13 L18.5 18.5" />
     </svg>
   );
 }

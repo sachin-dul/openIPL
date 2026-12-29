@@ -18,6 +18,7 @@ import argparse
 import os
 import re
 import sys
+from datetime import date
 from pathlib import Path
 
 import pandas as pd
@@ -261,6 +262,12 @@ def aggregate(seasons, out_dir):
     return summary
 
 
+def write_site_info(out_dir, day=None):
+    """The day the data was last rebuilt, for the line at the foot of the site."""
+    df = pd.DataFrame({"updated": [(day or date.today()).isoformat()]})
+    df.to_parquet(out_dir / "site_info.parquet", engine="pyarrow", compression="zstd", index=False)
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__.split("\n\n", 1)[0])
     ap.add_argument("--seasons", help="Comma list or YYYY-YYYY range. Default 2008-2026.")
@@ -273,6 +280,7 @@ def main():
     print(f"Output: {args.out}\n")
 
     summary = aggregate(seasons, args.out)
+    write_site_info(args.out)
 
     print("table".ljust(22), "rows".rjust(10), "size".rjust(10), "status")
     print("-" * 60)
@@ -293,6 +301,15 @@ def main():
         build_player_aggregates.main()
     except Exception as e:
         print(f"WARN: player aggregates step failed: {e}")
+
+    # Small stat sentences. Runs the /humanize skill through Claude Code on the
+    # ones whose facts changed. Reads the parquets above, so it goes after them.
+    print()
+    try:
+        import humanize_lines  # sibling script in scripts/
+        humanize_lines.main([])
+    except Exception as e:
+        print(f"WARN: humanize step failed: {e}")
 
 
 if __name__ == "__main__":

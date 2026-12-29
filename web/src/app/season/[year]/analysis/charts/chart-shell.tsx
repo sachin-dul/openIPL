@@ -1,200 +1,269 @@
 "use client";
 
 import {
-  VisSingleContainer,
-  VisDonut,
-} from "@unovis/react";
+  useEffect,
+  useRef,
+  useState,
+  type KeyboardEvent,
+  type PointerEvent as ReactPointerEvent,
+  type ReactNode,
+  type UIEvent,
+} from "react";
+import { EmptyLine, ErrorStrip, LoadingStrips, Ring, Sheet, TipBox } from "@/components/poster";
+import { contrast, mix, PAINT, PAPER } from "@/lib/palette";
+import type { DuckQueryState } from "@/lib/use-duck-query";
 
-export const PHASE_ORDER = ["powerplay", "middle", "death"] as const;
-export type Phase = (typeof PHASE_ORDER)[number];
+/* ── Loading, broken or ready ──────────────────────────────────────────── */
 
-export const PHASE_LABELS: Record<Phase, string> = {
-  powerplay: "Powerplay (1-6)",
-  middle: "Middle (7-15)",
-  death: "Death (16-20)",
-};
+export type Loaded<T> = { status: "loading" } | { status: "error" } | { status: "success"; data: T };
 
-export const PHASE_BAND_COLORS: Record<Phase, string> = {
-  powerplay: "#bfdbfe",
-  middle: "#fde68a",
-  death: "#fca5a5",
-};
+/** Works something out once every query it needs has arrived. */
+export function derive<Q extends unknown[], T>(
+  queries: { [K in keyof Q]: DuckQueryState<Q[K]> },
+  build: (...rows: { [K in keyof Q]: Q[K][] }) => T,
+): Loaded<T> {
+  const list = queries as DuckQueryState<unknown>[];
+  if (list.some((q) => q.status === "error")) return { status: "error" };
+  if (list.some((q) => q.status !== "success")) return { status: "loading" };
+  return {
+    status: "success",
+    data: build(...(list.map((q) => q.data) as { [K in keyof Q]: Q[K][] })),
+  };
+}
 
-export const DRS_OUTCOMES = [
-  "Overturned",
-  "Umpire's Call",
-  "On-field Stood",
-] as const;
-export type DrsOutcome = (typeof DRS_OUTCOMES)[number];
+export type ChartProps<T> = { id: string; year: number; state: Loaded<T> };
 
-export const DRS_COLORS: Record<DrsOutcome, string> = {
-  Overturned: "#16a34a",
-  "Umpire's Call": "#eab308",
-  "On-field Stood": "#dc2626",
-};
-
-export const IMPACT_INTENT_COLORS = {
-  bat: "#16a34a",
-  bowl: "#f59e0b",
-  same: "#9ca3af",
-} as const;
-export type ImpactIntent = keyof typeof IMPACT_INTENT_COLORS;
-
-export function Card({
+/**
+ * A sheet for one chart. The title is what the chart shows, or the plain name
+ * when nothing stands out.
+ */
+export function ChartSheet<T>({
+  id,
+  name,
   title,
+  named = true,
+  state,
+  empty,
+  strips = 6,
   right,
-  padded = true,
+  className = "",
   children,
 }: {
-  title: string;
-  right?: React.ReactNode;
-  /** When false, body has no padding (use for tables that flush to edges). */
-  padded?: boolean;
-  children: React.ReactNode;
+  id: string;
+  name: string;
+  title: string | null;
+  /** Show the plain name beside the title. Off in narrow sheets. */
+  named?: boolean;
+  state: Loaded<T>;
+  /** Shown instead of the chart when it returns true for the figures. */
+  empty?: { when: (data: T) => boolean; line: ReactNode };
+  strips?: number;
+  right?: ReactNode;
+  className?: string;
+  children: (data: T) => ReactNode;
 }) {
-  // Matches the shared @/components/card chrome (bg-ipl-surface, 10px radius,
-  // 14px title in the header strip). Keeps h-full + flex-fill in the body so
-  // unovis canvases that rely on `flex-1` still size correctly inside.
   return (
-    <div className="bg-ipl-surface border border-ipl-line rounded-[10px] overflow-hidden flex flex-col h-full animate-fade-in">
-      <div className="flex flex-col gap-2 sm:flex-row sm:items-baseline sm:justify-between sm:gap-3 px-3.5 pt-2.5 pb-2 border-b border-ipl-line2">
-        <div className="text-[14px] font-semibold tracking-[-0.01em] text-ipl-ink min-w-0">
-          {title}
-        </div>
-        {right && <div className="text-[11px] text-ipl-sub">{right}</div>}
-      </div>
-      <div className={(padded ? "p-3.5 " : "") + "flex-1 flex flex-col"}>
+    <Sheet
+      id={id}
+      title={title ?? name}
+      name={title && named ? name : undefined}
+      right={right}
+      spread={Boolean(right)}
+      className={`scroll-mt-28 md:scroll-mt-4 ${className}`}
+    >
+      {state.status === "loading" ? (
+        <LoadingStrips rows={strips} />
+      ) : state.status === "error" ? (
+        <ErrorStrip />
+      ) : empty?.when(state.data) ? (
+        <EmptyLine>{empty.line}</EmptyLine>
+      ) : (
+        children(state.data)
+      )}
+    </Sheet>
+  );
+}
+
+/* ── Drawing ───────────────────────────────────────────────────────────── */
+
+export { useWidth } from "@/components/charts/use-width";
+
+/**
+ * On a phone a chart that needs more room keeps its shape and scrolls inside
+ * its sheet. `at` is where the open mark is, so the arrow keys can't move it
+ * out of sight. Draw the dark box outside the scroller, `shift` further left.
+ */
+export function useScroller(at: number | null) {
+  const box = useRef<HTMLDivElement>(null);
+  const [shift, setShift] = useState(0);
+  useEffect(() => {
+    const el = box.current;
+    if (at == null || !el || el.scrollWidth <= el.clientWidth) return;
+    if (at < el.scrollLeft + 12 || at > el.scrollLeft + el.clientWidth - 12) {
+      el.scrollLeft = at - el.clientWidth / 2;
+    }
+  }, [at]);
+  const scroller = {
+    ref: box,
+    onScroll: (e: UIEvent<HTMLDivElement>) => setShift(e.currentTarget.scrollLeft),
+    className: "sleek-scroll max-md:overflow-x-auto",
+  };
+  return { shift, scroller };
+}
+
+/**
+ * Which mark of a chart is open. Hover, tap and the arrow keys all work, and
+ * Escape or a tap elsewhere closes it. Spread `frame` on the chart's wrapper.
+ * For a grid, `row` is how many marks the up and down keys skip.
+ */
+export function useActive(count: number, row = 1) {
+  const [chosen, setActive] = useState<number | null>(null);
+  const active = chosen != null && chosen < count ? chosen : null;
+
+  useEffect(() => {
+    if (active == null) return;
+    const away = (e: PointerEvent) => {
+      if (!(e.target as Element).closest?.("[data-chart-open]")) setActive(null);
+    };
+    document.addEventListener("pointerdown", away);
+    return () => document.removeEventListener("pointerdown", away);
+  }, [active]);
+
+  const onKeyDown = (e: KeyboardEvent) => {
+    const step = { ArrowRight: 1, ArrowDown: row, ArrowLeft: -1, ArrowUp: -row }[e.key];
+    if (step) {
+      const next = active == null ? (step > 0 ? 0 : count - 1) : active + step;
+      if (next >= 0 && next < count) setActive(next);
+    }
+    else if (e.key === "Home") setActive(0);
+    else if (e.key === "End") setActive(count - 1);
+    else if (e.key === "Escape") setActive(null);
+    else return;
+    e.preventDefault();
+  };
+  const frame = {
+    tabIndex: 0,
+    role: "group",
+    "data-chart-open": active != null ? "" : undefined,
+    onKeyDown,
+    onBlur: () => setActive(null),
+    // A finger always "leaves" when it lifts, so only a mouse closes the box.
+    onPointerLeave: (e: ReactPointerEvent) => {
+      if (e.pointerType === "mouse") setActive(null);
+    },
+  } as const;
+  return { active, setActive, frame };
+}
+
+/** Where a pointer is inside an element, in its own pixels. */
+export function pointIn(e: ReactPointerEvent<Element>): { x: number; y: number } {
+  const box = e.currentTarget.getBoundingClientRect();
+  return { x: e.clientX - box.left, y: e.clientY - box.top };
+}
+
+/**
+ * The dark box for the mark at `x`, `y`. It sits above or below the mark, on
+ * whichever side has room, and never leaves the chart.
+ */
+export function ChartTip({
+  x,
+  y,
+  width,
+  height,
+  wide = 210,
+  gap = 14,
+  title,
+  figure,
+  children,
+}: {
+  x: number;
+  y: number;
+  /** Size of the chart the box floats over. */
+  width: number;
+  height: number;
+  wide?: number;
+  gap?: number;
+  title: ReactNode;
+  figure?: ReactNode;
+  children?: ReactNode;
+}) {
+  const left = Math.max(0, Math.min(width - wide, x - wide / 2));
+  const place = y < height / 2 ? { top: y + gap } : { bottom: height - y + gap };
+  return (
+    <div aria-live="polite">
+      <TipBox
+        title={title}
+        figure={figure}
+        className="pointer-events-none absolute z-20"
+        style={{ left, width: wide, ...place }}
+      >
         {children}
-      </div>
+      </TipBox>
     </div>
   );
 }
 
-export type Slice = { label: string; value: number; color: string };
-
-export function DonutWithLegend({
-  slices,
-  total,
-  totalLabel,
-  legend,
-  loading,
-  error,
-  empty,
-}: {
-  slices: Slice[];
-  total: number;
-  totalLabel: string;
-  legend: { color: string; label: string; value: number; pct: number }[];
-  loading: boolean;
-  error: string | null;
-  empty: boolean;
-}) {
-  if (loading) return <Loading />;
-  if (error) return <ErrorBox message={error} />;
-  if (empty) return <Empty />;
-
+/** A line inside the dark box: what it is, and the figure on the right. */
+export function TipLine({ label, children, on = false }: { label: ReactNode; children: ReactNode; on?: boolean }) {
   return (
-    <div className="flex flex-col items-center justify-center gap-4 flex-1">
-      <div className="w-44 h-44">
-        {/* unovis types `data` as a single Datum on VisSingleContainer, but a
-            donut consumes the full array — the runtime is happy, the types
-            just need a nudge. */}
-        <VisSingleContainer<Slice>
-          data={slices as unknown as Slice}
-          height="100%"
-        >
-          <VisDonut<Slice>
-            value={(d) => d.value}
-            color={(d) => d.color}
-            arcWidth={26}
-            centralLabel={`${total}`}
-            centralSubLabel={totalLabel}
-          />
-        </VisSingleContainer>
+    <div className={`flex justify-between gap-4 ${on ? "font-extrabold text-marigold" : ""}`}>
+      <span className="min-w-0">{label}</span>
+      <span className="font-bold whitespace-nowrap tabular-nums">{children}</span>
+    </div>
+  );
+}
+
+/** A mark's colour, darkened just enough to be read as text on `background`. */
+export function asText(color: string, background: string = PAPER.white, least = 4.5): string {
+  let c = color;
+  for (let t = 0.05; t <= 1 && contrast(c, background) < least; t += 0.05) c = mix(color, PAINT.ink, t);
+  return c;
+}
+
+/* ── Rings ─────────────────────────────────────────────────────────────── */
+
+/** A ring with its two shares listed beside it. */
+export function RingRow({
+  label,
+  total,
+  under,
+  parts,
+}: {
+  label: string;
+  total: number;
+  under: string;
+  parts: { label: string; value: number; color: string }[];
+}) {
+  // The last share is what is left, so the two always add up to 100.
+  const shares = parts.map((p) => Math.round((100 * p.value) / total));
+  shares[shares.length - 1] = 100 - shares.slice(0, -1).reduce((a, b) => a + b, 0);
+  return (
+    <div className="flex flex-wrap items-center gap-x-6 gap-y-4">
+      <div className="relative mx-auto max-w-[170px] flex-[0_1_132px] md:flex-[0_1_170px]">
+        <Ring
+          label={`${label}: ${parts.map((p, i) => `${p.label} ${p.value}, ${shares[i]}%`).join(". ")}`}
+          centre=""
+          size={170}
+          parts={parts}
+        />
+        {/* Written over the ring, not in it, so the words don't shrink with it. */}
+        <div aria-hidden className="absolute inset-0 flex flex-col items-center justify-center">
+          <span className="font-display text-[26px] leading-none md:text-[32px]">{total}</span>
+          <span className="text-[13px] leading-[1.1] font-semibold text-quiet">{under}</span>
+        </div>
       </div>
-      <ul className="flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-sm">
-        {legend.map((l) => (
-          <li key={l.label} className="flex items-center gap-2">
-            <span
-              className="w-3 h-3 rounded-sm flex-shrink-0"
-              style={{ background: l.color }}
-            />
-            <span className="text-ipl-sub">{l.label}</span>
-            <span className="font-semibold tabular-nums text-ipl-ink font-mono">
-              {l.value}
-            </span>
-            <span className="text-xs text-ipl-sub tabular-nums font-mono">
-              ({l.pct}%)
+      <ul className="grid flex-[1_1_170px] gap-3">
+        {parts.map((p, i) => (
+          <li key={p.label} className="flex items-center gap-2.5">
+            <span aria-hidden className="size-4 shrink-0" style={{ background: p.color }} />
+            <span className="text-[15px] leading-[1.25] font-bold">{p.label}</span>
+            <span className="ml-auto text-right">
+              <span className="font-display text-[26px] leading-none">{p.value}</span>
+              <span className="text-sm text-quiet"> {shares[i]}%</span>
             </span>
           </li>
         ))}
       </ul>
     </div>
-  );
-}
-
-export function SplitBar({
-  label,
-  pct,
-  numerator,
-  denominator,
-  color,
-  dim,
-  delay,
-}: {
-  label: string;
-  pct: number;
-  numerator: number;
-  denominator: number;
-  color: string;
-  dim?: boolean;
-  delay: number;
-}) {
-  return (
-    <div>
-      <div className="flex items-baseline justify-between text-xs mb-0.5">
-        <span className="text-ipl-sub">{label}</span>
-        <span className="tabular-nums text-ipl-ink font-mono">
-          <span className="font-semibold text-ipl-ink">{numerator}</span>
-          <span className="text-ipl-sub">/{denominator}</span>
-          {denominator > 0 && (
-            <span className="text-ipl-sub ml-1">
-              ({Math.round(pct)}%)
-            </span>
-          )}
-        </span>
-      </div>
-      <div className="relative h-1.5 bg-ipl-line2 rounded-full overflow-hidden">
-        <div
-          className="absolute inset-y-0 left-0 rounded-full animate-bar-x"
-          style={{
-            width: `${pct}%`,
-            background: color,
-            opacity: dim ? 0.5 : 1,
-            animationDelay: `${delay}ms`,
-          }}
-        />
-      </div>
-    </div>
-  );
-}
-
-export function Loading() {
-  return (
-    <div className="px-4 py-8 text-ipl-sub text-sm text-center">Loading…</div>
-  );
-}
-
-export function Empty({ message = "No data." }: { message?: string } = {}) {
-  return (
-    <div className="px-4 py-8 text-ipl-sub text-sm text-center">{message}</div>
-  );
-}
-
-export function ErrorBox({ message }: { message: string }) {
-  return (
-    <pre className="px-4 py-6 text-ipl-neg text-xs whitespace-pre-wrap">
-      {message}
-    </pre>
   );
 }

@@ -1,490 +1,229 @@
 "use client";
 
 import { useMemo, useState } from "react";
-import { useDuckQuery } from "@/lib/use-duck-query";
-import { teamShort } from "@/lib/teams";
-import { Card, Loading, Empty, ErrorBox } from "./chart-shell";
+import { AXIS, Dropdown, Note } from "@/components/poster";
+import { TeamBadge } from "@/components/team-badge";
+import { CHART, mix, PAPER, teamMark } from "@/lib/palette";
+import { plural } from "@/lib/format";
+import { LATEST_SEASON } from "@/lib/seasons";
+import { teamCity } from "@/lib/teams";
+import { usePhone } from "@/lib/use-phone";
+import { inningsShape, type InningsShape, type OverRuns } from "../analysis-data";
+import { overRunsFinding } from "../findings";
+import { asText, ChartSheet, ChartTip, TipLine, useActive, useWidth, type ChartProps } from "./chart-shell";
 
-type Row = { innings: number; team: string; runs_in_over: number };
+const ALL = "all";
 
-const ALL = "__all__";
-const C_1ST = "#004BA0";
-const C_2ND = "#D4171E";
-
-export function RunsPerOverInnings({ year }: { year: number }) {
-  const state = useDuckQuery<Row>(
-    `SELECT CAST(innings AS INTEGER) AS innings,
-            team,
-            CAST(SUM(total_runs) AS INTEGER) AS runs_in_over
-     FROM ball_by_ball
-     WHERE season = ${year}
-     GROUP BY match_number, innings, team, over
-     HAVING SUM(total_runs) IS NOT NULL`
-  );
-
-  const rows = state.status === "success" ? state.data : [];
+export function RunsPerOverInnings({ id, year, state }: ChartProps<OverRuns[]>) {
+  const [picked, setPicked] = useState<string>(ALL);
+  const rows = state.status === "success" ? state.data : null;
   const teams = useMemo(
-    () => [...new Set(rows.map((r) => r.team))].sort((a, b) => a.localeCompare(b)),
-    [rows]
+    () => [...new Set(rows?.map((r) => r.team))].sort((a, b) => a.localeCompare(b)),
+    [rows],
   );
-  const [team, setTeam] = useState<string>(ALL);
-  const [show1, setShow1] = useState(true);
-  const [show2, setShow2] = useState(true);
-
-  const filtered = useMemo(
-    () => (team === ALL ? rows : rows.filter((r) => r.team === team)),
-    [rows, team]
+  const team = teams.includes(picked) ? picked : ALL;
+  const shown = useMemo(
+    () => (rows ?? []).filter((r) => team === ALL || r.team === team),
+    [rows, team],
   );
-  const stats = useMemo(() => buildHistogram(filtered), [filtered]);
-
-  const selector = (
-    <select
-      value={team}
-      onChange={(e) => setTeam(e.target.value)}
-      className="text-sm border border-ipl-line rounded-md px-2 py-1 bg-ipl-surface text-ipl-ink"
-    >
-      <option value={ALL}>All Teams</option>
-      {teams.map((t) => (
-        <option key={t} value={t}>
-          {teamShort(t)}
-        </option>
-      ))}
-    </select>
-  );
-
   return (
-    <Card title="Runs per over — 1st vs 2nd innings" right={selector}>
-      {state.status === "loading" && <Loading />}
-      {state.status === "error" && <ErrorBox message={state.error.message} />}
-      {state.status === "success" && filtered.length === 0 && (
-        <Empty
-          message={
-            team === ALL ? "No data." : `No deliveries for ${teamShort(team)} this season.`
-          }
-        />
-      )}
-      {state.status === "success" && filtered.length > 0 && (
-        <>
-          <div className="flex items-center gap-3 sm:gap-6 text-xs mb-2">
-            <LegendToggle
-              color={C_1ST}
-              label="1st innings"
-              count={stats.n1}
-              active={show1}
-              onToggle={() => setShow1((v) => !v)}
-            />
-            <LegendToggle
-              color={C_2ND}
-              label="2nd innings"
-              count={stats.n2}
-              active={show2}
-              onToggle={() => setShow2((v) => !v)}
-            />
-          </div>
-          <div className="w-full aspect-[2/1] sm:aspect-auto sm:h-[360px]">
-            <HistogramSvg stats={stats} show1={show1} show2={show2} />
-          </div>
-          <StatsPanel stats={stats} />
-          <p className="text-xs text-ipl-sub mt-3">
-            Bar height = number of overs that produced exactly that many runs. Dashed
-            lines mark the mean for each innings.
-          </p>
-        </>
-      )}
-    </Card>
-  );
-}
-
-type Bin = { runs: number; c1: number; c2: number };
-type Stats = {
-  bins: Bin[];
-  max: number;
-  mean1: number;
-  mean2: number;
-  median1: number;
-  median2: number;
-  n1: number;
-  n2: number;
-  mode1: number;
-  mode2: number;
-  pct1Twelve: number;
-  pct2Twelve: number;
-};
-
-function buildHistogram(rows: Row[]): Stats {
-  if (rows.length === 0)
-    return {
-      bins: [],
-      max: 0,
-      mean1: 0,
-      mean2: 0,
-      median1: 0,
-      median2: 0,
-      n1: 0,
-      n2: 0,
-      mode1: 0,
-      mode2: 0,
-      pct1Twelve: 0,
-      pct2Twelve: 0,
-    };
-  const maxRuns = Math.max(...rows.map((r) => r.runs_in_over), 30);
-  const bins: Bin[] = Array.from({ length: maxRuns + 1 }, (_, i) => ({
-    runs: i,
-    c1: 0,
-    c2: 0,
-  }));
-  const vals1: number[] = [];
-  const vals2: number[] = [];
-  for (const r of rows) {
-    const b = bins[r.runs_in_over];
-    if (!b) continue;
-    if (r.innings === 1) {
-      b.c1 += 1;
-      vals1.push(r.runs_in_over);
-    } else if (r.innings === 2) {
-      b.c2 += 1;
-      vals2.push(r.runs_in_over);
-    }
-  }
-  const max = Math.max(...bins.map((b) => Math.max(b.c1, b.c2)), 1);
-
-  const mean = (xs: number[]) => (xs.length ? xs.reduce((a, b) => a + b, 0) / xs.length : 0);
-  const median = (xs: number[]) => {
-    if (xs.length === 0) return 0;
-    const s = [...xs].sort((a, b) => a - b);
-    const m = Math.floor(s.length / 2);
-    return s.length % 2 === 0 ? (s[m - 1] + s[m]) / 2 : s[m];
-  };
-  const mode = (counts: number[]) => {
-    let best = 0;
-    let arg = 0;
-    for (let i = 0; i < counts.length; i += 1) {
-      if (counts[i] > best) {
-        best = counts[i];
-        arg = i;
-      }
-    }
-    return arg;
-  };
-  const pctAtLeast = (xs: number[], k: number) =>
-    xs.length ? xs.filter((v) => v >= k).length / xs.length : 0;
-
-  return {
-    bins,
-    max,
-    mean1: mean(vals1),
-    mean2: mean(vals2),
-    median1: median(vals1),
-    median2: median(vals2),
-    n1: vals1.length,
-    n2: vals2.length,
-    mode1: mode(bins.map((b) => b.c1)),
-    mode2: mode(bins.map((b) => b.c2)),
-    pct1Twelve: pctAtLeast(vals1, 12),
-    pct2Twelve: pctAtLeast(vals2, 12),
-  };
-}
-
-function HistogramSvg({
-  stats,
-  show1,
-  show2,
-}: {
-  stats: Stats;
-  show1: boolean;
-  show2: boolean;
-}) {
-  const { bins, max, mean1, mean2 } = stats;
-  const w = 720;
-  const h = 360;
-  const pad = { t: 16, r: 16, b: 40, l: 40 };
-  const innerW = w - pad.l - pad.r;
-  const innerH = h - pad.t - pad.b;
-  const xMax = bins.length;
-  const slot = innerW / xMax;
-  const barW = Math.max(2, slot * 0.9);
-  const xBar = (i: number) => pad.l + i * slot + (slot - barW) / 2;
-  const meanX = (v: number) => pad.l + (v / xMax) * innerW + slot / 2;
-  const yScale = (v: number) => pad.t + innerH - (v / max) * innerH;
-  const baseY = pad.t + innerH;
-
-  const xTicks = bins.map((b) => b.runs).filter((r) => r % 2 === 0);
-  const yTicks = niceTicks(max, 5);
-
-  return (
-    <svg viewBox={`0 0 ${w} ${h}`} className="w-full h-full" preserveAspectRatio="xMidYMid meet">
-      {yTicks.map((t) => (
-        <g key={`y-${t}`}>
-          <line
-            x1={pad.l}
-            x2={w - pad.r}
-            y1={yScale(t)}
-            y2={yScale(t)}
-            stroke="#e4e4e7"
-            strokeWidth={1}
+    <ChartSheet
+      id={id}
+      name="Runs in an over"
+      title={rows && overRunsFinding(shown, team === ALL ? null : team, year < LATEST_SEASON)}
+      state={state}
+      empty={{ when: (r) => r.length === 0, line: "There are no overs to show yet." }}
+      strips={9}
+      right={
+        teams.length > 0 && (
+          <Dropdown
+            dark
+            label="Team"
+            value={team}
+            onChange={setPicked}
+            options={[
+              { value: ALL, label: "All teams" },
+              ...teams.map((t) => ({ value: t, label: teamCity(t), icon: <TeamBadge team={t} size={22} /> })),
+            ]}
           />
-          <text
-            x={pad.l - 6}
-            y={yScale(t) + 4}
-            textAnchor="end"
-            fontSize={11}
-            fill="#71717a"
-          >
-            {t}
-          </text>
-        </g>
-      ))}
-
-      {show1 &&
-        bins.map((b, i) =>
-          b.c1 > 0 ? (
-            <rect
-              key={`b1-${i}`}
-              x={xBar(i)}
-              y={yScale(b.c1)}
-              width={barW}
-              height={Math.max(0, baseY - yScale(b.c1))}
-              fill={C_1ST}
-              fillOpacity={0.35}
-              stroke={C_1ST}
-              strokeWidth={1.25}
-              shapeRendering="crispEdges"
-            />
-          ) : null
-        )}
-      {show2 &&
-        bins.map((b, i) =>
-          b.c2 > 0 ? (
-            <rect
-              key={`b2-${i}`}
-              x={xBar(i)}
-              y={yScale(b.c2)}
-              width={barW}
-              height={Math.max(0, baseY - yScale(b.c2))}
-              fill={C_2ND}
-              fillOpacity={0.35}
-              stroke={C_2ND}
-              strokeWidth={1.25}
-              shapeRendering="crispEdges"
-            />
-          ) : null
-        )}
-
-      {show1 && mean1 > 0 && (
-        <MeanLine
-          x={meanX(mean1)}
-          top={pad.t}
-          bottom={pad.t + innerH}
-          color={C_1ST}
-        />
-      )}
-      {show2 && mean2 > 0 && (
-        <MeanLine
-          x={meanX(mean2)}
-          top={pad.t}
-          bottom={pad.t + innerH}
-          color={C_2ND}
-        />
-      )}
-
-      <line
-        x1={pad.l}
-        x2={w - pad.r}
-        y1={pad.t + innerH}
-        y2={pad.t + innerH}
-        stroke="#a1a1aa"
-        strokeWidth={1}
-      />
-      {xTicks.map((t) => (
-        <text
-          key={`x-${t}`}
-          x={pad.l + (t / xMax) * innerW + slot / 2}
-          y={pad.t + innerH + 16}
-          textAnchor="middle"
-          fontSize={11}
-          fill="#52525b"
-        >
-          {t}
-        </text>
-      ))}
-      <text
-        x={pad.l + innerW / 2}
-        y={h - 6}
-        textAnchor="middle"
-        fontSize={12}
-        fill="#52525b"
-      >
-        Runs in over
-      </text>
-    </svg>
-  );
-}
-
-function StatsPanel({ stats }: { stats: Stats }) {
-  const meanDelta = stats.mean2 - stats.mean1;
-  const insight =
-    stats.n1 === 0 || stats.n2 === 0
-      ? "Single-innings sample only."
-      : Math.abs(meanDelta) < 0.05
-        ? "Run-rates virtually identical across innings."
-        : meanDelta > 0
-          ? `Chases score ${meanDelta.toFixed(2)} more rpo on average — pressure tilts batting hands.`
-          : `Setters score ${Math.abs(meanDelta).toFixed(2)} more rpo on average — chases throttle the rate.`;
-
-  return (
-    <div className="mt-3 rounded-lg border border-ipl-line bg-ipl-line2/30 px-4 py-3">
-      <div className="grid grid-cols-3 gap-3 sm:gap-6">
-        <StatBlock
-          title="Mean rpo (dashed)"
-          color1={C_1ST}
-          color2={C_2ND}
-          v1={stats.mean1.toFixed(2)}
-          v2={stats.mean2.toFixed(2)}
-        />
-        <StatBlock
-          title="Median runs/over"
-          color1={C_1ST}
-          color2={C_2ND}
-          v1={stats.median1.toFixed(0)}
-          v2={stats.median2.toFixed(0)}
-        />
-        <StatBlock
-          title="≥ 12-run overs"
-          color1={C_1ST}
-          color2={C_2ND}
-          v1={`${Math.round(stats.pct1Twelve * 100)}%`}
-          v2={`${Math.round(stats.pct2Twelve * 100)}%`}
-        />
-      </div>
-      <p className="text-xs text-ipl-sub mt-3">{insight}</p>
-    </div>
-  );
-}
-
-function StatBlock({
-  title,
-  v1,
-  v2,
-  color1,
-  color2,
-}: {
-  title: string;
-  v1: string;
-  v2: string;
-  color1: string;
-  color2: string;
-}) {
-  return (
-    <div>
-      <div className="text-[10px] font-semibold uppercase tracking-wider text-ipl-sub mb-1.5 min-h-[2.4em] leading-tight">
-        {title}
-      </div>
-      <div className="flex flex-col gap-1 tabular-nums">
-        <StatRow color={color1} innings="1st" value={v1} />
-        <StatRow color={color2} innings="2nd" value={v2} />
-      </div>
-    </div>
-  );
-}
-
-function StatRow({
-  color,
-  innings,
-  value,
-}: {
-  color: string;
-  innings: string;
-  value: string;
-}) {
-  return (
-    <div className="flex items-baseline gap-2">
-      <span
-        className="inline-block w-2.5 h-2.5 rounded-sm shrink-0 translate-y-[1px]"
-        style={{ background: color }}
-      />
-      <span className="text-[10px] uppercase tracking-wider text-ipl-sub font-semibold w-7">
-        {innings}
-      </span>
-      <span style={{ color }} className="text-base font-semibold">
-        {value}
-      </span>
-    </div>
-  );
-}
-
-function MeanLine({
-  x,
-  top,
-  bottom,
-  color,
-}: {
-  x: number;
-  top: number;
-  bottom: number;
-  color: string;
-}) {
-  return (
-    <g>
-      <line
-        x1={x}
-        x2={x}
-        y1={top}
-        y2={bottom}
-        stroke={color}
-        strokeWidth={1.5}
-        strokeDasharray="4 3"
-      />
-      <polygon
-        points={`${x - 4},${top - 7} ${x + 4},${top - 7} ${x},${top - 1}`}
-        fill={color}
-      />
-    </g>
-  );
-}
-
-function LegendToggle({
-  color,
-  label,
-  count,
-  active,
-  onToggle,
-}: {
-  color: string;
-  label: string;
-  count: number;
-  active: boolean;
-  onToggle: () => void;
-}) {
-  return (
-    <button
-      type="button"
-      onClick={onToggle}
-      aria-pressed={active}
-      className={
-        "inline-flex items-center gap-1.5 rounded-md px-1.5 py-0.5 transition-opacity cursor-pointer " +
-        (active ? "" : "opacity-40")
+        )
       }
     >
-      <span
-        className="w-3 h-3 rounded-sm border"
-        style={{
-          background: active ? color : "transparent",
-          borderColor: color,
-        }}
-      />
-      <span className="text-ipl-ink">{label}</span>
-      <span className="text-ipl-soft tabular-nums">({count})</span>
-    </button>
+      {() => <Histogram rows={shown} team={team === ALL ? null : team} />}
+    </ChartSheet>
   );
 }
 
-function niceTicks(max: number, count: number): number[] {
-  if (max <= 0) return [0];
-  const step = Math.ceil(max / count);
-  const ticks: number[] = [];
-  for (let i = 0; i <= count; i++) {
-    const v = i * step;
-    if (v <= max + step / 2) ticks.push(v);
-  }
-  return ticks;
+function Histogram({ rows, team }: { rows: OverRuns[]; team: string | null }) {
+  const [on, setOn] = useState<[boolean, boolean]>([true, true]);
+  const shapes = useMemo(() => [inningsShape(rows, 1), inningsShape(rows, 2)] as const, [rows]);
+  const colors = team
+    ? ([teamMark(team), mix(teamMark(team), PAPER.white, 0.5)] as const)
+    : ([CHART.violet, CHART.amber] as const);
+  const text = colors.map((c) => asText(c, PAPER.light));
+  const gap = shapes[1].average - shapes[0].average;
+  return (
+    <>
+      <Bars shapes={shapes} colors={colors} on={on} />
+      <div className="flex flex-wrap gap-x-3 gap-y-0">
+        {(["First innings", "Second innings"] as const).map((name, i) => (
+          <button
+            key={name}
+            type="button"
+            aria-pressed={on[i]}
+            title={on[i] ? "Hide these bars" : "Show these bars"}
+            onClick={() => setOn((v) => (i === 0 ? [!v[0], v[1]] : [v[0], !v[1]]))}
+            className={`-ml-1 inline-flex min-h-11 cursor-pointer items-center gap-[7px] px-1 text-sm font-semibold hover:underline md:min-h-9 ${
+              on[i] ? "" : "text-quiet line-through"
+            }`}
+          >
+            <span
+              aria-hidden
+              className="size-3.5 shrink-0"
+              style={on[i] ? { background: colors[i] } : { boxShadow: `inset 0 0 0 2px ${colors[i]}` }}
+            />
+            {name}, {plural(shapes[i].overs, "over")}
+          </button>
+        ))}
+      </div>
+      <dl className="mt-1 grid grid-cols-3 gap-3 bg-pale-light px-3.5 py-3">
+        {[
+          { label: "Average an over", value: (s: InningsShape) => s.average.toFixed(2) },
+          { label: "Median over", value: (s: InningsShape) => String(s.median) },
+          { label: "Overs of 12 or more", value: (s: InningsShape) => `${Math.round(100 * s.big)}%` },
+        ].map((d) => (
+          <div key={d.label}>
+            <dt className="text-sm leading-[1.25] font-bold">{d.label}</dt>
+            <dd className="font-display flex flex-wrap gap-x-3.5 text-[27px] leading-none">
+              {shapes.map((s, i) => (
+                <span key={i} style={{ color: text[i] }}>
+                  <span className="sr-only">{i ? "Second innings " : "First innings "}</span>
+                  {d.value(s)}
+                </span>
+              ))}
+            </dd>
+          </div>
+        ))}
+      </dl>
+      <Note>
+        {Math.abs(gap) < 0.05
+          ? "Both innings scored at the same rate."
+          : `Teams batting ${gap < 0 ? "first" : "second"} scored ${Math.abs(gap).toFixed(2)} more an over.`}
+      </Note>
+    </>
+  );
+}
+
+function Bars({
+  shapes,
+  colors,
+  on,
+}: {
+  shapes: readonly [InningsShape, InningsShape];
+  colors: readonly [string, string];
+  on: [boolean, boolean];
+}) {
+  const [ref, width] = useWidth();
+  const phone = usePhone();
+  const bins = Math.max(shapes[0].counts.length, shapes[1].counts.length, 31);
+  const { active, setActive, frame } = useActive(bins);
+  const seen = shapes.filter((_, i) => on[i]);
+  const most = Math.max(1, ...seen.flatMap((s) => s.counts));
+  // Four even steps up to just above the longest bar.
+  const unit = most > 40 ? 5 : 1;
+  const step = Math.ceil(most / 4 / unit) * unit;
+  const top = 4 * step;
+  // Drawn 600 by 390 units, or 330 by 300 on a phone.
+  const height = Math.min(455, (phone ? 300 / 330 : 390 / 600) * width);
+  const k = height / (phone ? 300 : 390);
+  const floor = height - 32 * k;
+  const left = 34 * k;
+  const right = width - 6 * k;
+  const slot = (right - left) / bins;
+  const y = (n: number) => 30 * k + (floor - 30 * k) * (1 - n / top);
+  const text = (size: number) => Math.max(13, Math.round(size * k));
+  /** The middle of the slot for this many runs, so an average lands between bars. */
+  const x = (runs: number) => left + (runs + 0.5) * slot;
+  const count = (i: number, runs: number) => shapes[i].counts[runs] ?? 0;
+  const higher = shapes[0].average >= shapes[1].average ? 0 : 1;
+  return (
+    <div
+      {...frame}
+      ref={ref}
+      aria-label="How many overs went for each number of runs. Use the arrow keys to read the bars."
+      className="relative"
+      style={{ minHeight: height }}
+    >
+      {width > 0 && (
+        <svg aria-hidden width={width} height={height} className="block">
+          {Array.from({ length: Math.round(top / step) + 1 }, (_, i) => i * step).map((g) => (
+            <g key={g}>
+              <line x1={left} x2={right} y1={y(g)} y2={y(g)} stroke={CHART.grid} />
+              <text {...AXIS} x={left - 6 * k} y={y(g) + 4 * k} textAnchor="end" fontSize={text(13)}>{g}</text>
+            </g>
+          ))}
+          {Array.from({ length: bins }, (_, runs) => (
+            <g key={runs} onPointerEnter={() => setActive(runs)} onPointerDown={() => setActive(runs)}>
+              <rect
+                x={left + runs * slot}
+                y={30 * k}
+                width={slot}
+                height={height - 30 * k}
+                fill={active === runs ? PAPER.light : "transparent"}
+              />
+              {on.map(
+                (show, i) =>
+                  show && (
+                    <rect
+                      key={i}
+                      className="animate-bar-y [transform-box:fill-box]"
+                      x={left + runs * slot + slot * (on[0] && on[1] ? 0.05 + 0.45 * i : 0.12)}
+                      y={y(count(i, runs))}
+                      width={slot * (on[0] && on[1] ? 0.43 : 0.76)}
+                      height={y(0) - y(count(i, runs))}
+                      fill={colors[i]}
+                    />
+                  ),
+              )}
+              {runs % 5 === 0 && (
+                <text {...AXIS} x={x(runs)} y={floor + 20 * k} textAnchor="middle" fontSize={text(13)}>{runs}</text>
+              )}
+            </g>
+          ))}
+          {shapes.map(
+            (s, i) =>
+              on[i] &&
+              s.overs > 0 && (
+                <g key={i} pointerEvents="none">
+                  <line x1={x(s.average)} x2={x(s.average)} y1={14 * k} y2={y(0)} stroke={asText(colors[i], PAPER.white, 3)} strokeWidth={2} strokeDasharray="5 4" />
+                  <text
+                    {...AXIS}
+                    x={x(s.average) + (i === higher ? 5 : -5) * k}
+                    y={18 * k}
+                    textAnchor={i === higher ? "start" : "end"}
+                    fontSize={text(14)}
+                    fontWeight={800}
+                    fill={asText(colors[i])}
+                  >
+                    {s.average.toFixed(2)} average
+                  </text>
+                </g>
+              ),
+          )}
+        </svg>
+      )}
+      {active != null && (
+        <ChartTip
+          x={x(active)}
+          y={y(Math.max(...on.map((show, i) => (show ? count(i, active) : 0))))}
+          width={width}
+          height={height}
+          title={`Overs that went for ${plural(active, "run")}`}
+        >
+          {on[0] && <TipLine label="First innings">{count(0, active)}</TipLine>}
+          {on[1] && <TipLine label="Second innings">{count(1, active)}</TipLine>}
+        </ChartTip>
+      )}
+    </div>
+  );
 }

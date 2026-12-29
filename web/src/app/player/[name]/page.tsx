@@ -5,6 +5,7 @@ export default async function PlayerPage({
 }: {
   params: Promise<{ name: string }>;
 }) {
-  const { name } = await params;
-  return <PlayerContent name={decodeURIComponent(name)} />;
+  const name = decodeURIComponent((await params).name);
+  // The key starts each player afresh, so the last one's filters don't linger.
+  return <PlayerContent key={name} name={name} />;
 }

@@ -160,3 +160,26 @@ export function venueStadium(name: string): string {
   const idx = canonical.lastIndexOf(",");
   return idx === -1 ? canonical.trim() : canonical.slice(0, idx).trim();
 }
+
+/** Grounds whose full name is too long for a table or a title. */
+const SHORT_GROUND: Record<string, string> = {
+  "Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium": "Ekana Cricket Stadium",
+  "Dr DY Patil Sports Academy": "DY Patil Stadium",
+  "Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium": "ACA-VDCA Stadium",
+  "Himachal Pradesh Cricket Association Stadium": "HPCA Stadium",
+  "JSCA International Stadium Complex": "JSCA Stadium",
+  "Maharaja Yadavindra Singh International Cricket Stadium": "Yadavindra Singh Stadium",
+  "Maharashtra Cricket Association Stadium": "MCA Stadium",
+  "Punjab Cricket Association IS Bindra Stadium": "IS Bindra Stadium",
+  "Punjab Cricket Association Stadium": "IS Bindra Stadium",
+  "Rajiv Gandhi International Stadium": "Rajiv Gandhi Stadium",
+  "Saurashtra Cricket Association Stadium": "Saurashtra Stadium",
+  "Shaheed Veer Narayan Singh International Stadium": "Veer Narayan Singh Stadium",
+  "Vidarbha Cricket Association Stadium": "Vidarbha Stadium",
+};
+
+/** The stadium without its city, shortened to what people call it. */
+export function groundName(name: string): string {
+  const stadium = venueStadium(name);
+  return SHORT_GROUND[stadium] ?? stadium;
+}

@@ -1,14 +1,16 @@
-import { SiteHeader } from "@/components/site-header";
+import type { Metadata } from "next";
+import type { ReactNode } from "react";
+import { SiteShell } from "@/components/site-shell";
 
-export default function PlayerLayout({
-  children,
+export async function generateMetadata({
+  params,
 }: {
-  children: React.ReactNode;
-}) {
-  return (
-    <>
-      <SiteHeader />
-      <main className="max-w-[1320px] mx-auto px-6 py-5 w-full">{children}</main>
-    </>
-  );
+  params: Promise<{ name: string }>;
+}): Promise<Metadata> {
+  const name = decodeURIComponent((await params).name);
+  return { title: name, description: `Every IPL season, innings and wicket of ${name}.` };
+}
+
+export default function Layout({ children }: { children: ReactNode }) {
+  return <SiteShell>{children}</SiteShell>;
 }

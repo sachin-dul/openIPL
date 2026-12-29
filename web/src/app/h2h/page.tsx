@@ -1,13 +1,16 @@
 import { Suspense } from "react";
+import { LoadingStrips, PageBody } from "@/components/poster";
 import { H2HContent } from "./h2h-content";
+
+export const metadata = { title: "Head to head" };
 
 export default function H2HPage() {
   return (
     <Suspense
       fallback={
-        <div className="px-4 py-12 text-zinc-500 text-sm text-center">
-          Loading…
-        </div>
+        <PageBody>
+          <LoadingStrips />
+        </PageBody>
       }
     >
       <H2HContent />

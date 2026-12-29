@@ -1,397 +1,172 @@
 "use client";
 
-import { useState } from "react";
-import { useDuckQuery } from "@/lib/use-duck-query";
-import { teamShort } from "@/lib/teams";
-import { TeamBadge } from "@/components/team-badge";
-import { Card, Loading, Empty, ErrorBox } from "./chart-shell";
+import { useEffect, useRef, useState } from "react";
+import { Named } from "@/components/poster";
+import { contrast, mix, PAINT, PAPER } from "@/lib/palette";
+import { plural, signed } from "@/lib/format";
+import { teamCity, teamShort } from "@/lib/teams";
+import { PHASE_NAME, type Phase, type Rhythm } from "../analysis-data";
+import { overWord, rhythmFinding } from "../findings";
+import { ChartSheet, ChartTip, TipLine, useActive, useWidth, type ChartProps } from "./chart-shell";
 
-type Row = { team: string; over: number; avg_runs: number; n: number };
+const OVERS = Array.from({ length: 20 }, (_, i) => i + 1);
+const phaseOf = (over: number): Phase => (over <= 6 ? "powerplay" : over <= 15 ? "middle" : "death");
+const HEAD = 33;
+const ROW = 39;
 
-type HoverInfo = {
-  team: string;
-  over: number;
-  avg: number | null;
-  n: number | null;
-  teamAvg: number | null;
-  overAvg: number | null;
-  x: number;
-  y: number;
-  placeAbove: boolean;
-};
-
-const PHASE_FOR_OVER = (o: number): string => {
-  if (o <= 6) return "Powerplay";
-  if (o <= 15) return "Middle";
-  return "Death";
-};
-
-export function TeamDnaHeatmap({ year }: { year: number }) {
-  const state = useDuckQuery<Row>(
-    `WITH per_match_over AS (
-       SELECT match_number, innings, team, over, SUM(total_runs) AS runs
-       FROM ball_by_ball
-       WHERE season = ${year}
-       GROUP BY match_number, innings, team, over
-     )
-     SELECT team,
-            CAST(over AS INTEGER) AS over,
-            CAST(AVG(runs) AS DOUBLE) AS avg_runs,
-            CAST(COUNT(*) AS BIGINT) AS n
-     FROM per_match_over
-     WHERE over BETWEEN 1 AND 20
-     GROUP BY team, over`
-  );
-
-  const rows = state.status === "success" ? state.data : [];
-  const grid = buildGrid(rows);
-  const [hover, setHover] = useState<HoverInfo | null>(null);
-
+export function TeamDnaHeatmap({ id, state }: ChartProps<Rhythm>) {
   return (
-    <Card title="Scoring Rhythm — Avg runs per over by team">
-      {state.status === "loading" && <Loading />}
-      {state.status === "error" && <ErrorBox message={state.error.message} />}
-      {state.status === "success" && grid.teams.length === 0 && <Empty />}
-      {state.status === "success" && grid.teams.length > 0 && (
-        <div className="relative">
-          <div style={{ overflowX: "auto", overflowY: "visible" }}>
-            <div
-              className="grid gap-px text-[10px] min-w-[640px]"
-              style={{
-                gridTemplateColumns: `minmax(120px,auto) repeat(20, minmax(28px,1fr))`,
-              }}
-            >
-              <div />
-              {Array.from({ length: 20 }, (_, i) => i + 1).map((o) => (
-                <div
-                  key={`h-${o}`}
-                  className="text-center font-medium text-ipl-sub pb-1 tabular-nums"
-                >
-                  {o}
-                </div>
-              ))}
-
-              {grid.teams.map((team) => (
-                <RowFragment
-                  key={team}
-                  team={team}
-                  cells={grid.byTeam[team]}
-                  teamAvg={grid.teamAvg[team] ?? 0}
-                  overAvg={grid.overAvg}
-                  min={grid.min}
-                  max={grid.max}
-                  onHover={setHover}
-                  hoverKey={hover ? `${hover.team}-${hover.over}` : null}
-                />
-              ))}
-            </div>
-
-            <Legend min={grid.min} max={grid.max} />
-          </div>
-
-          {hover && <HoverCard info={hover} />}
-        </div>
-      )}
-    </Card>
-  );
-}
-
-function HoverCard({ info }: { info: HoverInfo }) {
-  const phase = PHASE_FOR_OVER(info.over);
-  const phaseColor =
-    phase === "Powerplay" ? "#2563eb" : phase === "Middle" ? "#ca8a04" : "#dc2626";
-  const vsTeam =
-    info.avg != null && info.teamAvg != null ? info.avg - info.teamAvg : null;
-  const vsOver =
-    info.avg != null && info.overAvg != null ? info.avg - info.overAvg : null;
-
-  const transform = info.placeAbove
-    ? "translate(-50%, calc(-100% - 8px))"
-    : "translate(-50%, 8px)";
-
-  return (
-    <div
-      className="absolute pointer-events-none z-10"
-      style={{
-        left: info.x,
-        top: info.y,
-        transform,
-        background: "#fff",
-        border: "1px solid #e5e7eb",
-        borderRadius: 6,
-        padding: "8px 11px",
-        fontSize: 11,
-        boxShadow: "0 4px 14px rgba(0,0,0,0.10)",
-        whiteSpace: "nowrap",
-        minWidth: 200,
-      }}
+    <ChartSheet
+      id={id}
+      name="Scoring rhythm, over by over"
+      title={state.status === "success" ? rhythmFinding(state.data) : null}
+      state={state}
+      empty={{ when: (r) => r.teams.length === 0, line: "There are no overs to show yet." }}
+      strips={10}
     >
-      <div
-        style={{
-          display: "flex",
-          alignItems: "center",
-          justifyContent: "space-between",
-          gap: 12,
-          marginBottom: 4,
-        }}
-      >
-        <span style={{ fontWeight: 600, color: "#111827" }}>{info.team}</span>
-        <span
-          style={{
-            fontSize: 9,
-            fontWeight: 600,
-            textTransform: "uppercase",
-            letterSpacing: "0.04em",
-            color: phaseColor,
-            background: `${phaseColor}1a`,
-            padding: "1px 6px",
-            borderRadius: 3,
-          }}
-        >
-          {phase}
-        </span>
-      </div>
-      <div style={{ color: "#374151", marginBottom: 4 }}>
-        Over <span style={{ fontWeight: 600 }}>{info.over}</span>
-      </div>
-      {info.avg != null ? (
-        <>
-          <div
-            style={{
-              fontSize: 14,
-              fontWeight: 700,
-              color: "#111827",
-              fontVariantNumeric: "tabular-nums",
-              lineHeight: 1.1,
-              marginBottom: 4,
-            }}
-          >
-            {info.avg.toFixed(2)}{" "}
-            <span style={{ fontSize: 10, fontWeight: 500, color: "#6b7280" }}>
-              runs/over
-            </span>
-          </div>
-          <div
-            style={{
-              display: "grid",
-              gridTemplateColumns: "auto auto",
-              columnGap: 10,
-              rowGap: 1,
-              color: "#6b7280",
-              fontVariantNumeric: "tabular-nums",
-            }}
-          >
-            <span>vs team avg</span>
-            <DeltaSpan delta={vsTeam} />
-            <span>vs league at over {info.over}</span>
-            <DeltaSpan delta={vsOver} />
-            <span>sample size</span>
-            <span style={{ color: "#374151", textAlign: "right" }}>
-              {info.n} {info.n === 1 ? "match" : "matches"}
-            </span>
-          </div>
-        </>
-      ) : (
-        <div style={{ color: "#9ca3af" }}>no data</div>
-      )}
-    </div>
+      {(r) => <Grid rhythm={r} />}
+    </ChartSheet>
   );
 }
 
-function DeltaSpan({ delta }: { delta: number | null }) {
-  if (delta == null) {
-    return <span style={{ color: "#9ca3af", textAlign: "right" }}>—</span>;
+/** Pale to yellow to red to aubergine, with text that reads on every shade. */
+const STOPS = [PAPER.light, PAINT.marigold, PAINT.red, PAINT.ink];
+const AT = [0, 0.45, 0.8, 1];
+function shade(t: number): { background: string; color: string } {
+  const i = t < AT[1] ? 0 : t < AT[2] ? 1 : 2;
+  let background = mix(STOPS[i], STOPS[i + 1], (t - AT[i]) / (AT[i + 1] - AT[i]));
+  // No text colour reads well on one stretch of orange, so step off it.
+  while (contrast(PAINT.ink, background) < 4.6 && contrast(PAPER.white, background) < 4.6) {
+    background = mix(background, PAINT.marigold, 0.04);
   }
-  const sign = delta > 0 ? "+" : "";
-  const color = delta > 0.05 ? "#16a34a" : delta < -0.05 ? "#dc2626" : "#6b7280";
-  return (
-    <span style={{ color, textAlign: "right", fontWeight: 600 }}>
-      {sign}
-      {delta.toFixed(2)}
-    </span>
-  );
+  return { background, color: contrast(PAPER.white, background) >= 4.6 ? PAPER.white : PAINT.ink };
 }
 
-function RowFragment({
-  team,
-  cells,
-  teamAvg,
-  overAvg,
-  min,
-  max,
-  onHover,
-  hoverKey,
-}: {
-  team: string;
-  cells: (Row | undefined)[];
-  teamAvg: number;
-  overAvg: number[];
-  min: number;
-  max: number;
-  onHover: (info: HoverInfo | null) => void;
-  hoverKey: string | null;
-}) {
+function Grid({ rhythm: r }: { rhythm: Rhythm }) {
+  const [ref, width] = useWidth();
+  const scroller = useRef<HTMLDivElement>(null);
+  const [scrolled, setScrolled] = useState(0);
+  const { active, setActive, frame } = useActive(r.teams.length * 20, 20);
+  const wide = Math.max(width, 940);
+  /** Width of the column with the teams. */
+  const name = wide / 10;
+  const cell = (wide - name) / 20;
+  const [row, col] = active == null ? [0, 0] : [Math.floor(active / 20), active % 20];
+  const team = r.teams[row];
+  const open = active == null ? null : r.cell(team, col + 1);
+  const height = HEAD + ROW * r.teams.length;
+
+  // Keep the open cell in view when the arrow keys move past the edge.
+  useEffect(() => {
+    const el = scroller.current;
+    if (active == null || !el || el.scrollWidth <= el.clientWidth) return;
+    const x = name + (active % 20) * cell;
+    if (x + cell > el.scrollLeft + el.clientWidth) el.scrollLeft = x + cell - el.clientWidth;
+    else if (x - name < el.scrollLeft) el.scrollLeft = x - name;
+  }, [active, cell, name]);
+
+  const share = (v: number) => (r.max > r.min ? (v - r.min) / (r.max - r.min) : 0);
   return (
     <>
-      <div className="flex items-center gap-2 text-xs text-ipl-ink font-medium pr-3">
-        <TeamBadge team={team} size="xs" />
-        <span className="truncate">{teamShort(team)}</span>
-      </div>
-      {cells.map((c, i) => {
-        const over = i + 1;
-        const v = c?.avg_runs ?? null;
-        const bg =
-          v == null ? "#f4f4f5" : ylOrRd((v - min) / Math.max(1e-6, max - min));
-        const fg = v != null && (v - min) / Math.max(1e-6, max - min) > 0.6 ? "#fff" : "#27272a";
-        const key = `${team}-${over}`;
-        const isHover = hoverKey === key;
-        return (
-          <div
-            key={key}
-            className="h-7 rounded-sm flex items-center justify-center tabular-nums cursor-pointer"
-            style={{
-              background: bg,
-              color: fg,
-              fontSize: 10,
-              outline: isHover ? "2px solid #111827" : "none",
-              outlineOffset: isHover ? "-1px" : "0",
-              transform: isHover ? "scale(1.04)" : "none",
-              transformOrigin: over === 20 ? "right center" : over === 1 ? "left center" : "center",
-              transition: "transform 80ms",
-              position: "relative",
-              zIndex: isHover ? 1 : 0,
-            }}
-            onMouseEnter={(e) => {
-              // Walk up: cell → grid → scroll wrapper → outer relative div
-              // (the HoverCard's positioning context).
-              const containerEl = e.currentTarget.parentElement
-                ?.parentElement?.parentElement as HTMLElement | null;
-              const containerR = containerEl?.getBoundingClientRect();
-              const cellR = e.currentTarget.getBoundingClientRect();
-              const rawX = containerR
-                ? cellR.left - containerR.left + cellR.width / 2
-                : cellR.left;
-              // Keep the tooltip (≈220px wide, anchored via translate(-50%))
-              // inside the outer container so it can't trigger the scroll
-              // wrapper's overflow at the right edge.
-              const xRel = containerR
-                ? Math.min(Math.max(rawX, 110), containerR.width - 110)
-                : rawX;
-              const cellMidY = cellR.top + cellR.height / 2;
-              const containerMidY = containerR
-                ? containerR.top + containerR.height / 2
-                : cellMidY;
-              const placeAbove = cellMidY > containerMidY;
-              const yRel = containerR
-                ? (placeAbove ? cellR.top : cellR.bottom) - containerR.top
-                : cellR.top;
-              onHover({
-                team,
-                over,
-                avg: v,
-                n: c?.n ?? null,
-                teamAvg,
-                overAvg: overAvg[i] ?? null,
-                x: xRel,
-                y: yRel,
-                placeAbove,
-              });
-            }}
-            onMouseLeave={() => onHover(null)}
+      <div
+        {...frame}
+        ref={ref}
+        aria-label="Average runs in each over for each team. Use the arrow keys to read the cells."
+        className="relative"
+      >
+        <div
+          ref={scroller}
+          className="sleek-scroll overflow-x-auto"
+          onScroll={(e) => setScrolled(e.currentTarget.scrollLeft)}
+        >
+          <table
+            className="table-fixed border-separate border-spacing-0 text-sm tabular-nums"
+            style={{ width: width ? wide : "100%", minWidth: 940 }}
           >
-            {v != null ? v.toFixed(1) : ""}
-          </div>
-        );
-      })}
+            <caption className="sr-only">Average runs in each over, fastest team first</caption>
+            <colgroup>
+              <col style={{ width: name }} />
+            </colgroup>
+            <thead>
+              <tr>
+                <th scope="col" className="sticky left-0 z-10 bg-pale px-2 text-left text-sm font-extrabold" style={{ height: HEAD }}>
+                  Team
+                </th>
+                {OVERS.map((o) => (
+                  <th key={o} scope="col" className="bg-pale text-center text-sm font-extrabold">
+                    {o}
+                  </th>
+                ))}
+              </tr>
+            </thead>
+            <tbody>
+              {r.teams.map((t, i) => (
+                <tr key={t}>
+                  <th
+                    scope="row"
+                    className="sticky left-0 z-10 border-b border-hairline bg-white pl-1 text-left"
+                    style={{ height: ROW }}
+                  >
+                    <Named team={t} size={24} className="font-bold">
+                      <abbr title={teamCity(t)} className="no-underline">{teamShort(t)}</abbr>
+                    </Named>
+                  </th>
+                  {OVERS.map((o) => {
+                    const c = r.cell(t, o);
+                    const at = i * 20 + o - 1;
+                    return (
+                      <td
+                        key={o}
+                        className="border-r border-b border-white text-center font-bold"
+                        style={{
+                          ...(c ? shade(share(c.average)) : { background: PAPER.track }),
+                          boxShadow: active === at ? `inset 0 0 0 3px ${PAINT.ink}` : undefined,
+                        }}
+                        onPointerEnter={() => setActive(at)}
+                        onPointerDown={() => setActive(at)}
+                      >
+                        {c ? c.average.toFixed(1) : ""}
+                      </td>
+                    );
+                  })}
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+        {active != null && (
+          <ChartTip
+            x={name + (col + 0.5) * cell - scrolled}
+            y={HEAD + (row + 0.5) * ROW}
+            gap={ROW / 2 + 5}
+            width={width}
+            height={height}
+            wide={250}
+            title={`${teamCity(team)}, ${overWord(col + 1)} over`}
+            figure={open ? open.average.toFixed(2) : undefined}
+          >
+            {open ? (
+              <>
+                <div className="text-sm text-glow">{PHASE_NAME[phaseOf(col + 1)]}</div>
+                <TipLine label="Against their average">{signed(open.average - r.teamAverage(team), 2)}</TipLine>
+                <TipLine label="Against the league">{signed(open.average - r.overAverage(col + 1), 2)}</TipLine>
+                <TipLine label="Bowled in">{plural(open.matches, "match", "matches")}</TipLine>
+              </>
+            ) : (
+              "They never batted this long."
+            )}
+          </ChartTip>
+        )}
+      </div>
+      <div className="mt-3 flex items-center gap-3 text-sm font-bold">
+        <span className="whitespace-nowrap">{r.min.toFixed(1)} an over</span>
+        <span
+          aria-hidden
+          className="h-3.5 max-w-[320px] flex-1"
+          style={{ background: `linear-gradient(90deg, ${STOPS.map((c, i) => `${c} ${AT[i] * 100}%`).join(", ")})` }}
+        />
+        <span className="whitespace-nowrap">{r.max.toFixed(1)} an over</span>
+      </div>
     </>
   );
-}
-
-function Legend({ min, max }: { min: number; max: number }) {
-  const stops = Array.from({ length: 21 }, (_, i) => i / 20);
-  return (
-    <div className="flex items-center gap-2 mt-4 text-xs text-ipl-sub">
-      <span className="tabular-nums">{min.toFixed(1)}</span>
-      <div className="flex flex-1 h-2.5 rounded overflow-hidden">
-        {stops.map((s) => (
-          <div key={s} className="flex-1" style={{ background: ylOrRd(s) }} />
-        ))}
-      </div>
-      <span className="tabular-nums">{max.toFixed(1)}</span>
-      <span className="ml-2">runs / over</span>
-    </div>
-  );
-}
-
-function buildGrid(rows: Row[]): {
-  teams: string[];
-  byTeam: Record<string, (Row | undefined)[]>;
-  teamAvg: Record<string, number>;
-  overAvg: number[];
-  min: number;
-  max: number;
-} {
-  if (rows.length === 0)
-    return { teams: [], byTeam: {}, teamAvg: {}, overAvg: [], min: 0, max: 0 };
-
-  const byTeam: Record<string, (Row | undefined)[]> = {};
-  for (const r of rows) {
-    if (!byTeam[r.team]) byTeam[r.team] = Array.from({ length: 20 });
-    byTeam[r.team][r.over - 1] = r;
-  }
-
-  const teamAvg: Record<string, number> = {};
-  for (const t of Object.keys(byTeam)) {
-    const vals = byTeam[t].filter((c): c is Row => !!c).map((c) => c.avg_runs);
-    teamAvg[t] = vals.length
-      ? vals.reduce((a, b) => a + b, 0) / vals.length
-      : 0;
-  }
-
-  const overAvg: number[] = Array.from({ length: 20 }, () => 0);
-  const overCount: number[] = Array.from({ length: 20 }, () => 0);
-  for (const r of rows) {
-    overAvg[r.over - 1] += r.avg_runs;
-    overCount[r.over - 1] += 1;
-  }
-  for (let i = 0; i < 20; i += 1) {
-    if (overCount[i] > 0) overAvg[i] = overAvg[i] / overCount[i];
-  }
-
-  const teams = Object.keys(byTeam);
-  teams.sort((a, b) => teamAvg[b] - teamAvg[a]);
-
-  const all = rows.map((r) => r.avg_runs);
-  const min = Math.min(...all);
-  const max = Math.max(...all);
-  return { teams, byTeam, teamAvg, overAvg, min, max };
-}
-
-// YlOrRd interpolation: 8-stop color ramp from ColorBrewer
-const YL_OR_RD = [
-  [255, 255, 204],
-  [255, 237, 160],
-  [254, 217, 118],
-  [254, 178, 76],
-  [253, 141, 60],
-  [252, 78, 42],
-  [227, 26, 28],
-  [177, 0, 38],
-];
-
-function ylOrRd(t: number): string {
-  const clamped = Math.max(0, Math.min(1, t));
-  const pos = clamped * (YL_OR_RD.length - 1);
-  const i = Math.floor(pos);
-  const f = pos - i;
-  if (i >= YL_OR_RD.length - 1) {
-    const c = YL_OR_RD[YL_OR_RD.length - 1];
-    return `rgb(${c[0]},${c[1]},${c[2]})`;
-  }
-  const a = YL_OR_RD[i];
-  const b = YL_OR_RD[i + 1];
-  const r = Math.round(a[0] + (b[0] - a[0]) * f);
-  const g = Math.round(a[1] + (b[1] - a[1]) * f);
-  const bl = Math.round(a[2] + (b[2] - a[2]) * f);
-  return `rgb(${r},${g},${bl})`;
 }

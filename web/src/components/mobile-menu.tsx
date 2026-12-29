@@ -2,120 +2,110 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
+import { createPortal } from "react-dom";
+import { PAINT, RAY } from "@/lib/palette";
+import { LATEST_SEASON, SEASONS } from "@/lib/seasons";
+import { rays } from "./poster/band";
 import { navItemsFor } from "./nav-items";
+import { Wordmark } from "./site-header";
 
-/**
- * Hamburger button + slide-down panel for `<md` widths. Lives at the far
- * right of the site header so it's reachable by thumb on phones. The panel
- * itself is positioned absolutely to the header (full-width drop).
- */
+/** The menu button on phones and the full-screen menu it opens. */
 export function MobileMenu() {
   const pathname = usePathname();
-  const [open, setOpen] = useState(false);
-  const items = navItemsFor(pathname);
-
-  // Auto-close when the route changes so the panel doesn't linger over the
-  // new page after a tap.
-  useEffect(() => {
-    setOpen(false);
-  }, [pathname]);
+  // Remember which page the menu was opened on, so going to another page
+  // closes it without an effect.
+  const [openedAt, setOpenedAt] = useState<string | null>(null);
+  const open = openedAt === pathname;
+  const close = () => setOpenedAt(null);
+  const opener = useRef<HTMLButtonElement>(null);
+  const panel = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
     if (!open) return;
+    const html = document.documentElement;
+    const overflow = document.body.style.overflow;
+    const button = opener.current;
+    html.dataset.menuOpen = "true";
+    html.dataset.navHidden = "false";
+    document.body.style.overflow = "hidden";
+    panel.current?.querySelector<HTMLElement>("button")?.focus();
     const onKey = (e: KeyboardEvent) => {
-      if (e.key === "Escape") setOpen(false);
+      if (e.key === "Escape") setOpenedAt(null);
+      if (e.key !== "Tab" || !panel.current) return;
+      const stops = [...panel.current.querySelectorAll<HTMLElement>("a, button")];
+      const edge = e.shiftKey ? stops[0] : stops[stops.length - 1];
+      if (document.activeElement === edge) {
+        e.preventDefault();
+        (e.shiftKey ? stops[stops.length - 1] : stops[0]).focus();
+      }
     };
     document.addEventListener("keydown", onKey);
-    return () => document.removeEventListener("keydown", onKey);
+    return () => {
+      html.dataset.menuOpen = "false";
+      document.body.style.overflow = overflow;
+      document.removeEventListener("keydown", onKey);
+      button?.focus();
+    };
   }, [open]);
 
-  // While the panel is open, freeze body scroll and flag the header's
-  // auto-hide watcher to stand down so the slide-up doesn't snatch the
-  // hamburger out from under an open menu.
-  useEffect(() => {
-    const html = document.documentElement;
-    const body = document.body;
-    if (open) {
-      html.dataset.menuOpen = "true";
-      html.dataset.navHidden = "false";
-      const prev = body.style.overflow;
-      body.style.overflow = "hidden";
-      return () => {
-        html.dataset.menuOpen = "false";
-        body.style.overflow = prev;
-      };
-    }
-    html.dataset.menuOpen = "false";
-  }, [open]);
-
+  const items = [{ label: "Home", href: "/", active: pathname === "/" }, ...navItemsFor(pathname)];
   return (
     <>
       <button
+        ref={opener}
         type="button"
-        onClick={() => setOpen((v) => !v)}
-        aria-label={open ? "Close menu" : "Open menu"}
+        onClick={() => setOpenedAt(pathname)}
+        aria-label="Open menu"
         aria-expanded={open}
-        className="md:hidden inline-flex items-center justify-center w-9 h-9 rounded-md text-ipl-sub hover:text-ipl-ink hover:bg-ipl-line2/60"
+        className="flex size-11 shrink-0 cursor-pointer items-center justify-center text-white md:hidden"
       >
-        {open ? <CloseIcon /> : <BurgerIcon />}
+        <svg aria-hidden width="24" height="20" viewBox="0 0 24 20" stroke="currentColor" strokeWidth="3">
+          <path d="M0 3 H24 M0 10 H24 M0 17 H24" />
+        </svg>
       </button>
-
-      {open && (
-        <>
-          <button
-            type="button"
-            aria-label="Close menu overlay"
-            onClick={() => setOpen(false)}
-            className="md:hidden fixed inset-0 top-[52px] z-30 bg-black/30"
-          />
-          <div className="md:hidden absolute left-0 right-0 top-[52px] z-40 bg-ipl-surface border-b border-ipl-line shadow-[0_8px_24px_-12px_rgba(15,17,26,0.18)]">
-            <nav className="flex flex-col py-2">
+      {open &&
+        createPortal(
+          <div
+            ref={panel}
+            role="dialog"
+            aria-modal
+            aria-label="Menu"
+            className="on-dark fixed inset-0 z-[60] flex flex-col overflow-y-auto text-white md:hidden"
+            style={rays(PAINT.ink, RAY.ink, "100% 110%")}
+          >
+            <div className="flex min-h-[60px] shrink-0 items-center border-b-4 border-marigold py-1.5 pr-3 pl-4">
+              <Wordmark size="text-[28px]" />
+              <button
+                type="button"
+                onClick={close}
+                className="ml-auto min-h-11 cursor-pointer bg-marigold px-3.5 text-[17px] font-extrabold text-ink"
+              >
+                Close
+              </button>
+            </div>
+            <nav aria-label="Main" className="grid gap-1 px-4 py-[18px]">
               {items.map((it) => (
                 <Link
                   key={it.label}
                   href={it.href}
-                  onClick={() => setOpen(false)}
-                  className={
-                    "px-5 py-2.5 text-[15px] border-l-2 " +
-                    (it.active
-                      ? "text-ipl-ink font-semibold bg-ipl-line2 border-ipl-accent"
-                      : "text-ipl-sub font-medium border-transparent hover:text-ipl-ink hover:bg-ipl-line2/60")
-                  }
+                  onClick={close}
+                  aria-current={it.active ? "page" : undefined}
+                  className={`font-display flex min-h-[62px] items-center text-[42px] leading-[1.15] ${
+                    it.active ? "text-marigold" : "text-white"
+                  }`}
+                  style={{ textShadow: `3px 3px 0 ${it.active ? "#000000" : PAINT.red}` }}
                 >
                   {it.label}
                 </Link>
               ))}
             </nav>
-          </div>
-        </>
-      )}
+            <p className="mx-4 mt-auto mb-[22px] text-base font-semibold text-glow">
+              openIPL beta. IPL seasons from {SEASONS[0]} to {LATEST_SEASON}.
+            </p>
+          </div>,
+          document.body,
+        )}
     </>
-  );
-}
-
-function BurgerIcon() {
-  return (
-    <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden>
-      <path
-        d="M2 5 H16 M2 9 H16 M2 13 H16"
-        stroke="currentColor"
-        strokeWidth="1.6"
-        strokeLinecap="round"
-      />
-    </svg>
-  );
-}
-
-function CloseIcon() {
-  return (
-    <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden>
-      <path
-        d="M4 4 L14 14 M14 4 L4 14"
-        stroke="currentColor"
-        strokeWidth="1.6"
-        strokeLinecap="round"
-      />
-    </svg>
   );
 }

@@ -1,13 +1,10 @@
-import { SiteHeader } from "@/components/site-header";
+import { SiteShell } from "@/components/site-shell";
 import { LandingContent } from "./landing-content";
 
 export default function Home() {
   return (
-    <>
-      <SiteHeader />
-      <main className="w-full">
-        <LandingContent />
-      </main>
-    </>
+    <SiteShell>
+      <LandingContent />
+    </SiteShell>
   );
 }

@@ -31,6 +31,10 @@ const TABLES = [
   "super_over",
   "substitutions",
   "players_meta",
+  // One row with the day the data was last rebuilt, written by scripts/aggregator.py.
+  "site_info",
+  // Small captions, written by scripts/humanize_lines.py when the data is rebuilt.
+  "lines",
   // Pre-computed per-player rollups (built by scripts/build_player_aggregates.py).
   // The player page queries these instead of scanning ball_by_ball / scorecards.
   "player_career_bat",
@@ -117,6 +121,12 @@ export function getDb(): Promise<duckdb.AsyncDuckDB> {
   }
   if (!dbPromise) {
     dbPromise = initDb();
+    // A failed start (offline, blocked CDN) must not stick, or "Try again"
+    // would keep returning the same rejected promise.
+    dbPromise.catch(() => {
+      dbPromise = null;
+      connPromise = null;
+    });
   }
   return dbPromise;
 }
@@ -124,6 +134,9 @@ export function getDb(): Promise<duckdb.AsyncDuckDB> {
 async function getConn(): Promise<duckdb.AsyncDuckDBConnection> {
   if (!connPromise) {
     connPromise = getDb().then((db) => db.connect());
+    connPromise.catch(() => {
+      connPromise = null;
+    });
   }
   return connPromise;
 }

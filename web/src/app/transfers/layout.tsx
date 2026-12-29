@@ -1,14 +1,12 @@
-import { SiteHeader } from "@/components/site-header";
+import type { Metadata } from "next";
+import type { ReactNode } from "react";
+import { SiteShell } from "@/components/site-shell";
 
-export default function TransfersLayout({
-  children,
-}: {
-  children: React.ReactNode;
-}) {
-  return (
-    <>
-      <SiteHeader />
-      <main className="max-w-[1320px] mx-auto px-6 py-5 w-full">{children}</main>
-    </>
-  );
+export const metadata: Metadata = {
+  title: "Transfers",
+  description: "Who moved to which team between one IPL season and the next.",
+};
+
+export default function Layout({ children }: { children: ReactNode }) {
+  return <SiteShell>{children}</SiteShell>;
 }

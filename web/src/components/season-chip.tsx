@@ -2,70 +2,112 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
+import { useEffect, useRef } from "react";
+import { useFinals } from "@/lib/results";
 import { LATEST_SEASON, SEASONS } from "@/lib/seasons";
+import { teamCity } from "@/lib/teams";
+import { Arrow } from "./poster/arrow";
+import { TeamBadge } from "./team-badge";
 
 /**
- * The "IPL 2026 ▾" chip in the top bar. Disclosure widget — clicking opens a
- * dropdown of every season. Selecting a season keeps the user on the same
- * sub-page when one applies (e.g. /season/2024/batting → /season/2023/batting).
- *
- * Uses native <details>/<summary> so it works without an external popover lib
- * and remains keyboard-accessible by default. Default-marker styling is reset
- * in globals.css.
+ * The year button in the header and the list of seasons it opens, each with
+ * its champions. Picking a year keeps the reader on the same view of a season,
+ * so /season/2024/batting goes to /season/2023/batting.
  */
 export function SeasonChip() {
   const pathname = usePathname();
+  const box = useRef<HTMLDetailsElement>(null);
   const seasonMatch = pathname.match(/^\/season\/(\d+)/);
-  const currentYear = seasonMatch ? Number(seasonMatch[1]) : LATEST_SEASON;
+  const current = seasonMatch ? Number(seasonMatch[1]) : LATEST_SEASON;
 
-  function hrefFor(year: number): string {
-    if (seasonMatch) {
-      return pathname.replace(/^\/season\/\d+/, `/season/${year}`);
-    }
-    return `/season/${year}/overview`;
-  }
+  useEffect(() => {
+    if (box.current) box.current.open = false;
+  }, [pathname]);
+
+  useEffect(() => {
+    const shut = (refocus: boolean) => {
+      if (!box.current?.open) return;
+      box.current.open = false;
+      if (refocus) box.current.querySelector("summary")?.focus();
+    };
+    const onDown = (e: PointerEvent) => {
+      if (!box.current?.contains(e.target as Node)) shut(false);
+    };
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === "Escape") shut(true);
+    };
+    document.addEventListener("pointerdown", onDown);
+    document.addEventListener("keydown", onKey);
+    return () => {
+      document.removeEventListener("pointerdown", onDown);
+      document.removeEventListener("keydown", onKey);
+    };
+  }, []);
+
+  const hrefFor = (year: number) =>
+    seasonMatch
+      ? pathname.replace(/^\/season\/\d+/, `/season/${year}`)
+      : `/season/${year}/overview`;
 
   return (
-    <details className="relative">
-      <summary className="cursor-pointer select-none flex items-center gap-1.5 font-mono text-[12px] font-semibold text-ipl-ink border border-ipl-line bg-ipl-surface rounded-[7px] px-2 sm:px-2.5 py-[5px]">
-        <span className="w-1.5 h-1.5 rounded-full bg-ipl-accent" />
-        <span className="hidden sm:inline">IPL </span>
-        {currentYear}
-        <Chevron />
+    <details ref={box} className="md:relative">
+      <summary
+        aria-label={`Season ${current}. Pick another`}
+        className="flex min-h-11 cursor-pointer items-center gap-[7px] bg-marigold px-3 text-[17px] font-extrabold text-ink select-none md:gap-[9px] md:rounded-[22px] md:px-4 md:text-lg"
+      >
+        {current}
+        <Arrow />
       </summary>
-      <div className="absolute right-0 top-[calc(100%+4px)] z-20 min-w-[110px] max-h-[300px] overflow-y-auto border border-ipl-line rounded-[7px] bg-ipl-surface py-1 shadow-[0_8px_24px_-12px_rgba(15,17,26,0.18)]">
-        {[...SEASONS].reverse().map((y) => {
-          const active = y === currentYear;
-          return (
-            <Link
-              key={y}
-              href={hrefFor(y)}
-              className={
-                "block font-mono text-[12px] px-3 py-1.5 " +
-                (active
-                  ? "text-ipl-ink bg-ipl-line2 font-semibold"
-                  : "text-ipl-sub hover:text-ipl-ink hover:bg-ipl-line2")
-              }
-            >
-              IPL {y}
-            </Link>
-          );
-        })}
-      </div>
+      <SeasonList current={current} hrefFor={hrefFor} />
     </details>
   );
 }
 
-function Chevron() {
+function SeasonList({
+  current,
+  hrefFor,
+}: {
+  current: number;
+  hrefFor: (year: number) => string;
+}) {
+  const finals = useFinals();
   return (
-    <svg width="9" height="9" viewBox="0 0 9 9" className="ml-0.5" aria-hidden>
-      <path
-        d="M1 3 L4.5 6.5 L8 3"
-        stroke="currentColor"
-        strokeWidth="1.2"
-        fill="none"
-        strokeLinecap="round"
-      />
-    </svg>
+    <div className="absolute inset-x-1 top-[calc(100%+4px)] z-30 max-h-[calc(100dvh-80px)] overflow-y-auto border-4 border-ink bg-white text-ink md:inset-x-auto md:top-[calc(100%+11px)] md:right-0 md:w-[528px]">
+      <h2 className="font-display bg-ink px-4 pt-1 pb-2.5 text-[22px] leading-[1.2] text-white">
+        Pick a season
+      </h2>
+      <ul className="grid md:grid-cols-2">
+        {[...SEASONS].reverse().map((y) => {
+          const on = y === current;
+          const winner = finals.get(y)?.winner;
+          return (
+            <li key={y}>
+              <Link
+                href={hrefFor(y)}
+                aria-current={on ? "true" : undefined}
+                className={`flex min-h-11 items-center gap-2.5 px-4 text-lg font-extrabold focus-visible:-outline-offset-4 ${
+                  on ? "bg-marigold" : "hover:bg-pale"
+                }`}
+              >
+                {y}
+                {winner && (
+                  <>
+                    <span className={`ml-auto text-sm font-semibold ${on ? "" : "text-quiet"}`}>
+                      <span className="sr-only">won by </span>
+                      {teamCity(winner)}
+                    </span>
+                    <span
+                      className={`flex shrink-0 items-center justify-center ${on ? "size-[34px] rounded-full bg-white" : ""}`}
+                    >
+                      <TeamBadge team={winner} season={y} size={26} />
+                    </span>
+                  </>
+                )}
+              </Link>
+            </li>
+          );
+        })}
+      </ul>
+    </div>
   );
 }

@@ -1,14 +1,12 @@
-import { SiteHeader } from "@/components/site-header";
+import type { Metadata } from "next";
+import type { ReactNode } from "react";
+import { SiteShell } from "@/components/site-shell";
 
-export default function TeamsLayout({
-  children,
-}: {
-  children: React.ReactNode;
-}) {
-  return (
-    <>
-      <SiteHeader />
-      <main className="max-w-[1320px] mx-auto px-6 py-5 w-full">{children}</main>
-    </>
-  );
+export const metadata: Metadata = {
+  title: "Teams",
+  description: "Every team that has played in the IPL, with its titles and finals.",
+};
+
+export default function Layout({ children }: { children: ReactNode }) {
+  return <SiteShell>{children}</SiteShell>;
 }

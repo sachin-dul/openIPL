@@ -1,928 +1,760 @@
 "use client";
 
 import Link from "next/link";
+import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import { usePathname, useRouter, useSearchParams } from "next/navigation";
 import {
-  useEffect,
-  useMemo,
-  useRef,
-  useState,
-} from "react";
-import { useRouter, usePathname, useSearchParams } from "next/navigation";
-import { useDuckQuery } from "@/lib/use-duck-query";
-import { usePlayerNames } from "@/lib/player-names";
-import { teamColor } from "@/lib/teams";
-import { WICKET_EXCLUDE } from "@/lib/cricket-sql";
-import { overLabel } from "@/lib/over-label";
+  Band,
+  BarList,
+  Button,
+  DataTable,
+  Disc,
+  Dropdown,
+  EmptyLine,
+  ErrorStrip,
+  Fold,
+  Folds,
+  LoadingStrips,
+  Named,
+  PageBody,
+  SectionTitle,
+  Sheet,
+  type Choice,
+} from "@/components/poster";
 import { TeamBadge } from "@/components/team-badge";
-import { Card } from "@/components/card";
-import { Stat } from "@/components/stat";
-import { PageHead } from "@/components/page-head";
+import { WICKET_EXCLUDE } from "@/lib/cricket-sql";
+import { fixed, formatDate, ordinal, plural } from "@/lib/format";
+import { franchiseByName } from "@/lib/franchises";
+import { matchHref } from "@/lib/match-href";
+import { CHART, PAINT } from "@/lib/palette";
+import { usePlayerNames } from "@/lib/player-names";
+import { LATEST_SEASON } from "@/lib/seasons";
+import { useDuckQuery } from "@/lib/use-duck-query";
+import { useTitle } from "@/lib/use-title";
+import { groundName } from "@/lib/venues";
 import {
-  DismissalBar,
-  type DismissalRow,
-} from "@/components/charts/dismissal-bar";
+  acts as splitActs,
+  callName,
+  cap,
+  howOut,
+  remarks,
+  suggestionLine,
+  verdict,
+  whyNever,
+  type Career,
+  type Names,
+  type Suggestion,
+  type UsualByPhase,
+} from "./findings";
+import { PairBar } from "./pair-bar";
+import { savePicture } from "./picture";
+import { ByPhase, Meetings, outWords, PHASE_NAME, phasesUsed, PosterName, Totals } from "./poster";
+import {
+  ballsSql,
+  buildRivalry,
+  milestonesSql,
+  sqlList,
+  strikeRate,
+  type BallRow,
+  type Meeting,
+  type MilestoneRow,
+  type Rivalry,
+} from "./rivalry";
+import { findPlayer, usePlayers, type Player } from "./use-players";
 
 const DEFAULT_BATTER = "V Kohli";
 const DEFAULT_BOWLER = "JJ Bumrah";
 
-type SummaryRow = {
-  balls: number;
-  innings: number;
-  runs: number;
-  dismissals: number;
-  fours: number;
-  sixes: number;
-  dots: number;
-};
+type Draw = () => Promise<"copied" | "saved">;
 
-type DismissalRaw = { wicket_kind: string; n: number };
-
-type TimelineRow = {
-  season: number;
-  match_number: number;
-  over: number;
-  ball: number;
-  wicket_kind: string;
-};
-
-type PhaseRow = {
-  phase: string;
-  balls: number;
-  runs: number;
-  wkts: number;
-};
-
-type PlayerInfo = { team: string | null; role: string | null };
-
-type PlayerOption = {
-  unique_name: string;
-  display_name: string;
-  registry_name: string | null;
-  last_season: number;
-};
+export function matchupHref(batter: string, bowler: string): string {
+  return `/matchup?batter=${encodeURIComponent(batter)}&bowler=${encodeURIComponent(bowler)}`;
+}
 
 export function MatchupContent() {
   const params = useSearchParams();
   const router = useRouter();
   const pathname = usePathname();
+  const batterParam = params.get("batter") || DEFAULT_BATTER;
+  const bowlerParam = params.get("bowler") || DEFAULT_BOWLER;
+  const { status, players } = usePlayers();
+  const batter = useMemo(() => findPlayer(players, batterParam), [players, batterParam]);
+  const bowler = useMemo(() => findPlayer(players, bowlerParam), [players, bowlerParam]);
+  useTitle(batter && bowler ? `${batter.name} against ${bowler.name}` : null);
 
-  const batter = params.get("batter") ?? DEFAULT_BATTER;
-  const bowler = params.get("bowler") ?? DEFAULT_BOWLER;
-
-  function setPlayers(next: { batter?: string; bowler?: string }) {
+  const go = (next: { batter?: string; bowler?: string }) => {
     const sp = new URLSearchParams(params.toString());
-    if (next.batter !== undefined) {
-      if (next.batter) sp.set("batter", next.batter);
-      else sp.delete("batter");
-    }
-    if (next.bowler !== undefined) {
-      if (next.bowler) sp.set("bowler", next.bowler);
-      else sp.delete("bowler");
-    }
+    sp.set("batter", next.batter ?? batterParam);
+    sp.set("bowler", next.bowler ?? bowlerParam);
     router.replace(`${pathname}?${sp.toString()}`, { scroll: false });
-  }
+  };
 
-  // Combobox source — loaded once and cached at the runQuery layer, so the
-  // second picker reuses the result with no extra request.
-  const playersQ = useDuckQuery<PlayerOption>(
-    `SELECT unique_name, display_name, registry_name,
-            CAST(last_season AS BIGINT) AS last_season
-       FROM players_meta
-      WHERE unique_name IS NOT NULL
-      ORDER BY last_season DESC NULLS LAST, display_name`,
+  const picker = (side: "batter" | "bowler", player: Player | null, other: Player | null) => (
+    <PlayerPicker
+      label={side === "batter" ? "Batter" : "Bowler"}
+      value={player?.id ?? ""}
+      players={players}
+      leaveOut={other?.id === player?.id ? undefined : other?.id}
+      loading={status === "loading"}
+      align={side === "batter" ? "left" : "right"}
+      onChange={(id) => go(side === "batter" ? { batter: id } : { bowler: id })}
+    />
   );
 
-  // ball_by_ball.batter / .bowler is usually the player's unique_name, but for
-  // a few hundred rows (mostly newer players where the registry differs from
-  // the canonical key) it's the registry_name instead. We accept either form
-  // in the WHERE clause so picking a name from the dropdown never silently
-  // shows zero. When playersQ hasn't loaded yet the list collapses to just the
-  // URL param — same behavior as the old single-equality fixture.
-  const batterKeys = useMemo(
-    () => alternateKeys(batter, playersQ.status === "success" ? playersQ.data : []),
-    [batter, playersQ],
-  );
-  const bowlerKeys = useMemo(
-    () => alternateKeys(bowler, playersQ.status === "success" ? playersQ.data : []),
-    [bowler, playersQ],
-  );
-  const batterList = sqlList(batterKeys);
-  const bowlerList = sqlList(bowlerKeys);
-  const fixture = `batter IN (${batterList}) AND bowler IN (${bowlerList})`;
-
-  // Career-deliveries summary: balls, runs, dismissals, dots, boundaries. Wides
-  // and no-balls are excluded from the legal-ball count so SR/dot% stay clean.
-  const summaryQ = useDuckQuery<SummaryRow>(
-    `SELECT
-        CAST(SUM(CASE WHEN COALESCE(wides,0)=0 AND COALESCE(noballs,0)=0 THEN 1 ELSE 0 END) AS BIGINT) AS balls,
-        CAST(COUNT(DISTINCT (season, match_number)) AS BIGINT) AS innings,
-        CAST(SUM(batter_runs) AS BIGINT) AS runs,
-        CAST(SUM(CASE WHEN is_wicket AND ${WICKET_EXCLUDE} THEN 1 ELSE 0 END) AS BIGINT) AS dismissals,
-        CAST(SUM(CASE WHEN batter_runs = 4 THEN 1 ELSE 0 END) AS BIGINT) AS fours,
-        CAST(SUM(CASE WHEN batter_runs = 6 THEN 1 ELSE 0 END) AS BIGINT) AS sixes,
-        CAST(SUM(CASE WHEN batter_runs = 0 AND COALESCE(wides,0)=0 AND COALESCE(noballs,0)=0
-                      THEN 1 ELSE 0 END) AS BIGINT) AS dots
-     FROM ball_by_ball
-     WHERE ${fixture}`,
-  );
-
-  const dismissalsQ = useDuckQuery<DismissalRaw>(
-    `SELECT wicket_kind,
-            CAST(COUNT(*) AS BIGINT) AS n
-     FROM ball_by_ball
-     WHERE ${fixture}
-       AND is_wicket AND ${WICKET_EXCLUDE}
-     GROUP BY wicket_kind
-     ORDER BY n DESC`,
-  );
-
-  const timelineQ = useDuckQuery<TimelineRow>(
-    `SELECT CAST(season AS BIGINT) AS season,
-            CAST(match_number AS BIGINT) AS match_number,
-            CAST(over AS BIGINT) AS over,
-            CAST(CASE WHEN ball ~ '^[0-9]+$' THEN CAST(ball AS BIGINT) ELSE 0 END AS BIGINT) AS ball,
-            wicket_kind
-     FROM ball_by_ball
-     WHERE ${fixture}
-       AND is_wicket AND ${WICKET_EXCLUDE}
-     ORDER BY season DESC, over DESC`,
-  );
-
-  const phaseQ = useDuckQuery<PhaseRow>(
-    `SELECT phase,
-            CAST(SUM(CASE WHEN COALESCE(wides,0)=0 AND COALESCE(noballs,0)=0 THEN 1 ELSE 0 END) AS BIGINT) AS balls,
-            CAST(SUM(batter_runs) AS BIGINT) AS runs,
-            CAST(SUM(CASE WHEN is_wicket AND ${WICKET_EXCLUDE} THEN 1 ELSE 0 END) AS BIGINT) AS wkts
-     FROM ball_by_ball
-     WHERE ${fixture} AND phase IS NOT NULL
-     GROUP BY phase`,
-  );
-
-  // Latest team + role for each player — fed into PlayerPicker chips. Same
-  // alternate-keys trick: a player whose unique_name differs from the
-  // registry-style string in `players.player` still gets the right chip.
-  const batterInfoQ = useDuckQuery<PlayerInfo>(
-    `SELECT
-        (SELECT team FROM (
-            SELECT team, ROW_NUMBER() OVER (PARTITION BY 1 ORDER BY season DESC) AS rk
-            FROM players WHERE player IN (${batterList}) AND team IS NOT NULL
-          ) WHERE rk = 1) AS team,
-        (SELECT ANY_VALUE(role) FROM players WHERE player IN (${batterList})) AS role`,
-  );
-  const bowlerInfoQ = useDuckQuery<PlayerInfo>(
-    `SELECT
-        (SELECT team FROM (
-            SELECT team, ROW_NUMBER() OVER (PARTITION BY 1 ORDER BY season DESC) AS rk
-            FROM players WHERE player IN (${bowlerList}) AND team IS NOT NULL
-          ) WHERE rk = 1) AS team,
-        (SELECT ANY_VALUE(role) FROM players WHERE player IN (${bowlerList})) AS role`,
-  );
-
-  const summary = summaryQ.status === "success" ? summaryQ.data[0] : null;
-  const batterInfo = batterInfoQ.status === "success" ? batterInfoQ.data[0] : null;
-  const bowlerInfo = bowlerInfoQ.status === "success" ? bowlerInfoQ.data[0] : null;
-
-  // "Empty" = both queries resolved and there's zero shared deliveries.
-  const summaryReady = summaryQ.status === "success";
-  const hasData = (summary?.balls ?? 0) > 0;
-  // A name with no team and no role (after info resolves) didn't match
-  // anything in `players` — useful to flag a typo distinct from "real
-  // players who happen to have never faced each other".
-  const batterUnknown =
-    batterInfoQ.status === "success" && !batterInfo?.team && !batterInfo?.role;
-  const bowlerUnknown =
-    bowlerInfoQ.status === "success" && !bowlerInfo?.team && !bowlerInfo?.role;
-
-  const playerOptions = playersQ.status === "success" ? playersQ.data : [];
-
-  function swap() {
-    setPlayers({ batter: bowler, bowler: batter });
-  }
+  // The poster leaves its drawing function here once its figures are in.
+  const picture = useRef<Draw | null>(null);
+  const keepPicture = useCallback((draw: Draw | null) => {
+    picture.current = draw;
+  }, []);
 
   return (
-    <div>
-      <PageHead
-        title="Matchup · Batter vs Bowler"
-        sub="Every legal delivery they've shared, broken into shape."
-      />
-
-      {/* Hero */}
-      <div className="bg-ipl-surface border border-ipl-line rounded-[14px] p-5 relative">
-        <ShareButton />
-        <div
-          className="grid items-center gap-4"
-          style={{ gridTemplateColumns: "1fr auto 1fr" }}
-        >
-          <PlayerPicker
-            label="Batter"
-            value={batter}
-            info={batterInfo}
-            options={playerOptions}
-            unknown={batterUnknown}
-            excludeKey={bowler}
-            onChange={(v) => setPlayers({ batter: v })}
-          />
-          <div className="flex flex-col items-center gap-2 px-3">
-            <div
-              className="font-mono font-semibold leading-[0.9] tracking-[-0.05em]"
-              style={{
-                fontSize: 64,
-                color: "var(--color-ipl-accent)",
-              }}
-            >
-              {summary && summaryReady ? summary.balls : "—"}
-            </div>
-            <div className="text-[11px] text-ipl-sub font-semibold tracking-[0.08em] uppercase">
-              Balls · {summary?.innings ?? 0} innings
-            </div>
-            <button
-              type="button"
-              onClick={swap}
-              title="Swap batter and bowler"
-              aria-label="Swap batter and bowler"
-              className="mt-1 w-7 h-7 rounded-full border border-ipl-line bg-ipl-bg text-ipl-sub hover:text-ipl-accent hover:border-ipl-accent flex items-center justify-center transition-colors"
-            >
-              <SwapIcon />
-            </button>
-          </div>
-          <PlayerPicker
-            label="Bowler"
-            value={bowler}
-            info={bowlerInfo}
-            options={playerOptions}
-            unknown={bowlerUnknown}
-            excludeKey={batter}
-            onChange={(v) => setPlayers({ bowler: v })}
-            right
-          />
-        </div>
-      </div>
-
-      {summaryReady && !hasData ? (
-        <EmptyMatchupBanner
+    <>
+      <PairBar
+        title="Matchup"
+        left={picker("batter", batter, bowler)}
+        right={picker("bowler", bowler, batter)}
+        onSwap={() => go({ batter: bowlerParam, bowler: batterParam })}
+        swapOnPhone={false}
+      >
+        <PictureButton draw={() => picture.current?.() ?? Promise.resolve("nothing")} />
+      </PairBar>
+      {status === "loading" ? (
+        <Paper>
+          <LoadingStrips rows={9} />
+        </Paper>
+      ) : status === "error" ? (
+        <PageBody>
+          <ErrorStrip />
+        </PageBody>
+      ) : !batter || !bowler ? (
+        <Paper>
+          <EmptyLine>
+            {!batter && !bowler
+              ? `We can't find a player called "${batterParam}" or "${bowlerParam}".`
+              : `We can't find a player called "${batter ? bowlerParam : batterParam}".`}{" "}
+            Open the lists above and type part of a name.
+          </EmptyLine>
+        </Paper>
+      ) : batter.id === bowler.id ? (
+        <Paper>
+          <EmptyLine>
+            {batter.name} is picked twice. Pick somebody else in one of the lists above.
+          </EmptyLine>
+        </Paper>
+      ) : (
+        <Pair
+          key={`${batter.id}|${bowler.id}`}
           batter={batter}
           bowler={bowler}
-          batterUnknown={batterUnknown}
-          bowlerUnknown={bowlerUnknown}
+          players={players}
+          onPicture={keepPicture}
         />
-      ) : null}
-
-      {/* 5 stat tiles */}
-      <div className="grid grid-cols-5 gap-2.5 mt-3.5">
-        <Card padded>
-          <Stat label="Runs" value={summary?.runs ?? "—"} />
-        </Card>
-        <Card padded>
-          <Stat
-            label="SR"
-            value={
-              summary && summary.balls > 0
-                ? ((summary.runs / summary.balls) * 100).toFixed(1)
-                : "—"
-            }
-          />
-        </Card>
-        <Card padded>
-          <Stat
-            label="Dismissed"
-            value={summary?.dismissals != null ? `${summary.dismissals}×` : "—"}
-          />
-        </Card>
-        <Card padded>
-          <Stat
-            label="Dot %"
-            value={
-              summary && summary.balls > 0
-                ? Math.round((summary.dots / summary.balls) * 100)
-                : "—"
-            }
-            unit="%"
-          />
-        </Card>
-        <Card padded>
-          <Stat
-            label="Boundaries"
-            value={summary ? summary.fours + summary.sixes : "—"}
-            sub={
-              summary
-                ? `${summary.fours}×4 · ${summary.sixes}×6`
-                : undefined
-            }
-          />
-        </Card>
-      </div>
-
-      {/* Phase breakdown + dismissals timeline */}
-      <div
-        className="grid gap-3.5 mt-3.5"
-        style={{ gridTemplateColumns: "1.3fr 1fr" }}
-      >
-        <Card kicker="PHASE BREAKDOWN" title="When they meet" padded>
-          <PhaseBoxes
-            rows={phaseQ.status === "success" ? phaseQ.data : []}
-            loading={phaseQ.status === "loading"}
-          />
-        </Card>
-        <Card
-          kicker="DISMISSALS"
-          title={`How ${shortName(bowler)} got ${shortName(batter)}`}
-          padded
-        >
-          <Timeline
-            rows={timelineQ.status === "success" ? timelineQ.data : []}
-            loading={timelineQ.status === "loading"}
-          />
-        </Card>
-      </div>
-
-      {/* Dismissal mix */}
-      <div className="mt-3.5">
-        <Card
-          kicker={`HOW ${shortName(bowler).toUpperCase()} GETS ${shortName(batter).toUpperCase()}`}
-          title={`Dismissal mix · ${summary?.dismissals ?? 0} dismissals`}
-          padded
-        >
-          <DismissalsCard
-            rows={dismissalsQ.status === "success" ? dismissalsQ.data : []}
-            loading={dismissalsQ.status === "loading"}
-            color={teamColor(bowlerInfo?.team ?? "")}
-          />
-        </Card>
-      </div>
-    </div>
+      )}
+      <TryThese batter={batter} bowler={bowler} />
+    </>
   );
 }
 
-/* ── Player picker ───────────────────────────────────────────────────── */
+/** The red band with the white poster on it. */
+function Paper({ children }: { children: React.ReactNode }) {
+  return (
+    <Band paint="red" at="50% 330px" className="max-md:px-3 max-md:pt-[18px] max-md:pb-[26px]! md:pb-[54px]!">
+      <article className="relative mx-auto max-w-[1040px] bg-white px-4 pt-5 pb-[22px] text-ink md:px-[62px] md:pt-10 md:pb-11">
+        <PrinterMarks />
+        <div className="@container">{children}</div>
+      </article>
+    </Band>
+  );
+}
+
+function PrinterMarks() {
+  return (
+    <>
+      {["top-3.5 left-3.5", "top-3.5 right-3.5", "bottom-3.5 left-3.5", "right-3.5 bottom-3.5"].map((at) => (
+        <svg
+          key={at}
+          aria-hidden
+          width={26}
+          height={26}
+          viewBox="0 0 22 22"
+          className={`absolute max-md:hidden ${at}`}
+          fill="none"
+          stroke="currentColor"
+          strokeWidth={1.2}
+        >
+          <circle cx={11} cy={11} r={6} />
+          <path d="M11 0V22M0 11H22" />
+        </svg>
+      ))}
+    </>
+  );
+}
+
+/* ── Controls ────────────────────────────────────────────────────────── */
 
 function PlayerPicker({
   label,
   value,
-  info,
-  options,
-  unknown,
-  excludeKey,
+  players,
+  leaveOut,
+  loading,
+  align,
   onChange,
-  right,
 }: {
   label: string;
   value: string;
-  info: PlayerInfo | null;
-  options: PlayerOption[];
-  unknown: boolean;
-  excludeKey: string;
-  onChange: (v: string) => void;
-  right?: boolean;
+  players: readonly Player[];
+  leaveOut?: string;
+  loading: boolean;
+  align: "left" | "right";
+  onChange: (id: string) => void;
 }) {
-  const { resolve } = usePlayerNames();
-  const teamName = info?.team ?? null;
-  const color = teamName ? teamColor(teamName) : "var(--color-ipl-accent)";
-  const displayName = resolve(value);
+  const options = useMemo<Choice<string>[]>(
+    () =>
+      players
+        .filter((p) => p.id !== leaveOut)
+        .map((p) => ({
+          value: p.id,
+          label: p.name,
+          icon: <TeamBadge team={p.team} size={32} />,
+          detail: p.first === p.last ? String(p.first) : `${p.first} to ${p.last}`,
+          also: p.keys.join(" "),
+        })),
+    [players, leaveOut],
+  );
   return (
-    <div
-      className={
-        "flex items-center gap-3.5 " + (right ? "flex-row-reverse" : "flex-row")
+    <Dropdown
+      wide
+      searchable
+      className="w-full"
+      label={loading ? "Loading players" : label}
+      align={align}
+      options={options}
+      value={value}
+      onChange={onChange}
+    />
+  );
+}
+
+function useNotice(): [string | null, (text: string) => void] {
+  const [notice, setNotice] = useState<string | null>(null);
+  return [
+    notice,
+    (text) => {
+      setNotice(text);
+      window.setTimeout(() => setNotice(null), 1800);
+    },
+  ];
+}
+
+const TALL = "min-h-12 justify-center md:min-h-12";
+
+function CopyLink() {
+  const [notice, say] = useNotice();
+  return (
+    <Button
+      className={TALL}
+      onClick={() =>
+        navigator.clipboard?.writeText(window.location.href).then(
+          () => say("Link copied"),
+          () => say("Copy it from the address bar"),
+        ) ?? say("Copy it from the address bar")
       }
     >
-      <Link
-        href={`/player/${encodeURIComponent(value)}`}
-        title="Open profile"
-        className="w-[60px] h-[60px] rounded-full flex items-center justify-center font-mono font-bold text-[20px] shrink-0 hover:opacity-90"
-        style={{ background: `${color}22`, color }}
-      >
-        {initials(displayName)}
-      </Link>
-      <div className={"flex-1 min-w-0 " + (right ? "text-right" : "text-left")}>
-        <div className="text-[10px] tracking-[0.08em] text-ipl-sub font-semibold uppercase">
-          {label}
-        </div>
-        <PlayerCombobox
-          displayName={displayName}
-          options={options}
-          excludeKey={excludeKey}
-          onChange={onChange}
-          alignRight={right}
-        />
-        <div
-          className={
-            "text-[11px] flex items-center gap-1.5 mt-0.5 " +
-            (right ? "justify-end" : "justify-start") +
-            " " +
-            (unknown ? "text-ipl-neg" : "text-ipl-sub")
-          }
-        >
-          {unknown ? (
-            <span title="No appearances in players table">Name not found</span>
-          ) : (
-            <>
-              {teamName && <TeamBadge team={teamName} size={14} />}
-              {teamName && <span>{teamName}</span>}
-              {!teamName && <span className="text-ipl-soft">—</span>}
-            </>
-          )}
-        </div>
-      </div>
-    </div>
+      <span aria-live="polite">{notice ?? "Copy link"}</span>
+    </Button>
   );
 }
 
-function PlayerCombobox({
-  displayName,
-  options,
-  excludeKey,
-  onChange,
-  alignRight,
-}: {
-  displayName: string;
-  options: PlayerOption[];
-  excludeKey: string;
-  onChange: (v: string) => void;
-  alignRight?: boolean;
-}) {
-  const [open, setOpen] = useState(false);
-  const [query, setQuery] = useState("");
-  const [cursor, setCursor] = useState(0);
-  const rootRef = useRef<HTMLDivElement>(null);
-  const inputRef = useRef<HTMLInputElement>(null);
-
-  // Close the popup when focus leaves the combobox subtree. Using mousedown so
-  // a click on a result row doesn't close before its handler runs.
-  useEffect(() => {
-    if (!open) return;
-    function onDocDown(e: MouseEvent) {
-      if (!rootRef.current?.contains(e.target as Node)) setOpen(false);
-    }
-    document.addEventListener("mousedown", onDocDown);
-    return () => document.removeEventListener("mousedown", onDocDown);
-  }, [open]);
-
-  const matches = useMemo(() => {
-    const q = query.trim().toLowerCase();
-    const pool = options.filter((p) => p.unique_name !== excludeKey);
-    if (!q) return pool.slice(0, 8);
-    const scored: { p: PlayerOption; score: number }[] = [];
-    for (const p of pool) {
-      const hay = [p.display_name, p.unique_name, p.registry_name ?? ""];
-      const score = bestScore(hay, q);
-      if (score > 0) {
-        // Recency tiebreak: more recent players surface first.
-        scored.push({ p, score: score + (p.last_season ?? 0) / 100000 });
-      }
-    }
-    scored.sort((a, b) => b.score - a.score);
-    return scored.slice(0, 8).map((s) => s.p);
-  }, [query, options, excludeKey]);
-
-  // Clamp the cursor when the result list shrinks. Render-time guard so we
-  // don't trigger a cascading effect → setState → re-render cycle.
-  if (matches.length > 0 && cursor >= matches.length) {
-    setCursor(matches.length - 1);
-  }
-
-  function commit(opt: PlayerOption) {
-    onChange(opt.unique_name);
-    setQuery("");
-    setOpen(false);
-    inputRef.current?.blur();
-  }
-
-  function onKeyDown(e: React.KeyboardEvent<HTMLInputElement>) {
-    if (e.key === "ArrowDown") {
-      e.preventDefault();
-      setOpen(true);
-      setCursor((c) => Math.min(c + 1, matches.length - 1));
-    } else if (e.key === "ArrowUp") {
-      e.preventDefault();
-      setCursor((c) => Math.max(c - 1, 0));
-    } else if (e.key === "Enter") {
-      e.preventDefault();
-      const hit = matches[cursor];
-      if (hit) commit(hit);
-      else if (query.trim()) {
-        // Fall back to raw name — keeps the old free-text affordance alive
-        // for shorthand keys we don't yet display.
-        onChange(query.trim());
-        setQuery("");
-        setOpen(false);
-        inputRef.current?.blur();
-      }
-    } else if (e.key === "Escape") {
-      setOpen(false);
-      inputRef.current?.blur();
-    }
-  }
-
-  const shown = open && matches.length > 0;
-
+function PictureButton({ draw }: { draw: () => Promise<"copied" | "saved" | "nothing"> }) {
+  const [notice, say] = useNotice();
   return (
-    <div ref={rootRef} className="relative">
-      <div
-        onClick={() => inputRef.current?.focus()}
-        className={
-          // Persistent pill so first-time visitors see this is interactive,
-          // not just bold text. Hover lifts the border; focus turns it accent.
-          // Chevron always sits at the end of the row — for the bowler that
-          // ends up tucked next to its avatar, which reads naturally.
-          "flex flex-row items-center gap-1.5 -mx-2 px-2 py-0.5 rounded-md border cursor-text transition-colors " +
-          (open
-            ? "border-ipl-accent bg-ipl-bg"
-            : "border-ipl-line2 hover:border-ipl-sub hover:bg-ipl-bg")
-        }
-      >
-        <input
-          ref={inputRef}
-          type="text"
-          value={open ? query : displayName}
-          placeholder={open ? "Search players…" : displayName}
-          onChange={(e) => {
-            setQuery(e.target.value);
-            setCursor(0);
-            if (!open) setOpen(true);
-          }}
-          onFocus={() => {
-            setQuery("");
-            setCursor(0);
-            setOpen(true);
-          }}
-          onKeyDown={onKeyDown}
-          title="Search for a player by name"
-          className={
-            "bg-transparent border-0 focus:outline-none text-[22px] font-bold tracking-[-0.4px] text-ipl-ink min-w-0 flex-1 placeholder:font-medium placeholder:text-ipl-soft " +
-            (alignRight ? "text-right" : "text-left")
-          }
-        />
-        <ChevronIcon
-          className={
-            "shrink-0 text-ipl-sub transition-transform " +
-            (open ? "rotate-180 text-ipl-accent" : "")
-          }
-        />
-      </div>
-      {shown && (
-        <div
-          role="listbox"
-          className={
-            "absolute z-30 top-full mt-1 w-[280px] max-w-[min(280px,90vw)] rounded-[8px] border border-ipl-line bg-ipl-surface shadow-xl overflow-hidden " +
-            (alignRight ? "right-0" : "left-0")
-          }
-        >
-          {matches.map((m, i) => {
-            const selected = i === cursor;
-            return (
-              <button
-                key={m.unique_name}
-                type="button"
-                onMouseEnter={() => setCursor(i)}
-                onMouseDown={(e) => {
-                  e.preventDefault();
-                  commit(m);
-                }}
-                role="option"
-                aria-selected={selected}
-                className={
-                  "w-full px-2.5 py-1.5 text-left flex items-baseline gap-2 border-l-2 " +
-                  (selected
-                    ? "bg-ipl-line2/70 border-ipl-accent"
-                    : "border-transparent hover:bg-ipl-line2/40")
-                }
-              >
-                <span className="text-[13px] text-ipl-ink truncate flex-1">
-                  {m.display_name}
-                </span>
-                <span className="font-mono text-[10px] text-ipl-sub shrink-0">
-                  {m.unique_name}
-                </span>
-              </button>
-            );
-          })}
-        </div>
-      )}
-    </div>
-  );
-}
-
-/* ── Share button ────────────────────────────────────────────────────── */
-
-function ShareButton() {
-  const [copied, setCopied] = useState(false);
-
-  async function copy() {
-    if (typeof window === "undefined") return;
-    try {
-      await navigator.clipboard.writeText(window.location.href);
-      setCopied(true);
-      window.setTimeout(() => setCopied(false), 1400);
-    } catch {
-      // Clipboard API may be unavailable (insecure context, denied permission).
-      // Silently fall through — the URL is still in the address bar.
-    }
-  }
-
-  return (
-    <button
-      type="button"
-      onClick={copy}
-      title="Copy link to this matchup"
-      aria-label="Copy link to this matchup"
-      className="absolute top-3 right-3 flex items-center gap-1.5 text-[10px] uppercase tracking-[0.08em] font-semibold text-ipl-sub hover:text-ipl-accent transition-colors"
+    <Button
+      className={TALL}
+      onClick={() =>
+        draw().then(
+          (how) => say(how === "copied" ? "Picture copied" : how === "saved" ? "Picture saved" : "Nothing to copy yet"),
+          () => say("That didn't work"),
+        )
+      }
     >
-      <LinkIcon />
-      <span>{copied ? "Copied" : "Copy link"}</span>
-    </button>
+      <span aria-live="polite">{notice ?? "Copy as a picture"}</span>
+    </Button>
   );
 }
 
-/* ── Empty-matchup banner ────────────────────────────────────────────── */
+/* ── The rivalry ─────────────────────────────────────────────────────── */
 
-function EmptyMatchupBanner({
+type UsualRow = { phase: keyof UsualByPhase; rate: number; average: number };
+
+function useNames(batter: Player, bowler: Player): Names {
+  const { short } = usePlayerNames();
+  const plain = (name: string) => name.replace(/ \(\d\)$/, "");
+  const [a, b] = [short(batter.id), short(bowler.id)];
+  const [x, y] = a === b ? [plain(batter.name), plain(bowler.name)] : [a, b];
+  const active = batter.last === LATEST_SEASON && bowler.last === LATEST_SEASON;
+  return useMemo(() => ({ batter: x, bowler: y, active }), [x, y, active]);
+}
+
+function Pair({
   batter,
   bowler,
-  batterUnknown,
-  bowlerUnknown,
+  players,
+  onPicture,
 }: {
-  batter: string;
-  bowler: string;
-  batterUnknown: boolean;
-  bowlerUnknown: boolean;
+  batter: Player;
+  bowler: Player;
+  players: readonly Player[];
+  onPicture: (draw: Draw | null) => void;
 }) {
-  const { resolve } = usePlayerNames();
-  const missing: string[] = [];
-  if (batterUnknown) missing.push(`batter "${batter}"`);
-  if (bowlerUnknown) missing.push(`bowler "${bowler}"`);
-  return (
-    <div className="mt-3.5 rounded-[10px] border border-ipl-line bg-ipl-bg px-4 py-3 text-[12px] text-ipl-sub">
-      {missing.length > 0 ? (
-        <>
-          Couldn&apos;t find {missing.join(" or ")} in players. Try the dropdown
-          — it matches on full name, scorecard key, or registry name.
-        </>
-      ) : (
-        <>
-          {resolve(batter)} and {resolve(bowler)} have no recorded deliveries
-          against each other.
-        </>
-      )}
-    </div>
-  );
-}
+  const names = useNames(batter, bowler);
+  const ballsQ = useDuckQuery<BallRow>(ballsSql(batter.keys, bowler.keys));
+  const rivalry = useMemo(() => (ballsQ.data ? buildRivalry(ballsQ.data) : null), [ballsQ.data]);
 
-/* ── Dismissals timeline ─────────────────────────────────────────────── */
-
-function Timeline({ rows, loading }: { rows: TimelineRow[]; loading: boolean }) {
-  if (loading) return <LoadingCell />;
-  if (rows.length === 0)
+  if (ballsQ.status === "error") {
     return (
-      <div className="text-ipl-sub text-sm p-2">No dismissals on record.</div>
+      <PageBody>
+        <ErrorStrip />
+      </PageBody>
     );
-  return (
-    <div className="flex flex-col">
-      {rows.slice(0, 6).map((r, i) => (
-        <div
-          key={i}
-          className="grid items-center gap-2 text-[12px] py-2 border-b border-ipl-line2 last:border-b-0"
-          style={{ gridTemplateColumns: "36px 50px 1fr" }}
-        >
-          <span className="font-mono text-ipl-sub font-semibold">{`'${String(r.season).slice(2)}`}</span>
-          <span className="font-mono text-ipl-sub">
-            {overLabel(r.over, r.ball)} ov
-          </span>
-          <span className="text-ipl-ink truncate">{titleCase(r.wicket_kind)}</span>
-        </div>
-      ))}
-    </div>
-  );
-}
-
-/* ── Dismissals card ─────────────────────────────────────────────────── */
-
-function DismissalsCard({
-  rows,
-  loading,
-  color,
-}: {
-  rows: DismissalRaw[];
-  loading: boolean;
-  color: string;
-}) {
-  if (loading) return <LoadingCell />;
-  if (rows.length === 0)
-    return <div className="text-ipl-sub text-sm">No dismissals.</div>;
-  const total = rows.reduce((s, r) => s + r.n, 0);
-  const top = rows[0];
-  const data: DismissalRow[] = rows.map((r) => ({
-    kind: titleCase(r.wicket_kind),
-    n: r.n,
-  }));
+  }
+  if (rivalry && rivalry.meetings.length === 0) {
+    return <NeverMet batter={batter} bowler={bowler} names={names} players={players} wides={rivalry.wides} />;
+  }
   return (
     <>
-      <DismissalBar rows={data} color={color || "var(--color-ipl-accent)"} />
-      <div
-        className="text-[11px] text-ipl-sub mt-3 p-2.5 rounded-md"
-        style={{ background: "var(--color-ipl-bg)" }}
-      >
-        Most common:{" "}
-        <span className="font-mono text-ipl-ink font-semibold">
-          {titleCase(top.wicket_kind).toLowerCase()} ({top.n} of {total})
-        </span>
+      <Paper>
+        <Rival
+          batter={batter}
+          bowler={bowler}
+          names={names}
+          rivalry={rivalry}
+          onPicture={onPicture}
+        />
+      </Paper>
+      {rivalry && (
+        <PageBody className="!pb-0">
+          <Folds>
+            {rivalry.total.outs > 0 && <Dismissals meetings={rivalry.meetings} names={names} />}
+            <Fold title="More figures" line="strike rate, boundaries, dot balls and a link to share">
+              <MoreFigures rivalry={rivalry} names={names} swapped={matchupHref(bowler.id, batter.id)} />
+            </Fold>
+            <Fold title="Other rivals" line={`who ${names.batter} has faced most, and who ${names.bowler} has bowled to most`}>
+              <Rivals batter={batter} bowler={bowler} names={names} players={players} />
+            </Fold>
+          </Folds>
+        </PageBody>
+      )}
+    </>
+  );
+}
+
+function Rival({
+  batter,
+  bowler,
+  names,
+  rivalry,
+  onPicture,
+}: {
+  batter: Player;
+  bowler: Player;
+  names: Names;
+  rivalry: Rivalry | null;
+  onPicture: (draw: Draw | null) => void;
+}) {
+  const milestonesQ = useDuckQuery<MilestoneRow>(milestonesSql(batter.keys, bowler.keys));
+  const usualQ = useDuckQuery<UsualRow>(
+    `SELECT COALESCE(phase, 'all') AS phase,
+            100.0 * SUM(batter_runs) / SUM(CASE WHEN COALESCE(wides, 0) = 0 THEN 1 ELSE 0 END) AS rate,
+            1.0 * SUM(batter_runs) / SUM(CASE WHEN is_wicket AND ${WICKET_EXCLUDE} THEN 1 ELSE 0 END) AS average
+       FROM ball_by_ball WHERE phase IS NOT NULL GROUP BY ROLLUP (phase)`,
+  );
+  const sides = useMemo(() => {
+    const most = (pick: (m: Meeting) => string, otherwise: string) => {
+      const balls = new Map<string, number>();
+      for (const m of rivalry?.meetings ?? []) balls.set(pick(m), (balls.get(pick(m)) ?? 0) + m.balls);
+      return [...balls.entries()].sort((a, b) => b[1] - a[1])[0]?.[0] ?? otherwise;
+    };
+    return { batter: most((m) => m.team, batter.team), bowler: most((m) => m.against, bowler.team) };
+  }, [rivalry, batter.team, bowler.team]);
+
+  const finding = useMemo(() => {
+    if (!rivalry || usualQ.status !== "success") return null;
+    const none = { rate: 0, average: 0 };
+    const usual: UsualByPhase = { all: none, powerplay: none, middle: none, death: none };
+    for (const r of usualQ.data) usual[r.phase] = r;
+    return verdict(rivalry, names, usual);
+  }, [rivalry, names, usualQ]);
+  const { notes, chapters } = useMemo(() => {
+    const said = remarks(rivalry?.meetings ?? [], names, milestonesQ.data ?? []);
+    return { notes: said.notes, chapters: splitActs(rivalry?.meetings ?? [], names, said.firstOver) };
+  }, [rivalry, names, milestonesQ.data]);
+
+  const ready = rivalry != null && usualQ.status !== "loading" && milestonesQ.status !== "loading";
+  const phases = rivalry ? phasesUsed(rivalry.phases) : [];
+
+  useEffect(() => {
+    if (!ready || !rivalry) return;
+    onPicture(() =>
+      savePicture({ batter: batter.name, bowler: bowler.name, sides, rivalry, finding, chapters, notes }),
+    );
+    return () => onPicture(null);
+  }, [ready, rivalry, onPicture, batter.name, bowler.name, sides, finding, chapters, notes]);
+
+  return (
+    <>
+      <div className="text-center">
+        <PosterName player={batter} team={sides.batter} logo="left" />
+        <p className="py-0.5 text-[17px] font-bold md:text-[21px]">against</p>
+        <PosterName player={bowler} team={sides.bowler} logo="right" />
+      </div>
+      {!ready || !rivalry ? (
+        <LoadingStrips rows={9} className="mt-6" />
+      ) : (
+        <>
+          <Totals rivalry={rivalry} />
+          {(finding || phases.length > 1) && (
+            <h2 className="font-display pt-3.5 pb-2.5 text-center text-[27px] leading-[1.08] text-balance md:pt-[18px] md:pb-3 md:text-[46px]">
+              {finding ?? "By phase"}
+            </h2>
+          )}
+          {phases.length > 1 && <ByPhase phases={rivalry.phases} />}
+          <Meetings acts={chapters} notes={notes} count={rivalry.meetings.length} />
+        </>
+      )}
+    </>
+  );
+}
+
+/* ── Under the poster ────────────────────────────────────────────────── */
+
+/** Strike rate, dot balls and boundaries, all together and in each phase. */
+function MoreFigures({ rivalry, names, swapped }: { rivalry: Rivalry; names: Names; swapped: string }) {
+  const rows = [
+    { name: "All overs", t: rivalry.total },
+    ...phasesUsed(rivalry.phases).map((p) => ({ name: PHASE_NAME[p], t: rivalry.phases[p] })),
+  ];
+  return (
+    <>
+      <DataTable
+        rows={rows}
+        rowKey={(r) => r.name}
+        caption={`${names.batter} against ${names.bowler}, all together and in each part of the innings`}
+        pin="name"
+        minWidth={620}
+        columns={[
+          { key: "name", label: "Overs", width: "20%", cell: (r) => <strong className="font-bold">{r.name}</strong> },
+          { key: "runs", label: "Runs", align: "right", cell: (r) => r.t.runs },
+          { key: "balls", label: "Balls", align: "right", cell: (r) => r.t.balls },
+          {
+            key: "rate",
+            label: "Strike rate",
+            hint: "Runs per 100 balls",
+            align: "right",
+            cell: (r) => fixed(strikeRate(r.t)),
+          },
+          { key: "outs", label: "Out", align: "right", cell: (r) => r.t.outs },
+          {
+            key: "dots",
+            label: "Dot balls",
+            align: "right",
+            cell: (r) => (r.t.balls > 0 ? `${Math.round((100 * r.t.dots) / r.t.balls)}%` : "–"),
+          },
+          { key: "fours", label: "Fours", align: "right", cell: (r) => r.t.fours },
+          { key: "sixes", label: "Sixes", align: "right", cell: (r) => r.t.sixes },
+        ]}
+      />
+      <div className="mt-4 flex flex-wrap items-center gap-x-6 gap-y-3">
+        <CopyLink />
+        <Link className="link flex min-h-11 items-center font-bold" href={swapped} scroll={false}>
+          {names.bowler} batting against {names.batter}
+        </Link>
       </div>
     </>
   );
 }
 
-/* ── Phase boxes ─────────────────────────────────────────────────────── */
-
-function PhaseBoxes({ rows, loading }: { rows: PhaseRow[]; loading: boolean }) {
-  if (loading) return <LoadingCell />;
-  if (rows.length === 0) return <EmptyCell />;
-  const ordered: Array<{ key: string; label: string }> = [
-    { key: "powerplay", label: "PP" },
-    { key: "middle", label: "MID" },
-    { key: "death", label: "DEATH" },
-  ];
-  const byPhase = new Map(rows.map((r) => [r.phase, r]));
-  // Highlight the phase where the bowler has the best concede-rate (smallest
-  // runs per ball, with at least 6 balls so noise doesn't flip the call).
-  let bestKey: string | null = null;
-  let bestRpb = Infinity;
-  for (const o of ordered) {
-    const r = byPhase.get(o.key);
-    if (!r || r.balls < 6) continue;
-    const rpb = r.runs / r.balls;
-    if (rpb < bestRpb) {
-      bestRpb = rpb;
-      bestKey = o.key;
-    }
-  }
+function Dismissals({ meetings, names }: { meetings: Meeting[]; names: Names }) {
+  const outs = meetings.filter((m) => m.out);
+  const { kinds, line } = howOut(meetings);
   return (
-    <div className="grid grid-cols-3 gap-3.5">
-      {ordered.map((o) => {
-        const r = byPhase.get(o.key);
-        const balls = r?.balls ?? 0;
-        const runs = r?.runs ?? 0;
-        const wkts = r?.wkts ?? 0;
-        const sr = balls > 0 ? (runs / balls) * 100 : null;
-        const highlight = o.key === bestKey;
-        return (
-          <div
-            key={o.key}
-            className={
-              "rounded-lg p-3 border " +
-              (highlight
-                ? "border-ipl-accent bg-ipl-bg"
-                : "border-ipl-line bg-ipl-surface")
-            }
-          >
-            <div
-              className={
-                "text-[10px] tracking-[0.1em] font-bold " +
-                (highlight ? "text-ipl-accent" : "text-ipl-sub")
-              }
-            >
-              {o.label}
-            </div>
-            <div className="font-mono font-semibold text-[26px] tracking-[-0.6px] mt-1">
-              {runs}
-              <span className="text-[12px] text-ipl-sub">/{balls}</span>
-            </div>
-            <div className="flex justify-between font-mono text-[10px] text-ipl-sub mt-1.5">
-              <span>SR {sr != null ? sr.toFixed(0) : "—"}</span>
-              <span className="text-ipl-neg">W {wkts}</span>
-            </div>
-          </div>
-        );
-      })}
+    <Fold title={`How ${names.bowler} got ${names.batter} out`} line={line}>
+      <div className="grid gap-5 lg:grid-cols-[minmax(0,1fr)_340px] lg:gap-10">
+        <DataTable
+          rows={outs}
+          rowKey={(m) => m.key}
+          caption={`Every time ${names.bowler} got ${names.batter} out`}
+          pin="date"
+          minWidth={560}
+          columns={[
+            {
+              key: "date",
+              label: "Date",
+              width: "27%",
+              cell: (m) => (
+                <Link className="link font-bold" href={matchHref({ ...m, cricsheet_match_id: m.match_id })}>
+                  {formatDate(m.date)}
+                </Link>
+              ),
+            },
+            { key: "how", label: "How", width: "18%", cell: (m) => cap(m.out ?? "") },
+            { key: "over", label: "Over", width: "11%", cell: (m) => ordinal(m.outOver ?? 0) },
+            {
+              key: "score",
+              label: "Score",
+              hint: "Runs and balls against this bowler in that match",
+              width: "14%",
+              cell: (m) => `${m.runs} off ${m.balls}`,
+            },
+            { key: "ground", label: "Ground", width: "30%", cell: (m) => <span className="whitespace-nowrap">{groundName(m.venue ?? "")}</span> },
+          ]}
+        />
+        {outs.length > 1 && (
+          <BarList
+            nameWidth="minmax(0,150fr)"
+            figureWidth={74}
+            max={outs.length}
+            rows={kinds.map((k) => ({
+              key: k.kind,
+              label: cap(k.kind),
+              value: k.count,
+              figure: `${k.count} (${Math.round((100 * k.count) / outs.length)}%)`,
+              color: CHART.red,
+            }))}
+          />
+        )}
+      </div>
+    </Fold>
+  );
+}
+
+type RivalRow = {
+  side: "bowlers" | "batters";
+  other: string;
+  balls: number;
+  runs: number;
+  outs: number;
+  team: string;
+};
+
+/** Who this batter and this bowler have met most, each a link to that pair. */
+function Rivals({
+  batter,
+  bowler,
+  names,
+  players,
+}: {
+  batter: Player;
+  bowler: Player;
+  names: Names;
+  players: readonly Player[];
+}) {
+  const list = (side: RivalRow["side"], mine: "batter" | "bowler", theirs: "batter" | "bowler", keys: string[]) => {
+    const team = theirs === "batter" ? "b.team" : "CASE WHEN b.team = m.team_1 THEN m.team_2 ELSE m.team_1 END";
+    return `(SELECT '${side}' AS side, b.${theirs} AS other, MODE(${team}) AS team,
+        CAST(SUM(CASE WHEN COALESCE(b.wides, 0) = 0 THEN 1 ELSE 0 END) AS BIGINT) AS balls,
+        CAST(SUM(b.batter_runs) AS BIGINT) AS runs,
+        CAST(SUM(CASE WHEN b.is_wicket AND ${WICKET_EXCLUDE} THEN 1 ELSE 0 END) AS BIGINT) AS outs
+      FROM ball_by_ball b JOIN matches m ON m.season = b.season AND m.match_number = b.match_number
+      WHERE b.${mine} IN (${sqlList(keys)})
+      GROUP BY b.${theirs} ORDER BY balls DESC, runs DESC, other LIMIT 5)`;
+  };
+  const q = useDuckQuery<RivalRow>(
+    `${list("bowlers", "batter", "bowler", batter.keys)} UNION ALL ${list("batters", "bowler", "batter", bowler.keys)}`,
+  );
+  if (q.status === "loading") return <LoadingStrips rows={4} />;
+  if (q.status === "error") return <ErrorStrip />;
+  const block = (side: RivalRow["side"], heading: string, none: string) => {
+    const rows = q.data.filter((r) => r.side === side).sort((a, b) => b.balls - a.balls);
+    return (
+      <div className="min-w-0">
+        <h3 className="border-b-[3px] border-ink pb-1 text-lg leading-[1.3] font-extrabold">{heading}</h3>
+        {rows.length === 0 && <p className="py-3 font-semibold">{none}</p>}
+        <ul>
+          {rows.map((r) => {
+            const other = findPlayer(players, r.other);
+            const id = other?.id ?? r.other;
+            return (
+              <li key={r.other} className="border-b border-hairline last:border-b-0">
+                <Link
+                  href={side === "bowlers" ? matchupHref(batter.id, id) : matchupHref(id, bowler.id)}
+                  className="link flex min-h-12 items-center justify-between gap-3 py-1.5 hover:no-underline"
+                >
+                  <Named team={r.team}>{other?.name ?? r.other}</Named>
+                  <span className="text-right text-[15px] leading-[1.25] font-semibold">
+                    {r.runs} off {plural(r.balls, "ball")}, {outWords(r.outs)}
+                  </span>
+                </Link>
+              </li>
+            );
+          })}
+        </ul>
+      </div>
+    );
+  };
+  return (
+    <div className="grid gap-6 pt-2 md:grid-cols-2 md:gap-10">
+      {block("bowlers", `${cap(names.batter)} has faced these bowlers most`, `${cap(names.batter)} has never faced a ball in the IPL.`)}
+      {block("batters", `${cap(names.bowler)} has bowled to these batters most`, `${cap(names.bowler)} has never bowled a ball in the IPL.`)}
     </div>
   );
 }
 
-/* ── icons + helpers ─────────────────────────────────────────────────── */
+type NeverRow = { player: string; season: number; team: string; reverse_balls: number };
 
-function ChevronIcon({ className }: { className?: string }) {
+function NeverMet({
+  batter,
+  bowler,
+  names,
+  players,
+  wides,
+}: {
+  batter: Player;
+  bowler: Player;
+  names: Names;
+  players: readonly Player[];
+  wides: number;
+}) {
+  const router = useRouter();
+  const q = useDuckQuery<NeverRow>(
+    `SELECT player, CAST(season AS BIGINT) AS season, team,
+        (SELECT CAST(COUNT(*) AS BIGINT) FROM ball_by_ball
+          WHERE batter IN (${sqlList(bowler.keys)}) AND bowler IN (${sqlList(batter.keys)})
+            AND COALESCE(wides, 0) = 0) AS reverse_balls
+       FROM players WHERE player IN (${sqlList([...batter.keys, ...bowler.keys])})`,
+  );
+  const why = useMemo(() => {
+    if (!q.data) return null;
+    const career = (p: Player): Career => {
+      const teams = new Map<number, Set<string>>();
+      for (const r of q.data) {
+        if (p.keys.includes(r.player)) teams.set(r.season, (teams.get(r.season) ?? new Set()).add(r.team));
+      }
+      return { first: p.first, last: p.last, teams };
+    };
+    return whyNever(names, career(batter), career(bowler));
+  }, [q.data, batter, bowler, names]);
+  const reverse = q.data?.[0]?.reverse_balls ?? 0;
   return (
-    <svg
-      width="14"
-      height="14"
-      viewBox="0 0 16 16"
-      fill="none"
-      aria-hidden
-      className={className}
-    >
-      <path
-        d="M4 6l4 4 4-4"
-        stroke="currentColor"
-        strokeWidth="1.6"
-        strokeLinecap="round"
-        strokeLinejoin="round"
-      />
-    </svg>
+    <>
+      <Paper>
+        <div className="text-center">
+          <PosterName player={batter} team={batter.team} logo="left" />
+          <p className="py-0.5 text-[17px] font-bold md:text-[21px]">against</p>
+          <PosterName player={bowler} team={bowler.team} logo="right" />
+          <div className="mt-3 border-y-4 border-ink py-4 md:mt-4 md:py-6">
+            <p className="text-xl leading-[1.3] font-extrabold text-balance md:text-[28px]">
+              {batter.name} has never faced a ball from {bowler.name} in the IPL.
+            </p>
+            {(why || wides > 0) && (
+              <p className="mt-1.5 text-base leading-[1.35] font-semibold text-balance md:text-lg">
+                {wides > 0
+                  ? wides === 1
+                    ? "The only delivery between them was a wide, which doesn't count as a ball faced."
+                    : `All ${wides} deliveries between them were wides, which don't count as balls faced.`
+                  : why}
+              </p>
+            )}
+            {reverse > 0 && (
+              <div className="mt-4">
+                <Button solid className={TALL} onClick={() => router.replace(matchupHref(bowler.id, batter.id), { scroll: false })}>
+                  See {names.bowler} batting against {names.batter}: {plural(reverse, "ball")}
+                </Button>
+              </div>
+            )}
+          </div>
+        </div>
+      </Paper>
+      <PageBody className="!pb-0">
+        <Sheet title="Pairs who have met">
+          <Rivals batter={batter} bowler={bowler} names={names} players={players} />
+        </Sheet>
+      </PageBody>
+    </>
   );
 }
 
-function SwapIcon() {
+/* ── Other pairs ─────────────────────────────────────────────────────── */
+
+/** Odd pairs from all 19 seasons, one for each rule. Three each, so the pair on show can be skipped. */
+const SUGGESTIONS = `WITH p AS (
+    SELECT b.batter, b.bowler, MODE(b.team) AS batter_team,
+      MODE(CASE WHEN b.team = m.team_1 THEN m.team_2 ELSE m.team_1 END) AS bowler_team,
+      CAST(SUM(CASE WHEN COALESCE(b.wides, 0) = 0 THEN 1 ELSE 0 END) AS BIGINT) AS balls,
+      CAST(SUM(b.batter_runs) AS BIGINT) AS runs,
+      CAST(SUM(CASE WHEN b.is_wicket AND ${WICKET_EXCLUDE} THEN 1 ELSE 0 END) AS BIGINT) AS outs,
+      CAST(SUM(CASE WHEN b.batter_runs = 4 THEN 1 ELSE 0 END) AS BIGINT) AS fours,
+      CAST(SUM(CASE WHEN b.batter_runs = 6 THEN 1 ELSE 0 END) AS BIGINT) AS sixes
+    FROM ball_by_ball b JOIN matches m ON m.season = b.season AND m.match_number = b.match_number
+    GROUP BY b.batter, b.bowler
+  ), ranked AS (
+    SELECT *, 'no boundary' AS rule, ROW_NUMBER() OVER (ORDER BY balls DESC, outs DESC) AS place
+      FROM p WHERE fours + sixes = 0
+    UNION ALL SELECT *, 'slowest', ROW_NUMBER() OVER (ORDER BY 1.0 * runs / balls, balls DESC)
+      FROM p WHERE balls >= 60
+    UNION ALL SELECT *, 'never out', ROW_NUMBER() OVER (ORDER BY 1.0 * runs / balls DESC, balls DESC)
+      FROM p WHERE balls >= 60 AND outs = 0
+    UNION ALL SELECT *, 'no runs', ROW_NUMBER() OVER (ORDER BY outs DESC, balls)
+      FROM p WHERE runs = 0 AND outs > 0
+  )
+  SELECT * EXCLUDE (place), CAST(place AS BIGINT) AS place FROM ranked WHERE place <= 3 ORDER BY place`;
+
+const RULES: { rule: Suggestion["rule"]; background: string; color: string }[] = [
+  { rule: "no boundary", background: PAINT.ink, color: "#ffffff" },
+  { rule: "slowest", background: PAINT.marigold, color: PAINT.ink },
+  { rule: "never out", background: PAINT.teal, color: "#ffffff" },
+  { rule: "no runs", background: PAINT.red, color: "#ffffff" },
+];
+
+/** The club each player turned out for most, under the name it has now. */
+const CLUBS = `SELECT player, ARG_MAX(team, games) AS team FROM (
+    SELECT player, team, SUM(matches) AS games FROM players WHERE player IS NOT NULL AND team IS NOT NULL GROUP BY player, team
+  ) GROUP BY player`;
+
+function TryThese({ batter, bowler }: { batter: Player | null; bowler: Player | null }) {
+  const { short } = usePlayerNames();
+  const q = useDuckQuery<Suggestion>(SUGGESTIONS);
+  const clubsQ = useDuckQuery<{ player: string; team: string }>(CLUBS);
+  if (q.status === "error") return null;
+  const showing = (s: Suggestion) =>
+    (batter?.keys.includes(s.batter) ?? false) && (bowler?.keys.includes(s.bowler) ?? false);
+  const club = (player: string, otherwise: string) => {
+    const team = clubsQ.data?.find((c) => c.player === player)?.team ?? otherwise;
+    return franchiseByName(team)?.name ?? team;
+  };
+  const loading = q.status === "loading" || clubsQ.status === "loading";
   return (
-    <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden>
-      <path
-        d="M3 5h9M9 2l3 3-3 3M13 11H4M7 14l-3-3 3-3"
-        stroke="currentColor"
-        strokeWidth="1.4"
-        strokeLinecap="round"
-        strokeLinejoin="round"
-      />
-    </svg>
+    <section className="px-4 pt-3.5 pb-[26px] md:px-8 md:pt-5 md:pb-10">
+      <div className="mx-auto max-w-[1256px]">
+        <SectionTitle>Now try these</SectionTitle>
+        <nav aria-label="Now try these" className="mt-4 grid gap-2.5 sm:grid-cols-2 md:gap-[18px] lg:grid-cols-4">
+          {RULES.map(({ rule, background, color }) => {
+            if (loading) return <div key={rule} data-loading className="min-h-[190px] bg-pale-light" />;
+            const s = q.data?.find((x) => x.rule === rule && !showing(x));
+            if (!s) return null;
+            const [a, b] = [callName(short(s.batter)), callName(short(s.bowler))];
+            return (
+              <Link
+                key={rule}
+                href={matchupHref(s.batter, s.bowler)}
+                className="bill flex min-w-0 flex-col justify-between gap-3.5 p-[18px] no-underline"
+                style={{ background, color }}
+              >
+                <span>
+                  <span className="font-display block text-[27px] leading-[1.1]">
+                    {`${cap(a)} and ${b}`}
+                  </span>
+                  <span className="mt-2 block text-[17px] leading-[1.35] font-bold">{suggestionLine(s, a, b)}</span>
+                </span>
+                <span className="flex gap-2">
+                  <Disc team={club(s.batter, s.batter_team)} size={44} />
+                  <Disc team={club(s.bowler, s.bowler_team)} size={44} />
+                </span>
+              </Link>
+            );
+          })}
+        </nav>
+      </div>
+    </section>
   );
-}
-
-function LinkIcon() {
-  return (
-    <svg width="12" height="12" viewBox="0 0 16 16" fill="none" aria-hidden>
-      <path
-        d="M6.5 9.5 L9.5 6.5 M6 4l1-1a3 3 0 0 1 4.2 4.2L10 8.5 M10 12l-1 1a3 3 0 0 1-4.2-4.2L6 7.5"
-        stroke="currentColor"
-        strokeWidth="1.4"
-        strokeLinecap="round"
-        strokeLinejoin="round"
-      />
-    </svg>
-  );
-}
-
-function LoadingCell() {
-  return <div className="p-4 text-center text-ipl-sub text-sm">Loading…</div>;
-}
-
-function ErrorBlock({ message }: { message: string }) {
-  return <pre className="p-3 text-ipl-neg text-xs whitespace-pre-wrap">{message}</pre>;
-}
-
-function EmptyCell() {
-  return <div className="p-4 text-center text-ipl-sub text-sm">No data yet.</div>;
-}
-
-function sqlEscape(s: string): string {
-  return s.replace(/'/g, "''");
-}
-
-
-/**
- * Return both the URL-param name and the alternate form (unique_name ↔
- * registry_name) so SQL WHERE clauses tolerate the registry/unique split that
- * shows up for a handful of players in ball_by_ball + players.
- */
-function alternateKeys(name: string, players: PlayerOption[]): string[] {
-  const out = new Set<string>([name]);
-  for (const p of players) {
-    if (p.unique_name === name && p.registry_name) out.add(p.registry_name);
-    else if (p.registry_name === name) out.add(p.unique_name);
-  }
-  return Array.from(out);
-}
-
-function sqlList(keys: string[]): string {
-  return keys.map((k) => `'${sqlEscape(k)}'`).join(",");
-}
-
-function titleCase(s: string): string {
-  if (!s) return s;
-  return s
-    .split(/\s+/)
-    .map((w) => w.charAt(0).toUpperCase() + w.slice(1).toLowerCase())
-    .join(" ");
-}
-
-function shortName(name: string): string {
-  const parts = name.trim().split(/\s+/);
-  if (parts.length === 1) return parts[0];
-  const last = parts[parts.length - 1];
-  const first = parts[0].charAt(0).toUpperCase();
-  return `${first} ${last}`;
-}
-
-function initials(name: string): string {
-  const parts = name.trim().split(/\s+/);
-  if (parts.length === 1) return parts[0].slice(0, 2).toUpperCase();
-  return (parts[0][0] + parts[parts.length - 1][0]).toUpperCase();
-}
-
-/**
- * Simple substring score: 1.0 whole-word, 0.7 prefix, 0.5 contains. Every
- * token in the query must match somewhere — mirrors the ⌘K palette so the
- * matchup combobox feels familiar.
- */
-function bestScore(haystacks: string[], q: string): number {
-  const tokens = q.split(/\s+/).filter(Boolean);
-  if (tokens.length === 0) return 0;
-  let total = 0;
-  for (const tok of tokens) {
-    let best = 0;
-    for (const h of haystacks) {
-      const hl = h.toLowerCase();
-      if (hl === tok) best = Math.max(best, 1);
-      else if (hl.startsWith(tok)) best = Math.max(best, 0.7);
-      else if (hl.includes(` ${tok}`)) best = Math.max(best, 0.65);
-      else if (hl.includes(tok)) best = Math.max(best, 0.5);
-    }
-    if (best === 0) return 0;
-    total += best;
-  }
-  return total / tokens.length;
 }

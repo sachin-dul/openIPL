@@ -1,14 +1,28 @@
+import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { isValidSeason } from "@/lib/seasons";
-import { SiteHeader } from "@/components/site-header";
-import { SeasonSubNav } from "@/components/season-sub-nav";
+import type { ReactNode } from "react";
 import { SeasonProvider } from "@/components/season-context";
+import { SeasonSubNav } from "@/components/season-sub-nav";
+import { SiteShell } from "@/components/site-shell";
+import { isValidSeason } from "@/lib/seasons";
+
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ year: string }>;
+}): Promise<Metadata> {
+  const { year } = await params;
+  return {
+    title: { default: `IPL ${year}`, template: `%s, IPL ${year} | openIPL` },
+    description: `IPL ${year}: the points table, every match, and who did what with bat and ball.`,
+  };
+}
 
 export default async function SeasonLayout({
   children,
   params,
 }: {
-  children: React.ReactNode;
+  children: ReactNode;
   params: Promise<{ year: string }>;
 }) {
   const { year: yearStr } = await params;
@@ -19,11 +33,7 @@ export default async function SeasonLayout({
 
   return (
     <SeasonProvider season={year}>
-      <SiteHeader />
-      <main className="max-w-[1320px] mx-auto px-4 sm:px-6 lg:px-12 py-5 sm:py-7 w-full">
-        <SeasonSubNav year={year} />
-        {children}
-      </main>
+      <SiteShell tabs={<SeasonSubNav year={year} />}>{children}</SiteShell>
     </SeasonProvider>
   );
 }

@@ -1,7 +1,9 @@
 /**
- * Stack of horizontal bars showing how a batter got out (or how a bowler
- * took wickets). Each row: dismissal kind label, bar, raw count, percentage.
+ * How a batter got out, or how a bowler took wickets: one bar for each way,
+ * with the count and its share of the total.
  */
+import { Bar } from "@/components/poster/marks";
+import { CHART } from "@/lib/palette";
 
 export type DismissalRow = { kind: string; n: number };
 
@@ -11,34 +13,28 @@ type Props = {
   color?: string;
 };
 
-export function DismissalBar({
-  rows,
-  color = "var(--color-ipl-accent)",
-}: Props) {
+export function DismissalBar({ rows, color = CHART.red }: Props) {
   if (rows.length === 0) return null;
   const total = rows.reduce((s, r) => s + r.n, 0);
   const max = Math.max(...rows.map((r) => r.n), 1);
   return (
-    <div className="flex flex-col gap-1.5">
+    <ul className="grid gap-[9px]">
       {rows.map((r) => (
-        <div
+        <li
           key={r.kind}
-          className="grid items-center gap-2 text-[11px]"
-          style={{ gridTemplateColumns: "80px 1fr 36px 36px" }}
+          className="grid grid-cols-[minmax(0,110fr)_minmax(0,200fr)_84px] items-center gap-2.5 text-[15px] leading-[1.2]"
         >
-          <span className="text-ipl-sub">{r.kind}</span>
-          <div className="h-2.5 bg-ipl-line2 rounded-sm overflow-hidden">
-            <div
-              className="h-full rounded-sm"
-              style={{ width: `${(r.n / max) * 100}%`, background: color }}
-            />
-          </div>
-          <span className="font-mono text-right font-semibold">{r.n}</span>
-          <span className="font-mono text-right text-ipl-sub">
-            {total > 0 ? Math.round((r.n / total) * 100) : 0}%
+          <span className="min-w-0 font-bold">{r.kind}</span>
+          <Bar share={r.n / max} color={color} />
+          <span className="text-right font-extrabold tabular-nums">
+            {r.n}
+            <span className="font-semibold text-quiet">
+              {" "}
+              {total > 0 ? Math.round((r.n / total) * 100) : 0}%
+            </span>
           </span>
-        </div>
+        </li>
       ))}
-    </div>
+    </ul>
   );
 }

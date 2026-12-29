@@ -29,10 +29,10 @@ export function PlayerLink({
 }: Props) {
   const { resolve } = usePlayerNames();
   if (!name) {
-    return <span className={className}>{children ?? "—"}</span>;
+    return <span className={className}>{children ?? "–"}</span>;
   }
   const label = children ?? resolve(name);
-  const cls = className ?? "hover:text-ipl-accent";
+  const cls = className ?? "link";
   return (
     <Link
       href={`/player/${encodeURIComponent(name)}`}

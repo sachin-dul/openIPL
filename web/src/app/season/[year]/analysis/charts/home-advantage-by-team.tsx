@@ -1,90 +1,124 @@
 "use client";
 
-import { useDuckQuery } from "@/lib/use-duck-query";
-import { teamShort, teamColor } from "@/lib/teams";
-import { TeamBadge } from "@/components/team-badge";
-import { Card, Loading, Empty, ErrorBox, SplitBar } from "./chart-shell";
+import { Named, Note, TipBox } from "@/components/poster";
+import { CHART, PAPER, teamMark } from "@/lib/palette";
+import { teamCity, teamShort } from "@/lib/teams";
+import type { Homes, Tale } from "../analysis-data";
+import { teamHomeFinding } from "../findings";
+import { groundsLine, neutralLine } from "../home-words";
+import { ChartSheet, TipLine, useActive, type ChartProps } from "./chart-shell";
 
-type Row = {
-  team: string;
-  home_played: number;
-  home_won: number;
-  away_played: number;
-  away_won: number;
-};
-
-export function HomeAdvantageByTeam({ year }: { year: number }) {
-  const state = useDuckQuery<Row>(
-    `WITH per_team AS (
-       SELECT team_1 AS team,
-              CASE WHEN winner = team_1 THEN 1 ELSE 0 END AS won,
-              1 AS is_home
-       FROM matches
-       WHERE season = ${year} AND match_stage = 'league' AND COALESCE(result,'') != 'no result' AND winner IS NOT NULL
-       UNION ALL
-       SELECT team_2 AS team,
-              CASE WHEN winner = team_2 THEN 1 ELSE 0 END AS won,
-              0 AS is_home
-       FROM matches
-       WHERE season = ${year} AND match_stage = 'league' AND COALESCE(result,'') != 'no result' AND winner IS NOT NULL
-     )
-     SELECT team,
-            CAST(SUM(CASE WHEN is_home = 1 THEN 1 ELSE 0 END) AS BIGINT) AS home_played,
-            CAST(SUM(CASE WHEN is_home = 1 THEN won ELSE 0 END) AS BIGINT) AS home_won,
-            CAST(SUM(CASE WHEN is_home = 0 THEN 1 ELSE 0 END) AS BIGINT) AS away_played,
-            CAST(SUM(CASE WHEN is_home = 0 THEN won ELSE 0 END) AS BIGINT) AS away_won
-     FROM per_team
-     GROUP BY team
-     ORDER BY (
-       CASE WHEN SUM(CASE WHEN is_home=1 THEN 1 ELSE 0 END) > 0
-            THEN SUM(CASE WHEN is_home=1 THEN won ELSE 0 END) * 1.0
-                 / SUM(CASE WHEN is_home=1 THEN 1 ELSE 0 END)
-            ELSE 0 END
-     ) DESC`
-  );
-
-  const rows = state.status === "success" ? state.data : [];
-
+export function HomeAdvantageByTeam({ id, year, state }: ChartProps<Homes>) {
   return (
-    <Card title="Home vs Away — By Team">
-      {state.status === "loading" && <Loading />}
-      {state.status === "error" && <ErrorBox message={state.error.message} />}
-      {state.status === "success" && rows.length === 0 && <Empty />}
-      {state.status === "success" && rows.length > 0 && (
-        <ol className="space-y-3">
-          {rows.map((r, i) => {
-            const homeWinPct =
-              r.home_played > 0 ? (r.home_won / r.home_played) * 100 : 0;
-            const awayWinPct =
-              r.away_played > 0 ? (r.away_won / r.away_played) * 100 : 0;
-            return (
-              <li key={r.team} className="grid grid-cols-1 sm:grid-cols-[minmax(0,1fr)_1fr_1fr] items-center gap-2 sm:gap-4">
-                <div className="flex items-center gap-2 text-sm font-medium text-ipl-ink">
-                  <TeamBadge team={r.team} size="sm" />
-                  <span className="truncate">{teamShort(r.team)}</span>
-                </div>
-                <SplitBar
-                  label="Home"
-                  pct={homeWinPct}
-                  numerator={r.home_won}
-                  denominator={r.home_played}
-                  color={teamColor(r.team)}
-                  delay={i * 60}
-                />
-                <SplitBar
-                  label="Away"
-                  pct={awayWinPct}
-                  numerator={r.away_won}
-                  denominator={r.away_played}
-                  color={teamColor(r.team)}
-                  dim
-                  delay={i * 60 + 100}
-                />
-              </li>
-            );
-          })}
-        </ol>
-      )}
-    </Card>
+    <ChartSheet
+      id={id}
+      name="Home and away, team by team"
+      title={state.status === "success" ? teamHomeFinding(state.data) : null}
+      state={state}
+      empty={{ when: (h) => h.neutral || h.teams.length === 0, line: neutralLine(year) }}
+      strips={8}
+    >
+      {(h) => <Boxes homes={h} />}
+    </ChartSheet>
+  );
+}
+
+function Boxes({ homes }: { homes: Homes }) {
+  const { teams } = homes;
+  const { active, setActive, frame } = useActive(teams.length * 2);
+  const most = Math.max(...teams.flatMap((t) => [t.home.played, t.away.played]));
+  return (
+    <>
+      <div
+        {...frame}
+        aria-label="Wins at home and away for each team. Use the arrow keys to read them."
+        className="grid grid-cols-[76px_minmax(0,1fr)_minmax(0,1fr)] items-center gap-x-2 md:grid-cols-[200px_minmax(0,1fr)_minmax(0,1fr)] md:gap-x-[30px]"
+      >
+        <span />
+        <strong className="pb-[5px] font-bold">Wins at home</strong>
+        <strong className="pb-[5px] font-bold">Wins away</strong>
+        {teams.map((t, i) => (
+          <TeamRow key={t.team} team={t.team} home={t.home} away={t.away} most={most} open={active} at={i * 2} onOpen={setActive} />
+        ))}
+      </div>
+      <Note>{groundsLine(homes)}</Note>
+    </>
+  );
+}
+
+function TeamRow({
+  team,
+  home,
+  away,
+  most,
+  open,
+  at,
+  onOpen,
+}: {
+  team: string;
+  home: Tale;
+  away: Tale;
+  most: number;
+  open: number | null;
+  at: number;
+  onOpen: (index: number) => void;
+}) {
+  return (
+    <>
+      <Named team={team} size={28}>
+        <span className="md:hidden">{teamShort(team)}</span>
+        <span className="max-md:hidden">{teamCity(team)}</span>
+      </Named>
+      {[home, away].map((tale, k) => (
+        <span
+          key={k}
+          className="relative flex min-h-[38px] items-center gap-1.5 md:gap-3"
+          onPointerEnter={() => onOpen(at + k)}
+          onPointerDown={() => onOpen(at + k)}
+        >
+          <span className="sr-only">
+            {`${tale.won} wins from ${tale.played} ${k ? "away" : "at home"}`}
+          </span>
+          <span
+            aria-hidden
+            className="grid min-w-0 flex-[0_1_auto] gap-[3px] md:gap-1"
+            style={{ gridTemplateColumns: `repeat(${most}, minmax(0, 30px))`, width: most * 34 }}
+          >
+            {Array.from({ length: tale.played }, (_, i) => (
+              <span
+                key={i}
+                className="h-4 border-2 md:h-[18px]"
+                style={{
+                  background: i < tale.won ? teamMark(team) : PAPER.white,
+                  borderColor: i < tale.won ? teamMark(team) : CHART.lost,
+                }}
+              />
+            ))}
+          </span>
+          <strong aria-hidden className="text-[17px] font-extrabold tabular-nums">{tale.won}</strong>
+          {open === at + k && (
+            <TipBox
+              title={`${teamCity(team)} ${k ? "away" : "at home"}`}
+              className={`pointer-events-none absolute top-full z-20 w-[190px] ${k ? "max-md:right-0 md:left-0" : "left-0"}`}
+            >
+              <Results tale={tale} />
+            </TipBox>
+          )}
+        </span>
+      ))}
+    </>
+  );
+}
+
+function Results({ tale }: { tale: Tale }) {
+  const decided = tale.won + tale.lost;
+  return (
+    <>
+      <TipLine label="Won">{tale.won}</TipLine>
+      <TipLine label="Lost">{tale.lost}</TipLine>
+      {tale.tied > 0 && <TipLine label="Tied">{tale.tied}</TipLine>}
+      {tale.washed > 0 && <TipLine label="Washed out">{tale.washed}</TipLine>}
+      {decided > 0 && <TipLine label="Share won">{Math.round((100 * tale.won) / decided)}%</TipLine>}
+    </>
   );
 }

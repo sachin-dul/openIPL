@@ -1,24 +1,19 @@
-/**
- * Diverging ("tornado") bars for each partnership. The center axis splits
- * batter 1 (left) from batter 2 (right); each half grows outward in proportion
- * to the batter's contribution, scaled against the largest individual
- * contribution in the innings. Total partnership runs and balls — including
- * extras — sit on the far right. Batter names are clickable links; an "★"
- * marks an impact-substitute batter.
- */
+"use client";
 
+/**
+ * Every stand of an innings. Each batter's runs grow outward from the total in
+ * the middle, all on one scale. The total counts extras, so it can be more
+ * than the two batters added together.
+ */
 import { PlayerLink } from "@/components/player-link";
+import { ordinal, plural } from "@/lib/format";
+import { PAPER } from "@/lib/palette";
 
 export type PartnershipBatter = {
-  /** Canonical player key — used in the link URL. */
+  /** Cricsheet key, for the link. */
   key: string;
-  /** Display name (already resolved and shortened). */
-  display: string;
-  /** Came on as an impact-player substitute in this match. */
-  impact: boolean;
-  /** Runs this batter scored during the partnership. */
+  name: string;
   runs: number;
-  /** Balls this batter faced during the partnership. */
   balls: number;
 };
 
@@ -26,117 +21,54 @@ export type PartnershipRow = {
   wicket: number;
   batter1: PartnershipBatter;
   batter2: PartnershipBatter;
-  /** Total partnership runs — includes extras. */
   runs: number;
-  /** Total balls in the partnership (legal deliveries). */
   balls: number;
 };
 
-type Props = {
-  rows: PartnershipRow[];
-  color?: string;
-};
-
-const SIDE_BAR_WIDTH = 92; // px — per side, fixed so both half-axes line up
-
-export function PartnershipRibbons({
-  rows,
-  color = "var(--color-ipl-accent)",
-}: Props) {
-  if (rows.length === 0) return null;
-  const maxSide = Math.max(
-    ...rows.flatMap((r) => [r.batter1.runs, r.batter2.runs]),
-    1,
-  );
-
+export function PartnershipRibbons({ rows, color }: { rows: readonly PartnershipRow[]; color: string }) {
+  const most = Math.max(1, ...rows.flatMap((r) => [r.batter1.runs, r.batter2.runs]));
   return (
-    <div className="flex flex-col gap-1.5 w-full">
-      {rows.map((r) => {
-        const b1Pct = (r.batter1.runs / maxSide) * 100;
-        const b2Pct = (r.batter2.runs / maxSide) * 100;
-        return (
-          <div
-            key={r.wicket}
-            className="flex items-center gap-1.5 text-[12px]"
-          >
-            {/* Left side — name & numbers right-aligned, bar grows leftward */}
-            <div className="flex-1 flex items-center justify-end gap-2 min-w-0">
-              <span className="truncate text-right text-[11px]">
-                <BatterLabel b={r.batter1} />
-              </span>
-              <div
-                className="h-[14px] flex justify-end shrink-0 bg-ipl-line2/40 rounded-l-[3px] overflow-hidden"
-                style={{ width: SIDE_BAR_WIDTH }}
-              >
-                <div
-                  className="h-full rounded-l-[3px]"
-                  style={{ width: `${b1Pct}%`, background: color }}
-                  title={`${r.batter1.display}: ${r.batter1.runs}(${r.batter1.balls})`}
-                />
-              </div>
-            </div>
-
-            {/* Center — wicket number sits on the axis */}
-            <span
-              className="shrink-0 inline-flex items-center justify-center w-5 h-5 rounded-full bg-ipl-surface border border-ipl-line text-[10px] font-mono font-semibold text-ipl-sub tabular-nums"
-              title={`Wicket ${r.wicket}`}
-            >
-              {r.wicket}
-            </span>
-
-            {/* Right side — bar grows rightward, name & numbers left-aligned */}
-            <div className="flex-1 flex items-center gap-2 min-w-0">
-              <div
-                className="h-[14px] shrink-0 bg-ipl-line2/40 rounded-r-[3px] overflow-hidden"
-                style={{ width: SIDE_BAR_WIDTH }}
-              >
-                <div
-                  className="h-full rounded-r-[3px]"
-                  style={{
-                    width: `${b2Pct}%`,
-                    background: color,
-                    opacity: 0.65,
-                  }}
-                  title={`${r.batter2.display}: ${r.batter2.runs}(${r.batter2.balls})`}
-                />
-              </div>
-              <span className="truncate text-[11px]">
-                <BatterLabel b={r.batter2} />
-              </span>
-            </div>
-
-            <span className="font-mono w-7 text-right font-semibold shrink-0">
-              {r.runs}
-            </span>
-            <span className="font-mono text-ipl-sub w-9 text-[11px] shrink-0">
-              {r.balls}b
-            </span>
+    <ol className="grid gap-[11px]">
+      {rows.map((r) => (
+        <li
+          key={r.wicket}
+          className="grid grid-cols-[minmax(0,1fr)_62px_minmax(0,1fr)] items-center gap-2.5"
+        >
+          <span className="sr-only">{ordinal(r.wicket)} wicket.</span>
+          <Half batter={r.batter1} most={most} color={color} end />
+          <div className="text-center leading-[1.05]">
+            <span className="font-display text-[24px] leading-none">{r.runs}</span>
+            <span className="block text-[13px] text-quiet">{plural(r.balls, "ball")}</span>
           </div>
-        );
-      })}
-    </div>
+          <Half batter={r.batter2} most={most} color={color} />
+        </li>
+      ))}
+    </ol>
   );
 }
 
-function BatterLabel({ b }: { b: PartnershipBatter }) {
+function Half({
+  batter: b,
+  most,
+  color,
+  end = false,
+}: {
+  batter: PartnershipBatter;
+  most: number;
+  color: string;
+  end?: boolean;
+}) {
   return (
-    <span className="whitespace-nowrap inline-flex items-baseline gap-1">
-      <PlayerLink name={b.key} className="hover:text-ipl-accent text-ipl-ink">
-        {b.display}
-        {b.impact && (
-          <span
-            className="ml-0.5 align-super text-[8px] font-bold"
-            style={{ color: "var(--color-ipl-impact)" }}
-            title="Impact Player"
-          >
-            ★
-          </span>
-        )}
-      </PlayerLink>
-      <span className="font-mono text-[10px] text-ipl-sub tabular-nums">
-        {b.runs}
-        <span className="text-ipl-soft">({b.balls})</span>
-      </span>
-    </span>
+    <div className={`min-w-0 ${end ? "text-right" : ""}`}>
+      <div className="text-[15px] leading-[1.2]">
+        <PlayerLink name={b.key} className="link font-bold">
+          {b.name}
+        </PlayerLink>{" "}
+        <strong className="font-extrabold">{b.runs}</strong> <span className="whitespace-nowrap text-quiet">off {b.balls}</span>
+      </div>
+      <div className={`mt-[3px] flex h-2.5 ${end ? "justify-end" : ""}`} style={{ background: PAPER.track }}>
+        <span style={{ width: `${(100 * b.runs) / most}%`, background: color }} />
+      </div>
+    </div>
   );
 }

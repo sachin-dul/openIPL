@@ -64,7 +64,7 @@ export function TeamBadge({ team, code, size = 22, square = false, ring = false,
   const fontSize = Math.max(7, Math.round(px * 0.4));
   return (
     <span
-      className="inline-flex items-center justify-center font-mono font-bold shrink-0 leading-none tracking-tight"
+      className="inline-flex items-center justify-center font-extrabold shrink-0 leading-none tracking-tight"
       style={{
         width: px,
         height: px,

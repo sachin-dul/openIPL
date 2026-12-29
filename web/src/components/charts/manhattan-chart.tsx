@@ -1,351 +1,194 @@
 "use client";
 
 /**
- * Runs-per-over bar chart with a fixed 1–20 x-axis, nice y-ticks, powerplay /
- * death shading, and a hover tooltip surfacing bowler, boundaries, dots,
- * extras, and dismissals. Single innings only — render two side-by-side for
- * the match view.
+ * The big over-by-over border: a spike for each over, the side batting first
+ * pointing up and the chasers pointing down, with a ring where wickets fell.
+ * The height of a run never changes, so any two matches can be compared.
+ * Point at an over, tap it, or use the arrow keys for its bowler and balls.
  */
+import { useState, type KeyboardEvent, type PointerEvent } from "react";
+import { BallTape, OVER_MAX, TipBox } from "@/components/poster";
+import { listWords, plural } from "@/lib/format";
+import { PAINT, PAPER, type Ball } from "@/lib/palette";
+import { useTapAway } from "./use-tap-away";
+import { useWidth } from "./use-width";
 
-import { useRef, useState } from "react";
-
-export type ManhattanOver = {
-  over: number; // 1..20
+export type OverMark = {
+  /** 1 to 20 */
+  over: number;
   runs: number;
-  batRuns: number;
   extras: number;
-  fours: number;
-  sixes: number;
-  dots: number;
-  wkts: number;
-  legalBalls: number;
-  bowler: string | null;
-  wicketPlayers: string[];
-  phase: "powerplay" | "middle" | "death" | null;
+  wickets: number;
+  /** Display names. */
+  bowlers: string[];
+  out: string[];
+  balls: Ball[];
 };
 
-type Props = {
-  overs: ManhattanOver[];
-  width?: number;
-  height?: number;
-  color?: string;
-};
+export type BorderSide = { name: string; color: string; overs: OverMark[] };
 
-const TOTAL_OVERS = 20;
+const OVERS = 20;
+/** Overs that get a number on a phone. */
+const MARKED = [1, 6, 11, 15, 20];
 
-export function ManhattanChart({
-  overs,
-  width = 360,
-  height = 200,
-  color = "var(--color-ipl-accent)",
-}: Props) {
-  const svgRef = useRef<SVGSVGElement>(null);
-  const [hoverIdx, setHoverIdx] = useState<number | null>(null);
+export function OverByOver({ first, second }: { first: BorderSide; second: BorderSide }) {
+  const [ref, width] = useWidth();
+  const [active, setActive] = useState<number | null>(null);
+  const small = width < 620;
+  const step = width / OVERS;
+  // Pixels for each run, the same in every match at the same screen size.
+  const perRun = (small ? 88 : 152) / OVER_MAX;
+  const band = 26;
+  const tallest = (side: BorderSide) => Math.max(0, ...side.overs.map((o) => o.runs));
+  const up = Math.round(Math.min(OVER_MAX, tallest(first)) * perRun + (small ? 14 : 34));
+  const down = Math.round(Math.min(OVER_MAX, tallest(second)) * perRun + (small ? 14 : 36));
+  const height = up + band + down;
+  const at = (side: BorderSide, over: number) => side.overs.find((o) => o.over === over);
+  const mid = (over: number) => (over - 0.5) * step;
 
-  if (overs.length === 0) return null;
-
-  const byIdx = new Map<number, ManhattanOver>();
-  for (const o of overs) byIdx.set(o.over - 1, o);
-
-  const maxRuns = Math.max(...overs.map((o) => o.runs), 12);
-  const yMax = niceMax(maxRuns);
-
-  const pad = { l: 28, r: 12, t: 14, b: 24 };
-  const W = width - pad.l - pad.r;
-  const H = height - pad.t - pad.b;
-  const bw = W / TOTAL_OVERS;
-  const barGap = 2;
-
-  const x = (i: number) => pad.l + i * bw;
-  const y = (v: number) => pad.t + H - (v / yMax) * H;
-
-  const yTicks = niceTicks(yMax);
-  const xLabels = [1, 5, 10, 15, 20];
-
-  // Phase bands
-  const ppEnd = 6;
-  const deathStart = 15;
-
-  const onMove = (e: React.MouseEvent<SVGSVGElement>) => {
-    const svg = svgRef.current;
-    if (!svg) return;
-    const rect = svg.getBoundingClientRect();
-    const localX = ((e.clientX - rect.left) / rect.width) * width;
-    if (localX < pad.l || localX > width - pad.r) {
-      setHoverIdx(null);
-      return;
-    }
-    const idx = Math.floor((localX - pad.l) / bw);
-    setHoverIdx(byIdx.has(idx) ? idx : null);
+  useTapAway(active != null, () => setActive(null));
+  const point = (e: PointerEvent<HTMLElement>) => {
+    const box = e.currentTarget.getBoundingClientRect();
+    const over = Math.floor((e.clientX - box.left) / step) + 1;
+    // A second tap on the same over closes it.
+    const again = e.type === "pointerdown" && e.pointerType !== "mouse" && over === active;
+    setActive(!again && (at(first, over) || at(second, over)) ? over : null);
+  };
+  const last = Math.max(1, ...first.overs.map((o) => o.over), ...second.overs.map((o) => o.over));
+  const onKey = (e: KeyboardEvent) => {
+    const go = { ArrowLeft: (active ?? 2) - 1, ArrowRight: (active ?? 0) + 1, Home: 1, End: last }[e.key];
+    if (go !== undefined) setActive(Math.max(1, Math.min(last, go)));
+    else if (e.key === "Escape") setActive(null);
+    else return;
+    e.preventDefault();
   };
 
-  const hovered = hoverIdx != null ? byIdx.get(hoverIdx) ?? null : null;
-
-  return (
-    <div className="relative">
-      <svg
-        ref={svgRef}
-        viewBox={`0 0 ${width} ${height}`}
-        width="100%"
-        className="block"
-        onMouseMove={onMove}
-        onMouseLeave={() => setHoverIdx(null)}
-      >
-        {/* Phase bands */}
-        <rect
-          x={x(0)}
-          y={pad.t}
-          width={x(ppEnd) - x(0)}
-          height={H}
-          fill="var(--color-ipl-accent)"
-          opacity="0.05"
+  const spikes = (side: BorderSide, base: number, sign: 1 | -1) =>
+    side.overs.map((o) => {
+      const tip = base + sign * o.runs * perRun;
+      return (
+        <path
+          key={o.over}
+          d={`M${((o.over - 1) * step).toFixed(1)} ${base}L${mid(o.over).toFixed(1)} ${tip.toFixed(1)}L${(o.over * step).toFixed(1)} ${base}Z`}
+          fill={side.color}
         />
-        <rect
-          x={x(deathStart)}
-          y={pad.t}
-          width={x(TOTAL_OVERS) - x(deathStart)}
-          height={H}
-          fill="var(--color-ipl-neg)"
-          opacity="0.05"
-        />
-        <text
-          x={(x(0) + x(ppEnd)) / 2}
-          y={pad.t + 9}
-          textAnchor="middle"
-          fontSize="8"
-          fill="var(--color-ipl-sub)"
-          letterSpacing="0.6"
-        >
-          POWERPLAY
-        </text>
-        <text
-          x={(x(deathStart) + x(TOTAL_OVERS)) / 2}
-          y={pad.t + 9}
-          textAnchor="middle"
-          fontSize="8"
-          fill="var(--color-ipl-sub)"
-          letterSpacing="0.6"
-        >
-          DEATH
-        </text>
-
-        {/* Y gridlines */}
-        {yTicks.map((t) => (
-          <g key={t}>
-            <line
-              x1={pad.l}
-              x2={width - pad.r}
-              y1={y(t)}
-              y2={y(t)}
-              stroke="var(--color-ipl-line2)"
-              strokeWidth="1"
-            />
-            <text
-              x={pad.l - 6}
-              y={y(t) + 3}
-              textAnchor="end"
-              fontSize="9"
-              fill="var(--color-ipl-sub)"
-              className="font-mono"
-            >
-              {t}
+      );
+    });
+  const tops = (side: BorderSide, base: number, sign: 1 | -1) =>
+    side.overs.map((o) => {
+      const tip = base + sign * o.runs * perRun;
+      const gap = o.wickets > 0 ? 14 : 7;
+      return (
+        <g key={o.over}>
+          {o.wickets > 0 && (
+            <circle cx={mid(o.over)} cy={tip} r={small ? 6 : 8} fill={PAPER.white} stroke={PAINT.red} strokeWidth={3} />
+          )}
+          {o.wickets > 1 && !small && (
+            <text x={mid(o.over)} y={tip + 4.7} textAnchor="middle" fontSize={13} fontWeight={800} fill={PAINT.red}>
+              {o.wickets}
             </text>
-          </g>
-        ))}
-
-        {/* X axis baseline */}
-        <line
-          x1={pad.l}
-          x2={width - pad.r}
-          y1={pad.t + H}
-          y2={pad.t + H}
-          stroke="var(--color-ipl-line)"
-          strokeWidth="1"
-        />
-
-        {/* Hover column highlight */}
-        {hovered && hoverIdx != null && (
-          <rect
-            x={x(hoverIdx)}
-            y={pad.t}
-            width={bw}
-            height={H}
-            fill="var(--color-ipl-ink)"
-            opacity="0.05"
-            pointerEvents="none"
-          />
-        )}
-
-        {/* Bars */}
-        {overs.map((o) => {
-          const i = o.over - 1;
-          if (i < 0 || i >= TOTAL_OVERS) return null;
-          const barH = (o.runs / yMax) * H;
-          const isHover = hoverIdx === i;
-          return (
-            <g key={o.over}>
-              <rect
-                x={x(i) + barGap / 2}
-                y={pad.t + H - barH}
-                width={Math.max(bw - barGap, 1)}
-                height={Math.max(barH, 0.5)}
-                fill={color}
-                opacity={isHover ? 1 : o.wkts > 0 ? 0.95 : 0.78}
-                rx="2"
-              />
-              {o.wkts > 0 &&
-                Array.from({ length: o.wkts }).map((_, k) => (
-                  <circle
-                    key={k}
-                    cx={x(i) + bw / 2}
-                    cy={pad.t + H - barH - 6 - k * 6}
-                    r="2.6"
-                    fill="var(--color-ipl-neg)"
-                  />
-                ))}
-            </g>
-          );
-        })}
-
-        {/* X labels */}
-        {xLabels.map((label) => {
-          const i = label - 1;
-          return (
+          )}
+          {!small && (
             <text
-              key={label}
-              x={x(i) + bw / 2}
-              y={height - 8}
+              x={mid(o.over)}
+              y={sign < 0 ? tip - gap : tip + gap + (o.wickets > 0 ? 10 : 11)}
               textAnchor="middle"
-              fontSize="9"
-              fill="var(--color-ipl-sub)"
-              className="font-mono"
+              fontSize={15}
+              fontWeight={800}
+              fill={PAINT.ink}
             >
-              {label}
+              {o.runs}
             </text>
-          );
-        })}
-      </svg>
+          )}
+        </g>
+      );
+    });
 
-      {hovered && hoverIdx != null && (
-        <Tooltip
-          xPct={((x(hoverIdx) + bw / 2) / width) * 100}
-          color={color}
-          over={hovered}
-        />
-      )}
-    </div>
-  );
-}
-
-function Tooltip({
-  xPct,
-  color,
-  over,
-}: {
-  xPct: number;
-  color: string;
-  over: ManhattanOver;
-}) {
-  const flip = xPct > 60;
-  const phaseColor =
-    over.phase === "powerplay"
-      ? "var(--color-ipl-accent)"
-      : over.phase === "death"
-        ? "var(--color-ipl-neg)"
-        : "var(--color-ipl-sub)";
+  const say = (side: BorderSide) =>
+    side.overs.length > 0 ? `${side.name}: ${side.overs.map((o) => o.runs).join(", ")}.` : `${side.name} did not bat.`;
 
   return (
     <div
-      className="absolute pointer-events-none rounded-[6px] border border-ipl-line bg-ipl-surface shadow-[0_4px_14px_rgba(0,0,0,0.32)] px-2.5 py-1.5 text-[11px] whitespace-nowrap z-10 min-w-[180px]"
-      style={{
-        left: `${xPct}%`,
-        top: 0,
-        transform: `translate(${flip ? "calc(-100% - 12px)" : "12px"}, 4px)`,
-      }}
+      ref={ref}
+      role="group"
+      tabIndex={0}
+      data-chart-open={active != null ? "" : undefined}
+      aria-label={`Runs in each over. ${say(first)} ${say(second)} Use the left and right arrow keys for one over at a time.`}
+      onKeyDown={onKey}
+      onBlur={() => setActive(null)}
+      onPointerDown={point}
+      onPointerMove={(e) => e.pointerType === "mouse" && point(e)}
+      onPointerLeave={(e) => e.pointerType === "mouse" && setActive(null)}
+      className="relative touch-pan-y"
     >
-      <div className="flex items-baseline gap-2">
-        <span className="text-[9px] uppercase tracking-[0.12em] text-ipl-sub font-semibold">
-          Over {over.over}
-        </span>
-        {over.phase && (
-          <span
-            className="text-[9px] uppercase tracking-[0.1em] font-semibold"
-            style={{ color: phaseColor }}
+      {width > 0 && (
+        <svg aria-hidden width={width} height={height} viewBox={`0 0 ${width} ${height}`} className="block">
+          {active != null && (
+            <rect x={(active - 1) * step} width={step} height={height} fill={PAPER.pale} />
+          )}
+          {spikes(first, up, -1)}
+          {spikes(second, up + band, 1)}
+          <rect y={up} width={width} height={band} fill={PAINT.ink} />
+          {active != null && (
+            <rect x={(active - 1) * step} y={up} width={step} height={band} fill={PAINT.red} />
+          )}
+          {Array.from({ length: OVERS }, (_, i) => i + 1).map(
+            (over) =>
+              (!small || MARKED.includes(over)) && (
+                <text
+                  key={over}
+                  x={mid(over)}
+                  y={up + band / 2 + 5}
+                  textAnchor="middle"
+                  fontSize={small ? 13 : 14}
+                  fontWeight={700}
+                  fill={PAPER.white}
+                >
+                  {over}
+                </text>
+              ),
+          )}
+          {tops(first, up, -1)}
+          {tops(second, up + band, 1)}
+        </svg>
+      )}
+      <div aria-live="polite">
+        {active != null && (
+          <TipBox
+            title={`Over ${active}, ${active <= 6 ? "powerplay" : active <= 15 ? "middle overs" : "death overs"}`}
+            className="pointer-events-none absolute z-20 outline-2 outline-white max-md:inset-x-0 md:w-[290px]"
+            style={
+              small
+                ? { top: height + 6 }
+                : {
+                    top: Math.max(0, up - 92),
+                    left: mid(active) + (active <= OVERS / 2 ? step / 2 + 6 : -step / 2 - 6),
+                    transform: active <= OVERS / 2 ? undefined : "translateX(-100%)",
+                  }
+            }
           >
-            {over.phase}
-          </span>
+            {[first, second].map((side) => {
+              const o = at(side, active);
+              return o ? <OverLines key={side.name} side={side.name} over={o} /> : null;
+            })}
+          </TipBox>
         )}
       </div>
-
-      <div className="mt-1 flex items-baseline gap-1.5">
-        <span
-          className="inline-block w-2 h-2 rounded-full shrink-0"
-          style={{ background: color }}
-        />
-        <span className="font-mono font-semibold text-ipl-ink text-[15px] leading-none">
-          {over.runs}
-        </span>
-        <span className="text-ipl-sub text-[10px]">runs</span>
-        {over.extras > 0 && (
-          <span className="ml-auto text-[10px] text-ipl-sub font-mono">
-            {over.batRuns} bat + {over.extras} ex
-          </span>
-        )}
-      </div>
-
-      {(over.fours > 0 || over.sixes > 0 || over.dots > 0) && (
-        <div className="mt-1 flex items-center gap-2 text-[10px] text-ipl-sub font-mono">
-          {over.fours > 0 && (
-            <span>
-              <span className="font-semibold text-ipl-ink">{over.fours}</span> × 4
-            </span>
-          )}
-          {over.sixes > 0 && (
-            <span>
-              <span className="font-semibold text-ipl-ink">{over.sixes}</span> × 6
-            </span>
-          )}
-          {over.dots > 0 && (
-            <span>
-              <span className="font-semibold text-ipl-ink">{over.dots}</span> dots
-            </span>
-          )}
-        </div>
-      )}
-
-      {over.bowler && (
-        <div className="mt-1 text-[10px] text-ipl-sub">
-          Bowler ·{" "}
-          <span className="text-ipl-ink font-medium">{over.bowler}</span>
-        </div>
-      )}
-
-      {over.wkts > 0 && over.wicketPlayers.length > 0 && (
-        <div
-          className="mt-1 text-[10px] font-semibold flex items-baseline gap-1"
-          style={{ color: "var(--color-ipl-neg)" }}
-        >
-          <span className="uppercase tracking-[0.1em]">Wkt</span>
-          <span className="text-ipl-ink font-medium normal-case tracking-normal">
-            {over.wicketPlayers.join(", ")}
-          </span>
-        </div>
-      )}
     </div>
   );
 }
 
-function niceMax(v: number): number {
-  if (v <= 12) return 12;
-  if (v <= 18) return 18;
-  if (v <= 24) return 24;
-  if (v <= 30) return 30;
-  return Math.ceil(v / 6) * 6;
-}
-
-function niceTicks(yMax: number): number[] {
-  const step = yMax <= 18 ? 6 : yMax <= 30 ? 10 : 12;
-  const ticks: number[] = [];
-  for (let t = step; t <= yMax; t += step) ticks.push(t);
-  return ticks;
+function OverLines({ side, over: o }: { side: string; over: OverMark }) {
+  return (
+    <div className="mt-2 border-t border-quiet pt-1.5">
+      <div>
+        <strong className="font-extrabold">{side}</strong>, {plural(o.runs, "run")} off {listWords(o.bowlers)}
+        {o.extras > 0 && ` (${plural(o.extras, "extra")})`}
+      </div>
+      <div className="py-1">
+        <BallTape balls={o.balls} size={22} label={`${side}, over ${o.over}`} />
+      </div>
+      {o.out.length > 0 && <div>Out: {listWords(o.out)}</div>}
+    </div>
+  );
 }

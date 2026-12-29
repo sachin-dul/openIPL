@@ -8,6 +8,14 @@ export type DuckQueryState<T> =
   | { status: "success"; data: T[]; error: null }
   | { status: "error"; data: null; error: Error };
 
+/* "Try again" re-runs every query on the page that failed, since one lost
+   connection usually takes several down together. */
+const failedQueries = new Set<() => void>();
+
+export function retryFailedQueries() {
+  for (const rerun of [...failedQueries]) rerun();
+}
+
 function successFromCache<T>(sql: string): DuckQueryState<T> | null {
   const cached = peekQuery<T>(sql);
   return cached ? { status: "success", data: cached, error: null } : null;
@@ -36,6 +44,16 @@ export function useDuckQuery<T = Record<string, unknown>>(
   // happen to also hit the cache update the state in place without flashing
   // through "loading".
   const lastSqlRef = useRef(sql);
+  const [attempt, setAttempt] = useState(0);
+
+  useEffect(() => {
+    if (state.status !== "error") return;
+    const rerun = () => setAttempt((n) => n + 1);
+    failedQueries.add(rerun);
+    return () => {
+      failedQueries.delete(rerun);
+    };
+  }, [state.status]);
 
   useEffect(() => {
     let cancelled = false;
@@ -72,7 +90,7 @@ export function useDuckQuery<T = Record<string, unknown>>(
     // We intentionally don't include `state.status` — re-running on every
     // status transition would loop. The ref + initial check handle cache hits.
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [sql]);
+  }, [sql, attempt]);
 
   return state;
 }

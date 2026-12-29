@@ -1,450 +1,187 @@
 "use client";
 
 /**
- * Cumulative-runs worm for two innings of a match. Rendered at ball
- * granularity (one SVG point per delivery) so the hover scrubber can snap to a
- * specific ball and surface wicket / extras detail. Shaded powerplay + death
- * bands give phase context.
+ * The running score of both innings, a point for every ball, with a ring at
+ * each wicket. Point, drag or use the arrow keys to read both scores at any
+ * ball of the match.
  */
-
-import { useRef, useState } from "react";
-import { overLabel } from "@/lib/over-label";
+import { useState, type KeyboardEvent, type PointerEvent } from "react";
+import { AXIS, TipBox } from "@/components/poster";
+import { ballsToOvers } from "@/lib/format";
+import { mix, PAINT, PAPER, PHASE } from "@/lib/palette";
+import { useTapAway } from "./use-tap-away";
+import { useWidth } from "./use-width";
 
 export type WormBall = {
-  /** Fractional over coordinate, 0..20. Each over is one unit. */
+  /** Overs bowled so far, 0 to 20. A wide sits where the last legal ball did. */
   x: number;
-  cumulative: number;
-  wicketsFallen: number;
-  delta: number;
-  over: number;
-  legalBall: number;
-  extraType: string | null;
-  isWicket: boolean;
-  wicketKind: string | null;
-  playerOut: string | null;
-  bowler: string | null;
-  fielder: string | null;
+  total: number;
+  wickets: number;
+  /** Display name of whoever got out to this ball. */
+  out: string | null;
 };
 
-export type WormSeries = {
-  balls: WormBall[];
-  color: string;
-  label: string;
-  shortLabel: string;
-};
+export type WormSide = { name: string; color: string; balls: WormBall[] };
 
-type Props = {
-  a: WormSeries;
-  b: WormSeries;
-  width?: number;
-  height?: number;
-};
+const TIP = 200;
+const PAD = { left: 38, right: 14, top: 12, bottom: 30 };
+const PHASES = [
+  { name: "Powerplay", from: 0, to: 6, color: mix(PAPER.white, PHASE.powerplay, 0.07) },
+  { name: "Middle", from: 6, to: 15, color: PAPER.light },
+  { name: "Death", from: 15, to: 20, color: mix(PAPER.white, PHASE.death, 0.08) },
+];
 
-type Hover = { which: "a" | "b"; index: number };
+export function WormChart({ first, second, label }: { first: WormSide; second: WormSide; label: string }) {
+  const [ref, width] = useWidth();
+  const [at, setAt] = useState<number | null>(null);
+  const height = width < 520 ? 280 : 412;
+  const sides = [first, second].filter((s) => s.balls.length > 0);
+  const last = (s: WormSide) => s.balls[s.balls.length - 1];
+  const overs = Math.min(20, Math.max(1, ...sides.map((s) => Math.ceil(last(s).x))));
+  const most = Math.max(50, ...sides.map((s) => last(s).total));
+  // Four even steps, each a multiple of 15.
+  const gap = Math.ceil(most / 60) * 15;
+  const top = gap * 4;
+  const x = (o: number) => PAD.left + ((width - PAD.left - PAD.right) * o) / overs;
+  const y = (r: number) => PAD.top + (height - PAD.top - PAD.bottom) * (1 - r / top);
 
-export function WormChart({ a, b, width = 600, height = 240 }: Props) {
-  const svgRef = useRef<SVGSVGElement>(null);
-  const [hover, setHover] = useState<Hover | null>(null);
+  /** Every place a ball was bowled, for the keyboard and the pointer. */
+  const stops = [...new Set(sides.flatMap((s) => s.balls.map((b) => b.x)))].sort((a, b) => a - b);
+  const stop = at == null ? null : stops[Math.min(at, stops.length - 1)];
 
-  const aLast = a.balls[a.balls.length - 1]?.x ?? 0;
-  const bLast = b.balls[b.balls.length - 1]?.x ?? 0;
-  const xMax = Math.max(aLast, bLast, 1);
-  const overs = Math.min(20, Math.ceil(xMax));
-  if (overs <= 0) return null;
-
-  const allCum = [
-    ...a.balls.map((b) => b.cumulative),
-    ...b.balls.map((b) => b.cumulative),
-    50,
-  ];
-  const max = Math.max(...allCum);
-  const pad = { l: 34, r: 14, t: 16, b: 26 };
-  const W = width - pad.l - pad.r;
-  const H = height - pad.t - pad.b;
-  const x = (i: number) => pad.l + (i / overs) * W;
-  const y = (v: number) => pad.t + H - (v / max) * H;
-
-  const buildPath = (balls: WormBall[]): string => {
-    if (balls.length === 0) return "";
-    let d = `M${x(0).toFixed(1)} ${y(0).toFixed(1)}`;
-    for (const b of balls) {
-      d += ` L${x(b.x).toFixed(1)} ${y(b.cumulative).toFixed(1)}`;
-    }
-    return d;
+  useTapAway(at != null, () => setAt(null));
+  const point = (e: PointerEvent<HTMLElement>) => {
+    const box = e.currentTarget.getBoundingClientRect();
+    const over = ((e.clientX - box.left - PAD.left) / (width - PAD.left - PAD.right)) * overs;
+    if (over < -0.3 || over > overs + 0.3) return setAt(null);
+    let best = 0;
+    stops.forEach((s, i) => {
+      if (Math.abs(s - over) < Math.abs(stops[best] - over)) best = i;
+    });
+    setAt(best);
+  };
+  const onKey = (e: KeyboardEvent) => {
+    const go = {
+      ArrowLeft: (at ?? 1) - 1,
+      ArrowRight: (at ?? -1) + 1,
+      Home: 0,
+      End: stops.length - 1,
+    }[e.key];
+    if (go !== undefined) setAt(Math.max(0, Math.min(stops.length - 1, go)));
+    else if (e.key === "Escape") setAt(null);
+    else return;
+    e.preventDefault();
   };
 
-  const yTicks = niceY(max);
-  const xTicks = [0, 5, 10, 15, 20].filter((t) => t <= overs);
-
-  const ppEnd = Math.min(6, overs);
-  const deathStart = Math.min(15, overs);
-  const deathEnd = Math.min(20, overs);
-  const hasDeath = deathEnd > deathStart;
-
-  const onMouseMove = (e: React.MouseEvent<SVGSVGElement>) => {
-    const svg = svgRef.current;
-    if (!svg) return;
-    const rect = svg.getBoundingClientRect();
-    const localX = ((e.clientX - rect.left) / rect.width) * width;
-    if (localX < pad.l - 4 || localX > width - pad.r + 4) {
-      setHover(null);
-      return;
-    }
-    const targetX = ((localX - pad.l) / W) * overs;
-    let best: { which: "a" | "b"; index: number; dist: number } | null = null;
-    for (let i = 0; i < a.balls.length; i++) {
-      const d = Math.abs(a.balls[i].x - targetX);
-      if (!best || d < best.dist) best = { which: "a", index: i, dist: d };
-    }
-    for (let i = 0; i < b.balls.length; i++) {
-      const d = Math.abs(b.balls[i].x - targetX);
-      if (!best || d < best.dist) best = { which: "b", index: i, dist: d };
-    }
-    setHover(best ? { which: best.which, index: best.index } : null);
+  /** The score once every ball at this point had been bowled. */
+  const scoreAt = (s: WormSide, over: number) => {
+    let found: WormBall | null = null;
+    for (const b of s.balls) if (b.x <= over + 1e-9) found = b;
+    const ended = over > last(s).x + 1e-9;
+    return { ball: found, ended, out: s.balls.filter((b) => b.out && Math.abs(b.x - over) < 1e-9).map((b) => b.out!) };
   };
+  const line = (s: WormSide) =>
+    `M${x(0).toFixed(1)} ${y(0).toFixed(1)}` +
+    s.balls.map((b) => `L${x(b.x).toFixed(1)} ${y(b.total).toFixed(1)}`).join("");
 
-  const activeSeries = hover ? (hover.which === "a" ? a : b) : null;
-  const activeBall = hover && activeSeries ? activeSeries.balls[hover.index] : null;
-  const otherSeries = hover ? (hover.which === "a" ? b : a) : null;
-  const otherScore =
-    activeBall && otherSeries
-      ? scoreAt(otherSeries.balls, activeBall.x)
-      : null;
-  const otherWicket =
-    activeBall && otherSeries
-      ? wicketAt(otherSeries.balls, activeBall.x)
-      : null;
-
-  return (
-    <div className="relative">
-      <svg
-        ref={svgRef}
-        viewBox={`0 0 ${width} ${height}`}
-        width="100%"
-        className="block"
-        onMouseMove={onMouseMove}
-        onMouseLeave={() => setHover(null)}
-      >
-        {/* Y gridlines */}
-        {yTicks.map((t) => (
-          <g key={t}>
-            <line
-              x1={pad.l}
-              x2={width - pad.r}
-              y1={y(t)}
-              y2={y(t)}
-              stroke="var(--color-ipl-line)"
-              strokeWidth="1"
-            />
-            <text
-              x={pad.l - 6}
-              y={y(t) + 3}
-              textAnchor="end"
-              fontSize="9"
-              fill="var(--color-ipl-sub)"
-              className="font-mono"
-            >
-              {t}
-            </text>
-          </g>
-        ))}
-
-        {/* Powerplay band */}
-        <rect
-          x={x(0)}
-          y={pad.t}
-          width={x(ppEnd) - x(0)}
-          height={H}
-          fill="var(--color-ipl-accent)"
-          opacity="0.05"
-        />
-        <text
-          x={(x(0) + x(ppEnd)) / 2}
-          y={pad.t + 11}
-          textAnchor="middle"
-          fontSize="8"
-          fill="var(--color-ipl-sub)"
-          letterSpacing="0.6"
-        >
-          POWERPLAY
-        </text>
-
-        {/* Death overs band */}
-        {hasDeath && (
-          <>
-            <rect
-              x={x(deathStart)}
-              y={pad.t}
-              width={x(deathEnd) - x(deathStart)}
-              height={H}
-              fill="var(--color-ipl-neg)"
-              opacity="0.06"
-            />
-            <text
-              x={(x(deathStart) + x(deathEnd)) / 2}
-              y={pad.t + 11}
-              textAnchor="middle"
-              fontSize="8"
-              fill="var(--color-ipl-sub)"
-              letterSpacing="0.6"
-            >
-              DEATH
-            </text>
-          </>
-        )}
-
-        {/* Worms */}
-        <path
-          d={buildPath(a.balls)}
-          stroke={a.color}
-          strokeWidth="2"
-          fill="none"
-          strokeLinejoin="round"
-          strokeLinecap="round"
-        />
-        <path
-          d={buildPath(b.balls)}
-          stroke={b.color}
-          strokeWidth="2"
-          fill="none"
-          strokeLinejoin="round"
-          strokeLinecap="round"
-        />
-
-        {/* Wicket markers */}
-        {a.balls
-          .filter((bb) => bb.isWicket)
-          .map((bb, i) => (
-            <circle
-              key={`aw${i}`}
-              cx={x(bb.x)}
-              cy={y(bb.cumulative)}
-              r="3"
-              fill="#fff"
-              stroke={a.color}
-              strokeWidth="2"
-            />
-          ))}
-        {b.balls
-          .filter((bb) => bb.isWicket)
-          .map((bb, i) => (
-            <circle
-              key={`bw${i}`}
-              cx={x(bb.x)}
-              cy={y(bb.cumulative)}
-              r="3"
-              fill="#fff"
-              stroke={b.color}
-              strokeWidth="2"
-            />
-          ))}
-
-        {/* X labels */}
-        {xTicks.map((t) => (
-          <text
-            key={t}
-            x={x(t)}
-            y={height - 6}
-            textAnchor="middle"
-            fontSize="9"
-            fill="var(--color-ipl-sub)"
-            className="font-mono"
-          >
-            {t}
-          </text>
-        ))}
-
-        {/* Hover scrubber */}
-        {activeBall && activeSeries && (
-          <g pointerEvents="none">
-            <line
-              x1={x(activeBall.x)}
-              x2={x(activeBall.x)}
-              y1={pad.t}
-              y2={pad.t + H}
-              stroke="var(--color-ipl-sub)"
-              strokeWidth="1"
-              strokeDasharray="3 3"
-              opacity="0.6"
-            />
-            {otherSeries && otherScore != null && (
-              <circle
-                cx={x(activeBall.x)}
-                cy={y(otherScore.runs)}
-                r="5"
-                fill={otherSeries.color}
-                stroke="#fff"
-                strokeWidth="1.5"
-              />
-            )}
-            <circle
-              cx={x(activeBall.x)}
-              cy={y(activeBall.cumulative)}
-              r="5"
-              fill={activeSeries.color}
-              stroke="#fff"
-              strokeWidth="1.5"
-            />
-          </g>
-        )}
-      </svg>
-
-      {activeBall && activeSeries && otherSeries && (
-        <HoverTip
-          xPct={(x(activeBall.x) / width) * 100}
-          yPct={(y(activeBall.cumulative) / height) * 100}
-          ball={activeBall}
-          activeSeries={activeSeries}
-          otherSeries={otherSeries}
-          otherScore={otherScore}
-          otherWicket={otherWicket}
-        />
-      )}
-    </div>
-  );
-}
-
-/**
- * Last-known cumulative score for the other innings at the given x position.
- * Returns null if the innings hasn't reached that point yet (e.g., chasing
- * team finished early and we're hovering on the bowling innings tail).
- */
-function scoreAt(
-  balls: WormBall[],
-  xTarget: number,
-): { runs: number; wickets: number } | null {
-  if (balls.length === 0) return null;
-  if (xTarget < balls[0].x) return { runs: 0, wickets: 0 };
-  let runs = 0;
-  let wickets = 0;
-  for (const b of balls) {
-    if (b.x > xTarget) break;
-    runs = b.cumulative;
-    wickets = b.wicketsFallen;
-  }
-  return { runs, wickets };
-}
-
-function wicketAt(balls: WormBall[], xTarget: number): WormBall | null {
-  for (const b of balls) {
-    if (Math.abs(b.x - xTarget) < 1e-9 && b.isWicket) return b;
-  }
-  return null;
-}
-
-function HoverTip({
-  xPct,
-  yPct,
-  ball,
-  activeSeries,
-  otherSeries,
-  otherScore,
-  otherWicket,
-}: {
-  xPct: number;
-  yPct: number;
-  ball: WormBall;
-  activeSeries: WormSeries;
-  otherSeries: WormSeries;
-  otherScore: { runs: number; wickets: number } | null;
-  otherWicket: WormBall | null;
-}) {
-  const flip = xPct > 65;
-  const overText = overLabel(ball.over, ball.legalBall);
   return (
     <div
-      className="absolute pointer-events-none rounded-[6px] border border-ipl-line bg-ipl-surface shadow-[0_4px_14px_rgba(0,0,0,0.32)] px-2.5 py-1.5 text-[11px] whitespace-nowrap z-10 min-w-[170px]"
-      style={{
-        left: `${xPct}%`,
-        top: `${yPct}%`,
-        transform: `translate(${flip ? "calc(-100% - 12px)" : "12px"}, -50%)`,
-      }}
+      ref={ref}
+      role="group"
+      tabIndex={0}
+      data-chart-open={at != null ? "" : undefined}
+      aria-label={`${label} Use the left and right arrow keys to move one ball at a time.`}
+      onKeyDown={onKey}
+      onBlur={() => setAt(null)}
+      onPointerDown={point}
+      onPointerMove={(e) => (e.pointerType === "mouse" || e.buttons > 0) && point(e)}
+      onPointerLeave={(e) => e.pointerType === "mouse" && setAt(null)}
+      className="relative touch-pan-y"
     >
-      <div className="text-[9px] uppercase tracking-[0.12em] text-ipl-sub font-semibold">
-        Over {overText}
-      </div>
-
-      <div className="mt-1 flex flex-col gap-0.5">
-        <ScoreRow
-          color={activeSeries.color}
-          short={activeSeries.shortLabel}
-          runs={ball.cumulative}
-          wickets={ball.wicketsFallen}
-          wicketPlayer={ball.isWicket ? ball.playerOut : null}
-          highlight={ball.isWicket}
-        />
-        <ScoreRow
-          color={otherSeries.color}
-          short={otherSeries.shortLabel}
-          runs={otherScore?.runs ?? null}
-          wickets={otherScore?.wickets ?? null}
-          wicketPlayer={otherWicket?.playerOut ?? null}
-          highlight={otherWicket != null}
-        />
-      </div>
-    </div>
-  );
-}
-
-function ScoreRow({
-  color,
-  short,
-  runs,
-  wickets,
-  wicketPlayer,
-  highlight,
-}: {
-  color: string;
-  short: string;
-  runs: number | null;
-  wickets: number | null;
-  wicketPlayer: string | null;
-  highlight: boolean;
-}) {
-  return (
-    <div
-      className={`flex flex-col gap-0.5 rounded-[3px] px-1 -mx-1 py-0.5 ${
-        highlight ? "bg-ipl-bg" : ""
-      }`}
-    >
-      <div className="flex items-center gap-1.5">
-        <span
-          className="inline-block w-2 h-2 rounded-full shrink-0"
-          style={{ background: color }}
-        />
-        <span className="text-[10px] uppercase tracking-[0.08em] font-semibold text-ipl-ink">
-          {short}
-        </span>
-        <span className="ml-auto font-mono font-semibold text-ipl-ink text-[13px]">
-          {runs == null ? (
-            "—"
-          ) : (
-            <>
-              {runs}
-              <span className="text-ipl-sub font-medium">
-                /{wickets ?? 0}
-              </span>
-            </>
+      {width > 0 && (
+        <svg aria-hidden width={width} height={height} viewBox={`0 0 ${width} ${height}`} className="block">
+          {PHASES.filter((p) => p.from < overs).map((p) => {
+            const [a, b] = [x(p.from), x(Math.min(p.to, overs))];
+            return (
+              <g key={p.name}>
+                <rect x={a} y={PAD.top} width={b - a} height={y(0) - PAD.top} fill={p.color} />
+                {b - a > 68 && (
+                  <text {...AXIS} x={(a + b) / 2} y={PAD.top + 17} textAnchor="middle" fontWeight={700}>
+                    {p.name}
+                  </text>
+                )}
+              </g>
+            );
+          })}
+          {Array.from({ length: Math.round(top / gap) + 1 }, (_, i) => i * gap).map((g) => (
+            <g key={g}>
+              <line x1={x(0)} x2={x(overs)} y1={y(g)} y2={y(g)} stroke={PAPER.hairline} />
+              <text {...AXIS} x={PAD.left - 7} y={y(g) + 4.5} textAnchor="end">
+                {g}
+              </text>
+            </g>
+          ))}
+          {Array.from({ length: overs + 1 }, (_, i) => i)
+            .filter((o) => (overs > 10 ? o % 5 === 0 : o % 2 === 0))
+            .map((o) => (
+              <text key={o} {...AXIS} x={x(o)} y={height - 9} textAnchor="middle">
+                {o}
+              </text>
+            ))}
+          {sides.map((s) => (
+            <path key={s.name} d={line(s)} fill="none" stroke={s.color} strokeWidth={3.5} strokeLinejoin="round" />
+          ))}
+          {stop != null && <line x1={x(stop)} x2={x(stop)} y1={PAD.top} y2={y(0)} stroke={PAINT.ink} strokeDasharray="3 4" />}
+          {sides.map((s) =>
+            s.balls
+              .filter((b) => b.out)
+              .map((b, i) => (
+                <circle
+                  key={`${s.name}-${i}`}
+                  cx={x(b.x)}
+                  cy={y(b.total)}
+                  r={5.5}
+                  fill={PAPER.white}
+                  stroke={s.color}
+                  strokeWidth={3}
+                />
+              )),
           )}
-        </span>
-      </div>
-      {wicketPlayer && (
-        <div
-          className="flex items-center gap-1 pl-3.5 text-[10px] font-semibold"
-          style={{ color: "var(--color-ipl-neg)" }}
-        >
-          <span className="uppercase tracking-[0.1em]">Wkt</span>
-          <span className="normal-case tracking-normal text-ipl-ink">
-            {wicketPlayer}
-          </span>
-        </div>
+          {stop != null &&
+            sides.map((s) => {
+              const { ball, ended } = scoreAt(s, stop);
+              return ball && !ended ? (
+                <circle key={s.name} cx={x(stop)} cy={y(ball.total)} r={7} fill={s.color} stroke={PAPER.white} strokeWidth={2} />
+              ) : null;
+            })}
+        </svg>
       )}
+      <div aria-live="polite">
+        {stop != null && (
+          <TipBox
+            title={`After ${ballsToOvers(Math.round(stop * 6))} ${Math.round(stop * 6) === 6 ? "over" : "overs"}`}
+            className="pointer-events-none absolute z-20 outline-2 outline-white"
+            style={{
+              top: PAD.top + 26,
+              left: stop < overs / 2 ? Math.min(x(stop) + 14, width - TIP) : Math.max(0, x(stop) - 14 - TIP),
+              width: TIP,
+            }}
+          >
+            {sides.map((s) => {
+              const { ball, ended, out } = scoreAt(s, stop);
+              return (
+                <div key={s.name} className="mt-1">
+                  <strong className="font-extrabold">
+                    {s.name} {ball ? `${ball.total}/${ball.wickets}` : "0/0"}
+                  </strong>
+                  {ended && " at the finish"}
+                  {out.length > 0 && <span className="block text-sm">Out: {out.join(", ")}</span>}
+                </div>
+              );
+            })}
+          </TipBox>
+        )}
+      </div>
     </div>
   );
-}
-
-function niceY(max: number): number[] {
-  if (max <= 80) return [0, 25, 50, 75].filter((t) => t <= max);
-  if (max <= 200) return [0, 50, 100, 150, 200].filter((t) => t <= max);
-  return [0, 50, 100, 150, 200, 250, 300].filter((t) => t <= max);
 }

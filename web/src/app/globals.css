@@ -5,51 +5,117 @@
 }
 
 @theme inline {
-  /* Surfaces */
-  --color-ipl-bg:      #f7f6f2;
-  --color-ipl-surface: #ffffff;
-  --color-ipl-line:    #e6e3dc;
-  --color-ipl-line2:   #efece5;
+  /* Paint. The same values live in lib/palette.ts for charts. */
+  --color-marigold:  #ffb400;
+  --color-ink:       #2a0a3c;
+  --color-red:       #c41c08;
+  --color-teal:      #00695c;
+  --color-ink-ray:   #371250;
 
-  /* Text */
-  --color-ipl-ink:     #15171a;
-  --color-ipl-sub:     #6b6a64;
-  --color-ipl-soft:    #a09e96;
+  /* Paper */
+  --color-pale:      #ffe9b3;
+  --color-pale-light:#fff4d8;
+  --color-glow:      #ffcf4d;
+  --color-hairline:  #e6dbec;
+  --color-track:     #f0e8f4;
+  --color-quiet:     #6a5676;
+  --color-faint:     #a795b3;
 
-  /* Accent */
-  --color-ipl-accent:  #3a5cff;
-  --color-ipl-accent2: #0c1024;
+  /* Chart marks */
+  --color-violet-mark: #6b3fa0;
+  --color-amber-mark:  #c77700;
+  --color-amber-text:  #9a5b00;
+  --color-teal-mark:   #00917f;
 
-  /* Semantic */
-  --color-ipl-pos:     #1f8a5b;
-  --color-ipl-neg:     #d23a3a;
-  --color-ipl-orange:  #f59e0b;
-  --color-ipl-purple:  #7c3aed;
-  --color-ipl-impact:  #84cc16;
-
-  /* Fonts — names map to the variables emitted by next/font/google in layout.tsx */
-  --font-sans:  var(--font-geist), system-ui, sans-serif;
-  --font-mono:  var(--font-jbmono), ui-monospace, monospace;
-  --font-serif: var(--font-instrument), serif;
+  /* Fonts. Shrikhand is for titles and headline numbers at 20px or more. Its
+     digits have different widths, so columns of figures use Mukta. */
+  --font-sans:    var(--font-mukta), "Trebuchet MS", system-ui, sans-serif;
+  --font-display: var(--font-shrikhand), Georgia, serif;
 }
 
-html, body {
-  /* Hard guard against rogue children pushing the page wider than the viewport.
-     Any responsive bug that would otherwise produce horizontal scroll is
-     clipped here; the page itself never overflows horizontally. */
+html {
+  /* Stops a stray wide child from making the whole page scroll sideways. */
   overflow-x: hidden;
-  max-width: 100vw;
+}
+body {
+  /* `clip`, not `hidden`: a hidden body becomes its own scroll box, and then
+     nothing inside it can stick to the top of the window. */
+  overflow-x: clip;
 }
 
 body {
-  background: var(--color-ipl-bg);
-  color: var(--color-ipl-ink);
+  background: var(--color-pale);
+  color: var(--color-ink);
   font-family: var(--font-sans);
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 1.4;
 }
 
-/* Mono utility carries tabular figures so numbers line up in tables. */
-.font-mono {
-  font-feature-settings: "tnum", "zero";
+/* A page that doesn't exist belongs to no section, so nothing is underlined. */
+html:has(.nothing-here) header a[aria-current="page"] {
+  border-color: transparent;
+}
+
+/* Shrikhand has one weight, so never let the browser fake a bold. */
+.font-display {
+  font-weight: 400;
+  font-synthesis: none;
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+summary:focus-visible,
+[tabindex]:focus-visible {
+  outline: 4px solid var(--color-red);
+  outline-offset: 2px;
+}
+.on-dark a:focus-visible,
+.on-dark button:focus-visible,
+.on-dark summary:focus-visible,
+.on-dark [tabindex]:focus-visible {
+  outline-color: var(--color-marigold);
+}
+
+/* A plain text link: ink, turning red and underlined under the pointer. */
+.link:hover {
+  color: var(--color-red);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.on-dark .link:hover {
+  color: var(--color-marigold);
+}
+
+/* A tilted poster straightens under the pointer. Set --tilt on the element. */
+.bill {
+  transform: rotate(var(--tilt, 0deg));
+  transition: transform 0.25s cubic-bezier(0.3, 1.6, 0.5, 1);
+}
+a.bill:hover,
+button.bill:hover {
+  transform: rotate(0deg) scale(1.03);
+}
+
+/* The solid shade behind a headline number. It drops in once. */
+.shaded {
+  --shade: var(--color-red);
+  --edge: var(--color-ink);
+  -webkit-text-stroke: 1.5px var(--color-ink);
+  paint-order: stroke fill;
+  text-shadow:
+    0.012em 0.012em 0 var(--shade),
+    0.024em 0.024em 0 var(--shade),
+    0.036em 0.036em 0 var(--shade),
+    0.048em 0.048em 0 var(--shade),
+    0.06em 0.06em 0 var(--edge),
+    0.07em 0.07em 0 var(--edge);
+  animation: openipl-shade 0.5s ease-out;
+}
+@keyframes openipl-shade {
+  from { text-shadow: 0 0 0 var(--shade); }
 }
 
 /* The disclosure widget for the season chip; hide the default triangle. */
@@ -64,7 +130,7 @@ summary::-webkit-details-marker {
    chunky scrollbar for a thin, palette-aware one. Webkit + Firefox supported. */
 .sleek-scroll {
   scrollbar-width: thin;
-  scrollbar-color: var(--color-ipl-soft) transparent;
+  scrollbar-color: var(--color-faint) transparent;
 }
 .sleek-scroll::-webkit-scrollbar {
   width: 6px;
@@ -74,11 +140,11 @@ summary::-webkit-details-marker {
   background: transparent;
 }
 .sleek-scroll::-webkit-scrollbar-thumb {
-  background: var(--color-ipl-soft);
-  border-radius: 3px;
+  background: var(--color-faint);
+  border-radius: 0;
 }
 .sleek-scroll::-webkit-scrollbar-thumb:hover {
-  background: var(--color-ipl-sub);
+  background: var(--color-quiet);
 }
 
 /* Bar load-in animations: chart bars grow from their anchor on first render. */
@@ -98,35 +164,16 @@ summary::-webkit-details-marker {
   transform-origin: center bottom;
   animation: openipl-bar-y 0.7s cubic-bezier(0.16, 1, 0.3, 1) both;
 }
-/* Card / row / badge entry animations. */
-@keyframes openipl-fade-in {
-  from { opacity: 0; transform: translateY(6px); }
-  to { opacity: 1; transform: translateY(0); }
-}
-@keyframes openipl-pop-in {
-  from { opacity: 0; transform: scale(0.7); }
-  to { opacity: 1; transform: scale(1); }
-}
-@keyframes openipl-slide-in-right {
-  from { opacity: 0; transform: translateX(16px); }
-  to { opacity: 1; transform: translateX(0); }
-}
-.animate-fade-in {
-  animation: openipl-fade-in 0.5s cubic-bezier(0.16, 1, 0.3, 1) both;
-}
-.animate-pop-in {
-  animation: openipl-pop-in 0.45s cubic-bezier(0.16, 1, 0.3, 1) both;
-}
-.animate-slide-in-right {
-  animation: openipl-slide-in-right 0.55s cubic-bezier(0.16, 1, 0.3, 1) both;
-}
 @media (prefers-reduced-motion: reduce) {
   .animate-bar-x,
   .animate-bar-y,
-  .animate-fade-in,
-  .animate-pop-in,
-  .animate-slide-in-right {
+  .shaded {
     animation: none;
+  }
+  .bill,
+  a.bill:hover,
+  button.bill:hover {
+    transition: none;
   }
 }
 
@@ -144,9 +191,9 @@ summary::-webkit-details-marker {
   }
   .openipl-mobile-subnav {
     position: sticky;
-    top: 52px;
+    top: 60px;
     z-index: 40;
-    background: var(--color-ipl-bg);
+    background: var(--color-ink-ray);
     transition: top 220ms ease;
   }
   html[data-nav-hidden="true"] .openipl-mobile-header {

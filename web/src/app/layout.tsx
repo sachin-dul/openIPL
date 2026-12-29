@@ -1,26 +1,27 @@
-import type { Metadata } from "next";
-import { Geist, JetBrains_Mono, Instrument_Serif } from "next/font/google";
+import type { Metadata, Viewport } from "next";
+import { Mukta, Shrikhand } from "next/font/google";
 import "./globals.css";
 
-const geist = Geist({
-  variable: "--font-geist",
+const mukta = Mukta({
+  weight: ["500", "600", "700", "800"],
+  variable: "--font-mukta",
   subsets: ["latin"],
 });
 
-const jbMono = JetBrains_Mono({
-  variable: "--font-jbmono",
-  subsets: ["latin"],
-});
-
-const instrument = Instrument_Serif({
+const shrikhand = Shrikhand({
   weight: "400",
-  variable: "--font-instrument",
+  variable: "--font-shrikhand",
   subsets: ["latin"],
 });
 
 export const metadata: Metadata = {
-  title: "openIPL",
-  description: "Open IPL stats: 19 seasons of historical data, queried in your browser via DuckDB-WASM.",
+  title: { default: "openIPL: every IPL ball since 2008", template: "%s | openIPL" },
+  description:
+    "Every IPL season since 2008, ball by ball: scorecards, players, teams, rivalries and a daily game.",
+};
+
+export const viewport: Viewport = {
+  themeColor: "#2a0a3c",
 };
 
 export default function RootLayout({
@@ -31,9 +32,9 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className={`${geist.variable} ${jbMono.variable} ${instrument.variable} h-full antialiased`}
+      className={`${mukta.variable} ${shrikhand.variable} h-full`}
     >
-      <body className="min-h-full flex flex-col overflow-x-hidden">{children}</body>
+      <body className="min-h-full flex flex-col">{children}</body>
     </html>
   );
 }

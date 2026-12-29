@@ -11,7 +11,7 @@
  * `allNames` is the full set of strings cricsheet has used for the franchise;
  * SQL filters should widen via this rather than the lone display name.
  */
-import { teamColor, teamShort } from "./teams";
+import { LATEST_SEASON } from "./seasons";
 
 export type Franchise = {
   /** Stable URL code, e.g. "CSK". Distinct from `teamShort()` to avoid the
@@ -37,7 +37,7 @@ export const FRANCHISES: Franchise[] = [
     name: "Chennai Super Kings",
     allNames: ["Chennai Super Kings"],
     firstSeason: 2008,
-    lastSeason: 2025,
+    lastSeason: LATEST_SEASON,
     gaps: [2016, 2017],
     isDefunct: false,
   },
@@ -46,7 +46,7 @@ export const FRANCHISES: Franchise[] = [
     name: "Delhi Capitals",
     allNames: ["Delhi Capitals", "Delhi Daredevils"],
     firstSeason: 2008,
-    lastSeason: 2025,
+    lastSeason: LATEST_SEASON,
     isDefunct: false,
   },
   {
@@ -54,7 +54,7 @@ export const FRANCHISES: Franchise[] = [
     name: "Kolkata Knight Riders",
     allNames: ["Kolkata Knight Riders"],
     firstSeason: 2008,
-    lastSeason: 2025,
+    lastSeason: LATEST_SEASON,
     isDefunct: false,
   },
   {
@@ -62,7 +62,7 @@ export const FRANCHISES: Franchise[] = [
     name: "Mumbai Indians",
     allNames: ["Mumbai Indians"],
     firstSeason: 2008,
-    lastSeason: 2025,
+    lastSeason: LATEST_SEASON,
     isDefunct: false,
   },
   {
@@ -70,7 +70,7 @@ export const FRANCHISES: Franchise[] = [
     name: "Punjab Kings",
     allNames: ["Punjab Kings", "Kings XI Punjab"],
     firstSeason: 2008,
-    lastSeason: 2025,
+    lastSeason: LATEST_SEASON,
     isDefunct: false,
   },
   {
@@ -78,7 +78,7 @@ export const FRANCHISES: Franchise[] = [
     name: "Rajasthan Royals",
     allNames: ["Rajasthan Royals"],
     firstSeason: 2008,
-    lastSeason: 2025,
+    lastSeason: LATEST_SEASON,
     gaps: [2016, 2017],
     isDefunct: false,
   },
@@ -87,7 +87,7 @@ export const FRANCHISES: Franchise[] = [
     name: "Royal Challengers Bengaluru",
     allNames: ["Royal Challengers Bengaluru", "Royal Challengers Bangalore"],
     firstSeason: 2008,
-    lastSeason: 2025,
+    lastSeason: LATEST_SEASON,
     isDefunct: false,
   },
   {
@@ -95,7 +95,7 @@ export const FRANCHISES: Franchise[] = [
     name: "Sunrisers Hyderabad",
     allNames: ["Sunrisers Hyderabad"],
     firstSeason: 2013,
-    lastSeason: 2025,
+    lastSeason: LATEST_SEASON,
     isDefunct: false,
   },
   {
@@ -103,7 +103,7 @@ export const FRANCHISES: Franchise[] = [
     name: "Gujarat Titans",
     allNames: ["Gujarat Titans"],
     firstSeason: 2022,
-    lastSeason: 2025,
+    lastSeason: LATEST_SEASON,
     isDefunct: false,
   },
   {
@@ -111,7 +111,7 @@ export const FRANCHISES: Franchise[] = [
     name: "Lucknow Super Giants",
     allNames: ["Lucknow Super Giants"],
     firstSeason: 2022,
-    lastSeason: 2025,
+    lastSeason: LATEST_SEASON,
     isDefunct: false,
   },
   // Defunct
@@ -182,27 +182,4 @@ export function franchiseByName(name: string): Franchise | undefined {
 /** Comma-separated, SQL-quoted name list for `team IN (...)` filters. */
 export function sqlNameList(f: Franchise): string {
   return f.allNames.map((n) => `'${n.replace(/'/g, "''")}'`).join(", ");
-}
-
-/** Convenience accessors — pass through to teams.ts using the canonical name. */
-export function franchiseColor(f: Franchise): string {
-  return teamColor(f.name);
-}
-export function franchiseShort(f: Franchise): string {
-  return teamShort(f.name);
-}
-
-/** Active years label for a franchise — collapses gap years, e.g. "2008–2025
- *  (gap 2016–17)". Used in the hero strip on /team/[code]. */
-export function activeYearsLabel(f: Franchise): string {
-  const range = f.firstSeason === f.lastSeason
-    ? String(f.firstSeason)
-    : `${f.firstSeason}–${f.lastSeason}`;
-  if (!f.gaps || f.gaps.length === 0) return range;
-  const gaps = [...f.gaps].sort((a, b) => a - b);
-  const first = gaps[0];
-  const last = gaps[gaps.length - 1];
-  const gapStr =
-    first === last ? String(first) : `${first}–${String(last).slice(-2)}`;
-  return `${range} · gap ${gapStr}`;
 }

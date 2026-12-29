@@ -150,3 +150,35 @@ function abbreviate(name: string): string {
     .join("")
     .slice(0, 4);
 }
+
+/**
+ * What people call a team in a sentence. Matches the names used in the
+ * captions from scripts/line_patterns.py, so it doubles as the lookup key for
+ * `useLine("Titles", teamCity(name))`.
+ */
+const CITY: Record<string, string> = {
+  "Chennai Super Kings": "Chennai",
+  "Mumbai Indians": "Mumbai",
+  "Royal Challengers Bengaluru": "Bengaluru",
+  "Royal Challengers Bangalore": "Bengaluru",
+  "Kolkata Knight Riders": "Kolkata",
+  "Rajasthan Royals": "Rajasthan",
+  "Sunrisers Hyderabad": "Hyderabad",
+  "Delhi Capitals": "Delhi",
+  "Delhi Daredevils": "Delhi",
+  "Punjab Kings": "Punjab",
+  "Kings XI Punjab": "Punjab",
+  "Gujarat Titans": "Gujarat",
+  "Lucknow Super Giants": "Lucknow",
+  "Deccan Chargers": "Deccan",
+  "Kochi Tuskers Kerala": "Kochi",
+  "Pune Warriors": "Pune Warriors",
+  "Gujarat Lions": "Gujarat Lions",
+  "Rising Pune Supergiant": "Pune",
+  "Rising Pune Supergiants": "Pune",
+};
+
+export function teamCity(name: string | undefined | null): string {
+  if (!name) return "";
+  return CITY[name] ?? name;
+}

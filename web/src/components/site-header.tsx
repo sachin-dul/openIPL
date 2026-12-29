@@ -2,17 +2,26 @@
 
 import Link from "next/link";
 import { useEffect } from "react";
-import { SiteNav } from "./site-nav";
 import { MobileMenu } from "./mobile-menu";
 import { SearchPill } from "./search-pill";
 import { SeasonChip } from "./season-chip";
+import { SiteNav } from "./site-nav";
+
+/** The name of the site, in marigold with a red shade. */
+export function Wordmark({ size = "text-[28px] lg:text-4xl" }: { size?: string }) {
+  return (
+    <span
+      className={`font-display leading-[1.1] text-marigold ${size}`}
+      style={{ textShadow: "2px 2px 0 var(--color-red)" }}
+    >
+      openIPL
+    </span>
+  );
+}
 
 /**
- * Top-of-page chrome shared by every layout. 52px tall, light surface, single
- * 1px line beneath. Houses brand + BETA pill on the left, the inline nav at
- * `md+`, the search pill + season chip on the right, and a hamburger pinned to
- * the far right below `md`. On mobile it becomes sticky and auto-hides on
- * scroll-down to reclaim viewport; the season sub-nav rises with it.
+ * The aubergine bar on every page. On phones it sticks to the top and slides
+ * away while scrolling down; the season tabs rise with it (see globals.css).
  */
 export function SiteHeader() {
   useEffect(() => {
@@ -52,57 +61,17 @@ export function SiteHeader() {
   }, []);
 
   return (
-    <header className="openipl-mobile-header relative h-[52px] shrink-0 flex items-center gap-3 sm:gap-5 px-4 sm:px-6 bg-ipl-surface border-b border-ipl-line">
-      <Link
-        href="/"
-        className="flex items-center gap-2.5 text-ipl-ink no-underline"
-      >
-        <Logo />
-        <span className="font-semibold text-base tracking-[-0.3px]">openIPL</span>
-        <span className="hidden sm:inline-block font-mono text-[10px] text-ipl-sub border border-ipl-line rounded px-[5px] py-[1px] leading-[1.4]">
-          BETA
-        </span>
+    <header className="openipl-mobile-header on-dark relative z-50 flex min-h-[60px] shrink-0 items-center gap-2 bg-ink py-1.5 pr-3 pl-4 md:min-h-[66px] md:gap-4 md:px-8 md:py-1 lg:gap-[30px]">
+      <Link href="/" aria-label="openIPL home" className="flex items-baseline gap-2">
+        <Wordmark />
+        <span className="text-sm font-bold text-glow max-[379px]:hidden md:max-lg:hidden">beta</span>
       </Link>
       <SiteNav />
-      <div className="ml-auto flex items-center gap-2 sm:gap-2.5">
+      <div className="ml-auto flex items-center gap-2 md:gap-3">
         <SearchPill />
         <SeasonChip />
       </div>
       <MobileMenu />
     </header>
-  );
-}
-
-function Logo() {
-  return (
-    <svg width="22" height="22" viewBox="0 0 22 22" fill="none" aria-hidden>
-      <circle
-        cx="11"
-        cy="11"
-        r="10"
-        stroke="var(--color-ipl-accent2)"
-        strokeWidth="1.4"
-      />
-      <path
-        d="M3 11 Q11 4 19 11"
-        stroke="var(--color-ipl-accent)"
-        strokeWidth="1.4"
-        fill="none"
-      />
-      <path
-        d="M3 11 Q11 18 19 11"
-        stroke="var(--color-ipl-accent)"
-        strokeWidth="1.4"
-        fill="none"
-      />
-      <line
-        x1="11"
-        y1="1"
-        x2="11"
-        y2="21"
-        stroke="var(--color-ipl-accent2)"
-        strokeWidth="1.2"
-      />
-    </svg>
   );
 }

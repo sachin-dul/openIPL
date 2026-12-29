@@ -1,13 +1,21 @@
 import { Suspense } from "react";
+import { Band, LoadingStrips, PageBody, Sheet } from "@/components/poster";
 import { TransfersContent } from "./transfers-content";
 
 export default function TransfersPage() {
   return (
     <Suspense
       fallback={
-        <div className="px-4 py-12 text-zinc-500 text-sm text-center">
-          Loading…
-        </div>
+        <>
+          <Band paint="ink">
+            <h1 className="font-display min-h-[2.1em] text-[clamp(34px,5.4vw,72px)] leading-[1.04]">Transfers</h1>
+          </Band>
+          <PageBody>
+            <Sheet title="Where players went">
+              <LoadingStrips rows={8} />
+            </Sheet>
+          </PageBody>
+        </>
       }
     >
       <TransfersContent />

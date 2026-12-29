@@ -2,36 +2,43 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
+import { useEffect, useRef } from "react";
 import { SEASON_TABS } from "@/lib/seasons";
 
-/**
- * Sub-navigation for the four season views (Overview / Batting / Bowling /
- * Analysis). Renders as a tab strip that "punches through" the 1px line under
- * the page header — the active tab carries a 2px accent border-bottom and
- * sits one pixel below the strip's own underline so the lines overlap cleanly.
- */
+/** The five views of a season, in a second aubergine row under the header. */
 export function SeasonSubNav({ year }: { year: number }) {
   const pathname = usePathname();
+  const active = useRef<HTMLAnchorElement>(null);
+
+  // On a phone the last tab can start off screen.
+  useEffect(() => {
+    const el = active.current;
+    const row = el?.parentElement;
+    if (el && row) row.scrollLeft = el.offsetLeft - (row.clientWidth - el.clientWidth) / 2;
+  }, [pathname]);
+
   return (
-    <div className="openipl-mobile-subnav flex border-b border-ipl-line -mt-5 sm:-mt-7 mb-4 overflow-x-auto overflow-y-hidden sleek-scroll -mx-4 px-4 sm:mx-0 sm:px-0">
+    <nav
+      aria-label={`IPL ${year}`}
+      className="openipl-mobile-subnav on-dark flex min-h-[46px] gap-x-[18px] overflow-x-auto bg-ink-ray px-4 [scrollbar-width:none] md:min-h-[50px] md:gap-x-7 md:px-8"
+    >
       {SEASON_TABS.map((tab) => {
         const href = `/season/${year}/${tab.slug}`;
-        const active = pathname.startsWith(href);
+        const on = pathname.startsWith(href);
         return (
           <Link
             key={tab.slug}
+            ref={on ? active : undefined}
             href={href}
-            className={
-              "text-[13px] px-3 sm:px-3.5 py-2.5 -mb-px border-b-2 transition-colors whitespace-nowrap shrink-0 " +
-              (active
-                ? "text-ipl-ink font-semibold border-ipl-accent"
-                : "text-ipl-sub font-medium border-transparent hover:text-ipl-ink")
-            }
+            aria-current={on ? "page" : undefined}
+            className={`shrink-0 border-b-4 pt-[11px] pb-2 text-base leading-[1.4] font-bold text-white focus-visible:-outline-offset-4 md:pt-3 md:text-[17px] ${
+              on ? "border-marigold" : "border-transparent hover:text-marigold"
+            }`}
           >
             {tab.label}
           </Link>
         );
       })}
-    </div>
+    </nav>
   );
 }
