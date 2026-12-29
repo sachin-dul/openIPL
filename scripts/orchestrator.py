@@ -13,7 +13,7 @@ Steps:
   1. Fetch new match JSONs from Cricsheet (full or incremental)
   2. Parse each new match into per-match CSVs
   3. Build/update matches.csv
-  4. Build/update points_table.csv (with NRR)
+  4. Build/update points_table.csv (regen_points_table.py)
   5. Run collector to update player/team aggregates
 """
 
@@ -21,10 +21,12 @@ import argparse
 import json
 import os
 import sys
+from pathlib import Path
 
 from parser import parse_match, write_match_csvs, write_csv
 from collector import collect_season, safe_name
 from fetcher import fetch
+from regen_points_table import build_table_for_season, write_table
 
 
 def get_season_matches(json_dir, season):
@@ -96,141 +98,6 @@ def _existing_league_max(season):
             )
     except (OSError, ValueError, KeyError):
         return 0
-
-
-def _overs_to_balls(overs):
-    """Convert cricket overs (e.g. 19.4 = 19 overs 4 balls) to total balls (118)."""
-    full = int(overs)
-    balls = round((overs - full) * 10)
-    return full * 6 + balls
-
-
-def compute_nrr(team_data):
-    """Compute Net Run Rate for a team.
-
-    NRR = (total runs scored / total overs faced) - (total runs conceded / total overs bowled)
-    Overs are stored as total balls to avoid cricket-notation accumulation errors.
-    """
-    runs_scored = team_data.get("runs_scored", 0)
-    balls_faced = team_data.get("balls_faced", 0)
-    runs_conceded = team_data.get("runs_conceded", 0)
-    balls_bowled = team_data.get("balls_bowled", 0)
-
-    if balls_faced == 0 or balls_bowled == 0:
-        return 0.0
-
-    # Convert balls to decimal overs for rate calculation
-    overs_faced = balls_faced / 6.0
-    overs_bowled = balls_bowled / 6.0
-    scoring_rate = runs_scored / overs_faced
-    conceding_rate = runs_conceded / overs_bowled
-    return round(scoring_rate - conceding_rate, 3)
-
-
-def build_points_table(all_match_data, season_dir):
-    """Build league-stage points table from parsed match data.
-
-    Playoff fixtures (Qualifier 1/2, Eliminator, Final) are excluded — the
-    points table reflects league seeding, not tournament outcome.
-    """
-    teams = {}  # team -> stats
-
-    for parsed in all_match_data:
-        match_info = parsed["match"]
-        if (match_info.get("match_stage") or "league") != "league":
-            continue
-        team_1 = parsed["team_1"]
-        team_2 = parsed["team_2"]
-        winner = match_info.get("winner", "")
-        result = match_info.get("result", "")
-        team_scores = parsed["team_scores"]
-        innings_overs = parsed["innings_overs"]
-
-        for team in [team_1, team_2]:
-            if team not in teams:
-                teams[team] = {
-                    "played": 0, "won": 0, "lost": 0, "no_result": 0,
-                    "points": 0, "runs_scored": 0, "balls_faced": 0,
-                    "runs_conceded": 0, "balls_bowled": 0,
-                }
-
-        for team in [team_1, team_2]:
-            teams[team]["played"] += 1
-
-        if result == "no result":
-            for team in [team_1, team_2]:
-                teams[team]["no_result"] += 1
-                teams[team]["points"] += 1
-        elif winner:
-            loser = team_2 if winner == team_1 else team_1
-            teams[winner]["won"] += 1
-            teams[winner]["points"] += 2
-            teams[loser]["lost"] += 1
-
-        # NRR data — per ICC rules, all-out teams are deemed to have faced full innings overs
-        if result != "no result":
-            # Determine full innings length (target_overs for rain-shortened matches)
-            target_overs = parsed["match"].get("target_overs", 20)
-            try:
-                target_overs = float(target_overs)
-            except (TypeError, ValueError):
-                target_overs = 20.0
-            full_innings_balls = _overs_to_balls(target_overs)
-
-            for team, opponent in [(team_1, team_2), (team_2, team_1)]:
-                score_str = team_scores.get(team, "0/0")
-                parts = score_str.split("/")
-                runs = int(parts[0])
-                wickets = int(parts[1]) if len(parts) > 1 else 0
-                overs = innings_overs.get(team, 0.0)
-                balls = full_innings_balls if wickets == 10 else _overs_to_balls(overs)
-
-                opp_score_str = team_scores.get(opponent, "0/0")
-                opp_parts = opp_score_str.split("/")
-                opp_runs = int(opp_parts[0])
-                opp_wickets = int(opp_parts[1]) if len(opp_parts) > 1 else 0
-                opp_overs = innings_overs.get(opponent, 0.0)
-                opp_balls = full_innings_balls if opp_wickets == 10 else _overs_to_balls(opp_overs)
-
-                teams[team]["runs_scored"] += runs
-                teams[team]["balls_faced"] += balls
-                teams[team]["runs_conceded"] += opp_runs
-                teams[team]["balls_bowled"] += opp_balls
-
-    # Sort by points, then NRR
-    table = []
-    for team, stats in teams.items():
-        nrr = compute_nrr(stats)
-        table.append({
-            "team": team,
-            "played": stats["played"],
-            "won": stats["won"],
-            "lost": stats["lost"],
-            "no_result": stats["no_result"],
-            "net_run_rate": nrr,
-            "points": stats["points"],
-        })
-
-    table.sort(key=lambda x: (-x["points"], -x["net_run_rate"]))
-    for i, row in enumerate(table):
-        row["position"] = i + 1
-
-    # Reorder columns
-    ordered = []
-    for row in table:
-        ordered.append({
-            "position": row["position"],
-            "team": row["team"],
-            "played": row["played"],
-            "won": row["won"],
-            "lost": row["lost"],
-            "no_result": row["no_result"],
-            "net_run_rate": row["net_run_rate"],
-            "points": row["points"],
-        })
-
-    write_csv(os.path.join(season_dir, "points_table.csv"), ordered)
-    return ordered
 
 
 def main():
@@ -321,8 +188,9 @@ def main():
         write_csv(os.path.join(season_dir, "player_registry.csv"), registry_rows)
         print(f"Wrote player_registry.csv ({len(registry_rows)} entries)")
 
-    # Build points table
-    table = build_points_table(all_parsed, season_dir)
+    # Build points table from matches.csv, which also has the washouts added by hand
+    table = build_table_for_season(Path(season_dir))
+    write_table(Path(season_dir), table)
     print("Updated points_table.csv")
     print("\nPoints Table:")
     print(f"{'Pos':<4} {'Team':<35} {'P':>3} {'W':>3} {'L':>3} {'NR':>3} {'NRR':>8} {'Pts':>4}")

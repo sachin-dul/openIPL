@@ -20,7 +20,7 @@ Season-level match index.
 | team_2 | string | Team batting second |
 | toss_winner | string | Team that won the toss |
 | toss_decision | string | bat / field |
-| winner | string | Winning team (empty if no result) |
+| winner | string | Winning team (empty for no result, and for a tie even when a super over settled it) |
 | result | string | Special result type: "no result", "tie" (empty for normal wins) |
 | win_by_runs | int | Margin in runs (0 if chasing team won) |
 | win_by_wickets | int | Margin in wickets (0 if batting first team won) |
@@ -39,15 +39,15 @@ Season-level match index.
 
 ### `points_table.csv`
 
-Final standings with Net Run Rate.
+League standings with Net Run Rate, playoffs left out. The winner of a super over gets the win and two points. Ordered by points, then wins, then Net Run Rate.
 
 | Column | Type | Description |
 |--------|------|-------------|
 | position | int | Current ranking |
 | team | string | Team name |
 | played | int | Matches played |
-| won | int | Matches won |
-| lost | int | Matches lost |
+| won | int | Matches won, super overs included |
+| lost | int | Matches lost, super overs included |
 | no_result | int | No result matches |
 | net_run_rate | float | Net Run Rate |
 | points | int | Total points (2 per win, 1 per NR) |

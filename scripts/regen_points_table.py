@@ -1,9 +1,12 @@
-"""Rebuild data/{season}/points_table.csv from matches.csv, league stage only.
+"""Build data/{season}/points_table.csv from matches.csv, league stage only.
 
-Mirrors scripts/orchestrator.py:build_points_table but sources match rows from
-the already-written matches.csv, so it doesn't need to re-fetch or re-parse
-Cricsheet JSON. Use this to retrofit historical seasons after the league-only
-filter was introduced.
+scripts/orchestrator.py calls this at the end of a refresh, so there is one
+version of the sum. It reads the files already written for the season and
+doesn't need Cricsheet's JSON. Run it by hand to rebuild older seasons.
+
+A tied match counts as a win for the side that won the super over. matches.csv
+leaves `winner` empty for a tie, so the super over's own runs are added up.
+Teams are ordered by points, then wins, then net run rate, as the IPL does it.
 
 Usage:
     python scripts/regen_points_table.py                 # all seasons present
@@ -39,6 +42,27 @@ def parse_score(s: str) -> tuple[int, int]:
     return runs, wkts
 
 
+# The 2014 super over finished level and went to Rajasthan on boundaries hit.
+LEVEL_SUPER_OVERS = {("2014", 19): "Rajasthan Royals"}
+
+
+def super_over_winner(season_dir: Path, match_number: int) -> str:
+    """The side that won a tied match's super over, or "" if there wasn't one."""
+    known = LEVEL_SUPER_OVERS.get((season_dir.name, match_number))
+    if known:
+        return known
+    runs: dict[str, int] = {}
+    for f in (season_dir / "matches").glob(f"match_{match_number:02d}_*/super_over.csv"):
+        with open(f, newline="") as fh:
+            for ball in csv.DictReader(fh):
+                runs[ball["team"]] = runs.get(ball["team"], 0) + int(ball["total_runs"])
+    # When a super over is tied they play another, so the sums differ by the last one.
+    ranked = sorted(runs.items(), key=lambda x: -x[1])
+    if len(ranked) == 2 and ranked[0][1] > ranked[1][1]:
+        return ranked[0][0]
+    return ""
+
+
 def build_table_for_season(season_dir: Path) -> list[dict]:
     matches_csv = season_dir / "matches.csv"
     if not matches_csv.exists():
@@ -69,6 +93,10 @@ def build_table_for_season(season_dir: Path) -> list[dict]:
 
             result = (row.get("result") or "").strip()
             winner = (row.get("winner") or "").strip()
+            if result == "tie" and not winner:
+                winner = super_over_winner(season_dir, int(row["match_number"]))
+                if not winner:
+                    print(f"  {season_dir.name} match {row['match_number']}: tied, and no super-over winner found")
 
             teams[team_1]["played"] += 1
             teams[team_2]["played"] += 1
@@ -133,7 +161,7 @@ def build_table_for_season(season_dir: Path) -> list[dict]:
             "points": s["points"],
         })
 
-    table.sort(key=lambda x: (-x["points"], -x["net_run_rate"]))
+    table.sort(key=lambda x: (-x["points"], -x["won"], -x["net_run_rate"]))
     for i, r in enumerate(table):
         r["position"] = i + 1
 
