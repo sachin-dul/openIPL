@@ -118,7 +118,7 @@ export function PlayersTable({
         ),
       },
       ...(sort.key === "seasons" ? [figure("seasons", "Seasons", (r) => r.seasons, (r) => String(r.seasons))] : []),
-      figure("mat", "Matches", (r) => r.mat, (r) => count(r.mat), "Matches they batted or bowled in"),
+      figure("mat", "Matches", (r) => r.mat, (r) => count(r.mat), "Matches they played in"),
       figure("runs", "Runs", (r) => r.runs, (r) => count(r.runs)),
       figure("bat_avg", phone ? "Batting average" : "Average", batAverage, (r) => fixed(batAverage(r)), "Runs for each time out"),
       figure("bat_sr", "Strike rate", batRate, (r) => fixed(batRate(r)), "Runs per 100 balls faced"),

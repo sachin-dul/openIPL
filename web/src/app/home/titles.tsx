@@ -9,7 +9,6 @@ import {
   LoadingStrips,
   Named,
   SectionTitle,
-  tiltOf,
   Wide,
   type Column,
 } from "@/components/poster";
@@ -106,7 +105,7 @@ export function Titles() {
                       key={w.season}
                       href={`/season/${w.season}/overview`}
                       className="bill block px-1 pt-[9px] pb-2 text-center"
-                      style={{ ...brick(w.team), "--tilt": tiltOf(w.season) } as CSSProperties}
+                      style={brick(w.team)}
                     >
                       <span className="font-display block text-[28px] leading-none lg:text-4xl">{w.season}</span>
                       <span className="mt-[3px] block text-[15px] leading-tight font-bold">beat {teamCity(w.loser)}</span>
@@ -144,7 +143,8 @@ type SeasonRow = {
 function SeasonTable() {
   const q = useDuckQuery<SeasonRow>(`
     WITH played AS (
-      SELECT season, COUNT(cricsheet_match_id) AS matches FROM matches GROUP BY season
+      SELECT season, COUNT(cricsheet_match_id) AS matches FROM matches
+       WHERE match_stage <> 'league_replayed' GROUP BY season
     ), made AS (
       SELECT season, SUM(total_runs) AS runs FROM ball_by_ball GROUP BY season
     ), hit AS (

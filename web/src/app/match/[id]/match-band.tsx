@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import type { CSSProperties, ReactNode } from "react";
+import type { ReactNode } from "react";
 import { Disc, Headline, LoadingFigure, rays, Tag } from "@/components/poster";
 import { TeamBadge } from "@/components/team-badge";
 import { formatDate } from "@/lib/format";
@@ -108,13 +108,12 @@ export function MatchHalf({
   );
 }
 
-/** The result, on a tilted white poster that overlaps both halves. */
+/** The result, on a white poster that overlaps both halves. */
 export function ResultBill({ team, children, line }: { team?: string | null; children: ReactNode; line?: ReactNode }) {
   return (
     <div className="relative z-10 flex justify-center bg-white px-4 pt-2.5 md:pt-0">
       <div
         className="bill flex items-center gap-3 bg-white px-4 py-3 text-ink outline-4 outline-ink md:-mt-11 md:gap-5 md:py-3.5 md:pr-[30px] md:pl-5"
-        style={{ "--tilt": "-1.2deg" } as CSSProperties}
       >
         {team && (
           <>

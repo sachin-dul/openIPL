@@ -57,6 +57,23 @@ const TABLES = [
 
 export type TableName = (typeof TABLES)[number];
 
+/**
+ * Tables with a `counted` column, false for a match that was called off and
+ * played again. Those rows count for nobody, so the plain view leaves them out,
+ * and `<table>_with_void` keeps them for that match's own page.
+ */
+const MATCH_TABLES: ReadonlySet<string> = new Set([
+  "ball_by_ball",
+  "batting_scorecard",
+  "bowling_scorecard",
+  "partnerships",
+  "fall_of_wickets",
+  "phase_summary",
+  "reviews",
+  "super_over",
+  "substitutions",
+]);
+
 let dbPromise: Promise<duckdb.AsyncDuckDB> | null = null;
 let connPromise: Promise<duckdb.AsyncDuckDBConnection> | null = null;
 
@@ -104,9 +121,10 @@ async function initDb(): Promise<duckdb.AsyncDuckDB> {
   const conn = await db.connect();
   try {
     for (const t of TABLES) {
-      await conn.query(
-        `CREATE OR REPLACE VIEW ${t} AS SELECT * FROM read_parquet('${parquetUrl(t)}')`
-      );
+      const all = `SELECT * FROM read_parquet('${parquetUrl(t)}')`;
+      const split = MATCH_TABLES.has(t);
+      await conn.query(`CREATE OR REPLACE VIEW ${t} AS ${all}${split ? " WHERE counted" : ""}`);
+      if (split) await conn.query(`CREATE OR REPLACE VIEW ${t}_with_void AS ${all}`);
     }
   } finally {
     await conn.close();

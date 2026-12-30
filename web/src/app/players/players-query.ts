@@ -29,40 +29,18 @@ export type PlayerRow = {
 };
 
 /**
- * One row for everyone who has batted or bowled in an IPL match.
- *
- * `players_meta` also holds umpires, referees and scorers, because Cricsheet
- * lists them in the same register. So the list starts from `players`, and the
- * register only adds the role, country and bowling style. A few players are
- * filed under a second spelling there, which is why `meta` reads both columns.
+ * One row for everyone who has been in the side for an IPL match, from `players`.
+ * The register only adds the role, country and bowling style.
  */
 export const PLAYERS_SQL = /* sql */ `
-WITH totals AS (
-  SELECT player, SUM(matches) AS n FROM players WHERE player IS NOT NULL GROUP BY player
-),
-spellings AS (
-  -- Three players appear in the scorecards under two spellings, such as
-  -- "Navdeep Saini" and "NA Saini". The one with fewer matches joins the other.
-  SELECT a.player AS spelling, b.player AS main
-  FROM players_meta m
-  JOIN totals a ON a.player IN (m.cricsheet_name, m.unique_name)
-  JOIN totals b ON b.player IN (m.cricsheet_name, m.unique_name)
-  WHERE a.player <> b.player AND (a.n < b.n OR (a.n = b.n AND a.player > b.player))
-),
-squads AS (
-  SELECT COALESCE(s.main, p.player) AS player, p.team, p.season, p.matches, p.role
-  FROM players p LEFT JOIN spellings s ON s.spelling = p.player
-  WHERE p.player IS NOT NULL
+WITH squads AS (
+  SELECT player, team, season, matches, role FROM players WHERE player IS NOT NULL
 ),
 innings_all AS (
-  SELECT COALESCE(s.main, b.batter) AS player, b.season, b.runs, b.balls, b.dismissal
-  FROM batting_scorecard b LEFT JOIN spellings s ON s.spelling = b.batter
-  WHERE b.batter IS NOT NULL
+  SELECT batter AS player, season, runs, balls, dismissal FROM batting_scorecard WHERE batter IS NOT NULL
 ),
 spells_all AS (
-  SELECT COALESCE(s.main, b.bowler) AS player, b.season, b.wickets, b.runs, b.overs
-  FROM bowling_scorecard b LEFT JOIN spellings s ON s.spelling = b.bowler
-  WHERE b.bowler IS NOT NULL
+  SELECT bowler AS player, season, wickets, runs, overs FROM bowling_scorecard WHERE bowler IS NOT NULL
 ),
 base AS (
   SELECT
@@ -77,11 +55,7 @@ base AS (
   GROUP BY player
 ),
 meta AS (
-  SELECT cricsheet_name AS player, role, nationality, country, bowling_kind
-  FROM players_meta WHERE cricsheet_name IS NOT NULL
-  UNION ALL
-  SELECT unique_name, role, nationality, country, bowling_kind
-  FROM players_meta WHERE unique_name <> cricsheet_name
+  SELECT unique_name AS player, role, nationality, country, bowling_kind FROM players_meta
 ),
 team_history AS (
   SELECT player, STRING_AGG(team, '|' ORDER BY since, team) AS teams_played

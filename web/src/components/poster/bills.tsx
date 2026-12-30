@@ -11,11 +11,6 @@ import { SEASONS } from "@/lib/seasons";
 import { canonicalTeam, teamCity } from "@/lib/teams";
 import { TeamBadge } from "@/components/team-badge";
 
-/** The tilt of a poster, the same every time for the same number. */
-export function tiltOf(n: number): string {
-  return `${(((n * 37) % 33) - 16) / 10}deg`;
-}
-
 export type MatchBillRow = ResultRow & {
   cricsheet_match_id: number | null;
   date: string;
@@ -409,14 +404,12 @@ export function OverBorder({
 export function Poster({
   team,
   heading,
-  tilt = "1.6deg",
   href,
   children,
   className = "",
 }: {
   team: string;
   heading: ReactNode;
-  tilt?: string;
   href?: string;
   children: ReactNode;
   className?: string;
@@ -437,13 +430,12 @@ export function Poster({
     </>
   );
   const cls = `bill block bg-white text-center text-ink no-underline ${className}`;
-  const style = { "--tilt": tilt } as CSSProperties;
   return href ? (
-    <Link href={href} className={cls} style={style}>
+    <Link href={href} className={cls}>
       {body}
     </Link>
   ) : (
-    <div className={cls} style={style}>
+    <div className={cls}>
       {body}
     </div>
   );

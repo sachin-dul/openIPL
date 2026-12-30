@@ -1,6 +1,6 @@
 import type { Franchise } from "@/lib/franchises";
 import { sqlNameList } from "@/lib/franchises";
-import { groundName } from "@/lib/venues";
+import { groundName, groundToday } from "@/lib/venues";
 import type { MatchBillRow } from "@/components/poster";
 
 export type Side = "a" | "b";
@@ -36,7 +36,7 @@ export function matchesSql(a: Franchise, b: Franchise): string {
         CAST(COALESCE(m.target_overs, 20) * 6
           - (FLOOR(m.team_2_overs) * 6 + ROUND((m.team_2_overs - FLOOR(m.team_2_overs)) * 10)) AS BIGINT)
       END AS balls_left
-    FROM matches m WHERE ${between(a, b)}
+    FROM matches m WHERE ${between(a, b)} AND m.match_stage <> 'league_replayed'
     ORDER BY m.date, m.season, m.match_number`;
 }
 
@@ -183,7 +183,7 @@ export function bySeason(meetings: readonly Meeting[]): Split[] {
 }
 
 export function byGround(meetings: readonly Meeting[]): Split[] {
-  return splitBy(meetings, (m) => (m.venue ? shortGround(m.venue) : "")).sort(
+  return splitBy(meetings, (m) => (m.venue ? shortGround(groundToday(m.venue)) : "")).sort(
     (p, q) => played(q) - played(p),
   );
 }

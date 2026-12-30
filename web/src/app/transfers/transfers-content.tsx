@@ -1,7 +1,7 @@
 "use client";
 
 import { useRouter, useSearchParams } from "next/navigation";
-import { useMemo, useState, type CSSProperties } from "react";
+import { useMemo, useState } from "react";
 import {
   Band,
   Disc,
@@ -19,7 +19,6 @@ import {
   PageBody,
   Sheet,
   teamDoor,
-  tiltOf,
 } from "@/components/poster";
 import { PlayerLink } from "@/components/player-link";
 import { TeamBadge } from "@/components/team-badge";
@@ -360,12 +359,8 @@ function NotSeen({ careers, to }: { careers: Careers; to: number }) {
     <section>
       <h2 className="font-display px-4 text-[28px] leading-[1.1] md:px-0 md:text-[38px]">{`Not seen in ${to}`}</h2>
       <ul className="sleek-scroll flex gap-[18px] overflow-x-auto px-4 pt-3 pb-2.5 md:grid md:grid-cols-5 md:overflow-visible md:px-0 md:pt-4 md:pb-1">
-        {list.map((m, i) => (
-          <li
-            key={m.player}
-            className="w-[196px] shrink-0 md:w-auto"
-            style={{ "--tilt": `calc(${tiltOf(FIRST_SEASON + i * 3)} * 0.6)` } as CSSProperties}
-          >
+        {list.map((m) => (
+          <li key={m.player} className="w-[196px] shrink-0 md:w-auto">
             <PlayerLink
               name={m.player}
               className="bill flex h-full flex-col bg-white text-ink no-underline"

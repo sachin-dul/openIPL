@@ -52,7 +52,7 @@ export function standingsFinding({ tables }: Standings): string | null {
   while (from > 0 && tables[from - 1].ranking[0].team === leader) from--;
   if (from === 0) return `${teamCity(leader)} led from start to finish`;
   if (from === tables.length - 1) return `${teamCity(leader)} went top in the last league match`;
-  return `${teamCity(leader)} went top in match ${tables[from].match} and stayed there`;
+  return `${teamCity(leader)} went top in match ${tables[from].number} and stayed there`;
 }
 
 /** Runs an over between a team and the league before it is worth a title. */

@@ -23,8 +23,8 @@ WITH overs AS (
   SELECT season, match_number, over,
          STRING_AGG(
            CHR(CAST((CASE WHEN POSITION('.' IN ball) = 0
-                       THEN CASE WHEN is_wicket AND wicket_kind <> 'retired hurt' THEN 65 ELSE 48 END
-                       ELSE CASE WHEN is_wicket AND wicket_kind <> 'retired hurt' THEN 107 ELSE 97 END
+                       THEN CASE WHEN is_wicket THEN 65 ELSE 48 END
+                       ELSE CASE WHEN is_wicket THEN 107 ELSE 97 END
                      END) + total_runs AS INTEGER)),
            '' ORDER BY CAST(SPLIT_PART(ball, '.', 1) AS INTEGER), POSITION('.' IN ball) = 0
          ) AS balls

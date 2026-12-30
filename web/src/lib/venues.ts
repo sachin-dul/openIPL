@@ -5,12 +5,10 @@
  * collapsed to one venue. The first entry is the canonical name returned
  * by `canonicalVenue()`.
  *
- * NOTE: only obvious spelling/suffix variations are grouped here. Physical
- * stadium renames (e.g. "Sardar Patel Stadium, Motera" → "Narendra Modi
- * Stadium, Ahmedabad", or "Subrata Roy Sahara Stadium" → "Maharashtra
- * Cricket Association Stadium") are intentionally left separate — they
- * represent distinct branding eras, mirroring how the team aliases keep
- * Delhi Daredevils and Delhi Capitals separate.
+ * NOTE: only spelling and suffix variations are grouped here. A ground that
+ * was renamed keeps the name each match was played under, the way Delhi
+ * Daredevils and Delhi Capitals stay apart. To count a ground once, use
+ * `groundToday()`.
  */
 const VENUE_ALIASES: readonly (readonly string[])[] = [
   ["Arun Jaitley Stadium", "Arun Jaitley Stadium, Delhi"],
@@ -70,6 +68,18 @@ const ALIAS_TO_CANONICAL: Record<string, string> = (() => {
 /** Map a venue name to its canonical form, collapsing known aliases. */
 export function canonicalVenue(name: string): string {
   return ALIAS_TO_CANONICAL[name] ?? name;
+}
+
+/** Grounds that were renamed, with the name they have now. */
+const RENAMED: Record<string, string> = {
+  "Feroz Shah Kotla": "Arun Jaitley Stadium",
+  "Sardar Patel Stadium": "Narendra Modi Stadium",
+  "Subrata Roy Sahara Stadium": "Maharashtra Cricket Association Stadium",
+};
+
+/** One name per physical ground, for counting them. */
+export function groundToday(name: string): string {
+  return RENAMED[venueStadium(name)] ?? canonicalVenue(name);
 }
 
 /**

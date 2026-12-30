@@ -38,7 +38,7 @@ import { describeResult, useFinals, type FinalRow } from "@/lib/results";
 import { LATEST_SEASON } from "@/lib/seasons";
 import { useDuckQuery, type DuckQueryState } from "@/lib/use-duck-query";
 import { usePhone } from "@/lib/use-phone";
-import { canonicalVenue, venueCity, venueStadium } from "@/lib/venues";
+import { groundToday, venueCity, venueStadium } from "@/lib/venues";
 import { atGround, groundLabel } from "../../player/[name]/grounds";
 import {
   cityOf,
@@ -229,7 +229,7 @@ function recordOf(matches: MatchRow[], code: string): TeamRecord {
     }
     rivals.set(other, r);
     if (m.venue) {
-      const venue = canonicalVenue(m.venue);
+      const venue = groundToday(m.venue);
       grounds.set(venue, (grounds.get(venue) ?? 0) + 1);
     }
   }

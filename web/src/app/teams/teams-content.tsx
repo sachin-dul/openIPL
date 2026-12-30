@@ -1,7 +1,6 @@
 "use client";
 
 import Link from "next/link";
-import type { CSSProperties } from "react";
 import {
   Band,
   Disc,
@@ -95,7 +94,6 @@ export function TeamsContent() {
                   key={f.code}
                   code={f.code}
                   finishes={all?.get(f.code)}
-                  index={i}
                   alone={list(past).length % 2 === 1 && i === list(past).length - 1}
                   small={past}
                 />
@@ -184,18 +182,14 @@ function Wall({ finishes }: { finishes: Map<string, Finish[]> }) {
 
 /* ── One poster for each team ──────────────────────────────────────────── */
 
-const TILTS = [-1.1, 0.8, -0.5, 1.2, -0.8];
-
 function TeamPoster({
   code,
   finishes,
-  index,
   alone,
   small,
 }: {
   code: string;
   finishes: Finish[] | undefined;
-  index: number;
   /** Last of an odd number, so it fills both columns on a phone. */
   alone: boolean;
   small: boolean;
@@ -212,7 +206,6 @@ function TeamPoster({
       className={`bill flex min-w-0 flex-col items-center bg-white text-center text-ink no-underline ${
         alone ? "max-md:col-span-2" : ""
       }`}
-      style={{ "--tilt": `${TILTS[index % TILTS.length]}deg` } as CSSProperties}
     >
       <span
         className={`flex justify-center self-stretch py-3 ${small ? "" : "md:py-4"}`}

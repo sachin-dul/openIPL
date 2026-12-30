@@ -1,8 +1,8 @@
 "use client";
 
 import Link from "next/link";
-import { useEffect, useMemo, useState, type CSSProperties } from "react";
-import { Button, ErrorStrip, Matchbox, SectionTitle, tiltOf } from "@/components/poster";
+import { useEffect, useMemo, useState } from "react";
+import { Button, ErrorStrip, Matchbox, SectionTitle } from "@/components/poster";
 import { formatDate } from "@/lib/format";
 import { PAINT, PAPER } from "@/lib/palette";
 import { usePlayerNames } from "@/lib/player-names";
@@ -155,7 +155,6 @@ function Box({ day, place, saying }: { day: string; place: number; saying: Sayin
       <Link
         href={saying?.href ?? "/players"}
         className="bill flex w-full border-2 border-ink bg-pale-light p-[5px] text-ink no-underline"
-        style={{ "--tilt": `calc(${tiltOf(number)} / 2)` } as CSSProperties}
       >
         <span className="flex w-full p-3.5" style={{ background: label.edge }}>
           <span

@@ -89,14 +89,13 @@ summary:focus-visible,
   color: var(--color-marigold);
 }
 
-/* A tilted poster straightens under the pointer. Set --tilt on the element. */
+/* A poster you can open grows a little under the pointer. Posters always stand straight. */
 .bill {
-  transform: rotate(var(--tilt, 0deg));
   transition: transform 0.25s cubic-bezier(0.3, 1.6, 0.5, 1);
 }
 a.bill:hover,
 button.bill:hover {
-  transform: rotate(0deg) scale(1.03);
+  transform: scale(1.03);
 }
 
 /* The solid shade behind a headline number. It drops in once. */

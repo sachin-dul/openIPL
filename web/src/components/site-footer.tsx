@@ -6,7 +6,8 @@ import { useDuckQuery } from "@/lib/use-duck-query";
 /** The line a poster printer leaves at the foot of the sheet. */
 export function SiteFooter() {
   const q = useDuckQuery<{ matches: number; updated: string }>(
-    `SELECT CAST(COUNT(cricsheet_match_id) AS BIGINT) AS matches, (SELECT updated FROM site_info LIMIT 1) AS updated FROM matches`,
+    `SELECT CAST(COUNT(cricsheet_match_id) AS BIGINT) AS matches, (SELECT updated FROM site_info LIMIT 1) AS updated
+       FROM matches WHERE match_stage <> 'league_replayed'`,
   );
   const row = q.status === "success" ? q.data[0] : null;
   return (

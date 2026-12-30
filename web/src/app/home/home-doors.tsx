@@ -58,7 +58,7 @@ export function HomeDoors() {
   const rivals = useDuckQuery<{ batter: string; bowler: string; runs: number; is_out: boolean | null }>(RIVALS_SQL);
   const odd = useDuckQuery<OddMatch>(ODD_MATCHES_SQL);
   const played = useDuckQuery<{ matches: number }>(
-    "SELECT CAST(COUNT(cricsheet_match_id) AS BIGINT) AS matches FROM matches",
+    "SELECT CAST(COUNT(cricsheet_match_id) AS BIGINT) AS matches FROM matches WHERE match_stage <> 'league_replayed'",
   );
   const next = useMemo(
     () => (odd.status === "success" && today ? oddMatchFor(odd.data, today, drops) : null),

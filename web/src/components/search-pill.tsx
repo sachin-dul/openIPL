@@ -111,7 +111,7 @@ function Palette({ onClose }: { onClose: () => void }) {
   }, []);
 
   // Keyed on `unique_name`, which is what /player/[name] expects. The badge is
-  // the last team they were with.
+  // the last team they were with. Substitutes who never played have no page.
   const playersQ = useDuckQuery<{
     unique_name: string;
     display_name: string;
@@ -122,7 +122,7 @@ function Palette({ onClose }: { onClose: () => void }) {
     `SELECT m.unique_name, m.display_name, CAST(m.first_season AS BIGINT) AS first_season,
             CAST(m.last_season AS BIGINT) AS last_season, p.team
        FROM players_meta m
-       LEFT JOIN (SELECT player, arg_max(team, season) AS team FROM players GROUP BY player) p
+       JOIN (SELECT player, arg_max(team, season) AS team FROM players GROUP BY player) p
          ON p.player = m.cricsheet_name
       WHERE m.unique_name IS NOT NULL`,
   );

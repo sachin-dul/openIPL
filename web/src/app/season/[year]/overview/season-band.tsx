@@ -1,5 +1,4 @@
 import Link from "next/link";
-import type { CSSProperties } from "react";
 import { Band, Headline, LoadingFigure, Poster } from "@/components/poster";
 import { TeamBadge } from "@/components/team-badge";
 import { marginText } from "@/lib/results";
@@ -53,7 +52,6 @@ export function SeasonBand({
             <Poster
               team={champion}
               heading="Champions"
-              tilt="1.6deg"
               href={teamHref(champion)}
               className="w-[270px] shrink-0 max-lg:hidden"
             >
@@ -66,7 +64,6 @@ export function SeasonBand({
             <Link
               href={teamHref(champion)}
               className="bill flex items-center gap-3.5 bg-white py-3 pr-[18px] pl-3.5 text-ink no-underline lg:hidden"
-              style={{ "--tilt": "1.6deg" } as CSSProperties}
             >
               <TeamBadge team={champion} size={74} />
               <span className="min-w-0">

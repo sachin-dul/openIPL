@@ -202,8 +202,8 @@ function nearSql(name: string): string {
 }
 
 /**
- * For a name with nobody behind it. The register also lists umpires and
- * referees, so their pages say so rather than showing an empty career.
+ * For a name with nobody behind it. The register also lists a few people who only
+ * ever fielded as a substitute, so their pages say so.
  */
 export function NoPlayer({ name, inRegister }: { name: string; inRegister: string | null }) {
   const near = useDuckQuery<Near>(nearSql(name));
@@ -216,8 +216,8 @@ export function NoPlayer({ name, inRegister }: { name: string; inRegister: strin
         </Headline>
         <p className="mt-5 max-w-[720px] text-lg leading-[1.4] font-bold md:text-xl">
           {inRegister
-            ? `${inRegister} hasn't batted or bowled in an IPL match. Umpires, referees and scorers are listed in the same records as the players.`
-            : `Nobody called ${name} has batted or bowled in an IPL match.`}
+            ? `${inRegister} has fielded as a substitute in the IPL, but hasn't played a match.`
+            : `Nobody called ${name} has played in an IPL match.`}
         </p>
       </Band>
       <PageBody>

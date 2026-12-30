@@ -218,7 +218,7 @@ export function SuperOver({
         </SectionTitle>
         {level && victor && (
           <p className="mt-2 text-[17px] leading-[1.4] font-bold md:text-xl">
-            Both sides made {final[0].runs}, and {teamCity(victor)} won because they&apos;d hit more boundaries.
+            {`Both sides made ${final[0].runs}, and ${teamCity(victor)} won because they'd hit more boundaries.`}
           </p>
         )}
         {rounds.length > 1 && (

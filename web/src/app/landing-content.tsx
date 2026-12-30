@@ -6,6 +6,7 @@ import { Countdown, Shelf } from "./home/boxes";
 import { HomeDoors } from "./home/home-doors";
 import { KnockGame } from "./home/knock-game";
 import { Leaders } from "./home/leaders";
+import { RerunCard } from "./home/rerun-card";
 import { Sunburst } from "./home/sunburst";
 import { Titles } from "./home/titles";
 
@@ -20,8 +21,9 @@ export function LandingContent() {
         >
           <div className="mx-auto grid max-w-[1256px] items-start gap-[30px] lg:grid-cols-[minmax(0,1fr)_372px] lg:gap-16">
             <KnockGame />
-            <div className="mx-auto w-full max-w-[420px]">
+            <div className="mx-auto grid w-full max-w-[420px] gap-6 md:gap-[30px]">
               <Countdown />
+              <RerunCard />
             </div>
           </div>
         </section>

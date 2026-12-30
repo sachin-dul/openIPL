@@ -85,10 +85,8 @@ export function billLine(
 
   const chased = sameTeam(m.winner, m.team_2);
   if (m.method) {
-    if (!chased) return "The margin was worked out by the D/L method";
-    return m.win_by_runs
-      ? "They were ahead of the D/L target when play stopped"
-      : "The D/L method changed the target";
+    if (chased && m.win_by_runs) return "They were ahead of the D/L target when play stopped";
+    return `The D/L method set a target of ${m.target_runs} from ${m.target_overs} overs`;
   }
   if (m.target_overs != null && m.target_overs < 20) {
     return `Cut to ${m.target_overs} overs a side`;

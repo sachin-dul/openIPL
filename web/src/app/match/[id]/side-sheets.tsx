@@ -138,7 +138,7 @@ WITH squad AS (
 )
 SELECT s.team, CAST(s.over AS INTEGER) AS over, s.player_in, s.player_out, LOWER(s.reason) AS reason,
        i.role AS role_in, o.role AS role_out
-  FROM substitutions s
+  FROM substitutions_with_void s
   LEFT JOIN roles i ON i.player = s.player_in
   LEFT JOIN roles o ON o.player = s.player_out
  WHERE s.season = ${season} AND s.match_number = ${match}

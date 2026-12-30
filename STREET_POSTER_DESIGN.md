@@ -67,13 +67,13 @@ White text on `#00917f` is too faint. Use `#00695c` behind white, or dark text o
 
 | Page | Band | Big number or title |
 |---|---|---|
-| Home | Marigold, champions on teal | 15,763 sixes |
+| Home | Marigold, champions on teal | 15,757 sixes |
 | Overview, Matches, Batting, Analysis | Marigold | the season's own |
 | Bowling | Aubergine | the Purple Cap |
-| Match | Both teams' colours | both scores, result on a tilted bill |
+| Match | Both teams' colours | both scores, result on a bill |
 | Washed-out match | Both teams' colours | "Washed out" |
 | Page or match not found | Marigold | "Out!" |
-| Players | Red | 967 players |
+| Players | Red | 809 players |
 | Player | The player's team colour | career runs or wickets, over a punched season ticket |
 | Teams | Teal | Fifteen teams |
 | Team | The team's colour | titles won |
@@ -85,7 +85,7 @@ White text on `#00917f` is too faint. Use `#00695c` behind white, or dark text o
 
 - **Sheet:** white, square corners, aubergine strip with a Shrikhand title. Replaces every grey rounded card and the small capital label above it.
 - **Lead sheet:** the first sheet on Overview, Batting and Bowling gets a 34px title (28px on phones) and a small triangle edge under its strip, so the main table stands out.
-- **Bill:** a slightly tilted white poster, for champions, teams and match results. Straightens on hover.
+- **Bill:** a white poster, for champions, teams and match results. It stands straight. Nothing on the site is slanted or tilted (decided 2026-12-29).
 - **Controls:** white with an aubergine outline, filled aubergine when chosen, marigold on dark strips, 44px tall on phones.
 - **Tables:** pale marigold heading row, sorted column red with an arrow. On phones the name stays pinned and the sorted column sits next to it.
 - **Logos:** always the real logo, on a white disc over any colour.
@@ -115,7 +115,7 @@ Rules that go with it:
 - Second skills and long tables fold under one line that already gives the answer.
 - Every page ends with doors to other pages.
 - "Been here before" counts past chases from the same spot. Never call it a prediction.
-- Tilted bills never hold charts, and markers sit exactly on their figures.
+- Bills never hold charts, and markers sit exactly on their figures.
 
 ### How the small lines are written
 
@@ -181,9 +181,9 @@ A rewrite that fails is replaced by the plain sentence. A plain sentence that fa
 
 - **Whose knock is this?** One real innings a day, shown ball by ball. Name the batter.
 - **Countdown and matchbox shelf:** the days left until the season, each with a true fact about that number, kept on a shelf.
-- **The rerun:** from 10 February, IPL 2008 again, one match day at a time.
+- **The rerun:** from 10 February, IPL 2008 again, one match day at a time. Pick a winner, then watch both innings an over at a time. After the final it stays open from the first match.
 - **Calls to seal:** yes or no questions for 2027, opened after the final.
-- **Drop me anywhere:** one odd, real match out of 1,243.
+- **Drop me anywhere:** one odd, real match out of 1,242.
 
 The daily game's difficulty has not been tried on real people. The countdown assumes IPL 2027 starts on 27 March. Shelf, calls and streaks can be kept in the browser, without accounts.
 
@@ -205,7 +205,7 @@ On 2026-12-28 the plan changed: build every page with sub-agents and show only t
 - Done on 2026-12-29: every page, each measured against the approved design on desktop and phone.
 - Done on 2026-12-29: the final sweep. The nine unused files, the old colour names and the old shared parts are gone. Links, keyboard, contrast, reduced motion and the production build were checked.
 - Done on 2026-12-29: super-over wins count in every season's points table, so the note under the Overview table is gone.
-- Not built: the rerun of IPL 2008, planned to start on 10 February.
+- Done on 2026-12-29: the rerun of IPL 2008, at `/rerun`, with its card on Home. It opens on 10 February 2027. Until then you can pick the winner of the first match.
 - Waiting: the merge to `main`, which needs its own approval.
 
 ## Build order

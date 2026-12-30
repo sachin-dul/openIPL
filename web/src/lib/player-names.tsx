@@ -10,11 +10,14 @@ let globalMap: NameMap | null = null;
 let surnameCounts = new Map<string, number>();
 const subscribers = new Set<() => void>();
 
-const PARTICLES = new Set(["de", "du", "van", "der", "den", "le", "al", "ur", "ul", "von"]);
+const PARTICLES = new Set(["de", "du", "van", "der", "den", "le", "von"]);
+/** Mujeeb Ur Rahman and Shakib Al Hasan go by their first name. */
+const JOINERS = new Set(["ur", "ul", "al"]);
 
 /** "AB de Villiers" gives "de Villiers". Same rule as scripts/line_patterns.py. */
 export function surname(displayName: string): string {
   const parts = displayName.split(/\s+/).filter((p) => !/^\(\d\)$/.test(p));
+  if (parts.length > 2 && JOINERS.has(parts[1].toLowerCase())) return parts[0];
   for (let i = 1; i < parts.length; i++) {
     if (PARTICLES.has(parts[i].toLowerCase())) return parts.slice(i).join(" ");
   }

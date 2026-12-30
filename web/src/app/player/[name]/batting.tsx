@@ -16,6 +16,7 @@ import { teamCity, teamShort } from "@/lib/teams";
 import { useDuckQuery } from "@/lib/use-duck-query";
 import { useLine } from "@/lib/use-line";
 import { usePhone } from "@/lib/use-phone";
+import { groundToday } from "@/lib/venues";
 import {
   axesTitle, bestYear, bowlersTitle, caseFacts, groundTitle, inningsWord, missingScores, NEVER_MADE_INNINGS,
   overCountTitle, overRateFinding, overWord, runsSeasonFinding, shareLine, watchingWords,
@@ -446,7 +447,7 @@ function BattingSkill({
 }
 
 function RunGrounds({ rows, subject: s, inside }: { rows: readonly Exchange[]; subject: Subject; inside?: boolean }) {
-  const grounds = groupBy(rows, (r) => r.venue)
+  const grounds = groupBy(rows, (r) => groundToday(r.venue))
     .filter((g) => g.t.runs > 0)
     .sort((a, b) => b.t.runs - a.t.runs)
     .slice(0, 6);
@@ -473,7 +474,7 @@ function seasonColumns(): Column<BatRow>[] {
   });
   return [
     { key: "season", label: "Year", sort: (r) => r.season, cell: (r) => r.season },
-    figure("matches", "Matches", (f) => f.matches, undefined, "Matches they batted or bowled in"),
+    figure("matches", "Matches", (f) => f.matches, undefined, "Matches they played in"),
     figure("innings", "Innings", (f) => f.innings),
     figure("notOut", "Not out", (f) => f.notOut),
     {
@@ -516,14 +517,15 @@ function CareerFigures({ subject: s }: { subject: Subject }) {
       : [];
   const seasons = batSeasons(s.innings, s.stints);
   const best = bestYear(seasons.map((x) => ({ season: x.season, total: x.figures.runs })));
-  const games = [...s.innings, ...s.spells];
-  const matches = new Set(games.map((g) => `${g.season}-${g.match_number}`)).size;
-  const years = new Set(games.map((g) => g.season)).size;
+  // Counts matches where they neither batted nor bowled, like the top of the page.
+  const inScope = keep(s.stints, s.filter);
+  const matches = inScope.reduce((n, x) => n + x.matches, 0);
+  const years = new Set(inScope.map((x) => x.season)).size;
   return (
     <CareerBlock
       total={count(f.runs)}
       sub={`${f.runs === 1 ? "run" : "runs"} in ${plural(matches, "match", "matches")} ${
-        years === 1 ? `in ${seasons[0].season}` : `over ${years} seasons`
+        years === 1 ? `in ${inScope[0].season}` : `over ${years} seasons`
       }`}
       main={[
         { label: "Average", value: fixed(f.average), sub: plural(f.balls, "ball") },

@@ -80,7 +80,7 @@ export function ballsSql(batters: readonly string[], bowlers: readonly string[])
       CAST(b.over AS BIGINT) AS over, b.phase, CAST(b.batter_runs AS BIGINT) AS runs,
       COALESCE(b.wides, 0) > 0 AS is_wide, COALESCE(b.noballs, 0) > 0 AS is_noball,
       COALESCE(b.is_wicket, FALSE) AND ${WICKET_EXCLUDE} AS is_out,
-      COALESCE(b.is_wicket, FALSE) AND b.player_out = b.batter AS is_gone,
+      COALESCE(b.player_out = b.batter, FALSE) AS is_gone,
       LOWER(b.wicket_kind) AS kind
     FROM ball_by_ball b
     JOIN matches m ON m.season = b.season AND m.match_number = b.match_number

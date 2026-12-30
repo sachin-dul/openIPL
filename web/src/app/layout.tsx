@@ -15,6 +15,9 @@ const shrikhand = Shrikhand({
 });
 
 export const metadata: Metadata = {
+  // Shared links need the site's full address for their picture. Vercel gives its
+  // own, so NEXT_PUBLIC_SITE_URL (such as https://example.com) is only for other hosts.
+  metadataBase: process.env.NEXT_PUBLIC_SITE_URL ? new URL(process.env.NEXT_PUBLIC_SITE_URL) : undefined,
   title: { default: "openIPL: every IPL ball since 2008", template: "%s | openIPL" },
   description:
     "Every IPL season since 2008, ball by ball: scorecards, players, teams, rivalries and a daily game.",

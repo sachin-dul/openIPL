@@ -16,6 +16,8 @@ export type SeasonMatch = {
   team_1_overs: number | null;
   team_2_overs: number | null;
   target_overs: number | null;
+  /** What the side batting second had to make, after any change for rain. */
+  target_runs: number | null;
   method: string | null;
   winner: string | null;
   result: string | null;
@@ -34,7 +36,7 @@ export const MATCHES_SQL = `
   SELECT CAST(season AS BIGINT) AS season, CAST(match_number AS BIGINT) AS match_number,
          CAST(cricsheet_match_id AS BIGINT) AS cricsheet_match_id,
          CAST(date AS VARCHAR) AS date, venue, team_1, team_2, team_1_score, team_2_score,
-         team_1_overs, team_2_overs, target_overs, method,
+         team_1_overs, team_2_overs, target_overs, target_runs, method,
          NULLIF(winner, '') AS winner, NULLIF(LOWER(result), '') AS result,
          CAST(COALESCE(win_by_runs, 0) AS BIGINT) AS win_by_runs,
          CAST(COALESCE(win_by_wickets, 0) AS BIGINT) AS win_by_wickets,
@@ -139,7 +141,8 @@ export type Standing = {
 /**
  * The table after some league matches, the same sum as
  * scripts/regen_points_table.py: by points, then wins, then net run rate. A
- * tied match counts as a win for whoever won the super over.
+ * tied match counts as a win for whoever won the super over. In the run rate the
+ * side batting first gets the target less one, over the overs the chase had.
  */
 export function standings(league: SeasonMatch[], superOver: SuperOvers): Standing[] {
   const rows = new Map<string, Standing & { made: number; faced: number; gave: number; bowled: number }>();
@@ -171,15 +174,17 @@ export function standings(league: SeasonMatch[], superOver: SuperOvers): Standin
     const [x, y] = [scoreOf(m.team_1_score), scoreOf(m.team_2_score)];
     if (!x || !y) continue;
     const full = oversToBalls(m.target_overs ?? 20);
-    const first = x.wickets === 10 ? full : oversToBalls(m.team_1_overs ?? 0);
-    const second = y.wickets === 10 ? full : oversToBalls(m.team_2_overs ?? 0);
-    a.made += x.runs;
+    const set = m.target_runs ? m.target_runs - 1 : x.runs;
+    const first = m.target_runs ? full : oversToBalls(m.team_1_overs ?? 0);
+    const short = m.result === "tie" || same(m.winner, m.team_1);
+    const second = short ? full : oversToBalls(m.team_2_overs ?? 0);
+    a.made += set;
     a.faced += first;
     a.gave += y.runs;
     a.bowled += second;
     b.made += y.runs;
     b.faced += second;
-    b.gave += x.runs;
+    b.gave += set;
     b.bowled += first;
   }
   for (const r of rows.values()) {

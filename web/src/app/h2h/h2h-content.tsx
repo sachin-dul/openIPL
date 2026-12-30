@@ -95,7 +95,7 @@ export function h2hHref(a: Franchise, b: Franchise): string {
 function useMeetingCounts(): Map<string, number> | null {
   const q = useDuckQuery<{ team_1: string; team_2: string; meetings: number }>(
     `SELECT team_1, team_2, CAST(COUNT(*) AS BIGINT) AS meetings FROM matches
-      WHERE team_1 IS NOT NULL AND team_2 IS NOT NULL GROUP BY team_1, team_2`,
+      WHERE match_stage <> 'league_replayed' GROUP BY team_1, team_2`,
   );
   return useMemo(() => {
     if (!q.data) return null;
@@ -300,7 +300,7 @@ function PairBand({
       </div>
       {n != null && (n === 0 || figures) && (
         <div className="relative flex justify-center px-4 pt-2.5 md:-mt-11 md:pt-0">
-          <div className="rotate-[-1.2deg] bg-white px-[22px] py-2.5 text-center text-ink shadow-[0_0_0_4px_var(--color-ink)] md:px-[34px] md:py-3">
+          <div className="bg-white px-[22px] py-2.5 text-center text-ink shadow-[0_0_0_4px_var(--color-ink)] md:px-[34px] md:py-3">
             <span className="font-display block text-[30px] leading-[1.1] text-red md:text-[42px]">
               {billTitle(n, { a: figures?.a.runs ?? 0, b: figures?.b.runs ?? 0 })}
             </span>

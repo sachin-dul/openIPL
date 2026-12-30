@@ -38,6 +38,7 @@ export type MatchRow = {
   winner: string | null;
   result: string | null;
   target_overs: number;
+  target_runs: number | null;
   win_by_runs: number;
   win_by_wickets: number;
 };
@@ -46,10 +47,10 @@ export const matchesSql = (year: number) =>
   `SELECT CAST(season AS INTEGER) AS season, CAST(match_number AS INTEGER) AS match_number,
           match_stage, venue, team_1, team_2, team_1_score, team_2_score,
           team_1_overs, team_2_overs, toss_winner, toss_decision, winner, result,
-          CAST(COALESCE(target_overs, 20) AS DOUBLE) AS target_overs,
+          CAST(COALESCE(target_overs, 20) AS DOUBLE) AS target_overs, target_runs,
           CAST(COALESCE(win_by_runs, 0) AS INTEGER) AS win_by_runs,
           CAST(COALESCE(win_by_wickets, 0) AS INTEGER) AS win_by_wickets
-     FROM matches WHERE season = ${year} ORDER BY match_number`;
+     FROM matches WHERE season = ${year} ORDER BY date, match_number`;
 
 /** Dismissals that go to the bowler. */
 const BOWLERS_WICKET = `is_wicket AND LOWER(COALESCE(wicket_kind, '')) NOT IN
@@ -167,7 +168,12 @@ export function median(list: number[]): number {
 /* ── 1. Standings after every match ────────────────────────────────────── */
 
 export type Rank = { team: string; position: number; points: number; wins: number; rate: number; played: number };
-export type Table = { match: number; ranking: Rank[] };
+/**
+ * `match` counts the league matches so far in date order. `number` is what the
+ * last of them is called, which differs only in 2025, when match 71 was due ten
+ * days before match 70.
+ */
+export type Table = { match: number; number: number; ranking: Rank[] };
 export type Standings = {
   /** The table after every league match. */
   tables: Table[];
@@ -219,17 +225,20 @@ export function buildStandings(
       }
       const [x, y] = [parseScore(m.team_1_score), parseScore(m.team_2_score)];
       if (x && y) {
-        // A side bowled out is counted as using all its overs.
+        // The same sum as scripts/regen_points_table.py: batting first counts as the
+        // target less one, and a side that falls short has used all its overs.
         const full = oversToBalls(m.target_overs);
-        const ballsA = x.out === 10 ? full : oversToBalls(m.team_1_overs ?? 0);
-        const ballsB = y.out === 10 ? full : oversToBalls(m.team_2_overs ?? 0);
-        a.made += x.runs;
+        const runsA = m.target_runs ? m.target_runs - 1 : x.runs;
+        const ballsA = m.target_runs ? full : oversToBalls(m.team_1_overs ?? 0);
+        const short = !m.winner || canonicalTeam(m.winner) === canonicalTeam(m.team_1);
+        const ballsB = short ? full : oversToBalls(m.team_2_overs ?? 0);
+        a.made += runsA;
         a.faced += ballsA;
         a.given += y.runs;
         a.bowled += ballsB;
         b.made += y.runs;
         b.faced += ballsB;
-        b.given += x.runs;
+        b.given += runsA;
         b.bowled += ballsA;
       }
     }
@@ -244,7 +253,7 @@ export function buildStandings(
       }))
       .sort((p, q) => q.points - p.points || q.wins - p.wins || q.rate - p.rate)
       .map((r, i) => ({ ...r, position: i + 1 }));
-    tables.push({ match: m.match_number, ranking });
+    tables.push({ match: tables.length + 1, number: m.match_number, ranking });
   }
   const last = tables[tables.length - 1];
   return {

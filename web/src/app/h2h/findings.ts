@@ -68,7 +68,7 @@ function plural2(n: number, one: string): string {
   return `${numberWord(n)} ${n === 1 ? one : `${one}s`}`;
 }
 
-/** The words on the tilted poster between the two teams. */
+/** The words on the poster between the two teams. */
 export function billTitle(n: number, runs: Record<Side, number>): string {
   if (n === 0) return "Never met";
   const gap = Math.abs(runs.a - runs.b);

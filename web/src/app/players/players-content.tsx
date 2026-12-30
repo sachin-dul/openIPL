@@ -203,7 +203,7 @@ export function PlayersContent() {
               <span className="font-display text-[46px] leading-[1.1] md:text-[72px]">players</span>
             </h1>
             <p className="mt-3.5 text-lg leading-[1.3] font-bold md:text-[21px]">
-              Everyone who has batted or bowled in an IPL match since 2008.
+              Everyone who has played in an IPL match since 2008.
             </p>
           </div>
           <label className="hidden w-[440px] shrink-0 md:block">

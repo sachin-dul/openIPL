@@ -17,6 +17,8 @@ export type MatchInfo = ResultRow & {
   match_stage: string | null;
   method: string | null;
   target_overs: number | null;
+  /** What the side batting second had to make, after any change by the D/L method. */
+  target_runs: number | null;
   umpire_1: string | null;
   umpire_2: string | null;
   tv_umpire: string | null;
@@ -84,6 +86,7 @@ export type Innings = {
   overs: OverSummary[];
   runs: number;
   wickets: number;
+  /** As a scorecard counts them, so an over with another one after it is always six. */
   legalBalls: number;
 };
 
@@ -102,14 +105,15 @@ SELECT CAST(innings AS INTEGER) AS innings, team, CAST(over AS INTEGER) AS over,
        CAST(COALESCE(legbyes, 0) AS INTEGER) AS legbyes,
        CAST(COALESCE(penalty, 0) AS INTEGER) AS penalty,
        COALESCE(is_wicket, FALSE) AS is_wicket, wicket_kind, player_out, phase
-  FROM ball_by_ball
+  FROM ball_by_ball_with_void
  WHERE season = ${season} AND match_number = ${match} AND over BETWEEN 1 AND 20
  ORDER BY innings, over, CAST(SPLIT_PART(ball, '.', 1) AS INTEGER), POSITION('.' IN ball) = 0`;
 
 export const isLegal = (d: Delivery) => !d.ball.includes(".");
 export const ballNumber = (d: Delivery) => Number.parseInt(d.ball, 10) || 0;
-/** Retired hurt sits in the wicket columns but nobody took a wicket. */
-export const isOut = (d: Delivery) => d.is_wicket && d.wicket_kind !== "retired hurt";
+
+/** Someone who retired hurt isn't out, and the data doesn't count it as a wicket. */
+export const isOut = (d: Delivery) => d.is_wicket;
 
 const BOWLED_OUT = new Set(["caught", "bowled", "lbw", "stumped", "caught and bowled", "hit wicket"]);
 export const isBowlersWicket = (d: Delivery) => d.is_wicket && BOWLED_OUT.has(d.wicket_kind ?? "");
@@ -166,13 +170,15 @@ export function buildInnings(rows: readonly Delivery[], teams: [string, string])
     const byOver = new Map<number, Delivery[]>();
     for (const d of balls) byOver.set(d.over, [...(byOver.get(d.over) ?? []), d]);
     const overs = [...byOver].map(([over, list]) => summarise(over, list));
+    const last = overs.length - 1;
+    const legal = [...byOver.values()].map((list, i) => (i < last ? 6 : Math.min(6, list.filter(isLegal).length)));
     return {
       team,
       balls,
       overs,
       runs: overs.reduce((a, o) => a + o.runs, 0),
       wickets: overs.reduce((a, o) => a + o.wickets, 0),
-      legalBalls: balls.filter(isLegal).length,
+      legalBalls: legal.reduce((a, n) => a + n, 0),
     };
   };
   return [one(1, teams[0]), one(2, teams[1])];

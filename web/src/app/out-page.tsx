@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { useState, type CSSProperties } from "react";
+import { useState } from "react";
 import { Band, Headline, LoadingFigure } from "@/components/poster";
 import { count } from "@/lib/format";
 import { matchHref } from "@/lib/match-href";
@@ -71,7 +71,6 @@ export function OutPage({ what, ways }: { what: string; ways: { label: string; h
               <div
                 aria-live="polite"
                 className="bill mx-auto mt-5 max-w-[700px] bg-white px-4 pt-[18px] pb-5 md:px-[30px] md:pt-6 md:pb-[26px]"
-                style={{ "--tilt": "-1deg" } as CSSProperties}
               >
                 {duck ? (
                   <>

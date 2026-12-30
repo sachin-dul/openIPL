@@ -123,11 +123,11 @@ function Career({ name, names, meta }: { name: string; names: string[]; meta: Me
     short,
     rivalTeams,
   };
-  // Someone who took a catch or a run-out and never batted or bowled.
+  // Someone who was in a side and never batted or bowled.
   const fielded =
     batted || bowled
       ? undefined
-      : `${sentence(subject.who.short)} fielded for ${teamCity(last.team)} in ${last.season}, but ${
+      : `${sentence(subject.who.short)} played for ${teamCity(last.team)} in ${last.season}, but ${
           subject.who.active ? "hasn't batted or bowled in the IPL yet" : "never batted or bowled in the IPL"
         }.`;
   const nothing = main === "bat" ? kept.innings.length === 0 : kept.spells.length === 0;

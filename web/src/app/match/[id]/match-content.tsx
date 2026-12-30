@@ -77,7 +77,7 @@ SELECT CAST(season AS INTEGER) AS season, CAST(match_number AS INTEGER) AS match
        CAST(win_by_wickets AS INTEGER) AS win_by_wickets, toss_winner, toss_decision,
        player_of_match, team_1_score, team_2_score, CAST(team_1_overs AS DOUBLE) AS team_1_overs,
        CAST(team_2_overs AS DOUBLE) AS team_2_overs, match_stage, method,
-       CAST(target_overs AS INTEGER) AS target_overs, umpire_1, umpire_2, tv_umpire, match_referee
+       CAST(target_overs AS INTEGER) AS target_overs, CAST(target_runs AS INTEGER) AS target_runs, umpire_1, umpire_2, tv_umpire, match_referee
   FROM matches`;
 
 /**
@@ -191,14 +191,14 @@ function Played({ m }: { m: MatchInfo }) {
             CAST(balls AS INTEGER) AS balls, CAST(fours AS INTEGER) AS fours,
             CAST(sixes AS INTEGER) AS sixes, CAST(strike_rate AS DOUBLE) AS strike_rate, dismissal,
             CAST(batting_position AS INTEGER) AS batting_position
-       FROM batting_scorecard WHERE ${key} ORDER BY innings, batting_position`,
+       FROM batting_scorecard_with_void WHERE ${key} ORDER BY innings, batting_position`,
   );
   const bowlQ = useDuckQuery<BowlRow>(
     `SELECT CAST(innings AS INTEGER) AS innings, team, bowler, CAST(overs AS DOUBLE) AS overs,
             CAST(maidens AS INTEGER) AS maidens, CAST(runs AS INTEGER) AS runs,
             CAST(wickets AS INTEGER) AS wickets, CAST(economy AS DOUBLE) AS economy,
             CAST(dots AS INTEGER) AS dots
-       FROM bowling_scorecard WHERE ${key} ORDER BY innings, wickets DESC, runs, overs DESC`,
+       FROM bowling_scorecard_with_void WHERE ${key} ORDER BY innings, wickets DESC, runs, overs DESC`,
   );
   const standsQ = useDuckQuery<PartnershipRaw>(
     `SELECT CAST(innings AS INTEGER) AS innings, team, CAST(wicket_number AS INTEGER) AS wicket_number,
@@ -207,12 +207,12 @@ function Played({ m }: { m: MatchInfo }) {
             batter_2, CAST(batter_2_runs AS INTEGER) AS batter_2_runs,
             CAST(batter_2_balls AS INTEGER) AS batter_2_balls,
             CAST(total_runs AS INTEGER) AS total_runs, CAST(total_balls AS INTEGER) AS total_balls
-       FROM partnerships WHERE ${key} ORDER BY innings, wicket_number`,
+       FROM partnerships_with_void WHERE ${key} ORDER BY innings, wicket_number`,
   );
   const reviewsQ = useDuckQuery<ReviewRow>(
     m.season >= FIRST_REVIEWS
       ? `SELECT team, CAST(innings AS INTEGER) AS innings, decision,
-                COALESCE(umpires_call, FALSE) AS umpires_call FROM reviews WHERE ${key}`
+                COALESCE(umpires_call, FALSE) AS umpires_call FROM reviews_with_void WHERE ${key}`
       : NOTHING,
   );
   const subsQ = useDuckQuery<SubstituteRow>(substitutesSql(m.season, m.match_number));
@@ -250,7 +250,8 @@ function Played({ m }: { m: MatchInfo }) {
   const overs = m.target_overs ?? 20;
   const length = overs * 6;
 
-  // A D/L target isn't in the data, so those chases have no runs needed.
+  // The data has the last D/L target but not the ones before it, so those
+  // chases have no runs needed ball by ball.
   const chase = useMemo(
     () => (loaded && !m.method && (m.winner || tied) && second.balls.length > 0 ? chaseOf(m, innings, length) : null),
     [loaded, m, tied, second, innings, length],
@@ -311,19 +312,7 @@ function Played({ m }: { m: MatchInfo }) {
   });
 
   const stands = (side: Innings) => {
-    // When a wicket fell to the last ball, the data lists the last stand twice.
-    const rows = rowsOf(standsQ)
-      .filter((s) => s.team === side.team)
-      .filter((s, i, all) => {
-        const before = all[i - 1];
-        return !(
-          before &&
-          s.batter_1 === before.batter_1 &&
-          s.batter_2 === before.batter_2 &&
-          s.total_runs === before.total_runs &&
-          s.total_balls === before.total_balls
-        );
-      });
+    const rows = rowsOf(standsQ).filter((s) => s.team === side.team);
     if (rows.length === 0) return null;
     // Two names and a total have to fit on one line of a phone.
     const called = phone ? short : resolve;

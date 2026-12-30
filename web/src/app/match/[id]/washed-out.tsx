@@ -1,7 +1,6 @@
 "use client";
 
 import Link from "next/link";
-import type { CSSProperties } from "react";
 import { Disc, ErrorStrip, Headline, Lede, LoadingStrips, SectionTitle, Triangles } from "@/components/poster";
 import { SeasonProvider } from "@/components/season-context";
 import { formatDate, listWords, numberWord } from "@/lib/format";
@@ -49,7 +48,6 @@ export function WashedOut({ m }: { m: MatchInfo }) {
       <div className="relative z-10 -mt-[34px] flex justify-center px-4 md:-mt-[88px]">
         <div
           className="bill bg-white px-[18px] pt-[18px] pb-[22px] text-center text-ink outline-4 outline-ink md:px-12 md:pt-[26px] md:pb-8"
-          style={{ "--tilt": "-1.2deg" } as CSSProperties}
         >
           <Headline as="h2" size="clamp(48px, 9vw, 116px)" color={PAINT.teal} shade={PAINT.marigold}>
             Washed out

@@ -17,6 +17,7 @@ import { teamCity } from "@/lib/teams";
 import { useDuckQuery } from "@/lib/use-duck-query";
 import { useLine } from "@/lib/use-line";
 import { usePhone } from "@/lib/use-phone";
+import { groundToday } from "@/lib/venues";
 import { axisGate, axisNames, skillShown, wayCalled, waysNote } from "./batting";
 import {
   battersTitle, bestYear, groundTitle, milestoneWords, shareLine, wicketOverTitle, wicketSeasonTitle,
@@ -304,7 +305,7 @@ function WicketSeasons({ seasons, subject: s, inside }: { seasons: BowlRow[]; su
 }
 
 function WicketGrounds({ rows, subject: s, inside }: { rows: readonly Exchange[]; subject: Subject; inside?: boolean }) {
-  const grounds = groupBy(rows, (r) => r.venue)
+  const grounds = groupBy(rows, (r) => groundToday(r.venue))
     .filter((g) => g.t.outs > 0)
     .sort((a, b) => b.t.outs - a.t.outs || b.t.legal - a.t.legal)
     .slice(0, 6);
@@ -360,7 +361,7 @@ function seasonColumns(): Column<BowlRow>[] {
   });
   return [
     { key: "season", label: "Year", sort: (r) => r.season, cell: (r) => r.season },
-    figure("matches", "Matches", (f) => f.matches, undefined, { hint: "Matches they batted or bowled in" }),
+    figure("matches", "Matches", (f) => f.matches, undefined, { hint: "Matches they played in" }),
     figure("innings", "Innings", (f) => f.innings, undefined, { hint: "Matches they bowled in" }),
     figure("overs", "Overs", (f) => f.balls, (f) => ballsToOvers(f.balls)),
     figure("maidens", "Maidens", (f) => f.maidens),

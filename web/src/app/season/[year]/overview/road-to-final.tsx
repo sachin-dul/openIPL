@@ -135,7 +135,7 @@ function Drop({ color = PAINT.ink }: { color?: string }) {
 function Champions({ team }: { team: string }) {
   return (
     <div
-      className="relative rotate-[1.4deg] px-3 pt-4 pb-3.5 text-center"
+      className="relative px-3 pt-4 pb-3.5 text-center"
       style={readablePaint(team)}
     >
       <span className="flex justify-center">

@@ -138,7 +138,7 @@ function Bump({ standings, year }: { standings: Standings; year: number }) {
                 fontWeight={700}
                 fill={CHART.label}
               >
-                Match
+                Matches played
               </text>
               {[...teams].reverse().map((t) => {
                 const run = lines.get(t)!.map((p) => ({ x: x(p.match), y: y(p.position) }));
@@ -212,7 +212,7 @@ function TableTip({
   const wide = 196;
   const side = x < width / 2 ? x + 14 + wide / 2 : x - 14 - wide / 2;
   return (
-    <ChartTip x={side} y={0} width={width} height={height} wide={wide} title={`After match ${table.match}`}>
+    <ChartTip x={side} y={0} width={width} height={height} wide={wide} title={`After match ${table.number}`}>
       <table className="w-full text-sm leading-[1.45] tabular-nums">
         <tbody>
           {table.ranking.map((r) => (

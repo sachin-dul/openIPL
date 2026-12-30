@@ -22,7 +22,7 @@ export function useMatchRows(): DuckQueryState<MatchRow> {
             match_stage, team_1, team_2, winner, venue, team_1_score, team_2_score,
             CAST(win_by_wickets AS BIGINT) AS win_by_wickets, team_1_overs, team_2_overs, method
        FROM matches WHERE match_stage <> 'league_replayed'
-      ORDER BY season, match_number`,
+      ORDER BY season, date, match_number`,
   );
 }
 
