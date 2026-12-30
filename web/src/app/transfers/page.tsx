@@ -11,8 +11,8 @@ export default function TransfersPage() {
             <h1 className="font-display min-h-[2.1em] text-[clamp(34px,5.4vw,72px)] leading-[1.04]">Transfers</h1>
           </Band>
           <PageBody>
-            <Sheet title="Where players went">
-              <LoadingStrips rows={8} />
+            <Sheet lead title="How the bidding went">
+              <LoadingStrips rows={10} />
             </Sheet>
           </PageBody>
         </>

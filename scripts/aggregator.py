@@ -303,6 +303,14 @@ def main():
     except Exception as e:
         print(f"WARN: player aggregates step failed: {e}")
 
+    # Auction prices, bids and squads, with the site's names from players_meta.
+    print()
+    try:
+        import auction  # sibling script in scripts/
+        auction.write_auction(args.out)
+    except Exception as e:
+        print(f"WARN: auction step failed: {e}")
+
     # Small stat sentences. Runs the /humanize skill through Claude Code on the
     # ones whose facts changed. Reads the parquets above, so it goes after them.
     print()

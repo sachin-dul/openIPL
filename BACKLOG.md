@@ -20,6 +20,26 @@ Vercel gives its own. On any other host, set `NEXT_PUBLIC_SITE_URL` (such as
 
 ---
 
+## Auctions before 2027
+
+Transfers opens with the IPL 2027 auction. The same dataset goes back to 2018, and
+`scripts/auction.py --import 2026` brings in a season at a time. Before showing one:
+
+- **Base prices** are missing before 2027, so the order of the bids can't be worked out
+  as it stands. Each team's number of bids and its last bid are there.
+- **Price steps** were only checked against 2027. Earlier auctions may have used others.
+- **Right to match** sales in 2018 and 2025 have two teams on the same last bid.
+- **Tejasvi Dahiya (Kolkata, 2026)** has no bids in the dataset, so that import stops
+  until it's handled.
+- **The page** shows the latest season it finds. It needs a season picker, a date and a
+  place for each auction in `AUCTIONS` (`transfers/auction/auction.ts`), and its
+  "no team has paid more" line worked out from the prices.
+- **Check each season** against another source before it goes up.
+
+Unsold players and the money each team has left aren't shown. The dataset has neither.
+
+---
+
 ## Batting hand of four players
 
 Saurabh Dubey, DP Vijaykumar, Shivam Singh and Vikrant Yeligati have no batting
@@ -68,4 +88,7 @@ Add any we find to `data/officials.csv`.
   `data/run_out_fielders.csv`. A name from Cricsheet always wins.
 - **The rerun** (`web/src/app/rerun/`) counts back from `NEXT_IPL.start` in
   `web/src/app/home/season-dates.ts`, so its days move if that date does.
+- **Auction figures** come from the iplt20players.com dataset (CC BY 4.0), which the page
+  has to credit. Wikipedia's 2027 list has errors: the wrong team for Siddharth Joon and
+  Nahid Rana, and the wrong price for Kuldeep Yadav and Vipraj Nigam.
 - **Retired hurt** is not a wicket or a dismissal. Retired out is both.

@@ -342,3 +342,35 @@ To rebuild the CSVs of every season from the saved Cricsheet files, run `scripts
 `data/officials.csv` gives the full name of each umpire and match referee, with where it came from. The season CSVs keep Cricsheet's spelling, and `scripts/aggregator.py` puts the full names in the parquet files. `scripts/normalize_players.py` looks up new officials on Wikidata and lists any it can't name. GA Pratapkumar and MSS Ranawat have no full name yet.
 
 `data/run_out_fielders.csv` names the fielders for run outs where Cricsheet names nobody, mostly from 2018 to 2021, with where each name came from. The parser reads it.
+
+## Auctions
+
+`scripts/auction.py --import 2027` brings in one season's auction and rebuilds the two parquet files. Run it once for each season you want. It saves nothing if a sale doesn't add up. `scripts/aggregator.py` rebuilds the parquet files on every update.
+
+The figures come from the [IPL auction dataset by iplt20players.com](https://iplt20players.com/data), version 1, shared under CC BY 4.0. Any page that shows them has to credit the site and link to that page. The dataset takes its bids from Cricbuzz. It covers 2018 to 2027, but only 2027 has base prices, so earlier seasons won't have the order of the bids yet.
+
+Money is in lakh. 100 lakh is 1 crore.
+
+### `data/auction_squads.csv`
+
+One row for each player in a squad after the auction.
+
+| Column | Meaning |
+|---|---|
+| `season`, `team` | The season, and the team's name that season |
+| `source_id` | The player's id in the dataset, which joins the two files |
+| `cricsheet_id` | Empty for some players who haven't played in a match Cricsheet covers |
+| `name`, `country`, `role` | From the dataset. The parquet uses the site's name for anyone with a page |
+| `how` | `auction`, `retained` or `traded` for 2027. Earlier seasons also have `rtm`, `draft`, `carried` and `replacement` |
+| `auction_set` | The set the player was called in, such as `FA1` |
+| `base_lakh` | Base price, for players sold at the auction |
+| `price_lakh` | What the team paid |
+| `pay_lakh` | What the player earns. It is lower than the price for overseas players bought above the ₹18 crore cap |
+| `last_team`, `last_price_lakh` | Team and pay the season before |
+| `left_early` | `yes` for players who retired or pulled out after being picked |
+
+The parquet adds `player`, the key of the player's page, and `bid_order`, the team that made each bid from first to last. The order is worked out, not recorded: no team bids against itself, and for all 68 sales of 2027 only one order fits each team's number of bids and its last one.
+
+### `data/auction_bids.csv`
+
+One row for each team that bid for a player who was sold: `season`, `source_id`, `name`, `team`, `bids` (how many it made) and `last_bid_lakh`. Unsold players aren't in the dataset.

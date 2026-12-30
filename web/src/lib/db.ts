@@ -35,6 +35,9 @@ const TABLES = [
   "site_info",
   // Small captions, written by scripts/humanize_lines.py when the data is rebuilt.
   "lines",
+  // Auction prices, squads and every team's bids, written by scripts/auction.py.
+  "auction_squads",
+  "auction_bids",
   // Pre-computed per-player rollups (built by scripts/build_player_aggregates.py).
   // The player page queries these instead of scanning ball_by_ball / scorecards.
   "player_career_bat",

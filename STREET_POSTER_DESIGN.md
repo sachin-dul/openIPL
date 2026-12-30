@@ -206,6 +206,7 @@ On 2026-12-28 the plan changed: build every page with sub-agents and show only t
 - Done on 2026-12-29: the final sweep. The nine unused files, the old colour names and the old shared parts are gone. Links, keyboard, contrast, reduced motion and the production build were checked.
 - Done on 2026-12-29: super-over wins count in every season's points table, so the note under the Overview table is gone.
 - Done on 2026-12-29: the rerun of IPL 2008, at `/rerun`, with its card on Home. It opens on 10 February 2027. Until then you can pick the winner of the first match.
+- Done on 2026-12-29: the IPL 2027 auction, at the top of Transfers. It isn't in the design file. The aubergine band now opens with the auction, and the season-to-season half keeps its own band, pickers and sheets below. Each contest has a row for every team and a stripe for every bid. Shrikhand's unbreakable space is three times too wide, so prices in titles go through `Priced`.
 - Waiting: the merge to `main`, which needs its own approval.
 
 ## Build order

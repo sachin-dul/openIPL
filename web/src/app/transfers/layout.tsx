@@ -4,7 +4,7 @@ import { SiteShell } from "@/components/site-shell";
 
 export const metadata: Metadata = {
   title: "Transfers",
-  description: "Who moved to which team between one IPL season and the next.",
+  description: "Every bid at the latest IPL auction, and who moved to which team from season to season.",
 };
 
 export default function Layout({ children }: { children: ReactNode }) {

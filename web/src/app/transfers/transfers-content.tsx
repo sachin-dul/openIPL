@@ -41,6 +41,7 @@ import {
 import { runsApart, topTwo } from "../teams/findings";
 import { BeforeAfter, BeforeAfterKey } from "../teams/parts";
 import { useCareers, useFinishes, useMatchRows } from "../teams/use-history";
+import { AuctionSection } from "./auction/auction-section";
 import {
   awayOrder,
   awayTitle,
@@ -64,6 +65,7 @@ import { Tickets } from "./tickets";
 const FIRST_SEASON = SEASONS[0];
 /** Three seasons unless the address says otherwise. */
 const DEFAULT_WINDOW = 2;
+const SEASON_MOVES = "season-moves";
 
 export function TransfersContent() {
   const router = useRouter();
@@ -100,13 +102,15 @@ export function TransfersContent() {
 
   return (
     <>
+      <AuctionSection below={SEASON_MOVES} />
+      <div id={SEASON_MOVES} />
       <Band paint="ink" under={tickets.length > 0 ? PAINT.marigold : undefined}>
         <div className="flex flex-wrap items-end justify-between gap-x-10 gap-y-[18px]">
           <div className="min-w-0 flex-[1_1_300px] md:flex-[1_1_620px]">
-            {(lead || waiting) && <p className="mb-1.5 text-[17px] font-extrabold text-glow">Transfers</p>}
-            <h1 className="font-display text-[clamp(34px,5.4vw,72px)] leading-[1.04] text-balance">
-              {waiting ? <LoadingFigure width="min(100%, 13ch)" /> : (lead?.title ?? "Transfers")}
-            </h1>
+            {(lead || waiting) && <p className="mb-1.5 text-[17px] font-extrabold text-glow">Season to season</p>}
+            <h2 className="font-display text-[clamp(34px,5.4vw,72px)] leading-[1.04] text-balance">
+              {waiting ? <LoadingFigure width="min(100%, 13ch)" /> : (lead?.title ?? "Season to season")}
+            </h2>
             <p className="mt-3 text-[17px] leading-[1.35] font-bold md:text-xl">
               Player moves between IPL {from} and IPL {to}. We only count players who got a game.
             </p>

@@ -61,6 +61,15 @@ export function count(n: number | null | undefined): string {
   return n == null ? "–" : n.toLocaleString("en-US");
 }
 
+/**
+ * Auction money, kept in lakh: 30 gives "₹30 lakh", 320 "₹3.20 crore", 2800
+ * "₹28 crore". The space doesn't break, so a figure never splits over two lines.
+ */
+export function rupees(lakh: number): string {
+  if (lakh < 100) return `₹${lakh}\u00a0lakh`;
+  return `₹${lakh % 100 === 0 ? count(lakh / 100) : (lakh / 100).toFixed(2)}\u00a0crore`;
+}
+
 /** 19.4 overs written the cricket way is 118 balls. */
 export function oversToBalls(overs: number): number {
   const whole = Math.floor(overs);
