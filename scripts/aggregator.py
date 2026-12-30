@@ -18,10 +18,15 @@ import argparse
 import os
 import re
 import sys
+from concurrent.futures import ProcessPoolExecutor
 from datetime import date
+from itertools import repeat
 from pathlib import Path
 
 import pandas as pd
+
+from officials import with_full_names
+from parser import VOID_STAGE
 
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -198,8 +203,18 @@ def load_season_table(season, table):
     return _coerce_strings(df, table)
 
 
+def void_matches(season):
+    """Match numbers called off and played again, which count for nobody."""
+    df = _read_csv(DATA_DIR / str(season) / "matches.csv")
+    return set() if df is None else set(df.loc[df["match_stage"] == VOID_STAGE, "match_number"])
+
+
 def load_match_table(season, table):
-    """Walk data/{season}/matches/*/ and concat `{table}.csv` across all matches."""
+    """Walk data/{season}/matches/*/ and concat `{table}.csv` across all matches.
+
+    `counted` is false for a match that was called off and replayed. Its own page
+    shows it, and every total leaves it out.
+    """
     matches_dir = DATA_DIR / str(season) / "matches"
     if not matches_dir.exists():
         return None
@@ -223,43 +238,29 @@ def load_match_table(season, table):
         return None
     # Use concat(sort=False) to keep first-seen column order; outer join
     combined = pd.concat(frames, ignore_index=True, sort=False)
+    combined["counted"] = ~combined["match_number"].isin(void_matches(season))
     return _coerce_strings(combined, table)
+
+
+def write_table(table, seasons, out_dir):
+    """Join one table's seasons and write its parquet. Returns a summary row."""
+    load = load_season_table if table in SEASON_TABLES else load_match_table
+    frames = [df for df in (load(s, table) for s in seasons) if df is not None]
+    if not frames:
+        return table, 0, 0, "no data"
+    out = _normalize_venues(pd.concat(frames, ignore_index=True, sort=False), table)
+    out = with_full_names(out, table)
+    path = out_dir / f"{table}.parquet"
+    out.to_parquet(path, engine="pyarrow", compression="zstd", index=False)
+    return table, len(out), path.stat().st_size, "ok"
 
 
 def aggregate(seasons, out_dir):
     out_dir.mkdir(parents=True, exist_ok=True)
-    summary = []
-
-    for table in SEASON_TABLES:
-        frames = []
-        for s in seasons:
-            df = load_season_table(s, table)
-            if df is not None:
-                frames.append(df)
-        if not frames:
-            summary.append((table, 0, 0, "no data"))
-            continue
-        out = pd.concat(frames, ignore_index=True, sort=False)
-        out = _normalize_venues(out, table)
-        path = out_dir / f"{table}.parquet"
-        out.to_parquet(path, engine="pyarrow", compression="zstd", index=False)
-        summary.append((table, len(out), path.stat().st_size, "ok"))
-
-    for table in MATCH_TABLES:
-        frames = []
-        for s in seasons:
-            df = load_match_table(s, table)
-            if df is not None:
-                frames.append(df)
-        if not frames:
-            summary.append((table, 0, 0, "no data"))
-            continue
-        out = pd.concat(frames, ignore_index=True, sort=False)
-        path = out_dir / f"{table}.parquet"
-        out.to_parquet(path, engine="pyarrow", compression="zstd", index=False)
-        summary.append((table, len(out), path.stat().st_size, "ok"))
-
-    return summary
+    tables = SEASON_TABLES + MATCH_TABLES
+    # Each table has its own files, and there are thousands of small ones to read.
+    with ProcessPoolExecutor(max_workers=3) as pool:
+        return list(pool.map(write_table, tables, repeat(seasons), repeat(out_dir)))
 
 
 def write_site_info(out_dir, day=None):

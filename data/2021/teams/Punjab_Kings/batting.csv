@@ -6,7 +6,7 @@ match_number,opponent,batter,runs,balls,fours,sixes,strike_rate,dismissal
 4,Rajasthan Royals,N Pooran,0,1,0,0,0.0,c C Sakariya b CH Morris
 4,Rajasthan Royals,M Shahrukh Khan,6,4,1,0,150.0,not out
 4,Rajasthan Royals,JA Richardson,0,2,0,0,0.0,c CH Morris b C Sakariya
-8,Chennai Super Kings,KL Rahul,5,7,1,0,71.43,run out ()
+8,Chennai Super Kings,KL Rahul,5,7,1,0,71.43,run out (RA Jadeja)
 8,Chennai Super Kings,MA Agarwal,0,2,0,0,0.0,b DL Chahar
 8,Chennai Super Kings,CH Gayle,10,10,2,0,100.0,c RA Jadeja b DL Chahar
 8,Chennai Super Kings,DJ Hooda,10,15,1,0,66.67,c F du Plessis b DL Chahar
@@ -24,13 +24,13 @@ match_number,opponent,batter,runs,balls,fours,sixes,strike_rate,dismissal
 14,Sunrisers Hyderabad,KL Rahul,4,6,0,0,66.67,c KM Jadhav b B Kumar
 14,Sunrisers Hyderabad,MA Agarwal,22,25,2,0,88.0,c Rashid Khan b KK Ahmed
 14,Sunrisers Hyderabad,CH Gayle,15,17,2,0,88.24,lbw b Rashid Khan
-14,Sunrisers Hyderabad,N Pooran,0,0,0,0,0.0,run out ()
+14,Sunrisers Hyderabad,N Pooran,0,0,0,0,0.0,run out (DA Warner)
 14,Sunrisers Hyderabad,DJ Hooda,13,11,2,0,118.18,lbw b Abhishek Sharma
 14,Sunrisers Hyderabad,MC Henriques,14,17,0,0,82.35,st JM Bairstow b Abhishek Sharma
 14,Sunrisers Hyderabad,M Shahrukh Khan,22,17,0,2,129.41,c Abhishek Sharma b KK Ahmed
 14,Sunrisers Hyderabad,FA Allen,6,11,0,0,54.55,c DA Warner b KK Ahmed
 14,Sunrisers Hyderabad,M Ashwin,9,10,1,0,90.0,c JM Bairstow b S Kaul
-14,Sunrisers Hyderabad,Mohammed Shami,3,3,0,0,100.0,run out ()
+14,Sunrisers Hyderabad,Mohammed Shami,3,3,0,0,100.0,"run out (V Shankar, JM Bairstow)"
 14,Sunrisers Hyderabad,Arshdeep Singh,1,2,0,0,50.0,not out
 17,Mumbai Indians,KL Rahul,60,52,3,3,115.38,not out
 17,Mumbai Indians,MA Agarwal,25,20,4,1,125.0,c SA Yadav b RD Chahar
@@ -57,7 +57,7 @@ match_number,opponent,batter,runs,balls,fours,sixes,strike_rate,dismissal
 29,Delhi Capitals,MA Agarwal,99,58,8,4,170.69,not out
 29,Delhi Capitals,CH Gayle,13,9,1,1,144.44,b K Rabada
 29,Delhi Capitals,DJ Malan,26,26,1,1,100.0,b AR Patel
-29,Delhi Capitals,DJ Hooda,1,1,0,0,100.0,run out ()
+29,Delhi Capitals,DJ Hooda,1,1,0,0,100.0,"run out (SO Hetmyer, AR Patel)"
 29,Delhi Capitals,M Shahrukh Khan,4,5,0,0,80.0,c SO Hetmyer b Avesh Khan
 29,Delhi Capitals,CJ Jordan,2,3,0,0,66.67,c Lalit Yadav b K Rabada
 29,Delhi Capitals,Harpreet Brar,4,2,1,0,200.0,not out

@@ -9,7 +9,7 @@ match_number,opponent,batter,runs,balls,fours,sixes,strike_rate,dismissal
 3,Royal Challengers Bangalore,R Vinay Kumar,6,3,1,0,200.0,not out
 5,Chennai Super Kings,CA Lynn,22,16,4,0,137.5,b RA Jadeja
 5,Chennai Super Kings,SP Narine,12,4,0,2,300.0,c SK Raina b Harbhajan Singh
-5,Chennai Super Kings,RV Uthappa,29,16,2,3,181.25,run out ()
+5,Chennai Super Kings,RV Uthappa,29,16,2,3,181.25,run out (SK Raina)
 5,Chennai Super Kings,N Rana,16,14,2,0,114.29,c MS Dhoni b SR Watson
 5,Chennai Super Kings,KD Karthik,26,25,2,1,104.0,lbw b SR Watson
 5,Chennai Super Kings,RK Singh,2,4,0,0,50.0,c DJ Bravo b SN Thakur
@@ -33,7 +33,7 @@ match_number,opponent,batter,runs,balls,fours,sixes,strike_rate,dismissal
 13,Delhi Daredevils,Shubman Gill,6,5,1,0,120.0,c CH Morris b R Tewatia
 13,Delhi Daredevils,TK Curran,2,3,0,0,66.67,c GJ Maxwell b R Tewatia
 13,Delhi Daredevils,PP Chawla,0,3,0,0,0.0,c RR Pant b R Tewatia
-15,Rajasthan Royals,SP Narine,35,25,5,1,140.0,run out ()
+15,Rajasthan Royals,SP Narine,35,25,5,1,140.0,"run out (JD Unadkat, JC Buttler)"
 15,Rajasthan Royals,CA Lynn,0,2,0,0,0.0,b K Gowtham
 15,Rajasthan Royals,RV Uthappa,48,36,6,2,133.33,c BA Stokes b K Gowtham
 15,Rajasthan Royals,N Rana,35,27,2,1,129.63,not out
@@ -41,7 +41,7 @@ match_number,opponent,batter,runs,balls,fours,sixes,strike_rate,dismissal
 18,Kings XI Punjab,CA Lynn,74,41,6,4,180.49,c KL Rahul b AJ Tye
 18,Kings XI Punjab,SP Narine,1,4,0,0,25.0,c KK Nair b Mujeeb Ur Rahman
 18,Kings XI Punjab,RV Uthappa,34,23,5,1,147.83,c KK Nair b R Ashwin
-18,Kings XI Punjab,N Rana,3,5,0,0,60.0,run out ()
+18,Kings XI Punjab,N Rana,3,5,0,0,60.0,"run out (KL Rahul, AS Rajpoot)"
 18,Kings XI Punjab,KD Karthik,43,28,6,0,153.57,c AJ Tye b BB Sran
 18,Kings XI Punjab,AD Russell,10,7,2,0,142.86,c KK Nair b BB Sran
 18,Kings XI Punjab,Shubman Gill,14,8,2,0,175.0,not out
@@ -52,7 +52,7 @@ match_number,opponent,batter,runs,balls,fours,sixes,strike_rate,dismissal
 26,Delhi Daredevils,RV Uthappa,1,2,0,0,50.0,c PP Shaw b TA Boult
 26,Delhi Daredevils,N Rana,8,7,1,0,114.29,c & b Avesh Khan
 26,Delhi Daredevils,KD Karthik,18,18,0,1,100.0,c TA Boult b A Mishra
-26,Delhi Daredevils,Shubman Gill,37,29,3,1,127.59,run out ()
+26,Delhi Daredevils,Shubman Gill,37,29,3,1,127.59,"run out (SS Iyer, RR Pant)"
 26,Delhi Daredevils,AD Russell,44,30,3,4,146.67,b Avesh Khan
 26,Delhi Daredevils,Shivam Mavi,0,3,0,0,0.0,b A Mishra
 26,Delhi Daredevils,PP Chawla,2,4,0,0,50.0,c C Munro b GJ Maxwell
@@ -79,11 +79,11 @@ match_number,opponent,batter,runs,balls,fours,sixes,strike_rate,dismissal
 37,Mumbai Indians,AD Russell,9,10,1,0,90.0,c KH Pandya b JJ Bumrah
 37,Mumbai Indians,SP Narine,5,4,1,0,125.0,c RG Sharma b KH Pandya
 41,Mumbai Indians,SP Narine,4,2,1,0,200.0,c KH Pandya b MJ McClenaghan
-41,Mumbai Indians,CA Lynn,21,15,3,1,140.0,run out ()
+41,Mumbai Indians,CA Lynn,21,15,3,1,140.0,"run out (SA Yadav, KH Pandya)"
 41,Mumbai Indians,RV Uthappa,14,13,0,2,107.69,c SA Yadav b M Markande
 41,Mumbai Indians,N Rana,21,19,2,1,110.53,c BCJ Cutting b HH Pandya
 41,Mumbai Indians,AD Russell,2,4,0,0,50.0,c M Markande b HH Pandya
-41,Mumbai Indians,KD Karthik,5,3,1,0,166.67,run out ()
+41,Mumbai Indians,KD Karthik,5,3,1,0,166.67,"run out (JP Duminy, HH Pandya)"
 41,Mumbai Indians,RK Singh,5,3,1,0,166.67,c Ishan Kishan b JJ Bumrah
 41,Mumbai Indians,TK Curran,18,17,3,0,105.88,c JP Duminy b KH Pandya
 41,Mumbai Indians,PP Chawla,11,13,1,0,84.62,c SA Yadav b BCJ Cutting
@@ -119,7 +119,7 @@ match_number,opponent,batter,runs,balls,fours,sixes,strike_rate,dismissal
 58,Rajasthan Royals,JPR Scantlebury-Searles,2,5,0,0,40.0,c JC Archer b B Laughlin
 59,Sunrisers Hyderabad,CA Lynn,48,31,6,2,154.84,lbw b Rashid Khan
 59,Sunrisers Hyderabad,SP Narine,26,13,4,1,200.0,c CR Brathwaite b S Kaul
-59,Sunrisers Hyderabad,N Rana,22,16,1,2,137.5,run out ()
+59,Sunrisers Hyderabad,N Rana,22,16,1,2,137.5,"run out (Rashid Khan, WP Saha)"
 59,Sunrisers Hyderabad,RV Uthappa,2,8,0,0,25.0,b Rashid Khan
 59,Sunrisers Hyderabad,KD Karthik,8,6,1,0,133.33,b Shakib Al Hasan
 59,Sunrisers Hyderabad,Shubman Gill,30,20,2,1,150.0,c Rashid Khan b CR Brathwaite

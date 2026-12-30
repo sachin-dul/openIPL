@@ -29,9 +29,10 @@ Season-level match index.
 | team_2_score | string | Total score (e.g., "170/10") |
 | team_1_overs | float | Overs batted by team_1 |
 | team_2_overs | float | Overs batted by team_2 |
-| method | string | Match result method (e.g., "D/L" for Duckworth-Lewis) |
+| method | string | Match result method (e.g., "D/L" for Duckworth-Lewis). Eleven shortened matches have none, because both sides had the same overs |
 | target_overs | float | Target overs for rain-shortened matches (< 20 if affected) |
-| match_stage | string | league / Qualifier 1 / Qualifier 2 / Eliminator / Final |
+| target_runs | int | What the side batting second had to make, after any change for rain. Empty when they never batted |
+| match_stage | string | league / Qualifier 1 / Qualifier 2 / Eliminator / Final. `league_replayed` is the 2025 match that was called off and played again, which counts for nobody |
 | umpire_1 | string | On-field umpire |
 | umpire_2 | string | On-field umpire |
 | tv_umpire | string | TV umpire |
@@ -39,7 +40,7 @@ Season-level match index.
 
 ### `points_table.csv`
 
-League standings with Net Run Rate, playoffs left out. The winner of a super over gets the win and two points. Ordered by points, then wins, then Net Run Rate.
+League standings with Net Run Rate, playoffs left out. The winner of a super over gets the win and two points. Ordered by points, then wins, then Net Run Rate. In the rate, the side batting first counts as the target less one over the overs of the chase, and a side that is all out or falls short counts as using all its overs.
 
 | Column | Type | Description |
 |--------|------|-------------|
@@ -54,22 +55,32 @@ League standings with Net Run Rate, playoffs left out. The winner of a super ove
 
 ### `players.csv`
 
-All players who appeared in the season.
+Everyone who was in a side in the season.
 
 | Column | Type | Description |
 |--------|------|-------------|
 | player | string | Player name |
 | team | string | Team name |
-| role | string | batter / bowler / allrounder |
-| matches | int | Matches played |
+| role | string | batter / bowler / all-rounder. An all-rounder usually bats in the top seven and bowls an over a match |
+| matches | int | Matches in the side, whether or not the player batted or bowled |
 
-### `player_registry.csv`
+### `lineups.csv`
 
-Unique Cricsheet IDs for all players and officials in the season. Useful for linking players across seasons even if names change.
+Who was in each side, one row for each player and match. Players brought in as substitutes with a full part in the match are included.
 
 | Column | Type | Description |
 |--------|------|-------------|
-| player | string | Person name (players and officials) |
+| match_number | int | Match number in the season |
+| team | string | Team name |
+| player | string | Player name |
+
+### `player_registry.csv`
+
+Unique Cricsheet IDs for the players in the season and anyone who fielded as a substitute. Useful for linking players across seasons even if names change. `PLAYER_NAMES` in `scripts/parser.py` holds the few people Cricsheet spells two ways.
+
+| Column | Type | Description |
+|--------|------|-------------|
+| player | string | Player name |
 | cricsheet_id | string | Unique Cricsheet identifier |
 
 ---
@@ -98,10 +109,10 @@ Located in `matches/match_XX_Team1_vs_Team2/`.
 | byes | int | Bye runs (0 if none) |
 | legbyes | int | Leg bye runs (0 if none) |
 | penalty | int | Penalty runs (0 if none) |
-| is_wicket | bool | Whether a wicket fell |
-| wicket_kind | string | caught / bowled / lbw / run out / stumped / etc. |
-| player_out | string | Dismissed batter |
-| fielder | string | Fielder involved in dismissal |
+| is_wicket | bool | Whether a wicket fell. False when a batter retired hurt, true when retired out |
+| wicket_kind | string | caught / bowled / lbw / run out / stumped / retired hurt / etc. |
+| player_out | string | Dismissed batter, or the one who retired hurt |
+| fielder | string | Fielder involved in dismissal. Cricsheet has none for run outs from 2018 to 2020 and most of 2021 |
 | phase | string | powerplay / middle / death |
 
 ### `batting_scorecard.csv`
@@ -126,8 +137,8 @@ Located in `matches/match_XX_Team1_vs_Team2/`.
 | innings | int | 1 or 2 |
 | team | string | Bowler's team |
 | bowler | string | Bowler name |
-| overs | float | Overs bowled (e.g., 3.4) |
-| maidens | int | Maiden overs |
+| overs | float | Overs bowled (e.g., 3.4). An over with another one after it counts as six balls, even when five or seven were bowled |
+| maidens | int | Maiden overs. Byes and leg byes don't spoil one |
 | runs | int | Runs conceded |
 | wickets | int | Wickets taken |
 | economy | float | Runs per over |
@@ -317,3 +328,17 @@ Located in `teams/<Team_Name>/`.
 | wickets | int | Wickets taken |
 | economy | float | Economy rate |
 | dots | int | Dot balls |
+
+---
+
+## Parquet files
+
+`scripts/aggregator.py` joins every season into `data/aggregated/`, one file for each table. Match tables gain a `counted` column there. It is false for the 2025 match that was called off and played again, so leave those rows out of any total. On the site the plain table names already do, and `<table>_with_void` keeps them for that match's own page.
+
+To rebuild the CSVs of every season from the saved Cricsheet files, run `scripts/rebuild_seasons.py` and then `scripts/regen_points_table.py`, `scripts/normalize_players.py` and `scripts/aggregator.py`.
+
+`data/player_aliases.csv`, `data/player_country_overrides.csv` and `data/player_styles.csv` hold the corrections made by hand to `players_meta`.
+
+`data/officials.csv` gives the full name of each umpire and match referee, with where it came from. The season CSVs keep Cricsheet's spelling, and `scripts/aggregator.py` puts the full names in the parquet files. `scripts/normalize_players.py` looks up new officials on Wikidata and lists any it can't name. GA Pratapkumar and MSS Ranawat have no full name yet.
+
+`data/run_out_fielders.csv` names the fielders for run outs where Cricsheet names nobody, mostly from 2018 to 2021, with where each name came from. The parser reads it.

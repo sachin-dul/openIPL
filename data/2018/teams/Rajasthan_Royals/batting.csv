@@ -1,6 +1,6 @@
 match_number,opponent,batter,runs,balls,fours,sixes,strike_rate,dismissal
 4,Sunrisers Hyderabad,AM Rahane,13,13,2,0,100.0,c Rashid Khan b S Kaul
-4,Sunrisers Hyderabad,DJM Short,4,4,1,0,100.0,run out ()
+4,Sunrisers Hyderabad,DJM Short,4,4,1,0,100.0,run out (KS Williamson)
 4,Sunrisers Hyderabad,SV Samson,49,42,5,0,116.67,c Rashid Khan b Shakib Al Hasan
 4,Sunrisers Hyderabad,BA Stokes,5,8,0,0,62.5,c KS Williamson b B Stanlake
 4,Sunrisers Hyderabad,RA Tripathi,17,15,2,0,113.33,c MK Pandey b Shakib Al Hasan
@@ -8,10 +8,10 @@ match_number,opponent,batter,runs,balls,fours,sixes,strike_rate,dismissal
 4,Sunrisers Hyderabad,K Gowtham,0,2,0,0,0.0,c WP Saha b S Kaul
 4,Sunrisers Hyderabad,S Gopal,18,18,2,0,100.0,c YK Pathan b B Kumar
 4,Sunrisers Hyderabad,DS Kulkarni,3,4,0,0,75.0,not out
-4,Sunrisers Hyderabad,JD Unadkat,1,2,0,0,50.0,run out ()
+4,Sunrisers Hyderabad,JD Unadkat,1,2,0,0,50.0,"run out (YK Pathan, WP Saha)"
 4,Sunrisers Hyderabad,B Laughlin,1,3,0,0,33.33,not out
 6,Delhi Daredevils,AM Rahane,45,40,5,0,112.5,c CH Morris b S Nadeem
-6,Delhi Daredevils,DJM Short,6,3,1,0,200.0,run out ()
+6,Delhi Daredevils,DJM Short,6,3,1,0,200.0,run out (V Shankar)
 6,Delhi Daredevils,BA Stokes,16,12,1,1,133.33,c RR Pant b TA Boult
 6,Delhi Daredevils,SV Samson,37,22,2,2,168.18,b S Nadeem
 6,Delhi Daredevils,JC Buttler,29,18,2,2,161.11,b Mohammed Shami
@@ -31,7 +31,7 @@ match_number,opponent,batter,runs,balls,fours,sixes,strike_rate,dismissal
 15,Kolkata Knight Riders,JC Buttler,24,18,2,0,133.33,not out
 15,Kolkata Knight Riders,K Gowtham,12,7,0,1,171.43,c Shivam Mavi b TK Curran
 15,Kolkata Knight Riders,S Gopal,0,1,0,0,0.0,b TK Curran
-15,Kolkata Knight Riders,DS Kulkarni,3,3,0,0,100.0,run out ()
+15,Kolkata Knight Riders,DS Kulkarni,3,3,0,0,100.0,"run out (Shubman Gill, Shivam Mavi)"
 17,Chennai Super Kings,AM Rahane,16,11,1,1,145.45,b DL Chahar
 17,Chennai Super Kings,H Klaasen,7,7,1,0,100.0,b SN Thakur
 17,Chennai Super Kings,SV Samson,2,3,0,0,66.67,c KV Sharma b DL Chahar
@@ -63,7 +63,7 @@ match_number,opponent,batter,runs,balls,fours,sixes,strike_rate,dismissal
 32,Delhi Daredevils,JC Buttler,67,26,4,7,257.69,st RR Pant b A Mishra
 32,Delhi Daredevils,SV Samson,3,5,0,0,60.0,c C Munro b TA Boult
 32,Delhi Daredevils,BA Stokes,1,2,0,0,50.0,c V Shankar b TA Boult
-32,Delhi Daredevils,RA Tripathi,9,8,1,0,112.5,run out ()
+32,Delhi Daredevils,RA Tripathi,9,8,1,0,112.5,"run out (RR Pant, TA Boult)"
 32,Delhi Daredevils,K Gowtham,18,6,2,1,300.0,not out
 38,Kings XI Punjab,JC Buttler,51,39,7,0,130.77,c KL Rahul b Mujeeb Ur Rahman
 38,Kings XI Punjab,DJM Short,2,2,0,0,100.0,c AJ Tye b R Ashwin
@@ -73,21 +73,21 @@ match_number,opponent,batter,runs,balls,fours,sixes,strike_rate,dismissal
 38,Kings XI Punjab,RA Tripathi,11,13,1,0,84.62,c R Ashwin b AJ Tye
 38,Kings XI Punjab,JC Archer,0,1,0,0,0.0,b Mujeeb Ur Rahman
 38,Kings XI Punjab,K Gowtham,5,3,1,0,166.67,c MP Stoinis b AS Rajpoot
-38,Kings XI Punjab,S Gopal,24,16,3,0,150.0,run out ()
+38,Kings XI Punjab,S Gopal,24,16,3,0,150.0,run out (KL Rahul)
 38,Kings XI Punjab,JD Unadkat,6,7,0,0,85.71,not out
 40,Kings XI Punjab,AM Rahane,9,10,1,0,90.0,c AD Nath b AJ Tye
 40,Kings XI Punjab,JC Buttler,82,58,9,1,141.38,st KL Rahul b Mujeeb Ur Rahman
 40,Kings XI Punjab,K Gowtham,8,6,0,1,133.33,c MK Tiwary b MP Stoinis
 40,Kings XI Punjab,SV Samson,22,18,1,1,122.22,c MK Tiwary b Mujeeb Ur Rahman
 40,Kings XI Punjab,BA Stokes,14,11,1,0,127.27,c R Ashwin b AJ Tye
-40,Kings XI Punjab,STR Binny,11,7,0,1,157.14,run out ()
+40,Kings XI Punjab,STR Binny,11,7,0,1,157.14,"run out (KK Nair, AJ Tye)"
 40,Kings XI Punjab,MK Lomror,9,9,1,0,100.0,not out
 40,Kings XI Punjab,JC Archer,0,1,0,0,0.0,c MK Tiwary b AJ Tye
 40,Kings XI Punjab,JD Unadkat,0,1,0,0,0.0,c KK Nair b AJ Tye
 43,Chennai Super Kings,JC Buttler,95,60,11,2,158.33,not out
 43,Chennai Super Kings,BA Stokes,11,7,1,1,157.14,b Harbhajan Singh
 43,Chennai Super Kings,AM Rahane,4,3,1,0,133.33,c SK Raina b RA Jadeja
-43,Chennai Super Kings,SV Samson,21,22,2,0,95.45,run out ()
+43,Chennai Super Kings,SV Samson,21,22,2,0,95.45,"run out (SK Raina, DJ Bravo)"
 43,Chennai Super Kings,P Chopra,8,6,2,0,133.33,c DJ Bravo b SN Thakur
 43,Chennai Super Kings,STR Binny,22,17,1,1,129.41,c SR Watson b DJ Bravo
 43,Chennai Super Kings,K Gowtham,13,4,0,2,325.0,c MS Dhoni b DJ Willey
@@ -111,7 +111,7 @@ match_number,opponent,batter,runs,balls,fours,sixes,strike_rate,dismissal
 53,Royal Challengers Bangalore,AM Rahane,33,31,3,0,106.45,lbw b UT Yadav
 53,Royal Challengers Bangalore,SV Samson,0,1,0,0,0.0,c MM Ali b UT Yadav
 53,Royal Challengers Bangalore,H Klaasen,32,21,3,1,152.38,c MM Ali b Mohammed Siraj
-53,Royal Challengers Bangalore,K Gowtham,14,5,0,2,280.0,run out ()
+53,Royal Challengers Bangalore,K Gowtham,14,5,0,2,280.0,"run out (PA Patel, TG Southee)"
 58,Kolkata Knight Riders,AM Rahane,46,41,4,1,112.2,c & b Kuldeep Yadav
 58,Kolkata Knight Riders,RA Tripathi,20,13,1,2,153.85,c & b PP Chawla
 58,Kolkata Knight Riders,SV Samson,50,38,4,2,131.58,c JPR Scantlebury-Searles b PP Chawla

@@ -13,7 +13,7 @@ match_number,opponent,batter,runs,balls,fours,sixes,strike_rate,dismissal
 8,Rajasthan Royals,Rashid Khan,15,8,1,1,187.5,not out
 11,Royal Challengers Bangalore,JM Bairstow,114,56,12,7,203.57,c UT Yadav b YS Chahal
 11,Royal Challengers Bangalore,DA Warner,100,55,5,5,181.82,not out
-11,Royal Challengers Bangalore,V Shankar,9,3,0,1,300.0,run out ()
+11,Royal Challengers Bangalore,V Shankar,9,3,0,1,300.0,"run out (SO Hetmyer, PA Patel)"
 11,Royal Challengers Bangalore,YK Pathan,6,6,0,0,100.0,not out
 16,Delhi Capitals,DA Warner,10,18,0,0,55.56,c CH Morris b K Rabada
 16,Delhi Capitals,JM Bairstow,48,28,9,1,171.43,lbw b R Tewatia
@@ -36,7 +36,7 @@ match_number,opponent,batter,runs,balls,fours,sixes,strike_rate,dismissal
 22,Kings XI Punjab,DA Warner,70,62,6,1,112.9,not out
 22,Kings XI Punjab,JM Bairstow,1,6,0,0,16.67,c R Ashwin b Mujeeb Ur Rahman
 22,Kings XI Punjab,V Shankar,26,27,2,0,96.3,c KL Rahul b R Ashwin
-22,Kings XI Punjab,Mohammad Nabi,12,7,0,0,171.43,run out ()
+22,Kings XI Punjab,Mohammad Nabi,12,7,0,0,171.43,run out (R Ashwin)
 22,Kings XI Punjab,MK Pandey,19,15,2,0,126.67,c KK Nair b Mohammed Shami
 22,Kings XI Punjab,DJ Hooda,14,3,2,1,466.67,not out
 30,Delhi Capitals,DA Warner,51,47,3,1,108.51,c SS Iyer b K Rabada
@@ -102,6 +102,6 @@ match_number,opponent,batter,runs,balls,fours,sixes,strike_rate,dismissal
 58,Delhi Capitals,KS Williamson,28,27,2,0,103.7,b I Sharma
 58,Delhi Capitals,V Shankar,25,11,2,2,227.27,c AR Patel b TA Boult
 58,Delhi Capitals,Mohammad Nabi,20,13,3,1,153.85,c AR Patel b KMA Paul
-58,Delhi Capitals,DJ Hooda,4,4,0,0,100.0,run out ()
+58,Delhi Capitals,DJ Hooda,4,4,0,0,100.0,run out (RR Pant)
 58,Delhi Capitals,Rashid Khan,0,1,0,0,0.0,c RR Pant b KMA Paul
 58,Delhi Capitals,Basil Thampi,1,1,0,0,100.0,not out

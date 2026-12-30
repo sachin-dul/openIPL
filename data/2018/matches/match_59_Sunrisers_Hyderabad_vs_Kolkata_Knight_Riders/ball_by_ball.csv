@@ -91,7 +91,7 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 1,Sunrisers Hyderabad,15,4,Shakib Al Hasan,SP Narine,DJ Hooda,1,0,1,,0,0,0,0,0,False,,,,middle
 1,Sunrisers Hyderabad,15,5,DJ Hooda,SP Narine,Shakib Al Hasan,2,0,2,,0,0,0,0,0,False,,,,middle
 1,Sunrisers Hyderabad,15,6,DJ Hooda,SP Narine,Shakib Al Hasan,1,0,1,,0,0,0,0,0,False,,,,middle
-1,Sunrisers Hyderabad,16,1,DJ Hooda,Kuldeep Yadav,Shakib Al Hasan,0,0,0,,0,0,0,0,0,True,run out,Shakib Al Hasan,,death
+1,Sunrisers Hyderabad,16,1,DJ Hooda,Kuldeep Yadav,Shakib Al Hasan,0,0,0,,0,0,0,0,0,True,run out,Shakib Al Hasan,Kuldeep Yadav,death
 1,Sunrisers Hyderabad,16,2,DJ Hooda,Kuldeep Yadav,YK Pathan,6,0,6,,0,0,0,0,0,False,,,,death
 1,Sunrisers Hyderabad,16,3,DJ Hooda,Kuldeep Yadav,YK Pathan,1,0,1,,0,0,0,0,0,False,,,,death
 1,Sunrisers Hyderabad,16,4,YK Pathan,Kuldeep Yadav,DJ Hooda,1,0,1,,0,0,0,0,0,False,,,,death
@@ -108,7 +108,7 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 1,Sunrisers Hyderabad,18,3,CR Brathwaite,M Prasidh Krishna,YK Pathan,0,0,0,,0,0,0,0,0,False,,,,death
 1,Sunrisers Hyderabad,18,4,CR Brathwaite,M Prasidh Krishna,YK Pathan,6,0,6,,0,0,0,0,0,False,,,,death
 1,Sunrisers Hyderabad,18,5.wides,CR Brathwaite,M Prasidh Krishna,YK Pathan,0,1,1,wides,1,0,0,0,0,False,,,,death
-1,Sunrisers Hyderabad,18,5,CR Brathwaite,M Prasidh Krishna,YK Pathan,1,0,1,,0,0,0,0,0,True,run out,CR Brathwaite,,death
+1,Sunrisers Hyderabad,18,5,CR Brathwaite,M Prasidh Krishna,YK Pathan,1,0,1,,0,0,0,0,0,True,run out,CR Brathwaite,"N Rana, KD Karthik",death
 1,Sunrisers Hyderabad,18,6,Rashid Khan,M Prasidh Krishna,YK Pathan,4,0,4,,0,0,0,0,0,False,,,,death
 1,Sunrisers Hyderabad,19,1,YK Pathan,Shivam Mavi,Rashid Khan,0,0,0,,0,0,0,0,0,True,caught,YK Pathan,PP Chawla,death
 1,Sunrisers Hyderabad,19,2,Rashid Khan,Shivam Mavi,B Kumar,0,0,0,,0,0,0,0,0,False,,,,death
@@ -173,7 +173,7 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Kolkata Knight Riders,8,6,CA Lynn,CR Brathwaite,N Rana,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Kolkata Knight Riders,9,1,CA Lynn,Shakib Al Hasan,N Rana,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Kolkata Knight Riders,9,2,N Rana,Shakib Al Hasan,CA Lynn,4,0,4,,0,0,0,0,0,False,,,,middle
-2,Kolkata Knight Riders,9,3,N Rana,Shakib Al Hasan,CA Lynn,1,0,1,,0,0,0,0,0,True,run out,N Rana,,middle
+2,Kolkata Knight Riders,9,3,N Rana,Shakib Al Hasan,CA Lynn,1,0,1,,0,0,0,0,0,True,run out,N Rana,"Rashid Khan, WP Saha",middle
 2,Kolkata Knight Riders,9,4,RV Uthappa,Shakib Al Hasan,CA Lynn,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Kolkata Knight Riders,9,5,RV Uthappa,Shakib Al Hasan,CA Lynn,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Kolkata Knight Riders,9,6,CA Lynn,Shakib Al Hasan,RV Uthappa,0,0,0,,0,0,0,0,0,False,,,,middle

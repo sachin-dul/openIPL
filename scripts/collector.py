@@ -1,7 +1,8 @@
 """
 Collector: aggregates per-match data into per-player and per-team season CSVs.
 
-Reads all match CSVs from data/<season>/matches/ and produces:
+Reads all match CSVs from data/<season>/matches/, plus lineups.csv for who was in
+each side, and produces:
   - data/<season>/players/<PlayerName>/batting.csv
   - data/<season>/players/<PlayerName>/bowling.csv
   - data/<season>/players/<PlayerName>/fielding.csv
@@ -9,12 +10,15 @@ Reads all match CSVs from data/<season>/matches/ and produces:
   - data/<season>/teams/<TeamName>/bowling.csv
   - data/<season>/teams/<TeamName>/results.csv
   - data/<season>/players.csv  (master player list)
+
+A match that was called off and played again counts for nobody, so it is left out
+of the player and team files. Only results.csv lists it.
 """
 
 import os
 import csv
 from collections import defaultdict
-from parser import write_csv
+from parser import VOID_STAGE, write_csv
 
 
 def safe_name(name):
@@ -30,6 +34,24 @@ def read_csv(filepath):
         return list(csv.DictReader(f))
 
 
+def role_of(matches, batting, bowling):
+    """What a player mostly did in a season: "batter", "bowler" or "all-rounder".
+
+    Bowling counts from an over a match on average, batting from a usual place in
+    the top seven. Doing both makes an all-rounder. Someone who did neither is
+    filed under whatever they did at all.
+    """
+    balls = sum(int(r["overs"]) * 6 + round(r["overs"] % 1 * 10) for r in bowling)
+    places = sorted(r["batting_position"] for r in batting)
+    bats = bool(places) and places[len(places) // 2] <= 7
+    bowls = balls >= 6 * matches
+    if bats and bowls:
+        return "all-rounder"
+    if bowls or (bowling and not bats):
+        return "bowler"
+    return "batter"
+
+
 def collect_season(season_dir):
     """Aggregate all match data into player and team CSVs."""
     matches_dir = os.path.join(season_dir, "matches")
@@ -42,6 +64,7 @@ def collect_season(season_dir):
     player_bowling = defaultdict(list)    # player -> [rows]
     player_fielding = defaultdict(dict)   # player -> {match_num -> stats}
     player_teams = {}                     # player -> team
+    player_matches = defaultdict(int)     # player -> matches in the side
     team_batting = defaultdict(list)      # team -> [rows]
     team_bowling = defaultdict(list)      # team -> [rows]
     team_results = defaultdict(list)      # team -> [rows]
@@ -53,6 +76,12 @@ def collect_season(season_dir):
     match_info_by_num = {}
     for row in matches_rows:
         match_info_by_num[int(row["match_number"])] = row
+
+    for row in read_csv(os.path.join(season_dir, "lineups.csv")):
+        if match_info_by_num[int(row["match_number"])]["match_stage"] == VOID_STAGE:
+            continue
+        player_teams[row["player"]] = row["team"]
+        player_matches[row["player"]] += 1
 
     match_dirs = sorted(
         [d for d in os.listdir(matches_dir) if os.path.isdir(os.path.join(matches_dir, d))]
@@ -99,6 +128,9 @@ def collect_season(season_dir):
                 "margin": margin,
             })
 
+        if info.get("match_stage") == VOID_STAGE:
+            continue
+
         # --- Batting scorecard ---
         batting_rows = read_csv(os.path.join(match_path, "batting_scorecard.csv"))
         for row in batting_rows:
@@ -106,8 +138,6 @@ def collect_season(season_dir):
             team = team_1 if innings == 1 else team_2
             opponent = team_2 if innings == 1 else team_1
             batter = row["batter"]
-            player_teams[batter] = team
-
             player_batting[batter].append({
                 "match_number": match_num,
                 "date": date,
@@ -142,8 +172,6 @@ def collect_season(season_dir):
             team = team_2 if innings == 1 else team_1
             opponent = team_1 if innings == 1 else team_2
             bowler = row["bowler"]
-            player_teams[bowler] = team
-
             player_bowling[bowler].append({
                 "match_number": match_num,
                 "date": date,
@@ -195,7 +223,6 @@ def collect_season(season_dir):
                             match_fielding[fn]["run_outs"] += 1
 
         for player, stats in match_fielding.items():
-            innings_num = 1  # figure out opponent
             p_team = player_teams.get(player, "")
             opponent = team_1 if p_team == team_2 else team_2
 
@@ -253,28 +280,16 @@ def collect_season(season_dir):
 
     # --- Write master players.csv ---
     players_list = []
-    for player in sorted(all_players):
-        team = player_teams.get(player, "")
-        has_batting = player in player_batting and len(player_batting[player]) > 0
-        has_bowling = player in player_bowling and len(player_bowling[player]) > 0
-        if has_batting and has_bowling:
-            role = "all-rounder"
-        elif has_bowling:
-            role = "bowler"
-        else:
-            role = "batter"
+    for player, matches in sorted(player_matches.items()):
         players_list.append({
             "player": player,
-            "team": team,
-            "role": role,
-            "matches": len(set(
-                [r["match_number"] for r in player_batting.get(player, [])] +
-                [r["match_number"] for r in player_bowling.get(player, [])]
-            )),
+            "team": player_teams[player],
+            "role": role_of(matches, player_batting.get(player, []), player_bowling.get(player, [])),
+            "matches": matches,
         })
     write_csv(os.path.join(season_dir, "players.csv"), players_list)
 
-    print(f"Collected {len(all_players)} players, {len(all_teams)} teams from {len(match_dirs)} matches")
+    print(f"Collected {len(players_list)} players, {len(all_teams)} teams from {len(match_dirs)} matches")
 
 
 if __name__ == "__main__":

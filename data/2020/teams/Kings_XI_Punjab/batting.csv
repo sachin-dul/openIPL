@@ -33,10 +33,10 @@ match_number,opponent,batter,runs,balls,fours,sixes,strike_rate,dismissal
 18,Chennai Super Kings,GJ Maxwell,11,7,1,0,157.14,not out
 18,Chennai Super Kings,SN Khan,14,9,2,0,155.56,not out
 22,Sunrisers Hyderabad,KL Rahul,11,16,0,0,68.75,c KS Williamson b Abhishek Sharma
-22,Sunrisers Hyderabad,MA Agarwal,9,6,1,0,150.0,run out ()
+22,Sunrisers Hyderabad,MA Agarwal,9,6,1,0,150.0,"run out (DA Warner, KK Ahmed)"
 22,Sunrisers Hyderabad,P Simran Singh,11,8,2,0,137.5,c PK Garg b KK Ahmed
 22,Sunrisers Hyderabad,N Pooran,77,37,5,7,208.11,c T Natarajan b Rashid Khan
-22,Sunrisers Hyderabad,GJ Maxwell,7,12,0,0,58.33,run out ()
+22,Sunrisers Hyderabad,GJ Maxwell,7,12,0,0,58.33,run out (PK Garg)
 22,Sunrisers Hyderabad,Mandeep Singh,6,6,0,0,100.0,b Rashid Khan
 22,Sunrisers Hyderabad,Mujeeb Ur Rahman,1,3,0,0,33.33,c JM Bairstow b KK Ahmed
 22,Sunrisers Hyderabad,Ravi Bishnoi,6,7,1,0,85.71,not out
@@ -51,7 +51,7 @@ match_number,opponent,batter,runs,balls,fours,sixes,strike_rate,dismissal
 24,Kolkata Knight Riders,Mandeep Singh,0,1,0,0,0.0,c CJ Green b SP Narine
 31,Royal Challengers Bangalore,KL Rahul,61,49,1,5,124.49,not out
 31,Royal Challengers Bangalore,MA Agarwal,45,25,4,3,180.0,b YS Chahal
-31,Royal Challengers Bangalore,CH Gayle,53,45,1,5,117.78,run out ()
+31,Royal Challengers Bangalore,CH Gayle,53,45,1,5,117.78,"run out (D Padikkal, AB de Villiers)"
 31,Royal Challengers Bangalore,N Pooran,6,1,0,1,600.0,not out
 36,Mumbai Indians,KL Rahul,77,51,7,3,150.98,b JJ Bumrah
 36,Mumbai Indians,MA Agarwal,11,10,1,0,110.0,b JJ Bumrah
@@ -59,9 +59,9 @@ match_number,opponent,batter,runs,balls,fours,sixes,strike_rate,dismissal
 36,Mumbai Indians,N Pooran,24,12,2,2,200.0,c NM Coulter-Nile b JJ Bumrah
 36,Mumbai Indians,GJ Maxwell,0,2,0,0,0.0,c RG Sharma b RD Chahar
 36,Mumbai Indians,DJ Hooda,23,16,1,1,143.75,not out
-36,Mumbai Indians,CJ Jordan,13,8,2,0,162.5,run out ()
+36,Mumbai Indians,CJ Jordan,13,8,2,0,162.5,"run out (KA Pollard, Q de Kock)"
 38,Delhi Capitals,KL Rahul,15,11,1,1,136.36,c DR Sams b AR Patel
-38,Delhi Capitals,MA Agarwal,5,9,0,0,55.56,run out ()
+38,Delhi Capitals,MA Agarwal,5,9,0,0,55.56,"run out (R Ashwin, RR Pant)"
 38,Delhi Capitals,CH Gayle,29,13,3,2,223.08,b R Ashwin
 38,Delhi Capitals,N Pooran,53,28,6,3,189.29,c RR Pant b K Rabada
 38,Delhi Capitals,GJ Maxwell,32,24,3,0,133.33,c RR Pant b K Rabada
@@ -74,7 +74,7 @@ match_number,opponent,batter,runs,balls,fours,sixes,strike_rate,dismissal
 43,Sunrisers Hyderabad,GJ Maxwell,12,13,0,0,92.31,c DA Warner b Sandeep Sharma
 43,Sunrisers Hyderabad,DJ Hooda,0,2,0,0,0.0,st JM Bairstow b Rashid Khan
 43,Sunrisers Hyderabad,CJ Jordan,7,12,0,0,58.33,c KK Ahmed b JO Holder
-43,Sunrisers Hyderabad,M Ashwin,4,4,0,0,100.0,run out ()
+43,Sunrisers Hyderabad,M Ashwin,4,4,0,0,100.0,run out (V Shankar)
 46,Kolkata Knight Riders,KL Rahul,28,25,4,0,112.0,lbw b CV Varun
 46,Kolkata Knight Riders,Mandeep Singh,66,56,8,2,117.86,not out
 46,Kolkata Knight Riders,CH Gayle,51,29,2,5,175.86,c M Prasidh Krishna b LH Ferguson

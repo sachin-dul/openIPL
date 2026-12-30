@@ -6,7 +6,7 @@ match_number,opponent,bowler,overs,maidens,runs,wickets,economy,dots
 2,Rajasthan Royals,ST Jayasuriya,1.0,0,19,0,19.0,0
 2,Rajasthan Royals,Z Khan,4.0,0,27,0,6.75,9
 9,Delhi Daredevils,DJ Bravo,2.0,0,11,2,5.5,6
-9,Delhi Daredevils,Harbhajan Singh,2.3,1,23,2,9.2,6
+9,Delhi Daredevils,Harbhajan Singh,2.3,0,23,2,9.2,6
 9,Delhi Daredevils,KA Pollard,4.0,0,24,1,6.0,10
 9,Delhi Daredevils,SL Malinga,2.0,0,22,1,11.0,3
 9,Delhi Daredevils,ST Jayasuriya,4.0,0,17,2,4.25,16
@@ -31,7 +31,7 @@ match_number,opponent,bowler,overs,maidens,runs,wickets,economy,dots
 25,Deccan Chargers,Harbhajan Singh,4.0,0,31,3,7.75,6
 25,Deccan Chargers,KA Pollard,2.0,0,20,1,10.0,3
 25,Deccan Chargers,R McLaren,3.0,0,24,0,8.0,8
-25,Deccan Chargers,SL Malinga,3.4,1,12,3,3.27,13
+25,Deccan Chargers,SL Malinga,3.4,0,12,3,3.27,13
 25,Deccan Chargers,Z Khan,3.0,0,21,3,7.0,10
 27,Kings XI Punjab,DJ Bravo,3.0,0,22,1,7.33,6
 27,Kings XI Punjab,Harbhajan Singh,4.0,0,26,0,6.5,7
@@ -40,7 +40,7 @@ match_number,opponent,bowler,overs,maidens,runs,wickets,economy,dots
 27,Kings XI Punjab,SL Malinga,4.0,0,22,4,5.5,10
 27,Kings XI Punjab,Z Khan,4.0,0,34,3,8.5,7
 33,Deccan Chargers,DJ Bravo,2.0,0,12,0,6.0,5
-33,Deccan Chargers,Harbhajan Singh,3.0,0,16,2,5.33,9
+33,Deccan Chargers,Harbhajan Singh,3.0,1,16,2,5.33,9
 33,Deccan Chargers,KA Pollard,4.0,0,26,2,6.5,6
 33,Deccan Chargers,R McLaren,4.0,0,28,2,7.0,7
 33,Deccan Chargers,SL Malinga,3.2,0,20,1,6.0,11
@@ -64,7 +64,7 @@ match_number,opponent,bowler,overs,maidens,runs,wickets,economy,dots
 45,Rajasthan Royals,KA Pollard,2.0,0,19,1,9.5,3
 45,Rajasthan Royals,SL Malinga,4.0,0,23,0,5.75,10
 45,Rajasthan Royals,ST Jayasuriya,2.0,0,16,0,8.0,1
-45,Rajasthan Royals,Z Khan,4.0,0,17,2,4.25,14
+45,Rajasthan Royals,Z Khan,4.0,1,17,2,4.25,14
 47,Delhi Daredevils,AG Murtaza,4.0,0,18,2,4.5,5
 47,Delhi Daredevils,CRD Fernando,4.0,0,32,2,8.0,6
 47,Delhi Daredevils,DJ Bravo,2.0,0,26,0,13.0,1

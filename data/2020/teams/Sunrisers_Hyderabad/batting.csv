@@ -1,10 +1,10 @@
 match_number,opponent,batter,runs,balls,fours,sixes,strike_rate,dismissal
-3,Royal Challengers Bangalore,DA Warner,6,6,1,0,100.0,run out ()
+3,Royal Challengers Bangalore,DA Warner,6,6,1,0,100.0,run out (UT Yadav)
 3,Royal Challengers Bangalore,JM Bairstow,61,43,6,2,141.86,b YS Chahal
 3,Royal Challengers Bangalore,MK Pandey,34,33,3,1,103.03,c Navdeep Saini b YS Chahal
 3,Royal Challengers Bangalore,PK Garg,12,13,1,0,92.31,b S Dube
 3,Royal Challengers Bangalore,V Shankar,0,1,0,0,0.0,b YS Chahal
-3,Royal Challengers Bangalore,Abhishek Sharma,7,4,1,0,175.0,run out ()
+3,Royal Challengers Bangalore,Abhishek Sharma,7,4,1,0,175.0,"run out (UT Yadav, JR Philippe)"
 3,Royal Challengers Bangalore,Rashid Khan,6,5,1,0,120.0,b Navdeep Saini
 3,Royal Challengers Bangalore,B Kumar,0,2,0,0,0.0,b Navdeep Saini
 3,Royal Challengers Bangalore,Sandeep Sharma,9,6,1,0,150.0,c V Kohli b DW Steyn
@@ -13,7 +13,7 @@ match_number,opponent,batter,runs,balls,fours,sixes,strike_rate,dismissal
 8,Kolkata Knight Riders,DA Warner,36,30,2,1,120.0,c & b CV Varun
 8,Kolkata Knight Riders,JM Bairstow,5,10,0,0,50.0,b PJ Cummins
 8,Kolkata Knight Riders,MK Pandey,51,38,3,2,134.21,c & b AD Russell
-8,Kolkata Knight Riders,WP Saha,30,31,1,1,96.77,run out ()
+8,Kolkata Knight Riders,WP Saha,30,31,1,1,96.77,"run out (PJ Cummins, KD Karthik)"
 8,Kolkata Knight Riders,Mohammad Nabi,11,8,2,0,137.5,not out
 8,Kolkata Knight Riders,Abhishek Sharma,2,3,0,0,66.67,not out
 11,Delhi Capitals,DA Warner,45,33,3,2,136.36,c RR Pant b A Mishra
@@ -25,7 +25,7 @@ match_number,opponent,batter,runs,balls,fours,sixes,strike_rate,dismissal
 14,Chennai Super Kings,DA Warner,28,29,3,0,96.55,c F du Plessis b PP Chawla
 14,Chennai Super Kings,JM Bairstow,0,3,0,0,0.0,b DL Chahar
 14,Chennai Super Kings,MK Pandey,29,21,5,0,138.1,c SM Curran b SN Thakur
-14,Chennai Super Kings,KS Williamson,9,13,1,0,69.23,run out ()
+14,Chennai Super Kings,KS Williamson,9,13,1,0,69.23,"run out (AT Rayudu, MS Dhoni)"
 14,Chennai Super Kings,PK Garg,51,26,6,1,196.15,not out
 14,Chennai Super Kings,Abhishek Sharma,31,24,4,1,129.17,c MS Dhoni b DL Chahar
 14,Chennai Super Kings,Abdul Samad,8,6,0,0,133.33,not out
@@ -49,10 +49,10 @@ match_number,opponent,batter,runs,balls,fours,sixes,strike_rate,dismissal
 26,Rajasthan Royals,JM Bairstow,16,19,0,1,84.21,c SV Samson b Kartik Tyagi
 26,Rajasthan Royals,MK Pandey,54,44,2,3,122.73,c R Tewatia b JD Unadkat
 26,Rajasthan Royals,KS Williamson,22,12,0,2,183.33,not out
-26,Rajasthan Royals,PK Garg,15,8,1,1,187.5,run out ()
+26,Rajasthan Royals,PK Garg,15,8,1,1,187.5,"run out (JC Archer, JC Buttler)"
 29,Chennai Super Kings,DA Warner,9,13,0,0,69.23,c & b SM Curran
 29,Chennai Super Kings,JM Bairstow,23,24,2,0,95.83,b RA Jadeja
-29,Chennai Super Kings,MK Pandey,4,3,1,0,133.33,run out ()
+29,Chennai Super Kings,MK Pandey,4,3,1,0,133.33,run out (DJ Bravo)
 29,Chennai Super Kings,KS Williamson,57,39,7,0,146.15,c SN Thakur b KV Sharma
 29,Chennai Super Kings,PK Garg,16,18,1,0,88.89,c RA Jadeja b KV Sharma
 29,Chennai Super Kings,V Shankar,12,7,0,1,171.43,c RA Jadeja b DJ Bravo
@@ -81,7 +81,7 @@ match_number,opponent,batter,runs,balls,fours,sixes,strike_rate,dismissal
 43,Kings XI Punjab,PK Garg,3,5,0,0,60.0,c CJ Jordan b Arshdeep Singh
 43,Kings XI Punjab,Rashid Khan,0,1,0,0,0.0,c N Pooran b CJ Jordan
 43,Kings XI Punjab,Sandeep Sharma,0,2,0,0,0.0,c M Ashwin b Arshdeep Singh
-43,Kings XI Punjab,KK Ahmed,0,2,0,0,0.0,run out ()
+43,Kings XI Punjab,KK Ahmed,0,2,0,0,0.0,run out (Ravi Bishnoi)
 47,Delhi Capitals,DA Warner,66,34,8,2,194.12,c AR Patel b R Ashwin
 47,Delhi Capitals,WP Saha,87,45,12,2,193.33,c SS Iyer b A Nortje
 47,Delhi Capitals,MK Pandey,44,31,4,1,141.94,not out

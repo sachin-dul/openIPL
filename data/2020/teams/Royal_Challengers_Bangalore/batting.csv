@@ -2,8 +2,8 @@ match_number,opponent,batter,runs,balls,fours,sixes,strike_rate,dismissal
 3,Sunrisers Hyderabad,D Padikkal,56,42,8,0,133.33,b V Shankar
 3,Sunrisers Hyderabad,AJ Finch,29,27,1,2,107.41,lbw b Abhishek Sharma
 3,Sunrisers Hyderabad,V Kohli,14,13,0,0,107.69,c Rashid Khan b T Natarajan
-3,Sunrisers Hyderabad,AB de Villiers,51,30,4,2,170.0,run out ()
-3,Sunrisers Hyderabad,S Dube,7,8,0,0,87.5,run out ()
+3,Sunrisers Hyderabad,AB de Villiers,51,30,4,2,170.0,"run out (MK Pandey, JM Bairstow)"
+3,Sunrisers Hyderabad,S Dube,7,8,0,0,87.5,run out (JM Bairstow)
 3,Sunrisers Hyderabad,JR Philippe,1,2,0,0,50.0,not out
 6,Kings XI Punjab,D Padikkal,1,2,0,0,50.0,c Ravi Bishnoi b SS Cottrell
 6,Kings XI Punjab,AJ Finch,20,21,3,0,95.24,b Ravi Bishnoi
@@ -59,7 +59,7 @@ match_number,opponent,batter,runs,balls,fours,sixes,strike_rate,dismissal
 33,Rajasthan Royals,V Kohli,43,32,1,2,134.38,c R Tewatia b Kartik Tyagi
 33,Rajasthan Royals,AB de Villiers,55,22,1,6,250.0,not out
 33,Rajasthan Royals,Gurkeerat Singh,19,17,1,0,111.76,not out
-39,Kolkata Knight Riders,D Padikkal,25,17,3,0,147.06,run out ()
+39,Kolkata Knight Riders,D Padikkal,25,17,3,0,147.06,run out (PJ Cummins)
 39,Kolkata Knight Riders,AJ Finch,16,21,2,0,76.19,c KD Karthik b LH Ferguson
 39,Kolkata Knight Riders,Gurkeerat Singh,21,26,4,0,80.77,not out
 39,Kolkata Knight Riders,V Kohli,18,17,2,0,105.88,not out
@@ -91,7 +91,7 @@ match_number,opponent,batter,runs,balls,fours,sixes,strike_rate,dismissal
 55,Delhi Capitals,JR Philippe,12,17,1,0,70.59,c PP Shaw b K Rabada
 55,Delhi Capitals,D Padikkal,50,41,5,0,121.95,b A Nortje
 55,Delhi Capitals,V Kohli,29,24,2,1,120.83,c MP Stoinis b R Ashwin
-55,Delhi Capitals,AB de Villiers,35,21,1,2,166.67,run out ()
+55,Delhi Capitals,AB de Villiers,35,21,1,2,166.67,"run out (AM Rahane, RR Pant)"
 55,Delhi Capitals,CH Morris,0,2,0,0,0.0,c RR Pant b A Nortje
 55,Delhi Capitals,S Dube,17,11,2,1,154.55,c AM Rahane b K Rabada
 55,Delhi Capitals,Washington Sundar,0,1,0,0,0.0,not out
@@ -101,7 +101,7 @@ match_number,opponent,batter,runs,balls,fours,sixes,strike_rate,dismissal
 58,Sunrisers Hyderabad,D Padikkal,1,6,0,0,16.67,c PK Garg b JO Holder
 58,Sunrisers Hyderabad,AJ Finch,32,30,3,1,106.67,c Abdul Samad b S Nadeem
 58,Sunrisers Hyderabad,AB de Villiers,56,43,5,0,130.23,b T Natarajan
-58,Sunrisers Hyderabad,MM Ali,0,1,0,0,0.0,run out ()
+58,Sunrisers Hyderabad,MM Ali,0,1,0,0,0.0,run out (Rashid Khan)
 58,Sunrisers Hyderabad,S Dube,8,13,0,0,61.54,c DA Warner b JO Holder
 58,Sunrisers Hyderabad,Washington Sundar,5,6,0,0,83.33,c Abdul Samad b T Natarajan
 58,Sunrisers Hyderabad,Navdeep Saini,9,8,1,0,112.5,not out

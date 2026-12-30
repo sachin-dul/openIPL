@@ -121,11 +121,11 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 1,Lucknow Super Giants,19,5,N Pooran,Harshit Rana,KH Pandya,0,0,0,,0,0,0,0,0,False,,,,death
 1,Lucknow Super Giants,19,6,N Pooran,Harshit Rana,KH Pandya,1,0,1,,0,0,0,0,0,False,,,,death
 1,Lucknow Super Giants,20,1,N Pooran,MA Starc,KH Pandya,0,0,0,,0,0,0,0,0,True,caught,N Pooran,PD Salt,death
-1,Lucknow Super Giants,20,2,Arshad Khan (2),MA Starc,KH Pandya,4,0,4,,0,0,0,0,0,False,,,,death
-1,Lucknow Super Giants,20,3,Arshad Khan (2),MA Starc,KH Pandya,0,0,0,,0,0,0,0,0,False,,,,death
-1,Lucknow Super Giants,20,4,Arshad Khan (2),MA Starc,KH Pandya,1,0,1,,0,0,0,0,0,False,,,,death
-1,Lucknow Super Giants,20,5,KH Pandya,MA Starc,Arshad Khan (2),0,1,1,legbyes,0,0,0,1,0,False,,,,death
-1,Lucknow Super Giants,20,6,Arshad Khan (2),MA Starc,KH Pandya,0,0,0,,0,0,0,0,0,True,bowled,Arshad Khan (2),,death
+1,Lucknow Super Giants,20,2,Arshad Khan,MA Starc,KH Pandya,4,0,4,,0,0,0,0,0,False,,,,death
+1,Lucknow Super Giants,20,3,Arshad Khan,MA Starc,KH Pandya,0,0,0,,0,0,0,0,0,False,,,,death
+1,Lucknow Super Giants,20,4,Arshad Khan,MA Starc,KH Pandya,1,0,1,,0,0,0,0,0,False,,,,death
+1,Lucknow Super Giants,20,5,KH Pandya,MA Starc,Arshad Khan,0,1,1,legbyes,0,0,0,1,0,False,,,,death
+1,Lucknow Super Giants,20,6,Arshad Khan,MA Starc,KH Pandya,0,0,0,,0,0,0,0,0,True,bowled,Arshad Khan,,death
 2,Kolkata Knight Riders,1,1,PD Salt,S Joseph,SP Narine,0,0,0,,0,0,0,0,0,False,,,,powerplay
 2,Kolkata Knight Riders,1,2,PD Salt,S Joseph,SP Narine,0,1,1,legbyes,0,0,0,1,0,False,,,,powerplay
 2,Kolkata Knight Riders,1,3,SP Narine,S Joseph,PD Salt,4,0,4,,0,0,0,0,0,False,,,,powerplay
@@ -172,13 +172,13 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Kolkata Knight Riders,7,4,SS Iyer,S Joseph,PD Salt,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Kolkata Knight Riders,7,5,PD Salt,S Joseph,SS Iyer,6,0,6,,0,0,0,0,0,False,,,,middle
 2,Kolkata Knight Riders,7,6,PD Salt,S Joseph,SS Iyer,0,2,2,legbyes,0,0,0,2,0,False,,,,middle
-2,Kolkata Knight Riders,8,1.wides,SS Iyer,Arshad Khan (2),PD Salt,0,2,2,wides,2,0,0,0,0,False,,,,middle
-2,Kolkata Knight Riders,8,1,PD Salt,Arshad Khan (2),SS Iyer,4,0,4,,0,0,0,0,0,False,,,,middle
-2,Kolkata Knight Riders,8,2,PD Salt,Arshad Khan (2),SS Iyer,1,0,1,,0,0,0,0,0,False,,,,middle
-2,Kolkata Knight Riders,8,3,SS Iyer,Arshad Khan (2),PD Salt,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Kolkata Knight Riders,8,4,SS Iyer,Arshad Khan (2),PD Salt,4,0,4,,0,0,0,0,0,False,,,,middle
-2,Kolkata Knight Riders,8,5,SS Iyer,Arshad Khan (2),PD Salt,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Kolkata Knight Riders,8,6,SS Iyer,Arshad Khan (2),PD Salt,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,8,1.wides,SS Iyer,Arshad Khan,PD Salt,0,2,2,wides,2,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,8,1,PD Salt,Arshad Khan,SS Iyer,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,8,2,PD Salt,Arshad Khan,SS Iyer,1,0,1,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,8,3,SS Iyer,Arshad Khan,PD Salt,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,8,4,SS Iyer,Arshad Khan,PD Salt,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,8,5,SS Iyer,Arshad Khan,PD Salt,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,8,6,SS Iyer,Arshad Khan,PD Salt,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Kolkata Knight Riders,9,1,SS Iyer,Ravi Bishnoi,PD Salt,4,0,4,,0,0,0,0,0,False,,,,middle
 2,Kolkata Knight Riders,9,2,SS Iyer,Ravi Bishnoi,PD Salt,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Kolkata Knight Riders,9,3.wides,SS Iyer,Ravi Bishnoi,PD Salt,0,1,1,wides,1,0,0,0,0,False,,,,middle
@@ -186,12 +186,12 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Kolkata Knight Riders,9,4,PD Salt,Ravi Bishnoi,SS Iyer,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Kolkata Knight Riders,9,5,PD Salt,Ravi Bishnoi,SS Iyer,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Kolkata Knight Riders,9,6,SS Iyer,Ravi Bishnoi,PD Salt,1,0,1,,0,0,0,0,0,False,,,,middle
-2,Kolkata Knight Riders,10,1,SS Iyer,Arshad Khan (2),PD Salt,4,0,4,,0,0,0,0,0,False,,,,middle
-2,Kolkata Knight Riders,10,2,SS Iyer,Arshad Khan (2),PD Salt,0,1,1,legbyes,0,0,0,1,0,False,,,,middle
-2,Kolkata Knight Riders,10,3,PD Salt,Arshad Khan (2),SS Iyer,4,0,4,,0,0,0,0,0,False,,,,middle
-2,Kolkata Knight Riders,10,4,PD Salt,Arshad Khan (2),SS Iyer,4,0,4,,0,0,0,0,0,False,,,,middle
-2,Kolkata Knight Riders,10,5,PD Salt,Arshad Khan (2),SS Iyer,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Kolkata Knight Riders,10,6,PD Salt,Arshad Khan (2),SS Iyer,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,10,1,SS Iyer,Arshad Khan,PD Salt,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,10,2,SS Iyer,Arshad Khan,PD Salt,0,1,1,legbyes,0,0,0,1,0,False,,,,middle
+2,Kolkata Knight Riders,10,3,PD Salt,Arshad Khan,SS Iyer,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,10,4,PD Salt,Arshad Khan,SS Iyer,4,0,4,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,10,5,PD Salt,Arshad Khan,SS Iyer,0,0,0,,0,0,0,0,0,False,,,,middle
+2,Kolkata Knight Riders,10,6,PD Salt,Arshad Khan,SS Iyer,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Kolkata Knight Riders,11,1,SS Iyer,Ravi Bishnoi,PD Salt,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Kolkata Knight Riders,11,2,PD Salt,Ravi Bishnoi,SS Iyer,1,0,1,,0,0,0,0,0,False,,,,middle
 2,Kolkata Knight Riders,11,3.wides,SS Iyer,Ravi Bishnoi,PD Salt,0,1,1,wides,1,0,0,0,0,False,,,,middle

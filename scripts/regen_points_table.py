@@ -8,6 +8,10 @@ A tied match counts as a win for the side that won the super over. matches.csv
 leaves `winner` empty for a tie, so the super over's own runs are added up.
 Teams are ordered by points, then wins, then net run rate, as the IPL does it.
 
+When rain changes a target, the net run rate gives the side batting first the
+revised target less one, over the reduced overs, whatever they really scored.
+A side that is all out, or that loses a chase, is counted as facing all its overs.
+
 Usage:
     python scripts/regen_points_table.py                 # all seasons present
     python scripts/regen_points_table.py --seasons 2024,2025
@@ -33,13 +37,9 @@ def overs_to_balls(overs: float) -> int:
     return full * 6 + balls
 
 
-def parse_score(s: str) -> tuple[int, int]:
-    if not s:
-        return 0, 0
-    parts = s.split("/")
-    runs = int(parts[0]) if parts[0] else 0
-    wkts = int(parts[1]) if len(parts) > 1 and parts[1] else 0
-    return runs, wkts
+def runs_of(score: str) -> int:
+    """The runs in "176/9"."""
+    return int(score.split("/")[0]) if score else 0
 
 
 # The 2014 super over finished level and went to Rajasthan on boundaries hit.
@@ -121,25 +121,24 @@ def build_table_for_season(season_dir: Path) -> list[dict]:
                 target_overs = 20.0
             full_innings_balls = overs_to_balls(target_overs)
 
+            runs_1 = runs_of(row["team_1_score"])
+            runs_2 = runs_of(row["team_2_score"])
+            balls_1 = overs_to_balls(float(row["team_1_overs"]))
+            balls_2 = overs_to_balls(float(row["team_2_overs"]))
+            target = int(float(row.get("target_runs") or 0))
+            if target:
+                runs_1, balls_1 = target - 1, full_innings_balls
+            # A side that falls short has used up its overs or is all out, even at
+            # nine down, when the last batter was too hurt to bat.
+            if result == "tie" or winner == team_1:
+                balls_2 = full_innings_balls
+            sides = {team_1: (runs_1, balls_1), team_2: (runs_2, balls_2)}
+
             for team, opp in ((team_1, team_2), (team_2, team_1)):
-                runs, wkts = parse_score(row.get(f"{'team_1' if team == team_1 else 'team_2'}_score", ""))
-                try:
-                    overs = float(row.get(f"{'team_1' if team == team_1 else 'team_2'}_overs") or 0)
-                except ValueError:
-                    overs = 0.0
-                balls = full_innings_balls if wkts == 10 else overs_to_balls(overs)
-
-                opp_runs, opp_wkts = parse_score(row.get(f"{'team_1' if opp == team_1 else 'team_2'}_score", ""))
-                try:
-                    opp_overs = float(row.get(f"{'team_1' if opp == team_1 else 'team_2'}_overs") or 0)
-                except ValueError:
-                    opp_overs = 0.0
-                opp_balls = full_innings_balls if opp_wkts == 10 else overs_to_balls(opp_overs)
-
-                teams[team]["runs_scored"] += runs
-                teams[team]["balls_faced"] += balls
-                teams[team]["runs_conceded"] += opp_runs
-                teams[team]["balls_bowled"] += opp_balls
+                teams[team]["runs_scored"] += sides[team][0]
+                teams[team]["balls_faced"] += sides[team][1]
+                teams[team]["runs_conceded"] += sides[opp][0]
+                teams[team]["balls_bowled"] += sides[opp][1]
 
     table = []
     for team, s in teams.items():

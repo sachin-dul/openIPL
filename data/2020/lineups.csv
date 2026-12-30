@@ -1,0 +1,1321 @@
+match_number,team,player
+1,Mumbai Indians,RG Sharma
+1,Mumbai Indians,Q de Kock
+1,Mumbai Indians,SA Yadav
+1,Mumbai Indians,SS Tiwary
+1,Mumbai Indians,HH Pandya
+1,Mumbai Indians,KA Pollard
+1,Mumbai Indians,KH Pandya
+1,Mumbai Indians,JL Pattinson
+1,Mumbai Indians,RD Chahar
+1,Mumbai Indians,TA Boult
+1,Mumbai Indians,JJ Bumrah
+1,Chennai Super Kings,M Vijay
+1,Chennai Super Kings,SR Watson
+1,Chennai Super Kings,F du Plessis
+1,Chennai Super Kings,AT Rayudu
+1,Chennai Super Kings,RA Jadeja
+1,Chennai Super Kings,SM Curran
+1,Chennai Super Kings,MS Dhoni
+1,Chennai Super Kings,KM Jadhav
+1,Chennai Super Kings,PP Chawla
+1,Chennai Super Kings,DL Chahar
+1,Chennai Super Kings,L Ngidi
+2,Delhi Capitals,PP Shaw
+2,Delhi Capitals,S Dhawan
+2,Delhi Capitals,SO Hetmyer
+2,Delhi Capitals,SS Iyer
+2,Delhi Capitals,RR Pant
+2,Delhi Capitals,MP Stoinis
+2,Delhi Capitals,AR Patel
+2,Delhi Capitals,R Ashwin
+2,Delhi Capitals,K Rabada
+2,Delhi Capitals,A Nortje
+2,Delhi Capitals,MM Sharma
+2,Kings XI Punjab,KL Rahul
+2,Kings XI Punjab,MA Agarwal
+2,Kings XI Punjab,KK Nair
+2,Kings XI Punjab,N Pooran
+2,Kings XI Punjab,GJ Maxwell
+2,Kings XI Punjab,SN Khan
+2,Kings XI Punjab,K Gowtham
+2,Kings XI Punjab,CJ Jordan
+2,Kings XI Punjab,Mohammed Shami
+2,Kings XI Punjab,SS Cottrell
+2,Kings XI Punjab,Ravi Bishnoi
+3,Royal Challengers Bangalore,D Padikkal
+3,Royal Challengers Bangalore,AJ Finch
+3,Royal Challengers Bangalore,V Kohli
+3,Royal Challengers Bangalore,AB de Villiers
+3,Royal Challengers Bangalore,S Dube
+3,Royal Challengers Bangalore,JR Philippe
+3,Royal Challengers Bangalore,Washington Sundar
+3,Royal Challengers Bangalore,UT Yadav
+3,Royal Challengers Bangalore,Navdeep Saini
+3,Royal Challengers Bangalore,DW Steyn
+3,Royal Challengers Bangalore,YS Chahal
+3,Sunrisers Hyderabad,DA Warner
+3,Sunrisers Hyderabad,JM Bairstow
+3,Sunrisers Hyderabad,MK Pandey
+3,Sunrisers Hyderabad,PK Garg
+3,Sunrisers Hyderabad,V Shankar
+3,Sunrisers Hyderabad,Abhishek Sharma
+3,Sunrisers Hyderabad,Rashid Khan
+3,Sunrisers Hyderabad,B Kumar
+3,Sunrisers Hyderabad,Sandeep Sharma
+3,Sunrisers Hyderabad,MR Marsh
+3,Sunrisers Hyderabad,T Natarajan
+4,Rajasthan Royals,YBK Jaiswal
+4,Rajasthan Royals,SPD Smith
+4,Rajasthan Royals,SV Samson
+4,Rajasthan Royals,DA Miller
+4,Rajasthan Royals,RV Uthappa
+4,Rajasthan Royals,R Tewatia
+4,Rajasthan Royals,R Parag
+4,Rajasthan Royals,TK Curran
+4,Rajasthan Royals,JC Archer
+4,Rajasthan Royals,S Gopal
+4,Rajasthan Royals,JD Unadkat
+4,Chennai Super Kings,M Vijay
+4,Chennai Super Kings,SR Watson
+4,Chennai Super Kings,F du Plessis
+4,Chennai Super Kings,SM Curran
+4,Chennai Super Kings,RD Gaikwad
+4,Chennai Super Kings,KM Jadhav
+4,Chennai Super Kings,MS Dhoni
+4,Chennai Super Kings,RA Jadeja
+4,Chennai Super Kings,PP Chawla
+4,Chennai Super Kings,DL Chahar
+4,Chennai Super Kings,L Ngidi
+5,Mumbai Indians,Q de Kock
+5,Mumbai Indians,RG Sharma
+5,Mumbai Indians,SA Yadav
+5,Mumbai Indians,SS Tiwary
+5,Mumbai Indians,HH Pandya
+5,Mumbai Indians,KA Pollard
+5,Mumbai Indians,KH Pandya
+5,Mumbai Indians,JL Pattinson
+5,Mumbai Indians,RD Chahar
+5,Mumbai Indians,TA Boult
+5,Mumbai Indians,JJ Bumrah
+5,Kolkata Knight Riders,Shubman Gill
+5,Kolkata Knight Riders,SP Narine
+5,Kolkata Knight Riders,KD Karthik
+5,Kolkata Knight Riders,N Rana
+5,Kolkata Knight Riders,EJG Morgan
+5,Kolkata Knight Riders,AD Russell
+5,Kolkata Knight Riders,NS Naik
+5,Kolkata Knight Riders,PJ Cummins
+5,Kolkata Knight Riders,Shivam Mavi
+5,Kolkata Knight Riders,Kuldeep Yadav
+5,Kolkata Knight Riders,S Sandeep Warrier
+6,Kings XI Punjab,KL Rahul
+6,Kings XI Punjab,MA Agarwal
+6,Kings XI Punjab,N Pooran
+6,Kings XI Punjab,GJ Maxwell
+6,Kings XI Punjab,KK Nair
+6,Kings XI Punjab,JDS Neesham
+6,Kings XI Punjab,SN Khan
+6,Kings XI Punjab,Mohammed Shami
+6,Kings XI Punjab,SS Cottrell
+6,Kings XI Punjab,Ravi Bishnoi
+6,Kings XI Punjab,M Ashwin
+6,Royal Challengers Bangalore,D Padikkal
+6,Royal Challengers Bangalore,AJ Finch
+6,Royal Challengers Bangalore,JR Philippe
+6,Royal Challengers Bangalore,V Kohli
+6,Royal Challengers Bangalore,AB de Villiers
+6,Royal Challengers Bangalore,Washington Sundar
+6,Royal Challengers Bangalore,S Dube
+6,Royal Challengers Bangalore,UT Yadav
+6,Royal Challengers Bangalore,Navdeep Saini
+6,Royal Challengers Bangalore,DW Steyn
+6,Royal Challengers Bangalore,YS Chahal
+7,Delhi Capitals,PP Shaw
+7,Delhi Capitals,S Dhawan
+7,Delhi Capitals,RR Pant
+7,Delhi Capitals,SS Iyer
+7,Delhi Capitals,MP Stoinis
+7,Delhi Capitals,SO Hetmyer
+7,Delhi Capitals,AR Patel
+7,Delhi Capitals,A Mishra
+7,Delhi Capitals,K Rabada
+7,Delhi Capitals,A Nortje
+7,Delhi Capitals,Avesh Khan
+7,Chennai Super Kings,M Vijay
+7,Chennai Super Kings,SR Watson
+7,Chennai Super Kings,F du Plessis
+7,Chennai Super Kings,RD Gaikwad
+7,Chennai Super Kings,KM Jadhav
+7,Chennai Super Kings,MS Dhoni
+7,Chennai Super Kings,RA Jadeja
+7,Chennai Super Kings,SM Curran
+7,Chennai Super Kings,PP Chawla
+7,Chennai Super Kings,DL Chahar
+7,Chennai Super Kings,JR Hazlewood
+8,Sunrisers Hyderabad,DA Warner
+8,Sunrisers Hyderabad,JM Bairstow
+8,Sunrisers Hyderabad,MK Pandey
+8,Sunrisers Hyderabad,WP Saha
+8,Sunrisers Hyderabad,Mohammad Nabi
+8,Sunrisers Hyderabad,Abhishek Sharma
+8,Sunrisers Hyderabad,PK Garg
+8,Sunrisers Hyderabad,Rashid Khan
+8,Sunrisers Hyderabad,B Kumar
+8,Sunrisers Hyderabad,T Natarajan
+8,Sunrisers Hyderabad,KK Ahmed
+8,Kolkata Knight Riders,Shubman Gill
+8,Kolkata Knight Riders,SP Narine
+8,Kolkata Knight Riders,N Rana
+8,Kolkata Knight Riders,KD Karthik
+8,Kolkata Knight Riders,EJG Morgan
+8,Kolkata Knight Riders,AD Russell
+8,Kolkata Knight Riders,PJ Cummins
+8,Kolkata Knight Riders,Shivam Mavi
+8,Kolkata Knight Riders,Kuldeep Yadav
+8,Kolkata Knight Riders,KL Nagarkoti
+8,Kolkata Knight Riders,CV Varun
+9,Kings XI Punjab,KL Rahul
+9,Kings XI Punjab,MA Agarwal
+9,Kings XI Punjab,GJ Maxwell
+9,Kings XI Punjab,N Pooran
+9,Kings XI Punjab,KK Nair
+9,Kings XI Punjab,JDS Neesham
+9,Kings XI Punjab,SN Khan
+9,Kings XI Punjab,Mohammed Shami
+9,Kings XI Punjab,SS Cottrell
+9,Kings XI Punjab,Ravi Bishnoi
+9,Kings XI Punjab,M Ashwin
+9,Rajasthan Royals,JC Buttler
+9,Rajasthan Royals,SPD Smith
+9,Rajasthan Royals,SV Samson
+9,Rajasthan Royals,R Tewatia
+9,Rajasthan Royals,RV Uthappa
+9,Rajasthan Royals,JC Archer
+9,Rajasthan Royals,R Parag
+9,Rajasthan Royals,TK Curran
+9,Rajasthan Royals,S Gopal
+9,Rajasthan Royals,AS Rajpoot
+9,Rajasthan Royals,JD Unadkat
+10,Royal Challengers Bangalore,D Padikkal
+10,Royal Challengers Bangalore,AJ Finch
+10,Royal Challengers Bangalore,V Kohli
+10,Royal Challengers Bangalore,AB de Villiers
+10,Royal Challengers Bangalore,S Dube
+10,Royal Challengers Bangalore,Gurkeerat Singh
+10,Royal Challengers Bangalore,Washington Sundar
+10,Royal Challengers Bangalore,I Udana
+10,Royal Challengers Bangalore,Navdeep Saini
+10,Royal Challengers Bangalore,YS Chahal
+10,Royal Challengers Bangalore,A Zampa
+10,Mumbai Indians,RG Sharma
+10,Mumbai Indians,Q de Kock
+10,Mumbai Indians,SA Yadav
+10,Mumbai Indians,Ishan Kishan
+10,Mumbai Indians,HH Pandya
+10,Mumbai Indians,KA Pollard
+10,Mumbai Indians,KH Pandya
+10,Mumbai Indians,JL Pattinson
+10,Mumbai Indians,RD Chahar
+10,Mumbai Indians,TA Boult
+10,Mumbai Indians,JJ Bumrah
+11,Sunrisers Hyderabad,DA Warner
+11,Sunrisers Hyderabad,JM Bairstow
+11,Sunrisers Hyderabad,MK Pandey
+11,Sunrisers Hyderabad,KS Williamson
+11,Sunrisers Hyderabad,Abdul Samad
+11,Sunrisers Hyderabad,Abhishek Sharma
+11,Sunrisers Hyderabad,PK Garg
+11,Sunrisers Hyderabad,Rashid Khan
+11,Sunrisers Hyderabad,B Kumar
+11,Sunrisers Hyderabad,T Natarajan
+11,Sunrisers Hyderabad,KK Ahmed
+11,Delhi Capitals,PP Shaw
+11,Delhi Capitals,S Dhawan
+11,Delhi Capitals,SS Iyer
+11,Delhi Capitals,RR Pant
+11,Delhi Capitals,SO Hetmyer
+11,Delhi Capitals,MP Stoinis
+11,Delhi Capitals,AR Patel
+11,Delhi Capitals,K Rabada
+11,Delhi Capitals,A Nortje
+11,Delhi Capitals,A Mishra
+11,Delhi Capitals,I Sharma
+12,Kolkata Knight Riders,Shubman Gill
+12,Kolkata Knight Riders,SP Narine
+12,Kolkata Knight Riders,N Rana
+12,Kolkata Knight Riders,AD Russell
+12,Kolkata Knight Riders,KD Karthik
+12,Kolkata Knight Riders,EJG Morgan
+12,Kolkata Knight Riders,PJ Cummins
+12,Kolkata Knight Riders,KL Nagarkoti
+12,Kolkata Knight Riders,Shivam Mavi
+12,Kolkata Knight Riders,Kuldeep Yadav
+12,Kolkata Knight Riders,CV Varun
+12,Rajasthan Royals,JC Buttler
+12,Rajasthan Royals,SPD Smith
+12,Rajasthan Royals,SV Samson
+12,Rajasthan Royals,RV Uthappa
+12,Rajasthan Royals,R Parag
+12,Rajasthan Royals,R Tewatia
+12,Rajasthan Royals,TK Curran
+12,Rajasthan Royals,S Gopal
+12,Rajasthan Royals,JC Archer
+12,Rajasthan Royals,JD Unadkat
+12,Rajasthan Royals,AS Rajpoot
+13,Mumbai Indians,Q de Kock
+13,Mumbai Indians,RG Sharma
+13,Mumbai Indians,SA Yadav
+13,Mumbai Indians,Ishan Kishan
+13,Mumbai Indians,KA Pollard
+13,Mumbai Indians,HH Pandya
+13,Mumbai Indians,KH Pandya
+13,Mumbai Indians,JL Pattinson
+13,Mumbai Indians,RD Chahar
+13,Mumbai Indians,TA Boult
+13,Mumbai Indians,JJ Bumrah
+13,Kings XI Punjab,KL Rahul
+13,Kings XI Punjab,MA Agarwal
+13,Kings XI Punjab,KK Nair
+13,Kings XI Punjab,N Pooran
+13,Kings XI Punjab,GJ Maxwell
+13,Kings XI Punjab,JDS Neesham
+13,Kings XI Punjab,SN Khan
+13,Kings XI Punjab,K Gowtham
+13,Kings XI Punjab,Ravi Bishnoi
+13,Kings XI Punjab,Mohammed Shami
+13,Kings XI Punjab,SS Cottrell
+14,Sunrisers Hyderabad,DA Warner
+14,Sunrisers Hyderabad,JM Bairstow
+14,Sunrisers Hyderabad,MK Pandey
+14,Sunrisers Hyderabad,KS Williamson
+14,Sunrisers Hyderabad,PK Garg
+14,Sunrisers Hyderabad,Abhishek Sharma
+14,Sunrisers Hyderabad,Abdul Samad
+14,Sunrisers Hyderabad,Rashid Khan
+14,Sunrisers Hyderabad,B Kumar
+14,Sunrisers Hyderabad,T Natarajan
+14,Sunrisers Hyderabad,KK Ahmed
+14,Chennai Super Kings,F du Plessis
+14,Chennai Super Kings,SR Watson
+14,Chennai Super Kings,AT Rayudu
+14,Chennai Super Kings,KM Jadhav
+14,Chennai Super Kings,MS Dhoni
+14,Chennai Super Kings,RA Jadeja
+14,Chennai Super Kings,SM Curran
+14,Chennai Super Kings,DJ Bravo
+14,Chennai Super Kings,SN Thakur
+14,Chennai Super Kings,PP Chawla
+14,Chennai Super Kings,DL Chahar
+15,Rajasthan Royals,JC Buttler
+15,Rajasthan Royals,SPD Smith
+15,Rajasthan Royals,SV Samson
+15,Rajasthan Royals,RV Uthappa
+15,Rajasthan Royals,MK Lomror
+15,Rajasthan Royals,R Parag
+15,Rajasthan Royals,R Tewatia
+15,Rajasthan Royals,JC Archer
+15,Rajasthan Royals,TK Curran
+15,Rajasthan Royals,S Gopal
+15,Rajasthan Royals,JD Unadkat
+15,Royal Challengers Bangalore,D Padikkal
+15,Royal Challengers Bangalore,AJ Finch
+15,Royal Challengers Bangalore,V Kohli
+15,Royal Challengers Bangalore,AB de Villiers
+15,Royal Challengers Bangalore,S Dube
+15,Royal Challengers Bangalore,Gurkeerat Singh
+15,Royal Challengers Bangalore,Washington Sundar
+15,Royal Challengers Bangalore,I Udana
+15,Royal Challengers Bangalore,Navdeep Saini
+15,Royal Challengers Bangalore,YS Chahal
+15,Royal Challengers Bangalore,A Zampa
+16,Delhi Capitals,PP Shaw
+16,Delhi Capitals,S Dhawan
+16,Delhi Capitals,SS Iyer
+16,Delhi Capitals,RR Pant
+16,Delhi Capitals,MP Stoinis
+16,Delhi Capitals,SO Hetmyer
+16,Delhi Capitals,R Ashwin
+16,Delhi Capitals,K Rabada
+16,Delhi Capitals,A Nortje
+16,Delhi Capitals,A Mishra
+16,Delhi Capitals,HV Patel
+16,Kolkata Knight Riders,Shubman Gill
+16,Kolkata Knight Riders,SP Narine
+16,Kolkata Knight Riders,N Rana
+16,Kolkata Knight Riders,AD Russell
+16,Kolkata Knight Riders,KD Karthik
+16,Kolkata Knight Riders,EJG Morgan
+16,Kolkata Knight Riders,PJ Cummins
+16,Kolkata Knight Riders,RA Tripathi
+16,Kolkata Knight Riders,KL Nagarkoti
+16,Kolkata Knight Riders,Shivam Mavi
+16,Kolkata Knight Riders,CV Varun
+17,Mumbai Indians,RG Sharma
+17,Mumbai Indians,Q de Kock
+17,Mumbai Indians,SA Yadav
+17,Mumbai Indians,Ishan Kishan
+17,Mumbai Indians,HH Pandya
+17,Mumbai Indians,KA Pollard
+17,Mumbai Indians,KH Pandya
+17,Mumbai Indians,JL Pattinson
+17,Mumbai Indians,RD Chahar
+17,Mumbai Indians,TA Boult
+17,Mumbai Indians,JJ Bumrah
+17,Sunrisers Hyderabad,DA Warner
+17,Sunrisers Hyderabad,JM Bairstow
+17,Sunrisers Hyderabad,MK Pandey
+17,Sunrisers Hyderabad,KS Williamson
+17,Sunrisers Hyderabad,PK Garg
+17,Sunrisers Hyderabad,Abhishek Sharma
+17,Sunrisers Hyderabad,Abdul Samad
+17,Sunrisers Hyderabad,Rashid Khan
+17,Sunrisers Hyderabad,Sandeep Sharma
+17,Sunrisers Hyderabad,S Kaul
+17,Sunrisers Hyderabad,T Natarajan
+18,Kings XI Punjab,KL Rahul
+18,Kings XI Punjab,MA Agarwal
+18,Kings XI Punjab,Mandeep Singh
+18,Kings XI Punjab,N Pooran
+18,Kings XI Punjab,GJ Maxwell
+18,Kings XI Punjab,SN Khan
+18,Kings XI Punjab,CJ Jordan
+18,Kings XI Punjab,Harpreet Brar
+18,Kings XI Punjab,Ravi Bishnoi
+18,Kings XI Punjab,Mohammed Shami
+18,Kings XI Punjab,SS Cottrell
+18,Chennai Super Kings,SR Watson
+18,Chennai Super Kings,F du Plessis
+18,Chennai Super Kings,AT Rayudu
+18,Chennai Super Kings,KM Jadhav
+18,Chennai Super Kings,MS Dhoni
+18,Chennai Super Kings,RA Jadeja
+18,Chennai Super Kings,SM Curran
+18,Chennai Super Kings,DJ Bravo
+18,Chennai Super Kings,PP Chawla
+18,Chennai Super Kings,SN Thakur
+18,Chennai Super Kings,DL Chahar
+19,Delhi Capitals,PP Shaw
+19,Delhi Capitals,S Dhawan
+19,Delhi Capitals,SS Iyer
+19,Delhi Capitals,RR Pant
+19,Delhi Capitals,MP Stoinis
+19,Delhi Capitals,SO Hetmyer
+19,Delhi Capitals,AR Patel
+19,Delhi Capitals,R Ashwin
+19,Delhi Capitals,K Rabada
+19,Delhi Capitals,A Nortje
+19,Delhi Capitals,HV Patel
+19,Royal Challengers Bangalore,D Padikkal
+19,Royal Challengers Bangalore,AJ Finch
+19,Royal Challengers Bangalore,V Kohli
+19,Royal Challengers Bangalore,AB de Villiers
+19,Royal Challengers Bangalore,MM Ali
+19,Royal Challengers Bangalore,Washington Sundar
+19,Royal Challengers Bangalore,S Dube
+19,Royal Challengers Bangalore,I Udana
+19,Royal Challengers Bangalore,Navdeep Saini
+19,Royal Challengers Bangalore,Mohammed Siraj
+19,Royal Challengers Bangalore,YS Chahal
+20,Mumbai Indians,Q de Kock
+20,Mumbai Indians,RG Sharma
+20,Mumbai Indians,SA Yadav
+20,Mumbai Indians,Ishan Kishan
+20,Mumbai Indians,KH Pandya
+20,Mumbai Indians,HH Pandya
+20,Mumbai Indians,KA Pollard
+20,Mumbai Indians,JL Pattinson
+20,Mumbai Indians,RD Chahar
+20,Mumbai Indians,TA Boult
+20,Mumbai Indians,JJ Bumrah
+20,Rajasthan Royals,YBK Jaiswal
+20,Rajasthan Royals,JC Buttler
+20,Rajasthan Royals,SPD Smith
+20,Rajasthan Royals,SV Samson
+20,Rajasthan Royals,MK Lomror
+20,Rajasthan Royals,TK Curran
+20,Rajasthan Royals,R Tewatia
+20,Rajasthan Royals,JC Archer
+20,Rajasthan Royals,S Gopal
+20,Rajasthan Royals,AS Rajpoot
+20,Rajasthan Royals,Kartik Tyagi
+21,Kolkata Knight Riders,RA Tripathi
+21,Kolkata Knight Riders,Shubman Gill
+21,Kolkata Knight Riders,N Rana
+21,Kolkata Knight Riders,SP Narine
+21,Kolkata Knight Riders,EJG Morgan
+21,Kolkata Knight Riders,AD Russell
+21,Kolkata Knight Riders,KD Karthik
+21,Kolkata Knight Riders,PJ Cummins
+21,Kolkata Knight Riders,KL Nagarkoti
+21,Kolkata Knight Riders,Shivam Mavi
+21,Kolkata Knight Riders,CV Varun
+21,Chennai Super Kings,SR Watson
+21,Chennai Super Kings,F du Plessis
+21,Chennai Super Kings,AT Rayudu
+21,Chennai Super Kings,MS Dhoni
+21,Chennai Super Kings,SM Curran
+21,Chennai Super Kings,KM Jadhav
+21,Chennai Super Kings,RA Jadeja
+21,Chennai Super Kings,DJ Bravo
+21,Chennai Super Kings,SN Thakur
+21,Chennai Super Kings,DL Chahar
+21,Chennai Super Kings,KV Sharma
+22,Sunrisers Hyderabad,DA Warner
+22,Sunrisers Hyderabad,JM Bairstow
+22,Sunrisers Hyderabad,Abdul Samad
+22,Sunrisers Hyderabad,MK Pandey
+22,Sunrisers Hyderabad,KS Williamson
+22,Sunrisers Hyderabad,PK Garg
+22,Sunrisers Hyderabad,Abhishek Sharma
+22,Sunrisers Hyderabad,Rashid Khan
+22,Sunrisers Hyderabad,Sandeep Sharma
+22,Sunrisers Hyderabad,KK Ahmed
+22,Sunrisers Hyderabad,T Natarajan
+22,Kings XI Punjab,KL Rahul
+22,Kings XI Punjab,MA Agarwal
+22,Kings XI Punjab,P Simran Singh
+22,Kings XI Punjab,N Pooran
+22,Kings XI Punjab,GJ Maxwell
+22,Kings XI Punjab,Mandeep Singh
+22,Kings XI Punjab,Mujeeb Ur Rahman
+22,Kings XI Punjab,Ravi Bishnoi
+22,Kings XI Punjab,Mohammed Shami
+22,Kings XI Punjab,SS Cottrell
+22,Kings XI Punjab,Arshdeep Singh
+23,Delhi Capitals,PP Shaw
+23,Delhi Capitals,S Dhawan
+23,Delhi Capitals,SS Iyer
+23,Delhi Capitals,RR Pant
+23,Delhi Capitals,MP Stoinis
+23,Delhi Capitals,SO Hetmyer
+23,Delhi Capitals,HV Patel
+23,Delhi Capitals,AR Patel
+23,Delhi Capitals,K Rabada
+23,Delhi Capitals,R Ashwin
+23,Delhi Capitals,A Nortje
+23,Rajasthan Royals,YBK Jaiswal
+23,Rajasthan Royals,JC Buttler
+23,Rajasthan Royals,SPD Smith
+23,Rajasthan Royals,SV Samson
+23,Rajasthan Royals,MK Lomror
+23,Rajasthan Royals,R Tewatia
+23,Rajasthan Royals,AJ Tye
+23,Rajasthan Royals,JC Archer
+23,Rajasthan Royals,S Gopal
+23,Rajasthan Royals,Kartik Tyagi
+23,Rajasthan Royals,VR Aaron
+24,Kolkata Knight Riders,RA Tripathi
+24,Kolkata Knight Riders,Shubman Gill
+24,Kolkata Knight Riders,N Rana
+24,Kolkata Knight Riders,EJG Morgan
+24,Kolkata Knight Riders,KD Karthik
+24,Kolkata Knight Riders,AD Russell
+24,Kolkata Knight Riders,PJ Cummins
+24,Kolkata Knight Riders,SP Narine
+24,Kolkata Knight Riders,KL Nagarkoti
+24,Kolkata Knight Riders,M Prasidh Krishna
+24,Kolkata Knight Riders,CV Varun
+24,Kings XI Punjab,KL Rahul
+24,Kings XI Punjab,MA Agarwal
+24,Kings XI Punjab,N Pooran
+24,Kings XI Punjab,P Simran Singh
+24,Kings XI Punjab,GJ Maxwell
+24,Kings XI Punjab,Mandeep Singh
+24,Kings XI Punjab,CJ Jordan
+24,Kings XI Punjab,Ravi Bishnoi
+24,Kings XI Punjab,Mohammed Shami
+24,Kings XI Punjab,Arshdeep Singh
+24,Kings XI Punjab,Mujeeb Ur Rahman
+25,Royal Challengers Bangalore,D Padikkal
+25,Royal Challengers Bangalore,AJ Finch
+25,Royal Challengers Bangalore,V Kohli
+25,Royal Challengers Bangalore,AB de Villiers
+25,Royal Challengers Bangalore,Washington Sundar
+25,Royal Challengers Bangalore,S Dube
+25,Royal Challengers Bangalore,Gurkeerat Singh
+25,Royal Challengers Bangalore,CH Morris
+25,Royal Challengers Bangalore,I Udana
+25,Royal Challengers Bangalore,Navdeep Saini
+25,Royal Challengers Bangalore,YS Chahal
+25,Chennai Super Kings,SR Watson
+25,Chennai Super Kings,F du Plessis
+25,Chennai Super Kings,AT Rayudu
+25,Chennai Super Kings,N Jagadeesan
+25,Chennai Super Kings,MS Dhoni
+25,Chennai Super Kings,SM Curran
+25,Chennai Super Kings,RA Jadeja
+25,Chennai Super Kings,DJ Bravo
+25,Chennai Super Kings,DL Chahar
+25,Chennai Super Kings,SN Thakur
+25,Chennai Super Kings,KV Sharma
+26,Sunrisers Hyderabad,DA Warner
+26,Sunrisers Hyderabad,JM Bairstow
+26,Sunrisers Hyderabad,MK Pandey
+26,Sunrisers Hyderabad,KS Williamson
+26,Sunrisers Hyderabad,PK Garg
+26,Sunrisers Hyderabad,V Shankar
+26,Sunrisers Hyderabad,Abhishek Sharma
+26,Sunrisers Hyderabad,Rashid Khan
+26,Sunrisers Hyderabad,Sandeep Sharma
+26,Sunrisers Hyderabad,KK Ahmed
+26,Sunrisers Hyderabad,T Natarajan
+26,Rajasthan Royals,BA Stokes
+26,Rajasthan Royals,JC Buttler
+26,Rajasthan Royals,SPD Smith
+26,Rajasthan Royals,SV Samson
+26,Rajasthan Royals,RV Uthappa
+26,Rajasthan Royals,R Parag
+26,Rajasthan Royals,R Tewatia
+26,Rajasthan Royals,JC Archer
+26,Rajasthan Royals,S Gopal
+26,Rajasthan Royals,JD Unadkat
+26,Rajasthan Royals,Kartik Tyagi
+27,Delhi Capitals,PP Shaw
+27,Delhi Capitals,S Dhawan
+27,Delhi Capitals,AM Rahane
+27,Delhi Capitals,SS Iyer
+27,Delhi Capitals,MP Stoinis
+27,Delhi Capitals,AT Carey
+27,Delhi Capitals,AR Patel
+27,Delhi Capitals,R Ashwin
+27,Delhi Capitals,HV Patel
+27,Delhi Capitals,K Rabada
+27,Delhi Capitals,A Nortje
+27,Mumbai Indians,RG Sharma
+27,Mumbai Indians,Q de Kock
+27,Mumbai Indians,SA Yadav
+27,Mumbai Indians,Ishan Kishan
+27,Mumbai Indians,HH Pandya
+27,Mumbai Indians,KA Pollard
+27,Mumbai Indians,KH Pandya
+27,Mumbai Indians,JL Pattinson
+27,Mumbai Indians,RD Chahar
+27,Mumbai Indians,TA Boult
+27,Mumbai Indians,JJ Bumrah
+28,Royal Challengers Bangalore,AJ Finch
+28,Royal Challengers Bangalore,D Padikkal
+28,Royal Challengers Bangalore,V Kohli
+28,Royal Challengers Bangalore,AB de Villiers
+28,Royal Challengers Bangalore,CH Morris
+28,Royal Challengers Bangalore,Washington Sundar
+28,Royal Challengers Bangalore,S Dube
+28,Royal Challengers Bangalore,I Udana
+28,Royal Challengers Bangalore,Navdeep Saini
+28,Royal Challengers Bangalore,YS Chahal
+28,Royal Challengers Bangalore,Mohammed Siraj
+28,Kolkata Knight Riders,T Banton
+28,Kolkata Knight Riders,Shubman Gill
+28,Kolkata Knight Riders,N Rana
+28,Kolkata Knight Riders,EJG Morgan
+28,Kolkata Knight Riders,KD Karthik
+28,Kolkata Knight Riders,AD Russell
+28,Kolkata Knight Riders,RA Tripathi
+28,Kolkata Knight Riders,PJ Cummins
+28,Kolkata Knight Riders,KL Nagarkoti
+28,Kolkata Knight Riders,CV Varun
+28,Kolkata Knight Riders,M Prasidh Krishna
+29,Chennai Super Kings,SM Curran
+29,Chennai Super Kings,F du Plessis
+29,Chennai Super Kings,SR Watson
+29,Chennai Super Kings,AT Rayudu
+29,Chennai Super Kings,MS Dhoni
+29,Chennai Super Kings,RA Jadeja
+29,Chennai Super Kings,DJ Bravo
+29,Chennai Super Kings,DL Chahar
+29,Chennai Super Kings,PP Chawla
+29,Chennai Super Kings,SN Thakur
+29,Chennai Super Kings,KV Sharma
+29,Sunrisers Hyderabad,DA Warner
+29,Sunrisers Hyderabad,JM Bairstow
+29,Sunrisers Hyderabad,MK Pandey
+29,Sunrisers Hyderabad,KS Williamson
+29,Sunrisers Hyderabad,PK Garg
+29,Sunrisers Hyderabad,V Shankar
+29,Sunrisers Hyderabad,Rashid Khan
+29,Sunrisers Hyderabad,S Nadeem
+29,Sunrisers Hyderabad,Sandeep Sharma
+29,Sunrisers Hyderabad,T Natarajan
+29,Sunrisers Hyderabad,KK Ahmed
+30,Delhi Capitals,PP Shaw
+30,Delhi Capitals,S Dhawan
+30,Delhi Capitals,AM Rahane
+30,Delhi Capitals,SS Iyer
+30,Delhi Capitals,MP Stoinis
+30,Delhi Capitals,AT Carey
+30,Delhi Capitals,AR Patel
+30,Delhi Capitals,R Ashwin
+30,Delhi Capitals,TU Deshpande
+30,Delhi Capitals,K Rabada
+30,Delhi Capitals,A Nortje
+30,Rajasthan Royals,BA Stokes
+30,Rajasthan Royals,JC Buttler
+30,Rajasthan Royals,SPD Smith
+30,Rajasthan Royals,SV Samson
+30,Rajasthan Royals,RV Uthappa
+30,Rajasthan Royals,R Parag
+30,Rajasthan Royals,R Tewatia
+30,Rajasthan Royals,JC Archer
+30,Rajasthan Royals,S Gopal
+30,Rajasthan Royals,JD Unadkat
+30,Rajasthan Royals,Kartik Tyagi
+31,Royal Challengers Bangalore,AJ Finch
+31,Royal Challengers Bangalore,D Padikkal
+31,Royal Challengers Bangalore,V Kohli
+31,Royal Challengers Bangalore,Washington Sundar
+31,Royal Challengers Bangalore,S Dube
+31,Royal Challengers Bangalore,AB de Villiers
+31,Royal Challengers Bangalore,CH Morris
+31,Royal Challengers Bangalore,I Udana
+31,Royal Challengers Bangalore,Navdeep Saini
+31,Royal Challengers Bangalore,YS Chahal
+31,Royal Challengers Bangalore,Mohammed Siraj
+31,Kings XI Punjab,KL Rahul
+31,Kings XI Punjab,MA Agarwal
+31,Kings XI Punjab,CH Gayle
+31,Kings XI Punjab,N Pooran
+31,Kings XI Punjab,GJ Maxwell
+31,Kings XI Punjab,DJ Hooda
+31,Kings XI Punjab,CJ Jordan
+31,Kings XI Punjab,M Ashwin
+31,Kings XI Punjab,Ravi Bishnoi
+31,Kings XI Punjab,Mohammed Shami
+31,Kings XI Punjab,Arshdeep Singh
+32,Kolkata Knight Riders,RA Tripathi
+32,Kolkata Knight Riders,Shubman Gill
+32,Kolkata Knight Riders,N Rana
+32,Kolkata Knight Riders,KD Karthik
+32,Kolkata Knight Riders,EJG Morgan
+32,Kolkata Knight Riders,AD Russell
+32,Kolkata Knight Riders,PJ Cummins
+32,Kolkata Knight Riders,CJ Green
+32,Kolkata Knight Riders,M Prasidh Krishna
+32,Kolkata Knight Riders,Shivam Mavi
+32,Kolkata Knight Riders,CV Varun
+32,Mumbai Indians,RG Sharma
+32,Mumbai Indians,Q de Kock
+32,Mumbai Indians,SA Yadav
+32,Mumbai Indians,HH Pandya
+32,Mumbai Indians,Ishan Kishan
+32,Mumbai Indians,KA Pollard
+32,Mumbai Indians,KH Pandya
+32,Mumbai Indians,RD Chahar
+32,Mumbai Indians,TA Boult
+32,Mumbai Indians,JJ Bumrah
+32,Mumbai Indians,NM Coulter-Nile
+33,Rajasthan Royals,RV Uthappa
+33,Rajasthan Royals,BA Stokes
+33,Rajasthan Royals,SV Samson
+33,Rajasthan Royals,SPD Smith
+33,Rajasthan Royals,JC Buttler
+33,Rajasthan Royals,R Tewatia
+33,Rajasthan Royals,JC Archer
+33,Rajasthan Royals,R Parag
+33,Rajasthan Royals,S Gopal
+33,Rajasthan Royals,JD Unadkat
+33,Rajasthan Royals,Kartik Tyagi
+33,Royal Challengers Bangalore,D Padikkal
+33,Royal Challengers Bangalore,AJ Finch
+33,Royal Challengers Bangalore,V Kohli
+33,Royal Challengers Bangalore,AB de Villiers
+33,Royal Challengers Bangalore,Gurkeerat Singh
+33,Royal Challengers Bangalore,CH Morris
+33,Royal Challengers Bangalore,Washington Sundar
+33,Royal Challengers Bangalore,Shahbaz Ahmed
+33,Royal Challengers Bangalore,I Udana
+33,Royal Challengers Bangalore,Navdeep Saini
+33,Royal Challengers Bangalore,YS Chahal
+34,Chennai Super Kings,SM Curran
+34,Chennai Super Kings,F du Plessis
+34,Chennai Super Kings,SR Watson
+34,Chennai Super Kings,AT Rayudu
+34,Chennai Super Kings,MS Dhoni
+34,Chennai Super Kings,RA Jadeja
+34,Chennai Super Kings,KM Jadhav
+34,Chennai Super Kings,DJ Bravo
+34,Chennai Super Kings,DL Chahar
+34,Chennai Super Kings,SN Thakur
+34,Chennai Super Kings,KV Sharma
+34,Delhi Capitals,PP Shaw
+34,Delhi Capitals,S Dhawan
+34,Delhi Capitals,AM Rahane
+34,Delhi Capitals,SS Iyer
+34,Delhi Capitals,MP Stoinis
+34,Delhi Capitals,AT Carey
+34,Delhi Capitals,AR Patel
+34,Delhi Capitals,R Ashwin
+34,Delhi Capitals,TU Deshpande
+34,Delhi Capitals,K Rabada
+34,Delhi Capitals,A Nortje
+35,Kolkata Knight Riders,Shubman Gill
+35,Kolkata Knight Riders,RA Tripathi
+35,Kolkata Knight Riders,N Rana
+35,Kolkata Knight Riders,AD Russell
+35,Kolkata Knight Riders,EJG Morgan
+35,Kolkata Knight Riders,KD Karthik
+35,Kolkata Knight Riders,PJ Cummins
+35,Kolkata Knight Riders,LH Ferguson
+35,Kolkata Knight Riders,Kuldeep Yadav
+35,Kolkata Knight Riders,Shivam Mavi
+35,Kolkata Knight Riders,CV Varun
+35,Sunrisers Hyderabad,JM Bairstow
+35,Sunrisers Hyderabad,KS Williamson
+35,Sunrisers Hyderabad,PK Garg
+35,Sunrisers Hyderabad,DA Warner
+35,Sunrisers Hyderabad,MK Pandey
+35,Sunrisers Hyderabad,V Shankar
+35,Sunrisers Hyderabad,Abdul Samad
+35,Sunrisers Hyderabad,Rashid Khan
+35,Sunrisers Hyderabad,Sandeep Sharma
+35,Sunrisers Hyderabad,Basil Thampi
+35,Sunrisers Hyderabad,T Natarajan
+36,Mumbai Indians,RG Sharma
+36,Mumbai Indians,Q de Kock
+36,Mumbai Indians,SA Yadav
+36,Mumbai Indians,Ishan Kishan
+36,Mumbai Indians,KH Pandya
+36,Mumbai Indians,HH Pandya
+36,Mumbai Indians,KA Pollard
+36,Mumbai Indians,NM Coulter-Nile
+36,Mumbai Indians,RD Chahar
+36,Mumbai Indians,TA Boult
+36,Mumbai Indians,JJ Bumrah
+36,Kings XI Punjab,KL Rahul
+36,Kings XI Punjab,MA Agarwal
+36,Kings XI Punjab,CH Gayle
+36,Kings XI Punjab,N Pooran
+36,Kings XI Punjab,GJ Maxwell
+36,Kings XI Punjab,DJ Hooda
+36,Kings XI Punjab,CJ Jordan
+36,Kings XI Punjab,M Ashwin
+36,Kings XI Punjab,Ravi Bishnoi
+36,Kings XI Punjab,Mohammed Shami
+36,Kings XI Punjab,Arshdeep Singh
+37,Chennai Super Kings,SM Curran
+37,Chennai Super Kings,F du Plessis
+37,Chennai Super Kings,SR Watson
+37,Chennai Super Kings,AT Rayudu
+37,Chennai Super Kings,MS Dhoni
+37,Chennai Super Kings,RA Jadeja
+37,Chennai Super Kings,KM Jadhav
+37,Chennai Super Kings,PP Chawla
+37,Chennai Super Kings,DL Chahar
+37,Chennai Super Kings,SN Thakur
+37,Chennai Super Kings,JR Hazlewood
+37,Rajasthan Royals,BA Stokes
+37,Rajasthan Royals,RV Uthappa
+37,Rajasthan Royals,SV Samson
+37,Rajasthan Royals,SPD Smith
+37,Rajasthan Royals,JC Buttler
+37,Rajasthan Royals,R Tewatia
+37,Rajasthan Royals,R Parag
+37,Rajasthan Royals,JC Archer
+37,Rajasthan Royals,S Gopal
+37,Rajasthan Royals,AS Rajpoot
+37,Rajasthan Royals,Kartik Tyagi
+38,Delhi Capitals,PP Shaw
+38,Delhi Capitals,S Dhawan
+38,Delhi Capitals,SS Iyer
+38,Delhi Capitals,RR Pant
+38,Delhi Capitals,MP Stoinis
+38,Delhi Capitals,SO Hetmyer
+38,Delhi Capitals,AR Patel
+38,Delhi Capitals,R Ashwin
+38,Delhi Capitals,K Rabada
+38,Delhi Capitals,DR Sams
+38,Delhi Capitals,TU Deshpande
+38,Kings XI Punjab,KL Rahul
+38,Kings XI Punjab,MA Agarwal
+38,Kings XI Punjab,CH Gayle
+38,Kings XI Punjab,N Pooran
+38,Kings XI Punjab,GJ Maxwell
+38,Kings XI Punjab,DJ Hooda
+38,Kings XI Punjab,JDS Neesham
+38,Kings XI Punjab,M Ashwin
+38,Kings XI Punjab,Ravi Bishnoi
+38,Kings XI Punjab,Mohammed Shami
+38,Kings XI Punjab,Arshdeep Singh
+39,Kolkata Knight Riders,Shubman Gill
+39,Kolkata Knight Riders,RA Tripathi
+39,Kolkata Knight Riders,N Rana
+39,Kolkata Knight Riders,T Banton
+39,Kolkata Knight Riders,KD Karthik
+39,Kolkata Knight Riders,EJG Morgan
+39,Kolkata Knight Riders,PJ Cummins
+39,Kolkata Knight Riders,Kuldeep Yadav
+39,Kolkata Knight Riders,LH Ferguson
+39,Kolkata Knight Riders,M Prasidh Krishna
+39,Kolkata Knight Riders,CV Varun
+39,Royal Challengers Bangalore,D Padikkal
+39,Royal Challengers Bangalore,AJ Finch
+39,Royal Challengers Bangalore,Gurkeerat Singh
+39,Royal Challengers Bangalore,V Kohli
+39,Royal Challengers Bangalore,AB de Villiers
+39,Royal Challengers Bangalore,CH Morris
+39,Royal Challengers Bangalore,Washington Sundar
+39,Royal Challengers Bangalore,I Udana
+39,Royal Challengers Bangalore,Navdeep Saini
+39,Royal Challengers Bangalore,YS Chahal
+39,Royal Challengers Bangalore,Mohammed Siraj
+40,Rajasthan Royals,RV Uthappa
+40,Rajasthan Royals,BA Stokes
+40,Rajasthan Royals,SV Samson
+40,Rajasthan Royals,JC Buttler
+40,Rajasthan Royals,SPD Smith
+40,Rajasthan Royals,R Parag
+40,Rajasthan Royals,R Tewatia
+40,Rajasthan Royals,JC Archer
+40,Rajasthan Royals,S Gopal
+40,Rajasthan Royals,AS Rajpoot
+40,Rajasthan Royals,Kartik Tyagi
+40,Sunrisers Hyderabad,DA Warner
+40,Sunrisers Hyderabad,JM Bairstow
+40,Sunrisers Hyderabad,MK Pandey
+40,Sunrisers Hyderabad,V Shankar
+40,Sunrisers Hyderabad,PK Garg
+40,Sunrisers Hyderabad,Abdul Samad
+40,Sunrisers Hyderabad,JO Holder
+40,Sunrisers Hyderabad,Rashid Khan
+40,Sunrisers Hyderabad,Sandeep Sharma
+40,Sunrisers Hyderabad,T Natarajan
+40,Sunrisers Hyderabad,S Nadeem
+41,Chennai Super Kings,RD Gaikwad
+41,Chennai Super Kings,F du Plessis
+41,Chennai Super Kings,AT Rayudu
+41,Chennai Super Kings,N Jagadeesan
+41,Chennai Super Kings,MS Dhoni
+41,Chennai Super Kings,RA Jadeja
+41,Chennai Super Kings,SM Curran
+41,Chennai Super Kings,DL Chahar
+41,Chennai Super Kings,SN Thakur
+41,Chennai Super Kings,Imran Tahir
+41,Chennai Super Kings,JR Hazlewood
+41,Mumbai Indians,Q de Kock
+41,Mumbai Indians,Ishan Kishan
+41,Mumbai Indians,SA Yadav
+41,Mumbai Indians,SS Tiwary
+41,Mumbai Indians,KH Pandya
+41,Mumbai Indians,HH Pandya
+41,Mumbai Indians,KA Pollard
+41,Mumbai Indians,NM Coulter-Nile
+41,Mumbai Indians,RD Chahar
+41,Mumbai Indians,TA Boult
+41,Mumbai Indians,JJ Bumrah
+42,Kolkata Knight Riders,Shubman Gill
+42,Kolkata Knight Riders,N Rana
+42,Kolkata Knight Riders,RA Tripathi
+42,Kolkata Knight Riders,KD Karthik
+42,Kolkata Knight Riders,SP Narine
+42,Kolkata Knight Riders,EJG Morgan
+42,Kolkata Knight Riders,PJ Cummins
+42,Kolkata Knight Riders,LH Ferguson
+42,Kolkata Knight Riders,KL Nagarkoti
+42,Kolkata Knight Riders,M Prasidh Krishna
+42,Kolkata Knight Riders,CV Varun
+42,Delhi Capitals,AM Rahane
+42,Delhi Capitals,S Dhawan
+42,Delhi Capitals,SS Iyer
+42,Delhi Capitals,RR Pant
+42,Delhi Capitals,SO Hetmyer
+42,Delhi Capitals,MP Stoinis
+42,Delhi Capitals,AR Patel
+42,Delhi Capitals,K Rabada
+42,Delhi Capitals,R Ashwin
+42,Delhi Capitals,TU Deshpande
+42,Delhi Capitals,A Nortje
+43,Kings XI Punjab,KL Rahul
+43,Kings XI Punjab,Mandeep Singh
+43,Kings XI Punjab,CH Gayle
+43,Kings XI Punjab,N Pooran
+43,Kings XI Punjab,GJ Maxwell
+43,Kings XI Punjab,DJ Hooda
+43,Kings XI Punjab,CJ Jordan
+43,Kings XI Punjab,M Ashwin
+43,Kings XI Punjab,Ravi Bishnoi
+43,Kings XI Punjab,Mohammed Shami
+43,Kings XI Punjab,Arshdeep Singh
+43,Sunrisers Hyderabad,DA Warner
+43,Sunrisers Hyderabad,JM Bairstow
+43,Sunrisers Hyderabad,MK Pandey
+43,Sunrisers Hyderabad,Abdul Samad
+43,Sunrisers Hyderabad,V Shankar
+43,Sunrisers Hyderabad,JO Holder
+43,Sunrisers Hyderabad,PK Garg
+43,Sunrisers Hyderabad,Rashid Khan
+43,Sunrisers Hyderabad,Sandeep Sharma
+43,Sunrisers Hyderabad,T Natarajan
+43,Sunrisers Hyderabad,KK Ahmed
+44,Royal Challengers Bangalore,D Padikkal
+44,Royal Challengers Bangalore,AJ Finch
+44,Royal Challengers Bangalore,V Kohli
+44,Royal Challengers Bangalore,AB de Villiers
+44,Royal Challengers Bangalore,MM Ali
+44,Royal Challengers Bangalore,CH Morris
+44,Royal Challengers Bangalore,Gurkeerat Singh
+44,Royal Challengers Bangalore,Washington Sundar
+44,Royal Challengers Bangalore,Navdeep Saini
+44,Royal Challengers Bangalore,YS Chahal
+44,Royal Challengers Bangalore,Mohammed Siraj
+44,Chennai Super Kings,RD Gaikwad
+44,Chennai Super Kings,F du Plessis
+44,Chennai Super Kings,AT Rayudu
+44,Chennai Super Kings,MS Dhoni
+44,Chennai Super Kings,N Jagadeesan
+44,Chennai Super Kings,RA Jadeja
+44,Chennai Super Kings,SM Curran
+44,Chennai Super Kings,MJ Santner
+44,Chennai Super Kings,DL Chahar
+44,Chennai Super Kings,Imran Tahir
+44,Chennai Super Kings,Monu Kumar
+45,Mumbai Indians,Ishan Kishan
+45,Mumbai Indians,Q de Kock
+45,Mumbai Indians,SA Yadav
+45,Mumbai Indians,SS Tiwary
+45,Mumbai Indians,KA Pollard
+45,Mumbai Indians,HH Pandya
+45,Mumbai Indians,KH Pandya
+45,Mumbai Indians,JL Pattinson
+45,Mumbai Indians,RD Chahar
+45,Mumbai Indians,TA Boult
+45,Mumbai Indians,JJ Bumrah
+45,Rajasthan Royals,RV Uthappa
+45,Rajasthan Royals,BA Stokes
+45,Rajasthan Royals,SPD Smith
+45,Rajasthan Royals,SV Samson
+45,Rajasthan Royals,JC Buttler
+45,Rajasthan Royals,R Parag
+45,Rajasthan Royals,R Tewatia
+45,Rajasthan Royals,JC Archer
+45,Rajasthan Royals,S Gopal
+45,Rajasthan Royals,AS Rajpoot
+45,Rajasthan Royals,Kartik Tyagi
+46,Kolkata Knight Riders,Shubman Gill
+46,Kolkata Knight Riders,N Rana
+46,Kolkata Knight Riders,RA Tripathi
+46,Kolkata Knight Riders,KD Karthik
+46,Kolkata Knight Riders,EJG Morgan
+46,Kolkata Knight Riders,SP Narine
+46,Kolkata Knight Riders,KL Nagarkoti
+46,Kolkata Knight Riders,PJ Cummins
+46,Kolkata Knight Riders,LH Ferguson
+46,Kolkata Knight Riders,CV Varun
+46,Kolkata Knight Riders,M Prasidh Krishna
+46,Kings XI Punjab,KL Rahul
+46,Kings XI Punjab,Mandeep Singh
+46,Kings XI Punjab,CH Gayle
+46,Kings XI Punjab,N Pooran
+46,Kings XI Punjab,GJ Maxwell
+46,Kings XI Punjab,DJ Hooda
+46,Kings XI Punjab,CJ Jordan
+46,Kings XI Punjab,M Ashwin
+46,Kings XI Punjab,Ravi Bishnoi
+46,Kings XI Punjab,Mohammed Shami
+46,Kings XI Punjab,Arshdeep Singh
+47,Sunrisers Hyderabad,DA Warner
+47,Sunrisers Hyderabad,WP Saha
+47,Sunrisers Hyderabad,MK Pandey
+47,Sunrisers Hyderabad,KS Williamson
+47,Sunrisers Hyderabad,V Shankar
+47,Sunrisers Hyderabad,Abdul Samad
+47,Sunrisers Hyderabad,JO Holder
+47,Sunrisers Hyderabad,Rashid Khan
+47,Sunrisers Hyderabad,Sandeep Sharma
+47,Sunrisers Hyderabad,T Natarajan
+47,Sunrisers Hyderabad,S Nadeem
+47,Delhi Capitals,AM Rahane
+47,Delhi Capitals,S Dhawan
+47,Delhi Capitals,MP Stoinis
+47,Delhi Capitals,SO Hetmyer
+47,Delhi Capitals,RR Pant
+47,Delhi Capitals,SS Iyer
+47,Delhi Capitals,AR Patel
+47,Delhi Capitals,K Rabada
+47,Delhi Capitals,R Ashwin
+47,Delhi Capitals,TU Deshpande
+47,Delhi Capitals,A Nortje
+48,Royal Challengers Bangalore,JR Philippe
+48,Royal Challengers Bangalore,D Padikkal
+48,Royal Challengers Bangalore,V Kohli
+48,Royal Challengers Bangalore,AB de Villiers
+48,Royal Challengers Bangalore,S Dube
+48,Royal Challengers Bangalore,CH Morris
+48,Royal Challengers Bangalore,Gurkeerat Singh
+48,Royal Challengers Bangalore,Washington Sundar
+48,Royal Challengers Bangalore,YS Chahal
+48,Royal Challengers Bangalore,Mohammed Siraj
+48,Royal Challengers Bangalore,DW Steyn
+48,Mumbai Indians,Q de Kock
+48,Mumbai Indians,Ishan Kishan
+48,Mumbai Indians,SA Yadav
+48,Mumbai Indians,SS Tiwary
+48,Mumbai Indians,KH Pandya
+48,Mumbai Indians,HH Pandya
+48,Mumbai Indians,KA Pollard
+48,Mumbai Indians,JL Pattinson
+48,Mumbai Indians,RD Chahar
+48,Mumbai Indians,TA Boult
+48,Mumbai Indians,JJ Bumrah
+49,Kolkata Knight Riders,Shubman Gill
+49,Kolkata Knight Riders,N Rana
+49,Kolkata Knight Riders,SP Narine
+49,Kolkata Knight Riders,RK Singh
+49,Kolkata Knight Riders,EJG Morgan
+49,Kolkata Knight Riders,KD Karthik
+49,Kolkata Knight Riders,RA Tripathi
+49,Kolkata Knight Riders,KL Nagarkoti
+49,Kolkata Knight Riders,PJ Cummins
+49,Kolkata Knight Riders,LH Ferguson
+49,Kolkata Knight Riders,CV Varun
+49,Chennai Super Kings,SR Watson
+49,Chennai Super Kings,RD Gaikwad
+49,Chennai Super Kings,AT Rayudu
+49,Chennai Super Kings,MS Dhoni
+49,Chennai Super Kings,SM Curran
+49,Chennai Super Kings,RA Jadeja
+49,Chennai Super Kings,N Jagadeesan
+49,Chennai Super Kings,MJ Santner
+49,Chennai Super Kings,DL Chahar
+49,Chennai Super Kings,KV Sharma
+49,Chennai Super Kings,L Ngidi
+50,Kings XI Punjab,KL Rahul
+50,Kings XI Punjab,Mandeep Singh
+50,Kings XI Punjab,CH Gayle
+50,Kings XI Punjab,N Pooran
+50,Kings XI Punjab,GJ Maxwell
+50,Kings XI Punjab,DJ Hooda
+50,Kings XI Punjab,CJ Jordan
+50,Kings XI Punjab,M Ashwin
+50,Kings XI Punjab,Ravi Bishnoi
+50,Kings XI Punjab,Mohammed Shami
+50,Kings XI Punjab,Arshdeep Singh
+50,Rajasthan Royals,RV Uthappa
+50,Rajasthan Royals,BA Stokes
+50,Rajasthan Royals,SV Samson
+50,Rajasthan Royals,SPD Smith
+50,Rajasthan Royals,JC Buttler
+50,Rajasthan Royals,R Parag
+50,Rajasthan Royals,R Tewatia
+50,Rajasthan Royals,JC Archer
+50,Rajasthan Royals,S Gopal
+50,Rajasthan Royals,Kartik Tyagi
+50,Rajasthan Royals,VR Aaron
+51,Delhi Capitals,PP Shaw
+51,Delhi Capitals,S Dhawan
+51,Delhi Capitals,SS Iyer
+51,Delhi Capitals,RR Pant
+51,Delhi Capitals,MP Stoinis
+51,Delhi Capitals,SO Hetmyer
+51,Delhi Capitals,HV Patel
+51,Delhi Capitals,R Ashwin
+51,Delhi Capitals,P Dubey
+51,Delhi Capitals,K Rabada
+51,Delhi Capitals,A Nortje
+51,Mumbai Indians,Ishan Kishan
+51,Mumbai Indians,Q de Kock
+51,Mumbai Indians,SA Yadav
+51,Mumbai Indians,SS Tiwary
+51,Mumbai Indians,KH Pandya
+51,Mumbai Indians,KA Pollard
+51,Mumbai Indians,NM Coulter-Nile
+51,Mumbai Indians,J Yadav
+51,Mumbai Indians,RD Chahar
+51,Mumbai Indians,TA Boult
+51,Mumbai Indians,JJ Bumrah
+52,Royal Challengers Bangalore,JR Philippe
+52,Royal Challengers Bangalore,D Padikkal
+52,Royal Challengers Bangalore,V Kohli
+52,Royal Challengers Bangalore,AB de Villiers
+52,Royal Challengers Bangalore,Washington Sundar
+52,Royal Challengers Bangalore,Gurkeerat Singh
+52,Royal Challengers Bangalore,CH Morris
+52,Royal Challengers Bangalore,I Udana
+52,Royal Challengers Bangalore,Mohammed Siraj
+52,Royal Challengers Bangalore,Navdeep Saini
+52,Royal Challengers Bangalore,YS Chahal
+52,Sunrisers Hyderabad,DA Warner
+52,Sunrisers Hyderabad,WP Saha
+52,Sunrisers Hyderabad,MK Pandey
+52,Sunrisers Hyderabad,KS Williamson
+52,Sunrisers Hyderabad,Abhishek Sharma
+52,Sunrisers Hyderabad,JO Holder
+52,Sunrisers Hyderabad,Abdul Samad
+52,Sunrisers Hyderabad,Rashid Khan
+52,Sunrisers Hyderabad,S Nadeem
+52,Sunrisers Hyderabad,Sandeep Sharma
+52,Sunrisers Hyderabad,T Natarajan
+53,Kings XI Punjab,KL Rahul
+53,Kings XI Punjab,MA Agarwal
+53,Kings XI Punjab,CH Gayle
+53,Kings XI Punjab,N Pooran
+53,Kings XI Punjab,Mandeep Singh
+53,Kings XI Punjab,DJ Hooda
+53,Kings XI Punjab,JDS Neesham
+53,Kings XI Punjab,CJ Jordan
+53,Kings XI Punjab,M Ashwin
+53,Kings XI Punjab,Ravi Bishnoi
+53,Kings XI Punjab,Mohammed Shami
+53,Chennai Super Kings,RD Gaikwad
+53,Chennai Super Kings,F du Plessis
+53,Chennai Super Kings,AT Rayudu
+53,Chennai Super Kings,MS Dhoni
+53,Chennai Super Kings,N Jagadeesan
+53,Chennai Super Kings,SM Curran
+53,Chennai Super Kings,RA Jadeja
+53,Chennai Super Kings,DL Chahar
+53,Chennai Super Kings,SN Thakur
+53,Chennai Super Kings,L Ngidi
+53,Chennai Super Kings,Imran Tahir
+54,Kolkata Knight Riders,Shubman Gill
+54,Kolkata Knight Riders,N Rana
+54,Kolkata Knight Riders,RA Tripathi
+54,Kolkata Knight Riders,SP Narine
+54,Kolkata Knight Riders,EJG Morgan
+54,Kolkata Knight Riders,KD Karthik
+54,Kolkata Knight Riders,AD Russell
+54,Kolkata Knight Riders,PJ Cummins
+54,Kolkata Knight Riders,KL Nagarkoti
+54,Kolkata Knight Riders,Shivam Mavi
+54,Kolkata Knight Riders,CV Varun
+54,Rajasthan Royals,RV Uthappa
+54,Rajasthan Royals,BA Stokes
+54,Rajasthan Royals,SPD Smith
+54,Rajasthan Royals,SV Samson
+54,Rajasthan Royals,JC Buttler
+54,Rajasthan Royals,R Parag
+54,Rajasthan Royals,R Tewatia
+54,Rajasthan Royals,S Gopal
+54,Rajasthan Royals,JC Archer
+54,Rajasthan Royals,Kartik Tyagi
+54,Rajasthan Royals,VR Aaron
+55,Royal Challengers Bangalore,JR Philippe
+55,Royal Challengers Bangalore,D Padikkal
+55,Royal Challengers Bangalore,V Kohli
+55,Royal Challengers Bangalore,AB de Villiers
+55,Royal Challengers Bangalore,CH Morris
+55,Royal Challengers Bangalore,S Dube
+55,Royal Challengers Bangalore,Washington Sundar
+55,Royal Challengers Bangalore,I Udana
+55,Royal Challengers Bangalore,Shahbaz Ahmed
+55,Royal Challengers Bangalore,Mohammed Siraj
+55,Royal Challengers Bangalore,YS Chahal
+55,Delhi Capitals,PP Shaw
+55,Delhi Capitals,S Dhawan
+55,Delhi Capitals,AM Rahane
+55,Delhi Capitals,SS Iyer
+55,Delhi Capitals,RR Pant
+55,Delhi Capitals,MP Stoinis
+55,Delhi Capitals,AR Patel
+55,Delhi Capitals,DR Sams
+55,Delhi Capitals,R Ashwin
+55,Delhi Capitals,K Rabada
+55,Delhi Capitals,A Nortje
+56,Mumbai Indians,RG Sharma
+56,Mumbai Indians,Q de Kock
+56,Mumbai Indians,SA Yadav
+56,Mumbai Indians,Ishan Kishan
+56,Mumbai Indians,KH Pandya
+56,Mumbai Indians,SS Tiwary
+56,Mumbai Indians,KA Pollard
+56,Mumbai Indians,NM Coulter-Nile
+56,Mumbai Indians,JL Pattinson
+56,Mumbai Indians,DS Kulkarni
+56,Mumbai Indians,RD Chahar
+56,Sunrisers Hyderabad,DA Warner
+56,Sunrisers Hyderabad,WP Saha
+56,Sunrisers Hyderabad,MK Pandey
+56,Sunrisers Hyderabad,KS Williamson
+56,Sunrisers Hyderabad,PK Garg
+56,Sunrisers Hyderabad,JO Holder
+56,Sunrisers Hyderabad,Abdul Samad
+56,Sunrisers Hyderabad,Rashid Khan
+56,Sunrisers Hyderabad,S Nadeem
+56,Sunrisers Hyderabad,Sandeep Sharma
+56,Sunrisers Hyderabad,T Natarajan
+57,Mumbai Indians,Q de Kock
+57,Mumbai Indians,RG Sharma
+57,Mumbai Indians,SA Yadav
+57,Mumbai Indians,Ishan Kishan
+57,Mumbai Indians,KA Pollard
+57,Mumbai Indians,KH Pandya
+57,Mumbai Indians,HH Pandya
+57,Mumbai Indians,NM Coulter-Nile
+57,Mumbai Indians,TA Boult
+57,Mumbai Indians,RD Chahar
+57,Mumbai Indians,JJ Bumrah
+57,Delhi Capitals,PP Shaw
+57,Delhi Capitals,S Dhawan
+57,Delhi Capitals,AM Rahane
+57,Delhi Capitals,SS Iyer
+57,Delhi Capitals,MP Stoinis
+57,Delhi Capitals,RR Pant
+57,Delhi Capitals,AR Patel
+57,Delhi Capitals,DR Sams
+57,Delhi Capitals,K Rabada
+57,Delhi Capitals,A Nortje
+57,Delhi Capitals,R Ashwin
+58,Royal Challengers Bangalore,V Kohli
+58,Royal Challengers Bangalore,D Padikkal
+58,Royal Challengers Bangalore,AJ Finch
+58,Royal Challengers Bangalore,AB de Villiers
+58,Royal Challengers Bangalore,MM Ali
+58,Royal Challengers Bangalore,S Dube
+58,Royal Challengers Bangalore,Washington Sundar
+58,Royal Challengers Bangalore,Navdeep Saini
+58,Royal Challengers Bangalore,Mohammed Siraj
+58,Royal Challengers Bangalore,YS Chahal
+58,Royal Challengers Bangalore,A Zampa
+58,Sunrisers Hyderabad,DA Warner
+58,Sunrisers Hyderabad,SP Goswami
+58,Sunrisers Hyderabad,MK Pandey
+58,Sunrisers Hyderabad,KS Williamson
+58,Sunrisers Hyderabad,PK Garg
+58,Sunrisers Hyderabad,JO Holder
+58,Sunrisers Hyderabad,Abdul Samad
+58,Sunrisers Hyderabad,Rashid Khan
+58,Sunrisers Hyderabad,S Nadeem
+58,Sunrisers Hyderabad,Sandeep Sharma
+58,Sunrisers Hyderabad,T Natarajan
+59,Delhi Capitals,MP Stoinis
+59,Delhi Capitals,S Dhawan
+59,Delhi Capitals,SS Iyer
+59,Delhi Capitals,SO Hetmyer
+59,Delhi Capitals,RR Pant
+59,Delhi Capitals,AM Rahane
+59,Delhi Capitals,P Dubey
+59,Delhi Capitals,AR Patel
+59,Delhi Capitals,R Ashwin
+59,Delhi Capitals,K Rabada
+59,Delhi Capitals,A Nortje
+59,Sunrisers Hyderabad,PK Garg
+59,Sunrisers Hyderabad,DA Warner
+59,Sunrisers Hyderabad,MK Pandey
+59,Sunrisers Hyderabad,KS Williamson
+59,Sunrisers Hyderabad,JO Holder
+59,Sunrisers Hyderabad,Abdul Samad
+59,Sunrisers Hyderabad,Rashid Khan
+59,Sunrisers Hyderabad,SP Goswami
+59,Sunrisers Hyderabad,S Nadeem
+59,Sunrisers Hyderabad,Sandeep Sharma
+59,Sunrisers Hyderabad,T Natarajan
+60,Delhi Capitals,MP Stoinis
+60,Delhi Capitals,S Dhawan
+60,Delhi Capitals,AM Rahane
+60,Delhi Capitals,SS Iyer
+60,Delhi Capitals,RR Pant
+60,Delhi Capitals,SO Hetmyer
+60,Delhi Capitals,AR Patel
+60,Delhi Capitals,K Rabada
+60,Delhi Capitals,P Dubey
+60,Delhi Capitals,R Ashwin
+60,Delhi Capitals,A Nortje
+60,Mumbai Indians,RG Sharma
+60,Mumbai Indians,Q de Kock
+60,Mumbai Indians,SA Yadav
+60,Mumbai Indians,Ishan Kishan
+60,Mumbai Indians,KA Pollard
+60,Mumbai Indians,HH Pandya
+60,Mumbai Indians,KH Pandya
+60,Mumbai Indians,J Yadav
+60,Mumbai Indians,NM Coulter-Nile
+60,Mumbai Indians,TA Boult
+60,Mumbai Indians,JJ Bumrah

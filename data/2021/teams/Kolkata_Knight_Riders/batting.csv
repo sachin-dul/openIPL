@@ -34,13 +34,13 @@ match_number,opponent,batter,runs,balls,fours,sixes,strike_rate,dismissal
 15,Chennai Super Kings,AD Russell,54,22,3,6,245.45,b SM Curran
 15,Chennai Super Kings,PJ Cummins,66,34,4,6,194.12,not out
 15,Chennai Super Kings,KL Nagarkoti,0,2,0,0,0.0,c F du Plessis b L Ngidi
-15,Chennai Super Kings,CV Varun,0,1,0,0,0.0,run out ()
-15,Chennai Super Kings,M Prasidh Krishna,0,1,0,0,0.0,run out ()
+15,Chennai Super Kings,CV Varun,0,1,0,0,0.0,"run out (DL Chahar, SM Curran)"
+15,Chennai Super Kings,M Prasidh Krishna,0,1,0,0,0.0,"run out (DL Chahar, SN Thakur)"
 18,Rajasthan Royals,N Rana,22,25,1,1,88.0,c SV Samson b C Sakariya
-18,Rajasthan Royals,Shubman Gill,11,19,1,0,57.89,run out ()
+18,Rajasthan Royals,Shubman Gill,11,19,1,0,57.89,run out (JC Buttler)
 18,Rajasthan Royals,RA Tripathi,36,26,1,2,138.46,c R Parag b Mustafizur Rahman
 18,Rajasthan Royals,SP Narine,6,7,1,0,85.71,c YBK Jaiswal b JD Unadkat
-18,Rajasthan Royals,EJG Morgan,0,0,0,0,0.0,run out ()
+18,Rajasthan Royals,EJG Morgan,0,0,0,0,0.0,run out (CH Morris)
 18,Rajasthan Royals,KD Karthik,25,24,4,0,104.17,c C Sakariya b CH Morris
 18,Rajasthan Royals,AD Russell,9,7,0,1,128.57,c DA Miller b CH Morris
 18,Rajasthan Royals,PJ Cummins,10,6,0,1,166.67,c R Parag b CH Morris
@@ -50,7 +50,7 @@ match_number,opponent,batter,runs,balls,fours,sixes,strike_rate,dismissal
 21,Punjab Kings,RA Tripathi,41,32,7,0,128.12,c M Shahrukh Khan b DJ Hooda
 21,Punjab Kings,SP Narine,0,4,0,0,0.0,c Ravi Bishnoi b Arshdeep Singh
 21,Punjab Kings,EJG Morgan,47,40,4,2,117.5,not out
-21,Punjab Kings,AD Russell,10,9,2,0,111.11,run out ()
+21,Punjab Kings,AD Russell,10,9,2,0,111.11,"run out (Arshdeep Singh, KL Rahul)"
 21,Punjab Kings,KD Karthik,12,6,2,0,200.0,not out
 25,Delhi Capitals,N Rana,15,12,1,1,125.0,st RR Pant b AR Patel
 25,Delhi Capitals,Shubman Gill,43,38,3,1,113.16,c SPD Smith b Avesh Khan

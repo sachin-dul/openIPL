@@ -1,10 +1,10 @@
 match_number,opponent,batter,runs,balls,fours,sixes,strike_rate,dismissal
 2,Kings XI Punjab,PP Shaw,5,9,1,0,55.56,c CJ Jordan b Mohammed Shami
-2,Kings XI Punjab,S Dhawan,0,2,0,0,0.0,run out ()
+2,Kings XI Punjab,S Dhawan,0,2,0,0,0.0,"run out (KL Rahul, K Gowtham)"
 2,Kings XI Punjab,SO Hetmyer,7,13,1,0,53.85,c MA Agarwal b Mohammed Shami
 2,Kings XI Punjab,SS Iyer,39,32,0,3,121.88,c CJ Jordan b Mohammed Shami
 2,Kings XI Punjab,RR Pant,31,29,4,0,106.9,b Ravi Bishnoi
-2,Kings XI Punjab,MP Stoinis,53,21,7,3,252.38,run out ()
+2,Kings XI Punjab,MP Stoinis,53,21,7,3,252.38,"run out (N Pooran, KL Rahul)"
 2,Kings XI Punjab,AR Patel,6,9,0,0,66.67,c KL Rahul b SS Cottrell
 2,Kings XI Punjab,R Ashwin,4,6,0,0,66.67,c Mohammed Shami b SS Cottrell
 2,Kings XI Punjab,A Nortje,3,1,0,0,300.0,not out
@@ -36,8 +36,8 @@ match_number,opponent,batter,runs,balls,fours,sixes,strike_rate,dismissal
 19,Royal Challengers Bangalore,SO Hetmyer,11,7,0,1,157.14,not out
 23,Rajasthan Royals,PP Shaw,19,10,2,1,190.0,c & b JC Archer
 23,Rajasthan Royals,S Dhawan,5,4,1,0,125.0,c YBK Jaiswal b JC Archer
-23,Rajasthan Royals,SS Iyer,22,18,4,0,122.22,run out ()
-23,Rajasthan Royals,RR Pant,5,9,0,0,55.56,run out ()
+23,Rajasthan Royals,SS Iyer,22,18,4,0,122.22,run out (YBK Jaiswal)
+23,Rajasthan Royals,RR Pant,5,9,0,0,55.56,"run out (M Vohra, R Tewatia)"
 23,Rajasthan Royals,MP Stoinis,39,30,0,4,130.0,c SPD Smith b R Tewatia
 23,Rajasthan Royals,SO Hetmyer,45,24,1,5,187.5,c R Tewatia b Kartik Tyagi
 23,Rajasthan Royals,HV Patel,16,15,1,0,106.67,c R Tewatia b JC Archer
@@ -48,7 +48,7 @@ match_number,opponent,batter,runs,balls,fours,sixes,strike_rate,dismissal
 27,Mumbai Indians,S Dhawan,69,52,6,1,132.69,not out
 27,Mumbai Indians,AM Rahane,15,15,3,0,100.0,lbw b KH Pandya
 27,Mumbai Indians,SS Iyer,42,33,5,0,127.27,c TA Boult b KH Pandya
-27,Mumbai Indians,MP Stoinis,13,8,2,0,162.5,run out ()
+27,Mumbai Indians,MP Stoinis,13,8,2,0,162.5,"run out (SA Yadav, RD Chahar)"
 27,Mumbai Indians,AT Carey,14,9,0,0,155.56,not out
 30,Rajasthan Royals,PP Shaw,0,1,0,0,0.0,b JC Archer
 30,Rajasthan Royals,S Dhawan,57,33,6,2,172.73,c Kartik Tyagi b S Gopal
@@ -100,7 +100,7 @@ match_number,opponent,batter,runs,balls,fours,sixes,strike_rate,dismissal
 51,Mumbai Indians,HV Patel,5,9,1,0,55.56,lbw b JJ Bumrah
 51,Mumbai Indians,R Ashwin,12,9,0,1,133.33,c KH Pandya b TA Boult
 51,Mumbai Indians,P Dubey,7,13,0,0,53.85,not out
-51,Mumbai Indians,K Rabada,12,7,0,1,171.43,run out ()
+51,Mumbai Indians,K Rabada,12,7,0,1,171.43,run out (JJ Bumrah)
 55,Royal Challengers Bangalore,PP Shaw,9,6,2,0,150.0,b Mohammed Siraj
 55,Royal Challengers Bangalore,S Dhawan,54,41,6,0,131.71,c S Dube b Shahbaz Ahmed
 55,Royal Challengers Bangalore,AM Rahane,60,46,5,1,130.43,c S Dube b Washington Sundar
@@ -128,4 +128,4 @@ match_number,opponent,batter,runs,balls,fours,sixes,strike_rate,dismissal
 60,Mumbai Indians,RR Pant,56,38,4,2,147.37,c HH Pandya b NM Coulter-Nile
 60,Mumbai Indians,SO Hetmyer,5,5,1,0,100.0,c NM Coulter-Nile b TA Boult
 60,Mumbai Indians,AR Patel,9,9,1,0,100.0,c AS Roy b NM Coulter-Nile
-60,Mumbai Indians,K Rabada,0,0,0,0,0.0,run out ()
+60,Mumbai Indians,K Rabada,0,0,0,0,0.0,"run out (SA Yadav, NM Coulter-Nile)"

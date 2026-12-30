@@ -15,15 +15,18 @@ Steps:
   3. Build/update matches.csv
   4. Build/update points_table.csv (regen_points_table.py)
   5. Run collector to update player/team aggregates
+
+To rebuild seasons after changing the parser, use rebuild_seasons.py instead.
 """
 
 import argparse
+import csv
 import json
 import os
 import sys
 from pathlib import Path
 
-from parser import parse_match, write_match_csvs, write_csv
+from parser import MATCH_FIELDS, parse_match, write_match_csvs, write_csv
 from collector import collect_season, safe_name
 from fetcher import fetch
 from regen_points_table import build_table_for_season, write_table
@@ -85,14 +88,13 @@ def _existing_league_max(season):
     Lets the playoff auto-numbering account for washout rows we hand-patched in
     via scripts/patch_washouts.py, which Cricsheet has no JSON for.
     """
-    import csv as _csv
     path = os.path.join(os.path.dirname(__file__), "..", "data", str(season), "matches.csv")
     if not os.path.exists(path):
         return 0
     try:
         with open(path, newline="") as f:
             return max(
-                (int(r["match_number"]) for r in _csv.DictReader(f)
+                (int(r["match_number"]) for r in csv.DictReader(f)
                  if (r.get("match_stage") or "").strip() == "league"),
                 default=0,
             )
@@ -166,7 +168,6 @@ def main():
     matches_csv_path = os.path.join(season_dir, "matches.csv")
     new_match_nums = {r["match_number"] for r in all_match_rows}
     if os.path.exists(matches_csv_path):
-        import csv
         with open(matches_csv_path, newline="") as f:
             reader = csv.DictReader(f)
             for row in reader:
@@ -175,8 +176,17 @@ def main():
                     all_match_rows.append(row)
                     print(f"  Preserved existing match {mn} from matches.csv (not in cache)")
     all_match_rows.sort(key=lambda r: int(r["match_number"]))
-    write_csv(matches_csv_path, all_match_rows)
+    write_csv(matches_csv_path, all_match_rows, MATCH_FIELDS)
     print(f"\nWrote matches.csv ({len(all_match_rows)} matches)")
+
+    # Write lineups.csv the same way: who was in each side, match by match
+    lineups_path = os.path.join(season_dir, "lineups.csv")
+    all_lineups = [row for parsed in all_parsed for row in parsed["lineups"]]
+    if os.path.exists(lineups_path):
+        with open(lineups_path, newline="") as f:
+            all_lineups += [r for r in csv.DictReader(f) if int(r["match_number"]) not in new_match_nums]
+    all_lineups.sort(key=lambda r: int(r["match_number"]))
+    write_csv(lineups_path, all_lineups)
 
     # Write player_registry.csv (deduplicated across all matches)
     all_registry = {}

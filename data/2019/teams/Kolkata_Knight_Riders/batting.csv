@@ -16,9 +16,9 @@ match_number,opponent,batter,runs,balls,fours,sixes,strike_rate,dismissal
 10,Delhi Capitals,RV Uthappa,11,6,2,0,183.33,lbw b HV Patel
 10,Delhi Capitals,N Rana,1,2,0,0,50.0,c K Rabada b HV Patel
 10,Delhi Capitals,KD Karthik,50,36,5,2,138.89,c RR Pant b A Mishra
-10,Delhi Capitals,Shubman Gill,4,5,0,0,80.0,run out ()
+10,Delhi Capitals,Shubman Gill,4,5,0,0,80.0,"run out (K Rabada, HV Patel, S Lamichhane)"
 10,Delhi Capitals,AD Russell,62,28,4,6,221.43,c R Tewatia b CH Morris
-10,Delhi Capitals,PP Chawla,12,5,1,1,240.0,run out ()
+10,Delhi Capitals,PP Chawla,12,5,1,1,240.0,"run out (S Dhawan, K Rabada)"
 10,Delhi Capitals,Kuldeep Yadav,10,5,1,0,200.0,not out
 17,Royal Challengers Bangalore,CA Lynn,43,31,4,2,138.71,b P Negi
 17,Royal Challengers Bangalore,SP Narine,10,8,2,0,125.0,c P Negi b Navdeep Saini
@@ -39,7 +39,7 @@ match_number,opponent,batter,runs,balls,fours,sixes,strike_rate,dismissal
 23,Chennai Super Kings,Shubman Gill,9,12,0,0,75.0,st MS Dhoni b Imran Tahir
 23,Chennai Super Kings,AD Russell,50,44,5,3,113.64,not out
 23,Chennai Super Kings,PP Chawla,8,13,0,1,61.54,st MS Dhoni b Harbhajan Singh
-23,Chennai Super Kings,Kuldeep Yadav,0,1,0,0,0.0,run out ()
+23,Chennai Super Kings,Kuldeep Yadav,0,1,0,0,0.0,"run out (AT Rayudu, Harbhajan Singh)"
 23,Chennai Super Kings,M Prasidh Krishna,0,2,0,0,0.0,c Harbhajan Singh b RA Jadeja
 23,Chennai Super Kings,HF Gurney,1,5,0,0,20.0,not out
 26,Delhi Capitals,JL Denly,0,1,0,0,0.0,b I Sharma
@@ -59,18 +59,18 @@ match_number,opponent,batter,runs,balls,fours,sixes,strike_rate,dismissal
 29,Chennai Super Kings,AD Russell,10,4,1,1,250.0,c DR Shorey b Imran Tahir
 29,Chennai Super Kings,Shubman Gill,15,20,0,0,75.0,c RA Jadeja b SN Thakur
 29,Chennai Super Kings,PP Chawla,4,5,0,0,80.0,not out
-29,Chennai Super Kings,Kuldeep Yadav,0,0,0,0,0.0,run out ()
+29,Chennai Super Kings,Kuldeep Yadav,0,0,0,0,0.0,"run out (MS Dhoni, SN Thakur)"
 35,Royal Challengers Bangalore,CA Lynn,1,2,0,0,50.0,c V Kohli b DW Steyn
 35,Royal Challengers Bangalore,SP Narine,18,16,4,0,112.5,c PA Patel b Navdeep Saini
 35,Royal Challengers Bangalore,Shubman Gill,9,11,1,0,81.82,c V Kohli b DW Steyn
 35,Royal Challengers Bangalore,RV Uthappa,9,20,1,0,45.0,c P Negi b MP Stoinis
 35,Royal Challengers Bangalore,N Rana,85,46,9,5,184.78,not out
-35,Royal Challengers Bangalore,AD Russell,65,25,2,9,260.0,run out ()
+35,Royal Challengers Bangalore,AD Russell,65,25,2,9,260.0,"run out (V Kohli, MM Ali)"
 38,Sunrisers Hyderabad,CA Lynn,51,47,4,1,108.51,c KS Williamson b KK Ahmed
 38,Sunrisers Hyderabad,SP Narine,25,8,3,2,312.5,b KK Ahmed
 38,Sunrisers Hyderabad,Shubman Gill,3,4,0,0,75.0,c V Shankar b KK Ahmed
 38,Sunrisers Hyderabad,N Rana,11,11,1,0,100.0,c JM Bairstow b B Kumar
-38,Sunrisers Hyderabad,KD Karthik,6,4,1,0,150.0,run out ()
+38,Sunrisers Hyderabad,KD Karthik,6,4,1,0,150.0,"run out (V Shankar, JM Bairstow)"
 38,Sunrisers Hyderabad,RK Singh,30,25,1,2,120.0,c Rashid Khan b Sandeep Sharma
 38,Sunrisers Hyderabad,AD Russell,15,9,0,2,166.67,c Rashid Khan b B Kumar
 38,Sunrisers Hyderabad,PP Chawla,4,8,1,0,50.0,c JM Bairstow b Rashid Khan
@@ -80,7 +80,7 @@ match_number,opponent,batter,runs,balls,fours,sixes,strike_rate,dismissal
 43,Rajasthan Royals,Shubman Gill,14,14,2,0,100.0,b VR Aaron
 43,Rajasthan Royals,N Rana,21,26,3,0,80.77,c VR Aaron b S Gopal
 43,Rajasthan Royals,KD Karthik,97,50,7,9,194.0,not out
-43,Rajasthan Royals,SP Narine,11,8,1,1,137.5,run out ()
+43,Rajasthan Royals,SP Narine,11,8,1,1,137.5,"run out (VR Aaron, AM Rahane)"
 43,Rajasthan Royals,AD Russell,14,14,0,1,100.0,c R Parag b O Thomas
 43,Rajasthan Royals,CR Brathwaite,5,3,1,0,166.67,c AM Rahane b JD Unadkat
 43,Rajasthan Royals,RK Singh,3,3,0,0,100.0,not out

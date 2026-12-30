@@ -22,18 +22,10 @@ import re
 import sys
 from pathlib import Path
 
+from parser import MATCH_FIELDS as FIELDS
+
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
-
-# Field order mirrors what scripts/parser.py emits.
-FIELDS = [
-    "cricsheet_match_id", "match_number", "date", "venue",
-    "team_1", "team_2", "toss_winner", "toss_decision",
-    "winner", "result", "win_by_runs", "win_by_wickets",
-    "player_of_match", "team_1_score", "team_2_score",
-    "team_1_overs", "team_2_overs", "method", "target_overs",
-    "match_stage", "umpire_1", "umpire_2", "tv_umpire", "match_referee",
-]
 
 # Researched from Wikipedia / Cricinfo. Each entry is an official league-stage
 # fixture that produced no Cricsheet JSON (no ball bowled).

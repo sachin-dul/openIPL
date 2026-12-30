@@ -119,7 +119,7 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 1,Mumbai Indians,20,1,KA Pollard,DJ Bravo,MJ McClenaghan,0,0,0,,0,0,0,0,0,False,,,,death
 1,Mumbai Indians,20,2,KA Pollard,DJ Bravo,MJ McClenaghan,0,0,0,,0,0,0,0,0,False,,,,death
 1,Mumbai Indians,20,3,KA Pollard,DJ Bravo,MJ McClenaghan,0,0,0,,0,0,0,0,0,False,,,,death
-1,Mumbai Indians,20,4,KA Pollard,DJ Bravo,MJ McClenaghan,1,0,1,,0,0,0,0,0,True,run out,MJ McClenaghan,,death
+1,Mumbai Indians,20,4,KA Pollard,DJ Bravo,MJ McClenaghan,1,0,1,,0,0,0,0,0,True,run out,MJ McClenaghan,"F du Plessis, DJ Bravo",death
 1,Mumbai Indians,20,5,KA Pollard,DJ Bravo,JJ Bumrah,4,0,4,,0,0,0,0,0,False,,,,death
 1,Mumbai Indians,20,6,KA Pollard,DJ Bravo,JJ Bumrah,4,0,4,,0,0,0,0,0,False,,,,death
 2,Chennai Super Kings,1,1,F du Plessis,MJ McClenaghan,SR Watson,0,0,0,,0,0,0,0,0,False,,,,powerplay
@@ -201,7 +201,7 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Chennai Super Kings,13,2,SR Watson,HH Pandya,MS Dhoni,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Chennai Super Kings,13,3.wides,SR Watson,HH Pandya,MS Dhoni,0,1,1,wides,1,0,0,0,0,False,,,,middle
 2,Chennai Super Kings,13,3,SR Watson,HH Pandya,MS Dhoni,0,0,0,,0,0,0,0,0,False,,,,middle
-2,Chennai Super Kings,13,4,SR Watson,HH Pandya,MS Dhoni,1,0,1,,0,0,0,0,0,True,run out,MS Dhoni,,middle
+2,Chennai Super Kings,13,4,SR Watson,HH Pandya,MS Dhoni,1,0,1,,0,0,0,0,0,True,run out,MS Dhoni,Ishan Kishan,middle
 2,Chennai Super Kings,13,5,SR Watson,HH Pandya,DJ Bravo,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Chennai Super Kings,13,6,SR Watson,HH Pandya,DJ Bravo,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Chennai Super Kings,14,1,DJ Bravo,RD Chahar,SR Watson,0,0,0,,0,0,0,0,0,False,,,,middle
@@ -243,6 +243,6 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Chennai Super Kings,20,1,SR Watson,SL Malinga,RA Jadeja,1,0,1,,0,0,0,0,0,False,,,,death
 2,Chennai Super Kings,20,2,RA Jadeja,SL Malinga,SR Watson,1,0,1,,0,0,0,0,0,False,,,,death
 2,Chennai Super Kings,20,3,SR Watson,SL Malinga,RA Jadeja,2,0,2,,0,0,0,0,0,False,,,,death
-2,Chennai Super Kings,20,4,SR Watson,SL Malinga,RA Jadeja,1,0,1,,0,0,0,0,0,True,run out,SR Watson,,death
+2,Chennai Super Kings,20,4,SR Watson,SL Malinga,RA Jadeja,1,0,1,,0,0,0,0,0,True,run out,SR Watson,"KH Pandya, Q de Kock",death
 2,Chennai Super Kings,20,5,SN Thakur,SL Malinga,RA Jadeja,2,0,2,,0,0,0,0,0,False,,,,death
 2,Chennai Super Kings,20,6,SN Thakur,SL Malinga,RA Jadeja,0,0,0,,0,0,0,0,0,True,lbw,SN Thakur,,death

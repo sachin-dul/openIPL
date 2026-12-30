@@ -1,6 +1,6 @@
 match_number,opponent,batter,runs,balls,fours,sixes,strike_rate,dismissal
 2,Kings XI Punjab,C Munro,4,6,0,0,66.67,lbw b Mujeeb Ur Rahman
-2,Kings XI Punjab,G Gambhir,55,42,5,1,130.95,run out ()
+2,Kings XI Punjab,G Gambhir,55,42,5,1,130.95,run out (Mujeeb Ur Rahman)
 2,Kings XI Punjab,SS Iyer,11,11,0,1,100.0,c KL Rahul b AR Patel
 2,Kings XI Punjab,V Shankar,13,13,0,0,100.0,c AR Patel b MM Sharma
 2,Kings XI Punjab,RR Pant,28,13,4,1,215.38,c AJ Tye b Mujeeb Ur Rahman
@@ -8,7 +8,7 @@ match_number,opponent,batter,runs,balls,fours,sixes,strike_rate,dismissal
 2,Kings XI Punjab,CH Morris,27,16,1,1,168.75,not out
 2,Kings XI Punjab,DT Christian,13,13,0,1,100.0,b MM Sharma
 6,Rajasthan Royals,GJ Maxwell,17,12,2,1,141.67,c JC Buttler b B Laughlin
-6,Rajasthan Royals,C Munro,0,0,0,0,0.0,run out ()
+6,Rajasthan Royals,C Munro,0,0,0,0,0.0,"run out (JC Buttler, K Gowtham)"
 6,Rajasthan Royals,RR Pant,20,14,3,0,142.86,c K Gowtham b JD Unadkat
 6,Rajasthan Royals,CH Morris,17,7,2,1,242.86,not out
 6,Rajasthan Royals,V Shankar,3,3,0,0,100.0,c BA Stokes b B Laughlin
@@ -39,7 +39,7 @@ match_number,opponent,batter,runs,balls,fours,sixes,strike_rate,dismissal
 22,Kings XI Punjab,GJ Maxwell,12,10,1,1,120.0,c AJ Tye b AS Rajpoot
 22,Kings XI Punjab,SS Iyer,57,45,5,1,126.67,c AJ Finch b Mujeeb Ur Rahman
 22,Kings XI Punjab,RR Pant,4,7,0,0,57.14,b Mujeeb Ur Rahman
-22,Kings XI Punjab,DT Christian,6,11,0,0,54.55,run out ()
+22,Kings XI Punjab,DT Christian,6,11,0,0,54.55,"run out (MA Agarwal, R Ashwin)"
 22,Kings XI Punjab,R Tewatia,24,21,1,1,114.29,c KL Rahul b AJ Tye
 22,Kings XI Punjab,LE Plunkett,0,1,0,0,0.0,c KK Nair b BB Sran
 22,Kings XI Punjab,A Mishra,1,2,0,0,50.0,not out
@@ -47,10 +47,10 @@ match_number,opponent,batter,runs,balls,fours,sixes,strike_rate,dismissal
 26,Kolkata Knight Riders,C Munro,33,18,4,2,183.33,b Shivam Mavi
 26,Kolkata Knight Riders,SS Iyer,93,40,3,10,232.5,not out
 26,Kolkata Knight Riders,RR Pant,0,1,0,0,0.0,c KD Karthik b AD Russell
-26,Kolkata Knight Riders,GJ Maxwell,27,18,1,2,150.0,run out ()
+26,Kolkata Knight Riders,GJ Maxwell,27,18,1,2,150.0,"run out (KD Karthik, Shivam Mavi)"
 30,Chennai Super Kings,PP Shaw,9,5,2,0,180.0,c RA Jadeja b KM Asif
 30,Chennai Super Kings,C Munro,26,16,3,2,162.5,c KV Sharma b KM Asif
-30,Chennai Super Kings,SS Iyer,13,14,1,0,92.86,run out ()
+30,Chennai Super Kings,SS Iyer,13,14,1,0,92.86,"run out (SR Watson, MS Dhoni)"
 30,Chennai Super Kings,RR Pant,79,45,7,4,175.56,c RA Jadeja b L Ngidi
 30,Chennai Super Kings,GJ Maxwell,6,5,1,0,120.0,b RA Jadeja
 30,Chennai Super Kings,V Shankar,54,31,1,5,174.19,not out
@@ -63,17 +63,17 @@ match_number,opponent,batter,runs,balls,fours,sixes,strike_rate,dismissal
 32,Rajasthan Royals,V Shankar,17,6,2,1,283.33,c RA Tripathi b JD Unadkat
 32,Rajasthan Royals,LE Plunkett,1,2,0,0,50.0,not out
 36,Sunrisers Hyderabad,PP Shaw,65,36,6,3,180.56,c S Kaul b Rashid Khan
-36,Sunrisers Hyderabad,GJ Maxwell,2,3,0,0,66.67,run out ()
+36,Sunrisers Hyderabad,GJ Maxwell,2,3,0,0,66.67,run out (Sandeep Sharma)
 36,Sunrisers Hyderabad,SS Iyer,44,36,3,2,122.22,c S Dhawan b S Kaul
 36,Sunrisers Hyderabad,RR Pant,18,19,1,0,94.74,lbw b Rashid Khan
-36,Sunrisers Hyderabad,NV Ojha,1,4,0,0,25.0,run out ()
+36,Sunrisers Hyderabad,NV Ojha,1,4,0,0,25.0,"run out (Rashid Khan, WP Saha)"
 36,Sunrisers Hyderabad,V Shankar,23,13,1,1,176.92,not out
 36,Sunrisers Hyderabad,DT Christian,7,9,0,0,77.78,not out
 42,Sunrisers Hyderabad,PP Shaw,9,11,1,0,81.82,c S Dhawan b Shakib Al Hasan
 42,Sunrisers Hyderabad,JJ Roy,11,13,2,0,84.62,c SP Goswami b Shakib Al Hasan
-42,Sunrisers Hyderabad,SS Iyer,3,8,0,0,37.5,run out ()
+42,Sunrisers Hyderabad,SS Iyer,3,8,0,0,37.5,"run out (SP Goswami, Sandeep Sharma)"
 42,Sunrisers Hyderabad,RR Pant,128,63,15,7,203.17,not out
-42,Sunrisers Hyderabad,HV Patel,24,17,0,2,141.18,run out ()
+42,Sunrisers Hyderabad,HV Patel,24,17,0,2,141.18,"run out (S Dhawan, Sandeep Sharma, SP Goswami)"
 42,Sunrisers Hyderabad,GJ Maxwell,9,8,1,0,112.5,c AD Hales b B Kumar
 45,Royal Challengers Bangalore,PP Shaw,2,4,0,0,50.0,b YS Chahal
 45,Royal Challengers Bangalore,JJ Roy,12,9,1,1,133.33,b YS Chahal
@@ -88,7 +88,7 @@ match_number,opponent,batter,runs,balls,fours,sixes,strike_rate,dismissal
 52,Chennai Super Kings,V Shankar,36,28,2,2,128.57,not out
 52,Chennai Super Kings,Abhishek Sharma,2,4,0,0,50.0,c Harbhajan Singh b SN Thakur
 52,Chennai Super Kings,HV Patel,36,16,1,4,225.0,not out
-55,Mumbai Indians,PP Shaw,12,8,2,0,150.0,run out ()
+55,Mumbai Indians,PP Shaw,12,8,2,0,150.0,run out (HH Pandya)
 55,Mumbai Indians,GJ Maxwell,22,18,4,0,122.22,b JJ Bumrah
 55,Mumbai Indians,SS Iyer,6,10,0,0,60.0,c KH Pandya b M Markande
 55,Mumbai Indians,RR Pant,64,44,4,4,145.45,c KA Pollard b KH Pandya

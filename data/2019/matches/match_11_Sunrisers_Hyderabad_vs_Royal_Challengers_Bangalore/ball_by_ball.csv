@@ -104,7 +104,7 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 1,Sunrisers Hyderabad,17,6,V Shankar,YS Chahal,DA Warner,2,0,2,,0,0,0,0,0,False,,,,death
 1,Sunrisers Hyderabad,18,1,DA Warner,Mohammed Siraj,V Shankar,0,0,0,,0,0,0,0,0,False,,,,death
 1,Sunrisers Hyderabad,18,2,DA Warner,Mohammed Siraj,V Shankar,6,0,6,,0,0,0,0,0,False,,,,death
-1,Sunrisers Hyderabad,18,3,DA Warner,Mohammed Siraj,V Shankar,1,0,1,,0,0,0,0,0,True,run out,V Shankar,,death
+1,Sunrisers Hyderabad,18,3,DA Warner,Mohammed Siraj,V Shankar,1,0,1,,0,0,0,0,0,True,run out,V Shankar,"SO Hetmyer, PA Patel",death
 1,Sunrisers Hyderabad,18,4,YK Pathan,Mohammed Siraj,DA Warner,0,0,0,,0,0,0,0,0,False,,,,death
 1,Sunrisers Hyderabad,18,5,YK Pathan,Mohammed Siraj,DA Warner,2,0,2,,0,0,0,0,0,False,,,,death
 1,Sunrisers Hyderabad,18,6,YK Pathan,Mohammed Siraj,DA Warner,1,0,1,,0,0,0,0,0,False,,,,death
@@ -157,7 +157,7 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Royal Challengers Bangalore,6,5,MM Ali,Mohammad Nabi,V Kohli,0,0,0,,0,0,0,0,0,False,,,,powerplay
 2,Royal Challengers Bangalore,6,6,MM Ali,Mohammad Nabi,V Kohli,0,0,0,,0,0,0,0,0,False,,,,powerplay
 2,Royal Challengers Bangalore,7,1,V Kohli,Sandeep Sharma,MM Ali,0,0,0,,0,0,0,0,0,True,caught,V Kohli,DA Warner,middle
-2,Royal Challengers Bangalore,7,2,S Dube,Sandeep Sharma,MM Ali,0,0,0,,0,0,0,0,0,True,run out,MM Ali,,middle
+2,Royal Challengers Bangalore,7,2,S Dube,Sandeep Sharma,MM Ali,0,0,0,,0,0,0,0,0,True,run out,MM Ali,"Mohammad Nabi, Sandeep Sharma",middle
 2,Royal Challengers Bangalore,7,3,S Dube,Sandeep Sharma,C de Grandhomme,0,0,0,,0,0,0,0,0,False,,,,middle
 2,Royal Challengers Bangalore,7,4,S Dube,Sandeep Sharma,C de Grandhomme,4,0,4,,0,0,0,0,0,False,,,,middle
 2,Royal Challengers Bangalore,7,5,S Dube,Sandeep Sharma,C de Grandhomme,1,0,1,,0,0,0,0,0,False,,,,middle
@@ -226,7 +226,7 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Royal Challengers Bangalore,17,6,C de Grandhomme,V Shankar,UT Yadav,1,0,1,,0,0,0,0,0,False,,,,death
 2,Royal Challengers Bangalore,18,1,C de Grandhomme,Rashid Khan,UT Yadav,0,0,0,,0,0,0,0,0,False,,,,death
 2,Royal Challengers Bangalore,18,2,C de Grandhomme,Rashid Khan,UT Yadav,0,0,0,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,18,3,C de Grandhomme,Rashid Khan,UT Yadav,1,0,1,,0,0,0,0,0,True,run out,UT Yadav,,death
+2,Royal Challengers Bangalore,18,3,C de Grandhomme,Rashid Khan,UT Yadav,1,0,1,,0,0,0,0,0,True,run out,UT Yadav,"V Shankar, Rashid Khan",death
 2,Royal Challengers Bangalore,18,4,C de Grandhomme,Rashid Khan,Mohammed Siraj,1,0,1,,0,0,0,0,0,False,,,,death
 2,Royal Challengers Bangalore,18,5,Mohammed Siraj,Rashid Khan,C de Grandhomme,0,0,0,,0,0,0,0,0,False,,,,death
 2,Royal Challengers Bangalore,18,6,Mohammed Siraj,Rashid Khan,C de Grandhomme,0,0,0,,0,0,0,0,0,False,,,,death
@@ -234,7 +234,7 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Royal Challengers Bangalore,19,2,C de Grandhomme,V Shankar,Mohammed Siraj,0,0,0,,0,0,0,0,0,False,,,,death
 2,Royal Challengers Bangalore,19,3,C de Grandhomme,V Shankar,Mohammed Siraj,1,0,1,,0,0,0,0,0,False,,,,death
 2,Royal Challengers Bangalore,19,4.wides,Mohammed Siraj,V Shankar,C de Grandhomme,0,1,1,wides,1,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,19,4.noballs,Mohammed Siraj,V Shankar,C de Grandhomme,0,1,1,noballs,0,1,0,0,0,True,run out,C de Grandhomme,,death
+2,Royal Challengers Bangalore,19,4.noballs,Mohammed Siraj,V Shankar,C de Grandhomme,0,1,1,noballs,0,1,0,0,0,True,run out,C de Grandhomme,"B Kumar, V Shankar",death
 2,Royal Challengers Bangalore,19,4,Mohammed Siraj,V Shankar,YS Chahal,0,0,0,,0,0,0,0,0,False,,,,death
 2,Royal Challengers Bangalore,19,5,Mohammed Siraj,V Shankar,YS Chahal,1,0,1,,0,0,0,0,0,False,,,,death
 2,Royal Challengers Bangalore,19,6,YS Chahal,V Shankar,Mohammed Siraj,0,0,0,,0,0,0,0,0,False,,,,death

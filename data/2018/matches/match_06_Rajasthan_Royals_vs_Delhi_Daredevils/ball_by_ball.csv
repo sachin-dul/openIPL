@@ -6,7 +6,7 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 1,Rajasthan Royals,1,5,AM Rahane,TA Boult,DJM Short,3,0,3,,0,0,0,0,0,False,,,,powerplay
 1,Rajasthan Royals,1,6,DJM Short,TA Boult,AM Rahane,1,0,1,,0,0,0,0,0,False,,,,powerplay
 1,Rajasthan Royals,2,1,DJM Short,S Nadeem,AM Rahane,4,0,4,,0,0,0,0,0,False,,,,powerplay
-1,Rajasthan Royals,2,2,DJM Short,S Nadeem,AM Rahane,1,0,1,,0,0,0,0,0,True,run out,DJM Short,,powerplay
+1,Rajasthan Royals,2,2,DJM Short,S Nadeem,AM Rahane,1,0,1,,0,0,0,0,0,True,run out,DJM Short,V Shankar,powerplay
 1,Rajasthan Royals,2,3,BA Stokes,S Nadeem,AM Rahane,1,0,1,,0,0,0,0,0,False,,,,powerplay
 1,Rajasthan Royals,2,4,AM Rahane,S Nadeem,BA Stokes,0,0,0,,0,0,0,0,0,False,,,,powerplay
 1,Rajasthan Royals,2,5,AM Rahane,S Nadeem,BA Stokes,1,0,1,,0,0,0,0,0,False,,,,powerplay
@@ -108,7 +108,7 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 1,Rajasthan Royals,18,4,JC Buttler,Mohammed Shami,RA Tripathi,0,0,0,,0,0,0,0,0,True,bowled,JC Buttler,,death
 1,Rajasthan Royals,18,5.wides,K Gowtham,Mohammed Shami,RA Tripathi,0,1,1,wides,1,0,0,0,0,False,,,,death
 1,Rajasthan Royals,18,5,K Gowtham,Mohammed Shami,RA Tripathi,2,0,2,,0,0,0,0,0,False,,,,death
-2,Delhi Daredevils,1,1,GJ Maxwell,K Gowtham,C Munro,0,0,0,,0,0,0,0,0,True,run out,C Munro,,powerplay
+2,Delhi Daredevils,1,1,GJ Maxwell,K Gowtham,C Munro,0,0,0,,0,0,0,0,0,True,run out,C Munro,"JC Buttler, K Gowtham",powerplay
 2,Delhi Daredevils,1,2,GJ Maxwell,K Gowtham,RR Pant,1,0,1,,0,0,0,0,0,False,,,,powerplay
 2,Delhi Daredevils,1,3,RR Pant,K Gowtham,GJ Maxwell,4,0,4,,0,0,0,0,0,False,,,,powerplay
 2,Delhi Daredevils,1,4,RR Pant,K Gowtham,GJ Maxwell,0,0,0,,0,0,0,0,0,False,,,,powerplay

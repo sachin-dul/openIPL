@@ -1,7 +1,7 @@
 match_number,opponent,batter,runs,balls,fours,sixes,strike_rate,dismissal
 3,Delhi Capitals,RG Sharma,14,13,2,0,107.69,c R Tewatia b I Sharma
 3,Delhi Capitals,Q de Kock,27,16,4,1,168.75,c TA Boult b I Sharma
-3,Delhi Capitals,SA Yadav,2,6,0,0,33.33,run out ()
+3,Delhi Capitals,SA Yadav,2,6,0,0,33.33,run out (SS Iyer)
 3,Delhi Capitals,Yuvraj Singh,53,35,5,3,151.43,c R Tewatia b K Rabada
 3,Delhi Capitals,KA Pollard,21,13,2,1,161.54,c R Tewatia b KMA Paul
 3,Delhi Capitals,HH Pandya,0,2,0,0,0.0,c & b AR Patel
@@ -37,7 +37,7 @@ match_number,opponent,batter,runs,balls,fours,sixes,strike_rate,dismissal
 19,Sunrisers Hyderabad,RG Sharma,11,14,0,1,78.57,c DJ Hooda b Mohammad Nabi
 19,Sunrisers Hyderabad,Q de Kock,19,18,1,1,105.56,c DJ Hooda b S Kaul
 19,Sunrisers Hyderabad,SA Yadav,7,8,1,0,87.5,lbw b Sandeep Sharma
-19,Sunrisers Hyderabad,Ishan Kishan,17,21,2,0,80.95,run out ()
+19,Sunrisers Hyderabad,Ishan Kishan,17,21,2,0,80.95,"run out (V Shankar, JM Bairstow)"
 19,Sunrisers Hyderabad,KH Pandya,6,13,0,0,46.15,c JM Bairstow b S Kaul
 19,Sunrisers Hyderabad,KA Pollard,46,26,2,4,176.92,not out
 19,Sunrisers Hyderabad,HH Pandya,14,14,0,1,100.0,c V Shankar b Rashid Khan
@@ -46,7 +46,7 @@ match_number,opponent,batter,runs,balls,fours,sixes,strike_rate,dismissal
 24,Kings XI Punjab,SD Lad,15,13,1,1,115.38,b Mohammed Shami
 24,Kings XI Punjab,SA Yadav,21,15,4,0,140.0,c MC Henriques b SM Curran
 24,Kings XI Punjab,KA Pollard,83,31,3,10,267.74,c DA Miller b AS Rajpoot
-24,Kings XI Punjab,Ishan Kishan,7,10,1,0,70.0,run out ()
+24,Kings XI Punjab,Ishan Kishan,7,10,1,0,70.0,run out (SM Curran)
 24,Kings XI Punjab,HH Pandya,19,13,2,0,146.15,c DA Miller b Mohammed Shami
 24,Kings XI Punjab,KH Pandya,1,2,0,0,50.0,c DA Miller b Mohammed Shami
 24,Kings XI Punjab,AS Joseph,15,13,2,0,115.38,not out
@@ -64,7 +64,7 @@ match_number,opponent,batter,runs,balls,fours,sixes,strike_rate,dismissal
 31,Royal Challengers Bangalore,KH Pandya,11,21,1,0,52.38,c Milind Kumar b Mohammed Siraj
 31,Royal Challengers Bangalore,HH Pandya,37,16,5,2,231.25,not out
 34,Delhi Capitals,RG Sharma,30,22,3,1,136.36,b A Mishra
-34,Delhi Capitals,Q de Kock,35,27,2,2,129.63,run out ()
+34,Delhi Capitals,Q de Kock,35,27,2,2,129.63,"run out (K Rabada, RR Pant, AR Patel)"
 34,Delhi Capitals,BCJ Cutting,2,4,0,0,50.0,lbw b AR Patel
 34,Delhi Capitals,SA Yadav,26,27,2,0,96.3,c RR Pant b K Rabada
 34,Delhi Capitals,KH Pandya,37,26,5,0,142.31,not out
@@ -115,4 +115,4 @@ match_number,opponent,batter,runs,balls,fours,sixes,strike_rate,dismissal
 60,Chennai Super Kings,KA Pollard,41,25,3,3,164.0,not out
 60,Chennai Super Kings,HH Pandya,16,10,1,1,160.0,lbw b DL Chahar
 60,Chennai Super Kings,RD Chahar,0,2,0,0,0.0,c F du Plessis b DL Chahar
-60,Chennai Super Kings,MJ McClenaghan,0,2,0,0,0.0,run out ()
+60,Chennai Super Kings,MJ McClenaghan,0,2,0,0,0.0,"run out (F du Plessis, DJ Bravo)"

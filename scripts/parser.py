@@ -18,6 +18,18 @@ Produces (when data exists):
 import json
 import os
 import csv
+from pathlib import Path
+
+
+# The columns of matches.csv, in order. patch_washouts.py writes the same ones.
+MATCH_FIELDS = [
+    "cricsheet_match_id", "match_number", "date", "venue",
+    "team_1", "team_2", "toss_winner", "toss_decision",
+    "winner", "result", "win_by_runs", "win_by_wickets",
+    "player_of_match", "team_1_score", "team_2_score",
+    "team_1_overs", "team_2_overs", "method", "target_overs", "target_runs",
+    "match_stage", "umpire_1", "umpire_2", "tv_umpire", "match_referee",
+]
 
 
 # Dismissals that never count as the bowler's wicket. Keep in sync with
@@ -25,6 +37,41 @@ import csv
 NOT_BOWLER_WICKETS = (
     "run out", "retired hurt", "retired out", "obstructing the field", "timed out",
 )
+
+
+# Cricsheet spells a few players two ways, and in 2013 two players share a name.
+# Our tables are keyed on the name, so each person needs exactly one.
+PLAYER_NAMES = {
+    "21d4e29b": "Navdeep Saini",      # NA Saini in 2023
+    "12314277": "Arshad Khan",        # Arshad Khan (2) in 2024
+    "d7423da1": "Salil Arora",        # S Arora in 2026
+    "0bf15e52": "Harmeet Singh (2)",  # Rajasthan, 2013. The other one played for Deccan and Punjab.
+}
+
+# Punjab v Delhi on 8 May 2025 was called off after 10.1 overs and played again
+# from the start on 24 May. Nothing in it counts towards anyone's totals.
+VOID_MATCHES = {"1473495"}
+VOID_STAGE = "league_replayed"
+
+
+def use_one_name(data):
+    """Rename the players in PLAYER_NAMES everywhere they appear in a match."""
+    people = data["info"].get("registry", {}).get("people", {})
+    renamed = {
+        name: PLAYER_NAMES[pid] for name, pid in people.items()
+        if pid in PLAYER_NAMES and PLAYER_NAMES[pid] != name
+    }
+    if not renamed:
+        return data
+
+    def walk(node):
+        if isinstance(node, dict):
+            return {renamed.get(k, k): walk(v) for k, v in node.items()}
+        if isinstance(node, list):
+            return [walk(v) for v in node]
+        return renamed.get(node, node) if isinstance(node, str) else node
+
+    return walk(data)
 
 
 def get_powerplay_end(innings):
@@ -45,6 +92,58 @@ def get_powerplay_end(innings):
             ball_part = round((to - over_part) * 10)
             return over_part, ball_part
     return 5, 6
+
+
+def read_run_out_fielders() -> dict[tuple[str, int, str], list[str]]:
+    """Who made the run outs that Cricsheet has no fielder for, mostly 2018 to 2021."""
+    path = Path(__file__).resolve().parent.parent / "data" / "run_out_fielders.csv"
+    with open(path, newline="") as f:
+        return {
+            (row["cricsheet_match_id"], int(row["innings"]), row["player_out"]): row["fielder"].split(", ")
+            for row in csv.DictReader(f)
+        }
+
+
+RUN_OUT_FIELDERS = read_run_out_fielders()
+
+
+def fielders_of(wicket, match_id, innings: int) -> list[dict]:
+    """The fielders Cricsheet names for a wicket, or ours for a run out where it names nobody."""
+    named = [f for f in wicket.get("fielders", []) if f.get("name")]
+    if named or wicket["kind"] != "run out":
+        return wicket.get("fielders", [])
+    known = RUN_OUT_FIELDERS.get((str(match_id), innings, wicket["player_out"]), [])
+    return [{"name": name} for name in known]
+
+
+def is_legal(delivery) -> bool:
+    extras = delivery.get("extras", {})
+    return "wides" not in extras and "noballs" not in extras
+
+
+def balls_by_the_book(overs) -> tuple[int, dict[str, int]]:
+    """Balls in an innings the way a scorecard counts them, in all and by bowler.
+
+    Umpires have miscounted a few overs. An over with another one after it was
+    finished, so it is six balls here even if five or seven were bowled. When two
+    bowlers shared an over, each gets the balls they bowled.
+    """
+    total, by_bowler = 0, {}
+    for i, over_obj in enumerate(overs):
+        legal = {}
+        for d in over_obj["deliveries"]:
+            legal[d["bowler"]] = legal.get(d["bowler"], 0) + is_legal(d)
+        bowled = sum(legal.values())
+        finished = bowled >= 6 or i < len(overs) - 1
+        total += 6 if finished else bowled
+        for bowler, n in legal.items():
+            by_bowler[bowler] = by_bowler.get(bowler, 0) + (6 if finished and len(legal) == 1 else n)
+    return total, by_bowler
+
+
+def as_overs(balls: int) -> float:
+    """15.1 for 91 balls."""
+    return float(f"{balls // 6}.{balls % 6}")
 
 
 def get_phase(over_0idx, ball_pos_in_over, pp_end_over_0idx, pp_end_ball, scheduled_overs):
@@ -74,10 +173,28 @@ def get_phase(over_0idx, ball_pos_in_over, pp_end_over_0idx, pp_end_ball, schedu
     return "death"
 
 
+def stand_row(innings, team, wicket_number, pair_stats, runs, balls):
+    """One partnership, as a row of partnerships.csv."""
+    (b1, one), (b2, two) = list(pair_stats.items())[:2]
+    return {
+        "innings": innings,
+        "team": team,
+        "wicket_number": wicket_number,
+        "batter_1": b1,
+        "batter_1_runs": one["runs"],
+        "batter_1_balls": one["balls"],
+        "batter_2": b2,
+        "batter_2_runs": two["runs"],
+        "batter_2_balls": two["balls"],
+        "total_runs": runs,
+        "total_balls": balls,
+    }
+
+
 def parse_match(json_path, match_number_override=None):
     """Parse a Cricsheet JSON file and return all derived data as dicts."""
     with open(json_path) as f:
-        data = json.load(f)
+        data = use_one_name(json.load(f))
 
     info = data["info"]
     innings_data = data.get("innings", [])
@@ -120,10 +237,31 @@ def parse_match(json_path, match_number_override=None):
 
     # --- Event metadata ---
     event = info.get("event", {})
-    match_stage = event.get("stage", "league")
+    match_stage = VOID_STAGE if cricsheet_match_id in VOID_MATCHES else event.get("stage", "league")
+
+    # --- Lineups: the eleven, plus any substitute who came on ---
+    lineups = [
+        {"match_number": match_number, "team": team, "player": player}
+        for team in (team_1, team_2)
+        for player in info.get("players", {}).get(team, [])
+    ]
 
     # --- Player registry ---
-    registry = info.get("registry", {}).get("people", {})
+    # Cricsheet's own list also has the umpires, referees and scorers. We keep
+    # the two sides and anyone who took a catch or a run out as a substitute.
+    on_field = {row["player"] for row in lineups} | {
+        fielder["name"]
+        for innings in innings_data
+        for over_obj in innings.get("overs", [])
+        for delivery in over_obj["deliveries"]
+        for w in delivery.get("wickets", [])
+        for fielder in w.get("fielders", [])
+        if fielder.get("name")
+    }
+    registry = {
+        name: pid for name, pid in info.get("registry", {}).get("people", {}).items()
+        if name in on_field
+    }
 
     # --- ball_by_ball.csv ---
     ball_by_ball = []
@@ -140,6 +278,7 @@ def parse_match(json_path, match_number_override=None):
     substitutions = []   # impact player / concussion subs
 
     innings_teams = {}  # inn_num -> (batting_team, bowling_team)
+    book_balls = {}  # inn_num -> bowler -> balls as a scorecard counts them
 
     scheduled_overs_default = info.get("overs", 20) or 20
 
@@ -182,6 +321,7 @@ def parse_match(json_path, match_number_override=None):
 
         inn_num += 1
         innings_teams[inn_num] = (batting_team, bowling_team)
+        book_balls[inn_num] = balls_by_the_book(innings["overs"])[1]
         position_counter = 0
         team_score = 0
         team_wickets = 0
@@ -190,9 +330,8 @@ def parse_match(json_path, match_number_override=None):
         current_pair = None
         partnership_runs = 0
         partnership_balls = 0
-        partnership_extras = 0
         pair_stats = {}  # batter -> {runs, balls}
-        wicket_number = 0
+        stand_open = False  # false once a stand is saved, until the next ball
 
         # Phase boundaries — PP from cricsheet block; scheduled length from
         # innings target (DLS-revised) or top-level info.overs.
@@ -303,6 +442,7 @@ def parse_match(json_path, match_number_override=None):
                     bowling_stats[(inn_num, bowler)]["dots"] += 1
 
                 # Partnership tracking
+                stand_open = True
                 pair_key = tuple(sorted([batter, non_striker]))
                 if current_pair is None:
                     current_pair = pair_key
@@ -315,7 +455,6 @@ def parse_match(json_path, match_number_override=None):
                         pair_stats[b] = {"runs": 0, "balls": 0}
                     partnership_runs = 0
                     partnership_balls = 0
-                    partnership_extras = 0
 
                 if batter not in pair_stats:
                     pair_stats[batter] = {"runs": 0, "balls": 0}
@@ -328,7 +467,6 @@ def parse_match(json_path, match_number_override=None):
                 partnership_runs += total_runs
                 if is_legal:
                     partnership_balls += 1
-                partnership_extras += extra_runs
 
                 team_score += total_runs
 
@@ -348,15 +486,17 @@ def parse_match(json_path, match_number_override=None):
                     phase_stats[phase_key]["dots"] += 1
 
                 # Wickets
-                is_wicket = "wickets" in delivery
+                # Someone who retires hurt can come back, so it ends the stand
+                # without being a wicket. Retired out is a wicket.
+                is_wicket = any(w["kind"] != "retired hurt" for w in delivery.get("wickets", []))
                 wicket_kind = ""
                 player_out = ""
                 fielder = ""
-                if is_wicket:
+                if "wickets" in delivery:
                     for w in delivery["wickets"]:
                         wicket_kind = w["kind"]
                         player_out = w["player_out"]
-                        fielders = w.get("fielders", [])
+                        fielders = fielders_of(w, cricsheet_match_id, inn_num)
                         fielder = ", ".join(fd.get("name", "") for fd in fielders)
 
                         # Update batting dismissal
@@ -413,40 +553,26 @@ def parse_match(json_path, match_number_override=None):
                                     fielding_stats.setdefault(fn, {"catches": 0, "stumpings": 0, "run_outs": 0})
                                     fielding_stats[fn]["run_outs"] += 1
 
+                        # Save the stand that just ended. It was for the next wicket to fall.
+                        partnerships.append(stand_row(
+                            inn_num, batting_team, team_wickets + 1, pair_stats,
+                            partnership_runs, partnership_balls,
+                        ))
+                        stand_open = False
+
+                        if wicket_kind == "retired hurt":
+                            continue
+
                         # Fall of wickets
                         team_wickets += 1
-                        if ball_counter == 6:
-                            over_ball = f"{over_num + 1}.6"
-                        else:
-                            over_ball = f"{over_num + 1}.{ball_counter}"
                         fow.append({
                             "innings": inn_num,
                             "team": batting_team,
                             "wicket_number": team_wickets,
                             "player_out": player_out,
                             "score": team_score,
-                            "over": over_ball,
+                            "over": f"{over_num + 1}.{ball_counter}",
                         })
-
-                        # Save completed partnership
-                        wicket_number += 1
-                        batters = list(pair_stats.keys())
-                        b1 = batters[0] if batters else ""
-                        b2 = batters[1] if len(batters) > 1 else ""
-                        partnerships.append({
-                            "innings": inn_num,
-                            "team": batting_team,
-                            "wicket_number": wicket_number,
-                            "batter_1": b1,
-                            "batter_1_runs": pair_stats.get(b1, {}).get("runs", 0),
-                            "batter_1_balls": pair_stats.get(b1, {}).get("balls", 0),
-                            "batter_2": b2,
-                            "batter_2_runs": pair_stats.get(b2, {}).get("runs", 0),
-                            "batter_2_balls": pair_stats.get(b2, {}).get("balls", 0),
-                            "total_runs": partnership_runs,
-                            "total_balls": partnership_balls,
-                        })
-
                         phase_stats[phase_key]["wickets"] += 1
 
                 # Ball-by-ball row
@@ -474,41 +600,29 @@ def parse_match(json_path, match_number_override=None):
                     "phase": phase,
                 })
 
-        # Compute maiden overs for this innings
+        # Maidens: a finished over from one bowler with nothing charged to them.
+        # Byes and leg byes don't spoil one. Umpires have miscounted a few overs,
+        # so any over with another one after it was a finished over.
+        last_over = innings["overs"][-1]["over"] if innings["overs"] else None
         for over_obj in innings["overs"]:
-            over_num = over_obj["over"]
-            over_runs = 0
+            bowlers = {d["bowler"] for d in over_obj["deliveries"]}
+            legal = charged = 0
             for delivery in over_obj["deliveries"]:
                 extras = delivery.get("extras", {})
-                is_wide = "wides" in extras
-                is_noball = "noballs" in extras
-                if is_wide or is_noball:
-                    over_runs += 1  # not a maiden if wide/noball
-                over_runs += delivery["runs"]["total"]
-            if over_runs == 0:
-                # Find which bowler bowled this over
-                bowler_name = over_obj["deliveries"][0]["bowler"]
-                if (inn_num, bowler_name) in bowling_stats:
-                    bowling_stats[(inn_num, bowler_name)]["maidens"] += 1
+                legal += "wides" not in extras and "noballs" not in extras
+                charged += (delivery["runs"]["batter"]
+                            + extras.get("wides", 0) + extras.get("noballs", 0))
+            finished = legal >= 6 or over_obj["over"] != last_over
+            if finished and charged == 0 and len(bowlers) == 1:
+                bowling_stats[(inn_num, bowlers.pop())]["maidens"] += 1
 
-        # Save final unbroken partnership (skip if all out)
-        if current_pair and pair_stats and team_wickets < 10:
-            batters = list(pair_stats.keys())
-            b1 = batters[0] if batters else ""
-            b2 = batters[1] if len(batters) > 1 else ""
-            partnerships.append({
-                "innings": inn_num,
-                "team": batting_team,
-                "wicket_number": wicket_number + 1,
-                "batter_1": b1,
-                "batter_1_runs": pair_stats.get(b1, {}).get("runs", 0),
-                "batter_1_balls": pair_stats.get(b1, {}).get("balls", 0),
-                "batter_2": b2,
-                "batter_2_runs": pair_stats.get(b2, {}).get("runs", 0),
-                "batter_2_balls": pair_stats.get(b2, {}).get("balls", 0),
-                "total_runs": partnership_runs,
-                "total_balls": partnership_balls,
-            })
+        # The stand still going when the innings ended. If the last ball took a
+        # wicket there isn't one.
+        if stand_open and pair_stats:
+            partnerships.append(stand_row(
+                inn_num, batting_team, team_wickets + 1, pair_stats,
+                partnership_runs, partnership_balls,
+            ))
 
     # --- Build batting scorecard ---
     batting_scorecard = []
@@ -531,16 +645,13 @@ def parse_match(json_path, match_number_override=None):
     # --- Build bowling scorecard ---
     bowling_scorecard = []
     for (inn_num, bowler), stats in sorted(bowling_stats.items(), key=lambda x: x[0]):
-        balls = stats["balls"]
-        overs_complete = balls // 6
-        overs_partial = balls % 6
-        overs = float(f"{overs_complete}.{overs_partial}")
+        balls = book_balls[inn_num].get(bowler, 0)
         economy = round(stats["runs"] / (balls / 6), 2) if balls > 0 else 0.0
         bowling_scorecard.append({
             "innings": inn_num,
             "team": innings_teams[inn_num][1],
             "bowler": bowler,
-            "overs": overs,
+            "overs": as_overs(balls),
             "maidens": stats["maidens"],
             "runs": stats["runs"],
             "wickets": stats["wickets"],
@@ -580,14 +691,15 @@ def parse_match(json_path, match_number_override=None):
                 total += delivery["runs"]["total"]
                 if "wickets" in delivery:
                     for w in delivery["wickets"]:
-                        if w["kind"] not in ("retired hurt", "retired out"):
+                        if w["kind"] != "retired hurt":
                             wickets += 1
         team_scores[team] = f"{total}/{wickets}"
 
     # Compute overs bowled per innings (for NRR, exclude super overs)
     innings_overs = {}
-    # Extract target overs for 2nd innings (< 20 means rain-shortened)
+    # The chase as it stood at the end. Rain can change both numbers.
     target_overs = 20
+    target_runs = ""
     for inn_idx, innings in enumerate(innings_data):
         if innings.get("super_over"):
             continue
@@ -595,15 +707,9 @@ def parse_match(json_path, match_number_override=None):
         target = innings.get("target", {})
         if target.get("overs") and target["overs"] < 20:
             target_overs = target["overs"]
-        total_balls = 0
-        for over_obj in innings["overs"]:
-            for delivery in over_obj["deliveries"]:
-                extras = delivery.get("extras", {})
-                if "wides" not in extras and "noballs" not in extras:
-                    total_balls += 1
-        overs_complete = total_balls // 6
-        overs_partial = total_balls % 6
-        innings_overs[team] = float(f"{overs_complete}.{overs_partial}")
+        if target.get("runs"):
+            target_runs = target["runs"]
+        innings_overs[team] = as_overs(balls_by_the_book(innings["overs"])[0])
 
     umpires = officials.get("umpires", [])
     match_row = {
@@ -626,6 +732,7 @@ def parse_match(json_path, match_number_override=None):
         "team_2_overs": innings_overs.get(team_2, 0.0),
         "method": method,
         "target_overs": target_overs,
+        "target_runs": target_runs,
         "match_stage": match_stage,
         "umpire_1": umpires[0] if len(umpires) > 0 else "",
         "umpire_2": umpires[1] if len(umpires) > 1 else "",
@@ -646,6 +753,7 @@ def parse_match(json_path, match_number_override=None):
         "super_over": super_over,
         "substitutions": substitutions,
         "registry": registry,
+        "lineups": lineups,
         "team_scores": team_scores,
         "innings_overs": innings_overs,
         "team_1": team_1,

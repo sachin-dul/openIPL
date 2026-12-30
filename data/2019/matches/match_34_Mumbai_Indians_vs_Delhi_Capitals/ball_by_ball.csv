@@ -58,7 +58,7 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 1,Mumbai Indians,10,2,Q de Kock,AR Patel,SA Yadav,1,0,1,,0,0,0,0,0,False,,,,middle
 1,Mumbai Indians,10,3,SA Yadav,AR Patel,Q de Kock,1,0,1,,0,0,0,0,0,False,,,,middle
 1,Mumbai Indians,10,4,Q de Kock,AR Patel,SA Yadav,1,0,1,,0,0,0,0,0,False,,,,middle
-1,Mumbai Indians,10,5,SA Yadav,AR Patel,Q de Kock,0,0,0,,0,0,0,0,0,True,run out,Q de Kock,,middle
+1,Mumbai Indians,10,5,SA Yadav,AR Patel,Q de Kock,0,0,0,,0,0,0,0,0,True,run out,Q de Kock,"K Rabada, RR Pant, AR Patel",middle
 1,Mumbai Indians,10,6,SA Yadav,AR Patel,KH Pandya,1,0,1,,0,0,0,0,0,False,,,,middle
 1,Mumbai Indians,11,1,SA Yadav,A Mishra,KH Pandya,4,0,4,,0,0,0,0,0,False,,,,middle
 1,Mumbai Indians,11,2,SA Yadav,A Mishra,KH Pandya,2,0,2,,0,0,0,0,0,False,,,,middle
@@ -227,7 +227,7 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Delhi Capitals,17,4,AR Patel,SL Malinga,CH Morris,2,0,2,,0,0,0,0,0,False,,,,death
 2,Delhi Capitals,17,5,AR Patel,SL Malinga,CH Morris,1,0,1,,0,0,0,0,0,False,,,,death
 2,Delhi Capitals,17,6,CH Morris,SL Malinga,AR Patel,0,0,0,,0,0,0,0,0,True,caught,CH Morris,HH Pandya,death
-2,Delhi Capitals,18,1,AR Patel,JJ Bumrah,KMA Paul,0,0,0,,0,0,0,0,0,True,run out,KMA Paul,,death
+2,Delhi Capitals,18,1,AR Patel,JJ Bumrah,KMA Paul,0,0,0,,0,0,0,0,0,True,run out,KMA Paul,JJ Bumrah,death
 2,Delhi Capitals,18,2,AR Patel,JJ Bumrah,K Rabada,0,0,0,,0,0,0,0,0,True,bowled,AR Patel,,death
 2,Delhi Capitals,18,3,A Mishra,JJ Bumrah,K Rabada,1,0,1,,0,0,0,0,0,False,,,,death
 2,Delhi Capitals,18,4,K Rabada,JJ Bumrah,A Mishra,0,1,1,legbyes,0,0,0,1,0,False,,,,death

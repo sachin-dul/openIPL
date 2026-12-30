@@ -8,7 +8,7 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 1,Delhi Daredevils,2,1,GJ Maxwell,Sandeep Sharma,PP Shaw,0,0,0,,0,0,0,0,0,False,,,,powerplay
 1,Delhi Daredevils,2,2,GJ Maxwell,Sandeep Sharma,PP Shaw,1,0,1,,0,0,0,0,0,False,,,,powerplay
 1,Delhi Daredevils,2,3,PP Shaw,Sandeep Sharma,GJ Maxwell,6,0,6,,0,0,0,0,0,False,,,,powerplay
-1,Delhi Daredevils,2,4,PP Shaw,Sandeep Sharma,GJ Maxwell,0,0,0,,0,0,0,0,0,True,run out,GJ Maxwell,,powerplay
+1,Delhi Daredevils,2,4,PP Shaw,Sandeep Sharma,GJ Maxwell,0,0,0,,0,0,0,0,0,True,run out,GJ Maxwell,Sandeep Sharma,powerplay
 1,Delhi Daredevils,2,5.wides,PP Shaw,Sandeep Sharma,SS Iyer,0,1,1,wides,1,0,0,0,0,False,,,,powerplay
 1,Delhi Daredevils,2,5,PP Shaw,Sandeep Sharma,SS Iyer,4,0,4,,0,0,0,0,0,False,,,,powerplay
 1,Delhi Daredevils,2,6,PP Shaw,Sandeep Sharma,SS Iyer,1,0,1,,0,0,0,0,0,False,,,,powerplay
@@ -97,7 +97,7 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 1,Delhi Daredevils,16,4,RR Pant,S Kaul,NV Ojha,1,0,1,,0,0,0,0,0,False,,,,death
 1,Delhi Daredevils,16,5,NV Ojha,S Kaul,RR Pant,0,1,1,legbyes,0,0,0,1,0,False,,,,death
 1,Delhi Daredevils,16,6,RR Pant,S Kaul,NV Ojha,4,0,4,,0,0,0,0,0,False,,,,death
-1,Delhi Daredevils,17,1,NV Ojha,Rashid Khan,RR Pant,0,0,0,,0,0,0,0,0,True,run out,NV Ojha,,death
+1,Delhi Daredevils,17,1,NV Ojha,Rashid Khan,RR Pant,0,0,0,,0,0,0,0,0,True,run out,NV Ojha,"Rashid Khan, WP Saha",death
 1,Delhi Daredevils,17,2,V Shankar,Rashid Khan,RR Pant,0,0,0,,0,0,0,0,0,False,,,,death
 1,Delhi Daredevils,17,3,V Shankar,Rashid Khan,RR Pant,0,0,0,,0,0,0,0,0,False,,,,death
 1,Delhi Daredevils,17,4,V Shankar,Rashid Khan,RR Pant,1,0,1,,0,0,0,0,0,False,,,,death

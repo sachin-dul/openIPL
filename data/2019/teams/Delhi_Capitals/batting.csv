@@ -19,14 +19,14 @@ match_number,opponent,batter,runs,balls,fours,sixes,strike_rate,dismissal
 10,Kolkata Knight Riders,S Dhawan,16,8,2,1,200.0,c AD Russell b PP Chawla
 10,Kolkata Knight Riders,SS Iyer,43,32,4,2,134.38,c Shubman Gill b AD Russell
 10,Kolkata Knight Riders,RR Pant,11,15,1,0,73.33,c PP Chawla b Kuldeep Yadav
-10,Kolkata Knight Riders,CA Ingram,10,7,1,0,142.86,run out ()
+10,Kolkata Knight Riders,CA Ingram,10,7,1,0,142.86,"run out (RV Uthappa, KD Karthik)"
 10,Kolkata Knight Riders,GH Vihari,2,3,0,0,66.67,c Shubman Gill b Kuldeep Yadav
 13,Kings XI Punjab,PP Shaw,0,1,0,0,0.0,c KL Rahul b R Ashwin
 13,Kings XI Punjab,S Dhawan,30,25,4,0,120.0,lbw b R Ashwin
 13,Kings XI Punjab,SS Iyer,28,22,5,0,127.27,b GC Viljoen
 13,Kings XI Punjab,RR Pant,39,26,3,2,150.0,b Mohammed Shami
 13,Kings XI Punjab,CA Ingram,38,29,4,1,131.03,c KK Nair b SM Curran
-13,Kings XI Punjab,CH Morris,0,1,0,0,0.0,run out ()
+13,Kings XI Punjab,CH Morris,0,1,0,0,0.0,run out (R Ashwin)
 13,Kings XI Punjab,GH Vihari,2,5,0,0,40.0,b Mohammed Shami
 13,Kings XI Punjab,HV Patel,0,2,0,0,0.0,c KL Rahul b SM Curran
 13,Kings XI Punjab,K Rabada,0,1,0,0,0.0,b SM Curran
@@ -70,15 +70,15 @@ match_number,opponent,batter,runs,balls,fours,sixes,strike_rate,dismissal
 34,Mumbai Indians,RR Pant,7,11,0,0,63.64,b JJ Bumrah
 34,Mumbai Indians,AR Patel,26,23,1,1,113.04,b JJ Bumrah
 34,Mumbai Indians,CH Morris,11,9,0,1,122.22,c HH Pandya b SL Malinga
-34,Mumbai Indians,KMA Paul,0,0,0,0,0.0,run out ()
+34,Mumbai Indians,KMA Paul,0,0,0,0,0.0,run out (JJ Bumrah)
 34,Mumbai Indians,K Rabada,9,8,0,1,112.5,c KA Pollard b HH Pandya
 34,Mumbai Indians,A Mishra,6,8,0,0,75.0,not out
-37,Kings XI Punjab,PP Shaw,13,11,1,1,118.18,run out ()
+37,Kings XI Punjab,PP Shaw,13,11,1,1,118.18,run out (Mandeep Singh)
 37,Kings XI Punjab,S Dhawan,56,41,7,1,136.59,c R Ashwin b GC Viljoen
 37,Kings XI Punjab,SS Iyer,58,49,5,1,118.37,not out
 37,Kings XI Punjab,RR Pant,6,7,1,0,85.71,c SM Curran b GC Viljoen
 37,Kings XI Punjab,CA Ingram,19,9,4,0,211.11,b Mohammed Shami
-37,Kings XI Punjab,AR Patel,1,1,0,0,100.0,run out ()
+37,Kings XI Punjab,AR Patel,1,1,0,0,100.0,"run out (MA Agarwal, KL Rahul)"
 37,Kings XI Punjab,SE Rutherford,2,2,0,0,100.0,not out
 40,Rajasthan Royals,PP Shaw,42,39,4,1,107.69,c R Parag b S Gopal
 40,Rajasthan Royals,S Dhawan,54,27,8,2,200.0,st SV Samson b S Gopal
@@ -101,7 +101,7 @@ match_number,opponent,batter,runs,balls,fours,sixes,strike_rate,dismissal
 50,Chennai Super Kings,AR Patel,9,9,1,0,100.0,c SR Watson b Imran Tahir
 50,Chennai Super Kings,SE Rutherford,2,4,0,0,50.0,c DL Chahar b Imran Tahir
 50,Chennai Super Kings,CH Morris,0,1,0,0,0.0,st MS Dhoni b RA Jadeja
-50,Chennai Super Kings,J Suchith,6,15,0,0,40.0,run out ()
+50,Chennai Super Kings,J Suchith,6,15,0,0,40.0,run out (SR Watson)
 50,Chennai Super Kings,A Mishra,8,11,1,0,72.73,c MS Dhoni b Imran Tahir
 50,Chennai Super Kings,TA Boult,1,1,0,0,100.0,not out
 53,Rajasthan Royals,PP Shaw,8,8,1,0,100.0,b IS Sodhi

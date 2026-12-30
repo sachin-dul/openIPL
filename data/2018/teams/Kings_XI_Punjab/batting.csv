@@ -49,12 +49,12 @@ match_number,opponent,batter,runs,balls,fours,sixes,strike_rate,dismissal
 25,Sunrisers Hyderabad,MK Tiwary,1,5,0,0,20.0,c KS Williamson b Sandeep Sharma
 25,Sunrisers Hyderabad,R Ashwin,4,6,0,0,66.67,c KS Williamson b Rashid Khan
 25,Sunrisers Hyderabad,AJ Tye,4,2,1,0,200.0,lbw b Sandeep Sharma
-25,Sunrisers Hyderabad,BB Sran,2,5,0,0,40.0,run out ()
+25,Sunrisers Hyderabad,BB Sran,2,5,0,0,40.0,run out (WP Saha)
 25,Sunrisers Hyderabad,AS Rajpoot,8,9,1,0,88.89,b Basil Thampi
 25,Sunrisers Hyderabad,Mujeeb Ur Rahman,10,5,2,0,200.0,not out
 34,Mumbai Indians,KL Rahul,24,20,1,2,120.0,c JP Duminy b M Markande
 34,Mumbai Indians,CH Gayle,50,40,6,2,125.0,c SA Yadav b BCJ Cutting
-34,Mumbai Indians,Yuvraj Singh,14,14,0,1,100.0,run out ()
+34,Mumbai Indians,Yuvraj Singh,14,14,0,1,100.0,"run out (E Lewis, Ishan Kishan)"
 34,Mumbai Indians,KK Nair,23,12,1,2,191.67,c HH Pandya b MJ McClenaghan
 34,Mumbai Indians,AR Patel,13,12,0,1,108.33,c HH Pandya b JJ Bumrah
 34,Mumbai Indians,MP Stoinis,29,15,2,2,193.33,not out
@@ -71,7 +71,7 @@ match_number,opponent,batter,runs,balls,fours,sixes,strike_rate,dismissal
 40,Rajasthan Royals,KK Nair,3,5,0,0,60.0,c JD Unadkat b JC Archer
 40,Rajasthan Royals,AD Nath,9,13,1,0,69.23,c K Gowtham b IS Sodhi
 40,Rajasthan Royals,MK Tiwary,7,8,0,0,87.5,c AM Rahane b BA Stokes
-40,Rajasthan Royals,AR Patel,9,5,1,0,180.0,run out ()
+40,Rajasthan Royals,AR Patel,9,5,1,0,180.0,"run out (STR Binny, JC Buttler)"
 40,Rajasthan Royals,MP Stoinis,11,16,0,0,68.75,c K Gowtham b JD Unadkat
 40,Rajasthan Royals,AJ Tye,1,1,0,0,100.0,not out
 44,Kolkata Knight Riders,KL Rahul,66,29,2,7,227.59,b SP Narine
@@ -91,10 +91,10 @@ match_number,opponent,batter,runs,balls,fours,sixes,strike_rate,dismissal
 48,Royal Challengers Bangalore,MP Stoinis,2,3,0,0,66.67,b YS Chahal
 48,Royal Challengers Bangalore,MA Agarwal,2,6,0,0,33.33,c PA Patel b C de Grandhomme
 48,Royal Challengers Bangalore,AR Patel,9,13,0,0,69.23,not out
-48,Royal Challengers Bangalore,R Ashwin,0,1,0,0,0.0,run out ()
+48,Royal Challengers Bangalore,R Ashwin,0,1,0,0,0.0,"run out (P Negi, PA Patel)"
 48,Royal Challengers Bangalore,AJ Tye,0,3,0,0,0.0,c PA Patel b UT Yadav
-48,Royal Challengers Bangalore,MM Sharma,3,5,0,0,60.0,run out ()
-48,Royal Challengers Bangalore,AS Rajpoot,1,5,0,0,20.0,run out ()
+48,Royal Challengers Bangalore,MM Sharma,3,5,0,0,60.0,"run out (AB de Villiers, MM Ali)"
+48,Royal Challengers Bangalore,AS Rajpoot,1,5,0,0,20.0,"run out (TG Southee, MM Ali)"
 50,Mumbai Indians,KL Rahul,94,60,10,3,156.67,c BCJ Cutting b JJ Bumrah
 50,Mumbai Indians,CH Gayle,18,11,2,1,163.64,c BCJ Cutting b MJ McClenaghan
 50,Mumbai Indians,AJ Finch,46,35,3,1,131.43,c HH Pandya b JJ Bumrah

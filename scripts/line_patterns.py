@@ -26,9 +26,11 @@ word=lambda n:W[n] if 0<=n<=20 else str(n); Cap=lambda s:s[0].upper()+s[1:]
 O='zeroth first second third fourth fifth sixth seventh eighth ninth tenth eleventh twelfth thirteenth fourteenth fifteenth sixteenth seventeenth eighteenth nineteenth twentieth'.split()
 times=lambda n:{1:'once',2:'twice'}.get(n,word(n)+' times')
 def andl(L,j='and'): L=[str(x) for x in L]; return L[0] if len(L)==1 else ', '.join(L[:-1])+f' {j} '+L[-1]
-PART={'de','du','van','der','den','le','al','ur','ul','von'}
+PART={'de','du','van','der','den','le','von'}
+FIRST={'ur','ul','al'}   # Mujeeb Ur Rahman and Shakib Al Hasan go by their first name
 def last(n):
     p=[x for x in n.split() if not re.match(r'^\(\d\)$',x)]
+    if len(p)>2 and p[1].lower() in FIRST: return p[0]
     for i in range(1,len(p)):
         if p[i].lower() in PART: s=' '.join(p[i:]); return s[0].upper()+s[1:] if p[i][0].islower() else s
     return p[-1]
@@ -36,7 +38,8 @@ def last(n):
 
 def pattern_lines(agg_dir=AGG_DIR):
     c=duckdb.connect()
-    for f in ('players','players_meta','batting_scorecard','ball_by_ball','matches'): c.execute(f"create view {f} as select * from '{agg_dir}/{f}.parquet'")
+    for f in ('players','players_meta','matches'): c.execute(f"create view {f} as select * from '{agg_dir}/{f}.parquet'")
+    for f in ('batting_scorecard','ball_by_ball'): c.execute(f"create view {f} as select * from '{agg_dir}/{f}.parquet' where counted")
     Q=lambda s:c.execute(s).fetchall()
     NM={r[0]:r[1] or r[0] for r in Q("select cricsheet_name,display_name from players_meta")}
     shared=collections.Counter(last(NM.get(p,p)) for (p,) in Q("select distinct player from players"))
@@ -97,7 +100,7 @@ def pattern_lines(agg_dir=AGG_DIR):
             a=d[2][0]/d[2][1]; f=d[1][0]/d[1][1]; no=d[2][2]-d[2][1]
             add('Average when chasing',p,(f"{a:.1f} average when chasing, helped by {no} not outs. It's {f:.1f} batting first." if no>=10 else f"{a:.1f} average when chasing, and {f:.1f} batting first."))
     # seasons
-    for y,w,t,nr,tw in Q("select season,count(*) filter(where winner is not null and winner<>'' and coalesce(result,'') not in('tie','no result')),count(*) filter(where result='tie'),count(*) filter(where result='no result'),count(*) filter(where winner=toss_winner and coalesce(result,'') not in('tie','no result')) from matches group by 1 order by 1"):
+    for y,w,t,nr,tw in Q("select season,count(*) filter(where winner is not null and winner<>'' and coalesce(result,'') not in('tie','no result')),count(*) filter(where result='tie'),count(*) filter(where result='no result'),count(*) filter(where winner=toss_winner and coalesce(result,'') not in('tie','no result')) from matches where match_stage<>'league_replayed' group by 1 order by 1"):
         ex=[x for x in[(f'{word(t)} '+('was' if t==1 else 'were')+' tied') if t else '',(f'{word(nr)} '+('was' if nr==1 else 'were')+' washed out') if nr else ''] if x]
         add('Season results',y,f'{w} matches had a winner. {Cap(andl(ex))}.' if ex else f'All {w} matches had a winner.')
         add('Toss',y,f'Toss winners won {tw} of {w} matches')

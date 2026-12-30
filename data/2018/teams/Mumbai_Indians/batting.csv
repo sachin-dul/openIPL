@@ -28,7 +28,7 @@ match_number,opponent,batter,runs,balls,fours,sixes,strike_rate,dismissal
 14,Royal Challengers Bangalore,E Lewis,65,42,6,5,154.76,c Q de Kock b CJ Anderson
 14,Royal Challengers Bangalore,Ishan Kishan,0,1,0,0,0.0,b UT Yadav
 14,Royal Challengers Bangalore,RG Sharma,94,52,10,5,180.77,c CR Woakes b CJ Anderson
-14,Royal Challengers Bangalore,KH Pandya,15,12,1,1,125.0,run out ()
+14,Royal Challengers Bangalore,KH Pandya,15,12,1,1,125.0,"run out (CR Woakes, CJ Anderson)"
 14,Royal Challengers Bangalore,KA Pollard,5,7,0,0,71.43,c AB de Villiers b CR Woakes
 14,Royal Challengers Bangalore,HH Pandya,17,5,1,2,340.0,not out
 14,Royal Challengers Bangalore,MJ McClenaghan,0,0,0,0,0.0,not out
@@ -36,7 +36,7 @@ match_number,opponent,batter,runs,balls,fours,sixes,strike_rate,dismissal
 21,Rajasthan Royals,E Lewis,0,1,0,0,0.0,b DS Kulkarni
 21,Rajasthan Royals,Ishan Kishan,58,42,4,3,138.1,c JC Buttler b DS Kulkarni
 21,Rajasthan Royals,KA Pollard,21,20,1,1,105.0,not out
-21,Rajasthan Royals,RG Sharma,0,1,0,0,0.0,run out ()
+21,Rajasthan Royals,RG Sharma,0,1,0,0,0.0,run out (AM Rahane)
 21,Rajasthan Royals,KH Pandya,7,6,1,0,116.67,c H Klaasen b JC Archer
 21,Rajasthan Royals,HH Pandya,4,2,1,0,200.0,b JC Archer
 21,Rajasthan Royals,MJ McClenaghan,0,1,0,0,0.0,b JC Archer
@@ -58,7 +58,7 @@ match_number,opponent,batter,runs,balls,fours,sixes,strike_rate,dismissal
 27,Chennai Super Kings,HH Pandya,13,8,0,1,162.5,not out
 31,Royal Challengers Bangalore,SA Yadav,9,9,2,0,100.0,lbw b UT Yadav
 31,Royal Challengers Bangalore,Ishan Kishan,0,1,0,0,0.0,b TG Southee
-31,Royal Challengers Bangalore,JP Duminy,23,29,3,0,79.31,run out ()
+31,Royal Challengers Bangalore,JP Duminy,23,29,3,0,79.31,"run out (UT Yadav, Q de Kock)"
 31,Royal Challengers Bangalore,RG Sharma,0,1,0,0,0.0,c Q de Kock b UT Yadav
 31,Royal Challengers Bangalore,KA Pollard,13,13,1,0,100.0,c Q de Kock b Mohammed Siraj
 31,Royal Challengers Bangalore,HH Pandya,50,42,5,1,119.05,c V Kohli b TG Southee

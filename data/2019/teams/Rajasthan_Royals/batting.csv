@@ -1,12 +1,12 @@
 match_number,opponent,batter,runs,balls,fours,sixes,strike_rate,dismissal
 4,Kings XI Punjab,AM Rahane,27,20,4,0,135.0,b R Ashwin
-4,Kings XI Punjab,JC Buttler,69,43,10,2,160.47,run out ()
+4,Kings XI Punjab,JC Buttler,69,43,10,2,160.47,run out (R Ashwin)
 4,Kings XI Punjab,SV Samson,30,25,0,1,120.0,c R Ashwin b SM Curran
 4,Kings XI Punjab,SPD Smith,20,16,1,1,125.0,c KL Rahul b SM Curran
 4,Kings XI Punjab,BA Stokes,6,2,0,1,300.0,c KK Nair b Mujeeb Ur Rahman
 4,Kings XI Punjab,RA Tripathi,1,4,0,0,25.0,c KL Rahul b Mujeeb Ur Rahman
 4,Kings XI Punjab,K Gowtham,3,4,0,0,75.0,c Mohammed Shami b AS Rajpoot
-4,Kings XI Punjab,JC Archer,2,2,0,0,100.0,run out ()
+4,Kings XI Punjab,JC Archer,2,2,0,0,100.0,"run out (N Pooran, Mohammed Shami)"
 4,Kings XI Punjab,JD Unadkat,1,2,0,0,50.0,c & b AS Rajpoot
 4,Kings XI Punjab,S Gopal,1,1,0,0,100.0,not out
 4,Kings XI Punjab,DS Kulkarni,5,3,1,0,166.67,not out
@@ -62,11 +62,11 @@ match_number,opponent,batter,runs,balls,fours,sixes,strike_rate,dismissal
 36,Mumbai Indians,SV Samson,35,19,6,1,184.21,c KA Pollard b RD Chahar
 36,Mumbai Indians,SPD Smith,59,48,5,1,122.92,not out
 36,Mumbai Indians,BA Stokes,0,2,0,0,0.0,b RD Chahar
-36,Mumbai Indians,R Parag,43,29,5,1,148.28,run out ()
+36,Mumbai Indians,R Parag,43,29,5,1,148.28,"run out (BCJ Cutting, HH Pandya)"
 36,Mumbai Indians,AJ Turner,0,1,0,0,0.0,lbw b JJ Bumrah
 36,Mumbai Indians,STR Binny,7,4,1,0,175.0,not out
 40,Delhi Capitals,AM Rahane,105,63,11,3,166.67,not out
-40,Delhi Capitals,SV Samson,0,0,0,0,0.0,run out ()
+40,Delhi Capitals,SV Samson,0,0,0,0,0.0,run out (K Rabada)
 40,Delhi Capitals,SPD Smith,50,32,8,0,156.25,c CH Morris b AR Patel
 40,Delhi Capitals,BA Stokes,8,8,1,0,100.0,c SS Iyer b CH Morris
 40,Delhi Capitals,AJ Turner,0,1,0,0,0.0,c SE Rutherford b I Sharma
@@ -90,7 +90,7 @@ match_number,opponent,batter,runs,balls,fours,sixes,strike_rate,dismissal
 49,Royal Challengers Bangalore,LS Livingstone,11,7,1,1,157.14,not out
 53,Delhi Capitals,AM Rahane,2,4,0,0,50.0,c S Dhawan b I Sharma
 53,Delhi Capitals,LS Livingstone,14,13,1,1,107.69,b I Sharma
-53,Delhi Capitals,SV Samson,5,8,0,0,62.5,run out ()
+53,Delhi Capitals,SV Samson,5,8,0,0,62.5,run out (PP Shaw)
 53,Delhi Capitals,MK Lomror,8,3,2,0,266.67,c RR Pant b I Sharma
 53,Delhi Capitals,S Gopal,12,18,0,0,66.67,st RR Pant b A Mishra
 53,Delhi Capitals,R Parag,50,49,4,2,102.04,c SE Rutherford b TA Boult

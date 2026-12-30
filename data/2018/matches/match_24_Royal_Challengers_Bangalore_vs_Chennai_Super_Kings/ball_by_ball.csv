@@ -116,8 +116,8 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 1,Royal Challengers Bangalore,19,5,Mandeep Singh,SN Thakur,C de Grandhomme,6,0,6,,0,0,0,0,0,False,,,,death
 1,Royal Challengers Bangalore,19,6.wides,Mandeep Singh,SN Thakur,C de Grandhomme,0,1,1,wides,1,0,0,0,0,False,,,,death
 1,Royal Challengers Bangalore,19,6,Mandeep Singh,SN Thakur,C de Grandhomme,0,0,0,,0,0,0,0,0,True,caught,Mandeep Singh,RA Jadeja,death
-1,Royal Challengers Bangalore,20,1,P Negi,DJ Bravo,C de Grandhomme,0,0,0,,0,0,0,0,0,True,run out,C de Grandhomme,,death
-1,Royal Challengers Bangalore,20,2,Washington Sundar,DJ Bravo,P Negi,1,0,1,,0,0,0,0,0,True,run out,P Negi,,death
+1,Royal Challengers Bangalore,20,1,P Negi,DJ Bravo,C de Grandhomme,0,0,0,,0,0,0,0,0,True,run out,C de Grandhomme,MS Dhoni,death
+1,Royal Challengers Bangalore,20,2,Washington Sundar,DJ Bravo,P Negi,1,0,1,,0,0,0,0,0,True,run out,P Negi,"RA Jadeja, MS Dhoni",death
 1,Royal Challengers Bangalore,20,3.wides,UT Yadav,DJ Bravo,Washington Sundar,0,1,1,wides,1,0,0,0,0,False,,,,death
 1,Royal Challengers Bangalore,20,3,UT Yadav,DJ Bravo,Washington Sundar,0,0,0,,0,0,0,0,0,True,caught,UT Yadav,SW Billings,death
 1,Royal Challengers Bangalore,20,4,Washington Sundar,DJ Bravo,Mohammed Siraj,6,0,6,,0,0,0,0,0,False,,,,death
@@ -235,7 +235,7 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Chennai Super Kings,18,2,MS Dhoni,CJ Anderson,AT Rayudu,6,0,6,,0,0,0,0,0,False,,,,death
 2,Chennai Super Kings,18,3,MS Dhoni,CJ Anderson,AT Rayudu,1,0,1,,0,0,0,0,0,False,,,,death
 2,Chennai Super Kings,18,4,AT Rayudu,CJ Anderson,MS Dhoni,4,0,4,,0,0,0,0,0,False,,,,death
-2,Chennai Super Kings,18,5,AT Rayudu,CJ Anderson,MS Dhoni,1,0,1,,0,0,0,0,0,True,run out,AT Rayudu,,death
+2,Chennai Super Kings,18,5,AT Rayudu,CJ Anderson,MS Dhoni,1,0,1,,0,0,0,0,0,True,run out,AT Rayudu,UT Yadav,death
 2,Chennai Super Kings,18,6,DJ Bravo,CJ Anderson,MS Dhoni,1,0,1,,0,0,0,0,0,False,,,,death
 2,Chennai Super Kings,19,1,DJ Bravo,Mohammed Siraj,MS Dhoni,0,0,0,,0,0,0,0,0,False,,,,death
 2,Chennai Super Kings,19,2,DJ Bravo,Mohammed Siraj,MS Dhoni,1,0,1,,0,0,0,0,0,False,,,,death

@@ -41,7 +41,7 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 1,Kings XI Punjab,7,4,SN Khan,S Lamichhane,MA Agarwal,1,0,1,,0,0,0,0,0,False,,,,middle
 1,Kings XI Punjab,7,5,MA Agarwal,S Lamichhane,SN Khan,1,0,1,,0,0,0,0,0,False,,,,middle
 1,Kings XI Punjab,7,6,SN Khan,S Lamichhane,MA Agarwal,1,0,1,,0,0,0,0,0,False,,,,middle
-1,Kings XI Punjab,8,1,SN Khan,HV Patel,MA Agarwal,0,0,0,,0,0,0,0,0,True,run out,MA Agarwal,,middle
+1,Kings XI Punjab,8,1,SN Khan,HV Patel,MA Agarwal,0,0,0,,0,0,0,0,0,True,run out,MA Agarwal,S Dhawan,middle
 1,Kings XI Punjab,8,2,SN Khan,HV Patel,DA Miller,1,0,1,,0,0,0,0,0,False,,,,middle
 1,Kings XI Punjab,8,3,DA Miller,HV Patel,SN Khan,0,0,0,,0,0,0,0,0,False,,,,middle
 1,Kings XI Punjab,8,4.wides,DA Miller,HV Patel,SN Khan,0,5,5,wides,5,0,0,0,0,False,,,,middle
@@ -120,7 +120,7 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 1,Kings XI Punjab,20,1,M Ashwin,K Rabada,Mandeep Singh,0,0,0,,0,0,0,0,0,True,caught,M Ashwin,Avesh Khan,death
 1,Kings XI Punjab,20,2,Mandeep Singh,K Rabada,Mohammed Shami,2,0,2,,0,0,0,0,0,False,,,,death
 1,Kings XI Punjab,20,3,Mandeep Singh,K Rabada,Mohammed Shami,1,0,1,,0,0,0,0,0,False,,,,death
-1,Kings XI Punjab,20,4,Mohammed Shami,K Rabada,Mandeep Singh,0,0,0,,0,0,0,0,0,True,run out,Mohammed Shami,,death
+1,Kings XI Punjab,20,4,Mohammed Shami,K Rabada,Mandeep Singh,0,0,0,,0,0,0,0,0,True,run out,Mohammed Shami,K Rabada,death
 1,Kings XI Punjab,20,5,Mandeep Singh,K Rabada,Mujeeb Ur Rahman,4,0,4,,0,0,0,0,0,False,,,,death
 1,Kings XI Punjab,20,6,Mandeep Singh,K Rabada,Mujeeb Ur Rahman,6,0,6,,0,0,0,0,0,False,,,,death
 2,Delhi Capitals,1,1,PP Shaw,R Ashwin,S Dhawan,0,0,0,,0,0,0,0,0,True,caught,PP Shaw,KL Rahul,powerplay
@@ -227,7 +227,7 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Delhi Capitals,17,2,CA Ingram,Mohammed Shami,RR Pant,1,0,1,,0,0,0,0,0,False,,,,death
 2,Delhi Capitals,17,3,RR Pant,Mohammed Shami,CA Ingram,6,0,6,,0,0,0,0,0,False,,,,death
 2,Delhi Capitals,17,4,RR Pant,Mohammed Shami,CA Ingram,0,0,0,,0,0,0,0,0,True,bowled,RR Pant,,death
-2,Delhi Capitals,17,5,CH Morris,Mohammed Shami,CA Ingram,0,0,0,,0,0,0,0,0,True,run out,CH Morris,,death
+2,Delhi Capitals,17,5,CH Morris,Mohammed Shami,CA Ingram,0,0,0,,0,0,0,0,0,True,run out,CH Morris,R Ashwin,death
 2,Delhi Capitals,17,6,CA Ingram,Mohammed Shami,GH Vihari,0,0,0,,0,0,0,0,0,False,,,,death
 2,Delhi Capitals,18,1,GH Vihari,SM Curran,CA Ingram,1,0,1,,0,0,0,0,0,False,,,,death
 2,Delhi Capitals,18,2,CA Ingram,SM Curran,GH Vihari,1,0,1,,0,0,0,0,0,False,,,,death

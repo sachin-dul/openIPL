@@ -11,7 +11,8 @@ Pipeline (each step independent / cached / re-runnable):
      player ID) for the English Wikipedia label and `P1477` birth name. Prefer
      label, else Latin birth name, else None. Cached to data/wikidata_cache.json.
   3. Apply manual overrides from data/player_aliases.csv (cricsheet_id, full_name)
-     — last write wins.
+     — last write wins. data/player_country_overrides.csv and data/player_styles.csv
+     do the same for countries and for batting and bowling styles.
 
 Outputs:
 
@@ -42,6 +43,8 @@ from pathlib import Path
 import pandas as pd
 import requests
 
+from officials import add_new_officials
+
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA_DIR = ROOT / "data"
@@ -53,6 +56,7 @@ WIKIDATA_BIRTH_CACHE = DATA_DIR / "wikidata_birth_country_cache.json"
 WIKIPEDIA_CACHE = DATA_DIR / "wikipedia_cache.json"
 ALIASES_CSV = DATA_DIR / "player_aliases.csv"
 COUNTRY_OVERRIDES_CSV = DATA_DIR / "player_country_overrides.csv"
+STYLES_CSV = DATA_DIR / "player_styles.csv"
 INDIA_QID = "Q668"
 
 # Cricket-context country grouping: collapse historical Indian states into
@@ -98,7 +102,7 @@ QID_TO_COUNTRY = {
 SPARQL_ENDPOINT = "https://query.wikidata.org/sparql"
 WIKIDATA_API = "https://www.wikidata.org/w/api.php"
 WIKIPEDIA_API = "https://en.wikipedia.org/w/api.php"
-SPARQL_USER_AGENT = "openIPL-name-normalizer/1.0 (https://github.com/sachinmb/openIPL; mbsachin97@gmail.com)"
+SPARQL_USER_AGENT = "cricket-name-lookup/1.0"
 SPARQL_BATCH_SIZE = 400
 WBGETENTITIES_BATCH_SIZE = 50
 WIKIPEDIA_SLEEP = 0.25
@@ -153,7 +157,7 @@ def join_cricsheet(registry: pd.DataFrame, people_path: Path) -> pd.DataFrame:
         people_path,
         usecols=[
             "identifier", "name", "unique_name",
-            "key_cricinfo", "key_cricbuzz", "key_bcci",
+            "key_cricinfo", "key_cricinfo_2", "key_cricbuzz", "key_bcci",
         ],
         dtype=str,
     )
@@ -206,9 +210,10 @@ def sparql_query(cricinfo_ids: list[str]) -> dict[str, dict]:
 def enrich_wikidata(merged: pd.DataFrame, refresh_cache: bool) -> pd.DataFrame:
     cache = {} if refresh_cache else load_wikidata_cache()
     # Identify cricinfo IDs we haven't queried yet (or refresh-all).
-    have_cricinfo = merged[merged["key_cricinfo"].notna()]["key_cricinfo"].unique().tolist()
+    # A few people have two, and the register can list either one first.
+    have_cricinfo = pd.concat([merged["key_cricinfo"], merged["key_cricinfo_2"]]).dropna().unique().tolist()
     to_query = [cid for cid in have_cricinfo if cid not in cache]
-    print(f"Wikidata: {len(have_cricinfo)} players have cricinfo IDs, "
+    print(f"Wikidata: {len(have_cricinfo)} cricinfo IDs, "
           f"{len(cache)} cached, {len(to_query)} to query")
 
     for i in range(0, len(to_query), SPARQL_BATCH_SIZE):
@@ -257,7 +262,10 @@ def enrich_wikidata(merged: pd.DataFrame, refresh_cache: bool) -> pd.DataFrame:
             return birth, "wikidata:birth_name", entry.get("wikidata_id")
         return None, None, entry.get("wikidata_id")
 
-    triples = merged["key_cricinfo"].map(best)
+    triples = [
+        max(best(first), best(second), key=lambda found: found[0] is not None)
+        for first, second in zip(merged["key_cricinfo"], merged["key_cricinfo_2"])
+    ]
     merged["full_name"] = [t[0] for t in triples]
     merged["full_name_source"] = [t[1] for t in triples]
     merged["wikidata_id"] = [t[2] for t in triples]
@@ -384,6 +392,12 @@ def clean_wikitext_value(s: str) -> str:
     """Strip templates ({{efn|...}}, {{cite|...}}), wiki links, HTML tags, refs."""
     s = re.sub(r"<ref[^>]*?/>", "", s, flags=re.IGNORECASE)
     s = re.sub(r"<ref[^>]*?>.*?</ref>", "", s, flags=re.IGNORECASE | re.DOTALL)
+    # {{ubl|Right-arm medium|Right-arm off break}} is a list of styles, so keep it.
+    # Links go first because they have a bar of their own.
+    s = re.sub(r"\[\[[^\[\]|]*\|([^\[\]]+)\]\]", r"\1", s)
+    s = re.sub(r"\{\{\s*(?:ubl|unbulleted list|plainlist)\s*\|([^{}]*)\}\}",
+               lambda m: ", ".join(p.strip() for p in m[1].split("|") if p.strip()),
+               s, flags=re.IGNORECASE)
     # Iteratively strip non-nested {{...}} until stable
     prev = None
     while prev != s:
@@ -419,9 +433,13 @@ _PACE_KEYS = ("fast", "medium", "pace", "seam", "swing")
 
 
 def classify_bowling(style: str | None) -> str | None:
+    """"pace", "spin" or None. Of two styles, the first listed is the main one."""
     if not style:
         return None
     s = style.lower()
+    first = s.split(",")[0]
+    if first != s:
+        return classify_bowling(first) or classify_bowling(s[len(first) + 1:])
     if any(k in s for k in _SPIN_KEYS):
         return "spin"
     if any(k in s for k in _PACE_KEYS):
@@ -537,6 +555,18 @@ def enrich_bowling_style(merged: pd.DataFrame, refresh_cache: bool) -> pd.DataFr
                 f"LHB={sum(1 for v in cache.values() if v.get('batting_hand') == 'LHB')})"
             )
         time.sleep(WIKIPEDIA_SLEEP)
+
+    # Work the styles out again from the saved wikitext, so a better cleaner
+    # reaches players fetched before it.
+    for entry in cache.values():
+        for raw, style, kind, classify in (
+            ("bowling_raw", "bowling_style", "bowling_kind", classify_bowling),
+            ("batting_raw", "batting_style", "batting_hand", classify_batting_hand),
+        ):
+            if entry.get(raw):
+                entry[style] = clean_wikitext_value(entry[raw]) or None
+                entry[kind] = classify(entry[style])
+    save_wikipedia_cache(cache)
 
     def lookup(qid):
         if not isinstance(qid, str):
@@ -1034,6 +1064,28 @@ def apply_aliases(merged: pd.DataFrame) -> pd.DataFrame:
     return merged
 
 
+def apply_styles(merged: pd.DataFrame) -> pd.DataFrame:
+    """Batting and bowling styles for players whose Wikipedia page has none.
+
+    CSV schema: cricsheet_id,batting_style,bowling_style,source. Only fills
+    blanks, so a style that turns up on Wikipedia later takes over."""
+    if not STYLES_CSV.exists():
+        return merged
+    by_id = pd.read_csv(STYLES_CSV, dtype=str).set_index("cricsheet_id")
+    filled = 0
+    for style, kind, classify in (
+        ("batting_style", "batting_hand", classify_batting_hand),
+        ("bowling_style", "bowling_kind", classify_bowling),
+    ):
+        blank = merged[kind].isna()
+        found = merged.loc[blank, "cricsheet_id"].map(by_id[style]).dropna()
+        merged.loc[found.index, style] = found
+        merged.loc[found.index, kind] = found.map(classify)
+        filled += len(found)
+    print(f"Filled {filled} styles from {STYLES_CSV.name}")
+    return merged
+
+
 def apply_country_overrides(merged: pd.DataFrame) -> pd.DataFrame:
     """Manual country/nationality corrections for the small tail of players
     where the Wikidata pipeline picks the wrong P19→P17 birthplace. CSV
@@ -1066,7 +1118,7 @@ _STATS_ROLE_MAP = {
 
 def enrich_role(merged: pd.DataFrame) -> pd.DataFrame:
     """Resolve a single normalized `role` per player.
-    Preference: Wikipedia infobox `role` (classify_role) > per-season players.parquet
+    Preference: Wikipedia infobox `role` (classify_role) > per-season players.csv
     role (collector heuristic, capitalized). Wicket-keeper is only detectable
     from Wikipedia."""
     wiki = merged.get("role_wiki")
@@ -1074,10 +1126,10 @@ def enrich_role(merged: pd.DataFrame) -> pd.DataFrame:
         merged["role_wiki"] = None
         wiki = merged["role_wiki"]
 
-    stats_path = DATA_DIR / "aggregated" / "players.parquet"
+    seasons = sorted(DATA_DIR.glob("20*/players.csv"))
     stats_role: dict[str, str] = {}
-    if stats_path.exists():
-        pl = pd.read_parquet(stats_path, columns=["player", "role", "matches"])
+    if seasons:
+        pl = pd.concat(pd.read_csv(f, usecols=["player", "role", "matches"]) for f in seasons)
         pl = pl[pl["player"].notna() & pl["role"].notna()]
         # Pick the dominant role per player (most matches). Falls back to mode.
         agg = (
@@ -1094,7 +1146,7 @@ def enrich_role(merged: pd.DataFrame) -> pd.DataFrame:
         w = row.get("role_wiki")
         if isinstance(w, str) and w:
             return w
-        name = row.get("cricsheet_name")
+        name = row.get("registry_name")
         if isinstance(name, str) and name in stats_role:
             return stats_role[name]
         return None
@@ -1104,6 +1156,10 @@ def enrich_role(merged: pd.DataFrame) -> pd.DataFrame:
 
 
 def finalize(merged: pd.DataFrame) -> pd.DataFrame:
+    # Every table is keyed on the spelling in our own scorecards, one per person
+    # (PLAYER_NAMES in parser.py sees to that). The register's own spelling
+    # differs for a few, so all three name columns carry ours and any join works.
+    merged["unique_name"] = merged["cricsheet_name"] = merged["registry_name"]
     # display_name preference: full_name > unique_name > registry_name
     merged["display_name"] = (
         merged["full_name"]
@@ -1156,6 +1212,7 @@ def main():
         merged = enrich_wikidata(merged, refresh_cache=args.refresh_wikidata)
         wd_hits = merged["full_name"].notna().sum()
         print(f"Wikidata: {wd_hits}/{len(merged)} have a full name")
+        add_new_officials(pd.read_csv(people_path, dtype=str), sparql_query)
 
     merged = apply_aliases(merged)
 
@@ -1168,6 +1225,8 @@ def main():
         merged = enrich_bowling_style(merged, refresh_cache=args.refresh_wiki)
         wk_hits = merged["bowling_kind"].notna().sum()
         print(f"Wikipedia infobox: {wk_hits}/{len(merged)} have a bowling_kind")
+
+    merged = apply_styles(merged)
 
     if args.skip_nationality:
         merged["nationality"] = "Indian"  # safe default — preserves column schema

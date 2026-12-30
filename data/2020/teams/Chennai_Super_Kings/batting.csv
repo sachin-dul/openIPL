@@ -17,12 +17,12 @@ match_number,opponent,batter,runs,balls,fours,sixes,strike_rate,dismissal
 7,Delhi Capitals,M Vijay,10,15,1,0,66.67,c K Rabada b A Nortje
 7,Delhi Capitals,SR Watson,14,16,1,1,87.5,c SO Hetmyer b AR Patel
 7,Delhi Capitals,F du Plessis,43,35,4,0,122.86,c RR Pant b K Rabada
-7,Delhi Capitals,RD Gaikwad,5,10,0,0,50.0,run out ()
+7,Delhi Capitals,RD Gaikwad,5,10,0,0,50.0,"run out (RR Pant, AR Patel)"
 7,Delhi Capitals,KM Jadhav,26,21,3,0,123.81,lbw b A Nortje
 7,Delhi Capitals,MS Dhoni,15,12,2,0,125.0,c RR Pant b K Rabada
 7,Delhi Capitals,RA Jadeja,12,9,1,0,133.33,c A Mishra b K Rabada
 7,Delhi Capitals,SM Curran,1,2,0,0,50.0,not out
-14,Sunrisers Hyderabad,F du Plessis,22,19,4,0,115.79,run out ()
+14,Sunrisers Hyderabad,F du Plessis,22,19,4,0,115.79,"run out (PK Garg, JM Bairstow)"
 14,Sunrisers Hyderabad,SR Watson,1,6,0,0,16.67,b B Kumar
 14,Sunrisers Hyderabad,AT Rayudu,8,9,1,0,88.89,b T Natarajan
 14,Sunrisers Hyderabad,KM Jadhav,3,10,0,0,30.0,c DA Warner b Abdul Samad
@@ -41,7 +41,7 @@ match_number,opponent,batter,runs,balls,fours,sixes,strike_rate,dismissal
 25,Royal Challengers Bangalore,SR Watson,14,18,3,0,77.78,b Washington Sundar
 25,Royal Challengers Bangalore,F du Plessis,8,10,0,0,80.0,c CH Morris b Washington Sundar
 25,Royal Challengers Bangalore,AT Rayudu,42,40,4,0,105.0,b I Udana
-25,Royal Challengers Bangalore,N Jagadeesan,33,28,4,0,117.86,run out ()
+25,Royal Challengers Bangalore,N Jagadeesan,33,28,4,0,117.86,run out (CH Morris)
 25,Royal Challengers Bangalore,MS Dhoni,10,6,0,1,166.67,c Gurkeerat Singh b YS Chahal
 25,Royal Challengers Bangalore,SM Curran,0,1,0,0,0.0,c AB de Villiers b CH Morris
 25,Royal Challengers Bangalore,RA Jadeja,7,6,1,0,116.67,c Gurkeerat Singh b CH Morris
@@ -66,7 +66,7 @@ match_number,opponent,batter,runs,balls,fours,sixes,strike_rate,dismissal
 37,Rajasthan Royals,F du Plessis,10,9,1,0,111.11,c JC Buttler b JC Archer
 37,Rajasthan Royals,SR Watson,8,3,2,0,266.67,c R Tewatia b Kartik Tyagi
 37,Rajasthan Royals,AT Rayudu,13,19,2,0,68.42,c SV Samson b R Tewatia
-37,Rajasthan Royals,MS Dhoni,28,28,2,0,100.0,run out ()
+37,Rajasthan Royals,MS Dhoni,28,28,2,0,100.0,"run out (JC Archer, SV Samson)"
 37,Rajasthan Royals,RA Jadeja,35,30,4,0,116.67,not out
 37,Rajasthan Royals,KM Jadhav,4,7,0,0,57.14,not out
 41,Mumbai Indians,RD Gaikwad,0,5,0,0,0.0,lbw b TA Boult

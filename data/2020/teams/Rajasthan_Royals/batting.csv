@@ -2,7 +2,7 @@ match_number,opponent,batter,runs,balls,fours,sixes,strike_rate,dismissal
 4,Chennai Super Kings,YBK Jaiswal,6,6,1,0,100.0,c & b DL Chahar
 4,Chennai Super Kings,SPD Smith,69,47,4,4,146.81,c KM Jadhav b SM Curran
 4,Chennai Super Kings,SV Samson,74,32,1,9,231.25,c DL Chahar b L Ngidi
-4,Chennai Super Kings,DA Miller,0,0,0,0,0.0,run out ()
+4,Chennai Super Kings,DA Miller,0,0,0,0,0.0,"run out (RD Gaikwad, KM Jadhav)"
 4,Chennai Super Kings,RV Uthappa,5,9,0,0,55.56,c F du Plessis b PP Chawla
 4,Chennai Super Kings,R Tewatia,10,8,1,0,125.0,lbw b SM Curran
 4,Chennai Super Kings,R Parag,6,4,1,0,150.0,c MS Dhoni b SM Curran
@@ -58,7 +58,7 @@ match_number,opponent,batter,runs,balls,fours,sixes,strike_rate,dismissal
 23,Delhi Capitals,VR Aaron,1,2,0,0,50.0,c RR Pant b K Rabada
 26,Sunrisers Hyderabad,BA Stokes,5,6,1,0,83.33,b KK Ahmed
 26,Sunrisers Hyderabad,JC Buttler,16,13,1,1,123.08,c JM Bairstow b KK Ahmed
-26,Sunrisers Hyderabad,SPD Smith,5,6,0,0,83.33,run out ()
+26,Sunrisers Hyderabad,SPD Smith,5,6,0,0,83.33,"run out (V Shankar, T Natarajan)"
 26,Sunrisers Hyderabad,SV Samson,26,25,3,0,104.0,c JM Bairstow b Rashid Khan
 26,Sunrisers Hyderabad,RV Uthappa,18,15,1,1,120.0,lbw b Rashid Khan
 26,Sunrisers Hyderabad,R Parag,42,26,2,2,161.54,not out
@@ -68,7 +68,7 @@ match_number,opponent,batter,runs,balls,fours,sixes,strike_rate,dismissal
 30,Delhi Capitals,SPD Smith,1,4,0,0,25.0,c & b R Ashwin
 30,Delhi Capitals,SV Samson,25,18,0,2,138.89,b AR Patel
 30,Delhi Capitals,RV Uthappa,32,27,3,1,118.52,b A Nortje
-30,Delhi Capitals,R Parag,1,2,0,0,50.0,run out ()
+30,Delhi Capitals,R Parag,1,2,0,0,50.0,run out (AR Patel)
 30,Delhi Capitals,R Tewatia,14,18,1,0,77.78,not out
 30,Delhi Capitals,JC Archer,1,4,0,0,25.0,c AM Rahane b K Rabada
 30,Delhi Capitals,S Gopal,6,4,1,0,150.0,c Lalit Yadav b TU Deshpande
@@ -84,7 +84,7 @@ match_number,opponent,batter,runs,balls,fours,sixes,strike_rate,dismissal
 37,Chennai Super Kings,SV Samson,0,3,0,0,0.0,c MS Dhoni b DL Chahar
 37,Chennai Super Kings,SPD Smith,26,34,2,0,76.47,not out
 37,Chennai Super Kings,JC Buttler,70,48,7,2,145.83,not out
-40,Sunrisers Hyderabad,RV Uthappa,19,13,2,1,146.15,run out ()
+40,Sunrisers Hyderabad,RV Uthappa,19,13,2,1,146.15,run out (JO Holder)
 40,Sunrisers Hyderabad,BA Stokes,30,32,2,0,93.75,b Rashid Khan
 40,Sunrisers Hyderabad,SV Samson,36,26,3,1,138.46,b JO Holder
 40,Sunrisers Hyderabad,JC Buttler,9,12,0,0,75.0,c S Nadeem b V Shankar
@@ -98,7 +98,7 @@ match_number,opponent,batter,runs,balls,fours,sixes,strike_rate,dismissal
 45,Mumbai Indians,SV Samson,54,31,4,3,174.19,not out
 50,Kings XI Punjab,RV Uthappa,30,23,1,2,130.43,c N Pooran b M Ashwin
 50,Kings XI Punjab,BA Stokes,50,26,6,3,192.31,c DJ Hooda b CJ Jordan
-50,Kings XI Punjab,SV Samson,48,25,4,3,192.0,run out ()
+50,Kings XI Punjab,SV Samson,48,25,4,3,192.0,run out (J Suchith)
 50,Kings XI Punjab,SPD Smith,31,20,5,0,155.0,not out
 50,Kings XI Punjab,JC Buttler,22,11,1,2,200.0,not out
 54,Kolkata Knight Riders,RV Uthappa,6,2,0,1,300.0,c KL Nagarkoti b PJ Cummins

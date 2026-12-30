@@ -59,9 +59,29 @@ WICKET_EXCLUDE = (
 )
 
 
+# A ground that was renamed counts once, under the name it has now. The same list
+# is RENAMED in web/src/lib/venues.ts.
+GROUND_TODAY = """CASE m.venue
+            WHEN 'Feroz Shah Kotla, Delhi' THEN 'Arun Jaitley Stadium, Delhi'
+            WHEN 'Sardar Patel Stadium, Ahmedabad' THEN 'Narendra Modi Stadium, Ahmedabad'
+            WHEN 'Subrata Roy Sahara Stadium, Pune' THEN 'Maharashtra Cricket Association Stadium, Pune'
+            ELSE m.venue END"""
+
+# Someone who retires hurt can come back, so it isn't a dismissal.
+NOT_OUT = "COALESCE(dismissal, 'not out') IN ('not out', 'retired hurt')"
+
+# A batter faces a no-ball but not a wide. An over needs six balls that are neither.
+FACED = "CASE WHEN COALESCE({0}wides, 0) = 0 THEN 1 ELSE 0 END"
+
+
 def _src(name: str) -> str:
     """Forward-slash absolute path string for DuckDB's read_parquet()."""
     return str(AGG_DIR / f"{name}.parquet").replace("\\", "/")
+
+
+def counted(name: str) -> str:
+    """A match table without the 2025 match that was called off and replayed."""
+    return f"(SELECT * FROM '{_src(name)}' WHERE counted)"
 
 
 def write_table(con: duckdb.DuckDBPyConnection, name: str, sql: str) -> tuple[int, int]:
@@ -85,17 +105,17 @@ def build_career_bat(con):
           CAST(SUM(runs) AS BIGINT)  AS runs,
           CAST(SUM(balls) AS BIGINT) AS balls,
           CAST(COUNT(*) AS BIGINT)   AS innings,
-          CAST(SUM(CASE WHEN dismissal IS NULL OR dismissal = 'not out' THEN 0 ELSE 1 END) AS BIGINT) AS outs,
+          CAST(SUM(CASE WHEN {NOT_OUT} THEN 0 ELSE 1 END) AS BIGINT) AS outs,
           CAST(SUM(CASE WHEN runs >= 50 AND runs < 100 THEN 1 ELSE 0 END) AS BIGINT) AS fifties,
           CAST(SUM(CASE WHEN runs >= 100 THEN 1 ELSE 0 END) AS BIGINT)           AS hundreds,
           CAST(COALESCE(MAX(runs), 0) AS BIGINT) AS hs,
           CAST(SUM(fours) AS BIGINT)             AS fours,
           CAST(SUM(sixes) AS BIGINT)             AS sixes,
           CAST(SUM(runs) AS DOUBLE) /
-            NULLIF(SUM(CASE WHEN dismissal IS NULL OR dismissal = 'not out' THEN 0 ELSE 1 END), 0)
+            NULLIF(SUM(CASE WHEN {NOT_OUT} THEN 0 ELSE 1 END), 0)
             AS avg,
           100.0 * SUM(runs) / NULLIF(SUM(balls), 0) AS sr
-        FROM '{_src("batting_scorecard")}'
+        FROM {counted("batting_scorecard")}
         WHERE batter IS NOT NULL
         GROUP BY batter
         """,
@@ -117,7 +137,7 @@ def build_career_bowl(con):
             CAST(SUM(wickets) AS BIGINT) AS wickets,
             CAST(SUM(runs) AS BIGINT)    AS runs,
             SUM(FLOOR(overs)) + (SUM(overs - FLOOR(overs)) * 10) / 6 AS overs
-          FROM '{_src("bowling_scorecard")}'
+          FROM {counted("bowling_scorecard")}
           WHERE bowler IS NOT NULL
           GROUP BY bowler
         ),
@@ -126,7 +146,7 @@ def build_career_bowl(con):
             bowler AS player,
             CAST(SUM(CASE WHEN batter_runs = 4 THEN 1 ELSE 0 END) AS BIGINT) AS fours_conceded,
             CAST(SUM(CASE WHEN batter_runs = 6 THEN 1 ELSE 0 END) AS BIGINT) AS sixes_conceded
-          FROM '{_src("ball_by_ball")}'
+          FROM {counted("ball_by_ball")}
           WHERE bowler IS NOT NULL
           GROUP BY bowler
         )
@@ -161,7 +181,7 @@ def build_season_bat(con):
             sixes,
             dismissal,
             MAX(runs) OVER (PARTITION BY batter, season) AS season_max
-          FROM '{_src("batting_scorecard")}'
+          FROM {counted("batting_scorecard")}
           WHERE batter IS NOT NULL
         )
         SELECT
@@ -171,17 +191,17 @@ def build_season_bat(con):
           CAST(SUM(runs) AS BIGINT)  AS runs,
           CAST(MAX(runs) AS BIGINT)  AS hs,
           CAST(MAX(CASE WHEN runs = season_max
-                        AND (dismissal IS NULL OR dismissal = 'not out')
+                        AND {NOT_OUT}
                    THEN 1 ELSE 0 END) AS BIGINT) AS hs_not_out,
           CAST(COUNT(*) AS BIGINT)   AS innings,
-          CAST(SUM(CASE WHEN dismissal IS NULL OR dismissal = 'not out' THEN 0 ELSE 1 END) AS BIGINT) AS outs,
+          CAST(SUM(CASE WHEN {NOT_OUT} THEN 0 ELSE 1 END) AS BIGINT) AS outs,
           CAST(SUM(balls) AS BIGINT) AS balls,
           CAST(SUM(CASE WHEN runs >= 50 AND runs < 100 THEN 1 ELSE 0 END) AS BIGINT) AS fifties,
           CAST(SUM(CASE WHEN runs >= 100 THEN 1 ELSE 0 END) AS BIGINT) AS hundreds,
           CAST(SUM(fours) AS BIGINT) AS fours,
           CAST(SUM(sixes) AS BIGINT) AS sixes,
           CAST(SUM(runs) AS DOUBLE) /
-            NULLIF(SUM(CASE WHEN dismissal IS NULL OR dismissal = 'not out' THEN 0 ELSE 1 END), 0)
+            NULLIF(SUM(CASE WHEN {NOT_OUT} THEN 0 ELSE 1 END), 0)
             AS avg,
           100.0 * SUM(runs) / NULLIF(SUM(balls), 0) AS sr
         FROM bs
@@ -204,7 +224,7 @@ def build_orange_caps(con):
             batter,
             CAST(SUM(runs) AS BIGINT) AS runs,
             ROW_NUMBER() OVER (PARTITION BY season ORDER BY SUM(runs) DESC) AS rk
-          FROM '{_src("batting_scorecard")}'
+          FROM {counted("batting_scorecard")}
           WHERE batter IS NOT NULL
           GROUP BY season, batter
         )
@@ -222,8 +242,8 @@ def build_dismissals(con):
           player_out AS player,
           wicket_kind,
           CAST(COUNT(*) AS BIGINT) AS n
-        FROM '{_src("ball_by_ball")}'
-        WHERE player_out IS NOT NULL AND wicket_kind IS NOT NULL
+        FROM {counted("ball_by_ball")}
+        WHERE player_out IS NOT NULL AND is_wicket
         GROUP BY player_out, wicket_kind
         """,
     )
@@ -238,10 +258,10 @@ def build_venues(con):
           b.batter AS player,
           m.venue,
           CAST(SUM(b.batter_runs) AS BIGINT) AS runs,
-          CAST(SUM(CASE WHEN COALESCE(b.wides,0)=0 AND COALESCE(b.noballs,0)=0 THEN 1 ELSE 0 END) AS BIGINT) AS balls,
+          CAST(SUM({FACED.format("b.")}) AS BIGINT) AS balls,
           100.0 * SUM(b.batter_runs) /
-            NULLIF(SUM(CASE WHEN COALESCE(b.wides,0)=0 AND COALESCE(b.noballs,0)=0 THEN 1 ELSE 0 END), 0) AS sr
-        FROM '{_src("ball_by_ball")}' b
+            NULLIF(SUM({FACED.format("b.")}), 0) AS sr
+        FROM {counted("ball_by_ball")} b
         JOIN '{_src("matches")}' m
           ON b.season = m.season AND b.match_number = m.match_number
         WHERE b.batter IS NOT NULL AND m.venue IS NOT NULL
@@ -258,12 +278,12 @@ def build_matchups(con):
         SELECT
           batter,
           bowler,
-          CAST(SUM(CASE WHEN COALESCE(wides,0)=0 AND COALESCE(noballs,0)=0 THEN 1 ELSE 0 END) AS BIGINT) AS balls,
+          CAST(SUM({FACED.format("")}) AS BIGINT) AS balls,
           CAST(SUM(batter_runs) AS BIGINT) AS runs,
           CAST(SUM(CASE WHEN is_wicket AND {WICKET_EXCLUDE} THEN 1 ELSE 0 END) AS BIGINT) AS outs,
           100.0 * SUM(batter_runs) /
-            NULLIF(SUM(CASE WHEN COALESCE(wides,0)=0 AND COALESCE(noballs,0)=0 THEN 1 ELSE 0 END), 0) AS sr
-        FROM '{_src("ball_by_ball")}'
+            NULLIF(SUM({FACED.format("")}), 0) AS sr
+        FROM {counted("ball_by_ball")}
         WHERE batter IS NOT NULL AND bowler IS NOT NULL
         GROUP BY batter, bowler
         """,
@@ -293,8 +313,8 @@ def build_skill_profile(con):
               WHEN LOWER(pm.bowling_style) LIKE '%right%' THEN 'RH'
               ELSE 'unknown'
             END AS bowling_hand,
-            (COALESCE(bbb.wides, 0) = 0 AND COALESCE(bbb.noballs, 0) = 0)::INT AS legal
-          FROM '{_src("ball_by_ball")}' bbb
+            {FACED.format("bbb.")} AS faced
+          FROM {counted("ball_by_ball")} bbb
           LEFT JOIN '{_src("players_meta")}' pm
             ON pm.unique_name = bbb.bowler
           WHERE bbb.batter IS NOT NULL
@@ -304,47 +324,47 @@ def build_skill_profile(con):
         FROM (
           SELECT batter AS player, 'pace' AS axis,
                  CAST(SUM(batter_runs) AS BIGINT) AS runs,
-                 CAST(SUM(legal) AS BIGINT)       AS balls
+                 CAST(SUM(faced) AS BIGINT)       AS balls
           FROM bbb WHERE bowling_kind = 'pace' GROUP BY batter
           UNION ALL
           SELECT batter, 'spin',
                  CAST(SUM(batter_runs) AS BIGINT),
-                 CAST(SUM(legal) AS BIGINT)
+                 CAST(SUM(faced) AS BIGINT)
           FROM bbb WHERE bowling_kind = 'spin' GROUP BY batter
           UNION ALL
           SELECT batter, 'pp',
                  CAST(SUM(batter_runs) AS BIGINT),
-                 CAST(SUM(legal) AS BIGINT)
+                 CAST(SUM(faced) AS BIGINT)
           FROM bbb WHERE phase = 'powerplay' GROUP BY batter
           UNION ALL
           SELECT batter, 'mid',
                  CAST(SUM(batter_runs) AS BIGINT),
-                 CAST(SUM(legal) AS BIGINT)
+                 CAST(SUM(faced) AS BIGINT)
           FROM bbb WHERE phase = 'middle' GROUP BY batter
           UNION ALL
           SELECT batter, 'death',
                  CAST(SUM(batter_runs) AS BIGINT),
-                 CAST(SUM(legal) AS BIGINT)
+                 CAST(SUM(faced) AS BIGINT)
           FROM bbb WHERE phase = 'death' GROUP BY batter
           UNION ALL
           SELECT batter, 'lh_pace',
                  CAST(SUM(batter_runs) AS BIGINT),
-                 CAST(SUM(legal) AS BIGINT)
+                 CAST(SUM(faced) AS BIGINT)
           FROM bbb WHERE bowling_kind = 'pace' AND bowling_hand = 'LH' GROUP BY batter
           UNION ALL
           SELECT batter, 'rh_pace',
                  CAST(SUM(batter_runs) AS BIGINT),
-                 CAST(SUM(legal) AS BIGINT)
+                 CAST(SUM(faced) AS BIGINT)
           FROM bbb WHERE bowling_kind = 'pace' AND bowling_hand = 'RH' GROUP BY batter
           UNION ALL
           SELECT batter, 'lh_spin',
                  CAST(SUM(batter_runs) AS BIGINT),
-                 CAST(SUM(legal) AS BIGINT)
+                 CAST(SUM(faced) AS BIGINT)
           FROM bbb WHERE bowling_kind = 'spin' AND bowling_hand = 'LH' GROUP BY batter
           UNION ALL
           SELECT batter, 'rh_spin',
                  CAST(SUM(batter_runs) AS BIGINT),
-                 CAST(SUM(legal) AS BIGINT)
+                 CAST(SUM(faced) AS BIGINT)
           FROM bbb WHERE bowling_kind = 'spin' AND bowling_hand = 'RH' GROUP BY batter
         )
         WHERE balls > 0
@@ -370,7 +390,7 @@ def build_season_bowl(con):
             runs,
             wickets,
             MAX(wickets) OVER (PARTITION BY bowler, season) AS season_max_w
-          FROM '{_src("bowling_scorecard")}'
+          FROM {counted("bowling_scorecard")}
           WHERE bowler IS NOT NULL
         ),
         agg AS (
@@ -412,7 +432,7 @@ def build_wicket_types(con):
           bowler AS player,
           LOWER(wicket_kind) AS wicket_kind,
           CAST(COUNT(*) AS BIGINT) AS n
-        FROM '{_src("ball_by_ball")}'
+        FROM {counted("ball_by_ball")}
         WHERE bowler IS NOT NULL AND is_wicket
           AND wicket_kind IS NOT NULL
           AND {WICKET_EXCLUDE}
@@ -436,7 +456,7 @@ def build_bowl_skill_profile(con):
             (COALESCE(bbb.wides, 0) = 0 AND COALESCE(bbb.noballs, 0) = 0)::INT AS legal,
             bbb.phase,
             COALESCE(pm.batting_hand, 'unknown') AS bat_hand
-          FROM '{_src("ball_by_ball")}' bbb
+          FROM {counted("ball_by_ball")} bbb
           LEFT JOIN '{_src("players_meta")}' pm
             ON pm.unique_name = bbb.batter
           WHERE bbb.bowler IS NOT NULL
@@ -476,7 +496,8 @@ def build_bowl_skill_profile(con):
 
 def build_batter_matchups(con):
     # Mirror of player_bowler_matchups but keyed on the bowler. 'outs' counts
-    # only bowler-credited dismissals.
+    # only bowler-credited dismissals. 'balls' is what the batter faced, the same
+    # as in the mirror, and the economy uses the balls that make up an over.
     return write_table(
         con,
         "player_batter_matchups",
@@ -484,7 +505,7 @@ def build_batter_matchups(con):
         SELECT
           bowler,
           batter,
-          CAST(SUM(CASE WHEN COALESCE(wides,0)=0 AND COALESCE(noballs,0)=0 THEN 1 ELSE 0 END) AS BIGINT) AS balls,
+          CAST(SUM({FACED.format("")}) AS BIGINT) AS balls,
           CAST(SUM(batter_runs + COALESCE(wides,0) + COALESCE(noballs,0)) AS BIGINT) AS runs,
           CAST(SUM(CASE WHEN is_wicket AND {WICKET_EXCLUDE} THEN 1 ELSE 0 END) AS BIGINT) AS wickets,
           CASE
@@ -493,7 +514,7 @@ def build_batter_matchups(con):
                  / NULLIF(SUM(CASE WHEN COALESCE(wides,0)=0 AND COALESCE(noballs,0)=0 THEN 1 ELSE 0 END), 0)
             ELSE NULL
           END AS econ
-        FROM '{_src("ball_by_ball")}'
+        FROM {counted("ball_by_ball")}
         WHERE batter IS NOT NULL AND bowler IS NOT NULL
         GROUP BY bowler, batter
         """,
@@ -517,7 +538,7 @@ def build_bowl_venues(con):
                  / NULLIF(SUM(CASE WHEN COALESCE(b.wides,0)=0 AND COALESCE(b.noballs,0)=0 THEN 1 ELSE 0 END), 0)
             ELSE NULL
           END AS econ
-        FROM '{_src("ball_by_ball")}' b
+        FROM {counted("ball_by_ball")} b
         JOIN '{_src("matches")}' m
           ON b.season = m.season AND b.match_number = m.match_number
         WHERE b.bowler IS NOT NULL AND m.venue IS NOT NULL
@@ -551,7 +572,7 @@ def create_decoded_views(con):
           b.phase, b.bowler,
           COALESCE(bw.bowling_kind, 'unknown') AS kind,
           CASE bt.batting_hand WHEN 'LHB' THEN 'lhb' WHEN 'RHB' THEN 'rhb' END AS hand,
-          m.venue,
+          {GROUND_TODAY} AS venue,
           (b.batter_runs + COALESCE(b.wides, 0) + COALESCE(b.noballs, 0)) AS conceded,
           (COALESCE(b.wides, 0) = 0 AND COALESCE(b.noballs, 0) = 0)::INT AS legal,
           (b.is_wicket AND {WICKET_EXCLUDE})::INT AS wicket,
@@ -562,7 +583,7 @@ def create_decoded_views(con):
         LEFT JOIN pm bt ON bt.unique_name = b.batter
         LEFT JOIN '{_src("matches")}' m
           ON m.season = b.season AND m.match_number = b.match_number
-        WHERE b.bowler IS NOT NULL
+        WHERE b.bowler IS NOT NULL AND b.counted
         """
     )
     con.execute(

@@ -41,7 +41,7 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 1,Punjab Kings,7,4,CH Gayle,KK Ahmed,MA Agarwal,4,0,4,,0,0,0,0,0,False,,,,middle
 1,Punjab Kings,7,5,CH Gayle,KK Ahmed,MA Agarwal,1,0,1,,0,0,0,0,0,False,,,,middle
 1,Punjab Kings,7,6,MA Agarwal,KK Ahmed,CH Gayle,0,0,0,,0,0,0,0,0,True,caught,MA Agarwal,Rashid Khan,middle
-1,Punjab Kings,8,1,CH Gayle,V Shankar,N Pooran,0,0,0,,0,0,0,0,0,True,run out,N Pooran,,middle
+1,Punjab Kings,8,1,CH Gayle,V Shankar,N Pooran,0,0,0,,0,0,0,0,0,True,run out,N Pooran,DA Warner,middle
 1,Punjab Kings,8,2,DJ Hooda,V Shankar,CH Gayle,0,0,0,,0,0,0,0,0,False,,,,middle
 1,Punjab Kings,8,3,DJ Hooda,V Shankar,CH Gayle,4,0,4,,0,0,0,0,0,False,,,,middle
 1,Punjab Kings,8,4,DJ Hooda,V Shankar,CH Gayle,1,0,1,,0,0,0,0,0,False,,,,middle
@@ -118,7 +118,7 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 1,Punjab Kings,20,1,M Ashwin,S Kaul,Mohammed Shami,0,0,0,,0,0,0,0,0,True,caught,M Ashwin,JM Bairstow,death
 1,Punjab Kings,20,2,Arshdeep Singh,S Kaul,Mohammed Shami,0,4,4,byes,0,0,4,0,0,False,,,,death
 1,Punjab Kings,20,3,Arshdeep Singh,S Kaul,Mohammed Shami,1,0,1,,0,0,0,0,0,False,,,,death
-1,Punjab Kings,20,4,Mohammed Shami,S Kaul,Arshdeep Singh,1,0,1,,0,0,0,0,0,True,run out,Mohammed Shami,,death
+1,Punjab Kings,20,4,Mohammed Shami,S Kaul,Arshdeep Singh,1,0,1,,0,0,0,0,0,True,run out,Mohammed Shami,"V Shankar, JM Bairstow",death
 2,Sunrisers Hyderabad,1,1,DA Warner,Mohammed Shami,JM Bairstow,0,0,0,,0,0,0,0,0,False,,,,powerplay
 2,Sunrisers Hyderabad,1,2,DA Warner,Mohammed Shami,JM Bairstow,0,0,0,,0,0,0,0,0,False,,,,powerplay
 2,Sunrisers Hyderabad,1,3,DA Warner,Mohammed Shami,JM Bairstow,4,0,4,,0,0,0,0,0,False,,,,powerplay

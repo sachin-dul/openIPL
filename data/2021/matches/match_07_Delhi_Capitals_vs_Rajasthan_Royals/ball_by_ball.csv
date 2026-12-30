@@ -77,7 +77,7 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 1,Delhi Capitals,13,1,Lalit Yadav,R Parag,RR Pant,1,0,1,,0,0,0,0,0,False,,,,middle
 1,Delhi Capitals,13,2,RR Pant,R Parag,Lalit Yadav,1,0,1,,0,0,0,0,0,False,,,,middle
 1,Delhi Capitals,13,3,Lalit Yadav,R Parag,RR Pant,1,0,1,,0,0,0,0,0,False,,,,middle
-1,Delhi Capitals,13,4,RR Pant,R Parag,Lalit Yadav,0,0,0,,0,0,0,0,0,True,run out,RR Pant,,middle
+1,Delhi Capitals,13,4,RR Pant,R Parag,Lalit Yadav,0,0,0,,0,0,0,0,0,True,run out,RR Pant,R Parag,middle
 1,Delhi Capitals,13,5,Lalit Yadav,R Parag,TK Curran,4,0,4,,0,0,0,0,0,False,,,,middle
 1,Delhi Capitals,13,6,Lalit Yadav,R Parag,TK Curran,1,0,1,,0,0,0,0,0,False,,,,middle
 1,Delhi Capitals,14,1,Lalit Yadav,R Tewatia,TK Curran,0,0,0,,0,0,0,0,0,False,,,,middle
@@ -116,7 +116,7 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 1,Delhi Capitals,19,4,R Ashwin,Mustafizur Rahman,CR Woakes,0,0,0,,0,0,0,0,0,False,,,,death
 1,Delhi Capitals,19,5,R Ashwin,Mustafizur Rahman,CR Woakes,2,0,2,,0,0,0,0,0,False,,,,death
 1,Delhi Capitals,19,6.wides,R Ashwin,Mustafizur Rahman,CR Woakes,0,1,1,wides,1,0,0,0,0,False,,,,death
-1,Delhi Capitals,19,6,R Ashwin,Mustafizur Rahman,CR Woakes,1,0,1,,0,0,0,0,0,True,run out,R Ashwin,,death
+1,Delhi Capitals,19,6,R Ashwin,Mustafizur Rahman,CR Woakes,1,0,1,,0,0,0,0,0,True,run out,R Ashwin,"DA Miller, SV Samson",death
 1,Delhi Capitals,20,1,CR Woakes,C Sakariya,K Rabada,1,0,1,,0,0,0,0,0,False,,,,death
 1,Delhi Capitals,20,2,K Rabada,C Sakariya,CR Woakes,1,0,1,,0,0,0,0,0,False,,,,death
 1,Delhi Capitals,20,3,CR Woakes,C Sakariya,K Rabada,1,0,1,,0,0,0,0,0,False,,,,death

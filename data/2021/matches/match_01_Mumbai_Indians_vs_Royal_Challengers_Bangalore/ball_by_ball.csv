@@ -22,7 +22,7 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 1,Mumbai Indians,4,3,CA Lynn,YS Chahal,RG Sharma,1,0,1,,0,0,0,0,0,False,,,,powerplay
 1,Mumbai Indians,4,4,RG Sharma,YS Chahal,CA Lynn,6,0,6,,0,0,0,0,0,False,,,,powerplay
 1,Mumbai Indians,4,5,RG Sharma,YS Chahal,CA Lynn,1,0,1,,0,0,0,0,0,False,,,,powerplay
-1,Mumbai Indians,4,6,CA Lynn,YS Chahal,RG Sharma,0,0,0,,0,0,0,0,0,True,run out,RG Sharma,,powerplay
+1,Mumbai Indians,4,6,CA Lynn,YS Chahal,RG Sharma,0,0,0,,0,0,0,0,0,True,run out,RG Sharma,"V Kohli, YS Chahal",powerplay
 1,Mumbai Indians,5,1,SA Yadav,KA Jamieson,CA Lynn,4,0,4,,0,0,0,0,0,False,,,,powerplay
 1,Mumbai Indians,5,2,SA Yadav,KA Jamieson,CA Lynn,0,0,0,,0,0,0,0,0,False,,,,powerplay
 1,Mumbai Indians,5,3,SA Yadav,KA Jamieson,CA Lynn,1,0,1,,0,0,0,0,0,False,,,,powerplay
@@ -122,7 +122,7 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 1,Mumbai Indians,20,3,M Jansen,HV Patel,RD Chahar,0,0,0,,0,0,0,0,0,False,,,,death
 1,Mumbai Indians,20,4,M Jansen,HV Patel,RD Chahar,0,0,0,,0,0,0,0,0,True,bowled,M Jansen,,death
 1,Mumbai Indians,20,5,JJ Bumrah,HV Patel,RD Chahar,0,0,0,,0,0,0,0,0,False,,,,death
-1,Mumbai Indians,20,6,JJ Bumrah,HV Patel,RD Chahar,1,0,1,,0,0,0,0,0,True,run out,RD Chahar,,death
+1,Mumbai Indians,20,6,JJ Bumrah,HV Patel,RD Chahar,1,0,1,,0,0,0,0,0,True,run out,RD Chahar,"V Kohli, AB de Villiers",death
 2,Royal Challengers Bangalore,1,1,Washington Sundar,TA Boult,V Kohli,0,0,0,,0,0,0,0,0,False,,,,powerplay
 2,Royal Challengers Bangalore,1,2,Washington Sundar,TA Boult,V Kohli,0,0,0,,0,0,0,0,0,False,,,,powerplay
 2,Royal Challengers Bangalore,1,3.wides,Washington Sundar,TA Boult,V Kohli,0,5,5,wides,5,0,0,0,0,False,,,,powerplay
@@ -241,11 +241,11 @@ innings,team,over,ball,batter,bowler,non_striker,batter_runs,extra_runs,total_ru
 2,Royal Challengers Bangalore,19,2,AB de Villiers,JJ Bumrah,KA Jamieson,2,0,2,,0,0,0,0,0,False,,,,death
 2,Royal Challengers Bangalore,19,3,AB de Villiers,JJ Bumrah,KA Jamieson,4,0,4,,0,0,0,0,0,False,,,,death
 2,Royal Challengers Bangalore,19,4,AB de Villiers,JJ Bumrah,KA Jamieson,1,0,1,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,19,5,KA Jamieson,JJ Bumrah,AB de Villiers,0,0,0,,0,0,0,0,0,True,run out,KA Jamieson,,death
+2,Royal Challengers Bangalore,19,5,KA Jamieson,JJ Bumrah,AB de Villiers,0,0,0,,0,0,0,0,0,True,run out,KA Jamieson,JJ Bumrah,death
 2,Royal Challengers Bangalore,19,6,AB de Villiers,JJ Bumrah,HV Patel,1,0,1,,0,0,0,0,0,False,,,,death
 2,Royal Challengers Bangalore,20,1,AB de Villiers,M Jansen,HV Patel,1,0,1,,0,0,0,0,0,False,,,,death
 2,Royal Challengers Bangalore,20,2,HV Patel,M Jansen,AB de Villiers,2,0,2,,0,0,0,0,0,False,,,,death
 2,Royal Challengers Bangalore,20,3,HV Patel,M Jansen,AB de Villiers,1,0,1,,0,0,0,0,0,False,,,,death
-2,Royal Challengers Bangalore,20,4,AB de Villiers,M Jansen,HV Patel,1,0,1,,0,0,0,0,0,True,run out,AB de Villiers,,death
+2,Royal Challengers Bangalore,20,4,AB de Villiers,M Jansen,HV Patel,1,0,1,,0,0,0,0,0,True,run out,AB de Villiers,"KH Pandya, Ishan Kishan",death
 2,Royal Challengers Bangalore,20,5,Mohammed Siraj,M Jansen,HV Patel,0,1,1,legbyes,0,0,0,1,0,False,,,,death
 2,Royal Challengers Bangalore,20,6,HV Patel,M Jansen,Mohammed Siraj,1,0,1,,0,0,0,0,0,False,,,,death
